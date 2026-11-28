@@ -1,5 +1,5 @@
 {
- "checked": 1795903224014,
+ "checked": 1795903816464,
  "outages": [
   {
    "key": "walton:D1208919",
@@ -12,7 +12,7 @@
    "customers": 187,
    "start": 1795903224014,
    "cause": null,
-   "last_seen": 1795903224014,
+   "last_seen": 1795903816464,
    "cleared": null
   },
   {
@@ -26,7 +26,21 @@
    "customers": 4,
    "start": 1795903224014,
    "cause": null,
-   "last_seen": 1795903224014,
+   "last_seen": 1795903816464,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.0641,-83.0003",
+   "utility": "Georgia Power",
+   "lat": 34.06413,
+   "lon": -83.00028,
+   "county": "Madison",
+   "location": "Broad River Road near Smiths Store (30629)",
+   "first_seen": 1795889416570,
+   "customers": 4,
+   "start": 1795889416570,
+   "cause": null,
+   "last_seen": 1795903816464,
    "cleared": null
   },
   {
@@ -41,21 +55,7 @@
    "start": 1795901422309,
    "cause": null,
    "last_seen": 1795903224014,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0641,-83.0003",
-   "utility": "Georgia Power",
-   "lat": 34.06413,
-   "lon": -83.00028,
-   "county": "Madison",
-   "location": "Broad River Road near Smiths Store (30629)",
-   "first_seen": 1795889416570,
-   "customers": 4,
-   "start": 1795889416570,
-   "cause": null,
-   "last_seen": 1795903224014,
-   "cleared": null
+   "cleared": 1795903816464
   },
   {
    "key": "gapower:33.9439,-83.3525",
@@ -413,27 +413,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795903224014,
+   "last_ok": 1795903816464,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1795903224014
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1795903816464
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795903224014
+   "last_ok": 1795903816464
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795903224014
+   "last_ok": 1795903816464
   }
  },
  "skipped": {
@@ -444,6 +444,7 @@
   "walton:D1208892": 1795877418198,
   "gapower:33.9948,-83.8402": 1795878615842,
   "gapower:34.3258,-83.8217": 1795885223313,
-  "gapower:33.9930,-83.7353": 1795893016932
+  "gapower:33.9930,-83.7353": 1795893016932,
+  "gapower:33.6234,-83.4303": 1795903816464
  }
 }
