@@ -1,5 +1,5 @@
 {
- "checked": 1795903816464,
+ "checked": 1795904416885,
  "outages": [
   {
    "key": "walton:D1208919",
@@ -12,7 +12,7 @@
    "customers": 187,
    "start": 1795903224014,
    "cause": null,
-   "last_seen": 1795903816464,
+   "last_seen": 1795904416885,
    "cleared": null
   },
   {
@@ -27,21 +27,7 @@
    "start": 1795903224014,
    "cause": null,
    "last_seen": 1795903816464,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0641,-83.0003",
-   "utility": "Georgia Power",
-   "lat": 34.06413,
-   "lon": -83.00028,
-   "county": "Madison",
-   "location": "Broad River Road near Smiths Store (30629)",
-   "first_seen": 1795889416570,
-   "customers": 4,
-   "start": 1795889416570,
-   "cause": null,
-   "last_seen": 1795903816464,
-   "cleared": null
+   "cleared": 1795904416885
   },
   {
    "key": "walton:C1208903",
@@ -98,6 +84,20 @@
    "cause": null,
    "last_seen": 1795891217531,
    "cleared": 1795891818536
+  },
+  {
+   "key": "gapower:34.0641,-83.0003",
+   "utility": "Georgia Power",
+   "lat": 34.06413,
+   "lon": -83.00028,
+   "county": "Madison",
+   "location": "Broad River Road near Smiths Store (30629)",
+   "first_seen": 1795889416570,
+   "customers": 4,
+   "start": 1795889416570,
+   "cause": null,
+   "last_seen": 1795903816464,
+   "cleared": 1795904416885
   },
   {
    "key": "jackson:607562",
@@ -413,27 +413,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795903816464,
+   "last_ok": 1795904416885,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1795903816464
+   "last_ok": 1795904416885
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795903816464
+   "last_ok": 1795904416885
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795903816464
+   "last_ok": 1795904416885
   }
  },
  "skipped": {
@@ -445,6 +445,7 @@
   "gapower:33.9948,-83.8402": 1795878615842,
   "gapower:34.3258,-83.8217": 1795885223313,
   "gapower:33.9930,-83.7353": 1795893016932,
-  "gapower:33.6234,-83.4303": 1795903816464
+  "gapower:33.6234,-83.4303": 1795903816464,
+  "gapower:33.8937,-83.9103": 1795904416885
  }
 }
