@@ -1,5 +1,5 @@
 {
- "checked": 1795904416885,
+ "checked": 1795904832125,
  "outages": [
   {
    "key": "walton:D1208919",
@@ -12,7 +12,7 @@
    "customers": 187,
    "start": 1795903224014,
    "cause": null,
-   "last_seen": 1795904416885,
+   "last_seen": 1795904832125,
    "cleared": null
   },
   {
@@ -392,20 +392,6 @@
    "cause": null,
    "last_seen": 1795819818444,
    "cleared": 1795820424828
-  },
-  {
-   "key": "walton:C1208855",
-   "utility": "Walton EMC",
-   "lat": 33.77953306505178,
-   "lon": -83.60539477369852,
-   "county": "Walton",
-   "location": "GA 83 near Good Hope (30641)",
-   "first_seen": 1795798217346,
-   "customers": 1,
-   "start": 1795798217346,
-   "cause": null,
-   "last_seen": 1795817420241,
-   "cleared": 1795818017149
   }
  ],
  "sources": {
@@ -413,27 +399,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795904416885,
+   "last_ok": 1795904832125,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1795904416885
+   "last_ok": 1795904832125
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795904416885
+   "last_ok": 1795904832125
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795904416885
+   "last_ok": 1795904832125
   }
  },
  "skipped": {
