@@ -1,5 +1,5 @@
 {
- "checked": 1795893615573,
+ "checked": 1795893960620,
  "outages": [
   {
    "key": "walton:D1208897",
@@ -12,7 +12,7 @@
    "customers": 6,
    "start": 1795891818536,
    "cause": null,
-   "last_seen": 1795893615573,
+   "last_seen": 1795893960620,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1795889416570,
    "cause": null,
-   "last_seen": 1795893615573,
+   "last_seen": 1795893960620,
    "cleared": null
   },
   {
@@ -394,20 +394,6 @@
    "cleared": 1795809623177
   },
   {
-   "key": "walton:C1208866",
-   "utility": "Walton EMC",
-   "lat": 33.78638639054002,
-   "lon": -83.65753244161805,
-   "county": "Walton",
-   "location": "Vasco Adcock Road (30655)",
-   "first_seen": 1795803935238,
-   "customers": 1,
-   "start": 1795803935238,
-   "cause": null,
-   "last_seen": 1795806615527,
-   "cleared": 1795807216102
-  },
-  {
    "key": "gapower:34.0421,-83.0348",
    "utility": "Georgia Power",
    "lat": 34.04215,
@@ -455,31 +441,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795893615573,
+   "last_ok": 1795893960620,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1795893615573
+   "last_ok": 1795893960620
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795893615573
+   "last_ok": 1795893960620
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795893615573
+   "last_ok": 1795893960620
   }
  },
  "skipped": {
-  "gapower:34.3353,-83.8491": 1795807216102,
   "gapower:33.9987,-83.7027": 1795869615832,
   "gapower:34.0441,-82.9026": 1795869615832,
   "gapower:33.5079,-83.6735": 1795870215912,
