@@ -1,5 +1,5 @@
 {
- "checked": 1795909216428,
+ "checked": 1795909816484,
  "outages": [
   {
    "key": "walton:C1208956",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1795905617000,
    "cause": null,
-   "last_seen": 1795909216428,
+   "last_seen": 1795909816484,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 187,
    "start": 1795903224014,
    "cause": null,
-   "last_seen": 1795909216428,
+   "last_seen": 1795909816484,
    "cleared": null
   },
   {
@@ -352,20 +352,6 @@
    "cleared": 1795838424626
   },
   {
-   "key": "walton:C1208875",
-   "utility": "Walton EMC",
-   "lat": 33.7861142372919,
-   "lon": -83.84668925082568,
-   "county": "Walton",
-   "location": "Brookview Drive near Youth (30052)",
-   "first_seen": 1795822220267,
-   "customers": 1,
-   "start": 1795822220267,
-   "cause": null,
-   "last_seen": 1795822220267,
-   "cleared": 1795822816582
-  },
-  {
    "key": "jackson:607531",
    "utility": "Jackson EMC",
    "lat": 34.11543739283818,
@@ -385,27 +371,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795909216428,
+   "last_ok": 1795909816484,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1795909216428
+   "last_ok": 1795909816484
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795909216428
+   "last_ok": 1795909816484
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795909216428
+   "last_ok": 1795909816484
   }
  },
  "skipped": {
