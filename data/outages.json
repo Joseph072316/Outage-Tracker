@@ -1,6 +1,34 @@
 {
- "checked": 1795902616074,
+ "checked": 1795903224014,
  "outages": [
+  {
+   "key": "walton:D1208919",
+   "utility": "Walton EMC",
+   "lat": 33.75918346175762,
+   "lon": -83.72566771207518,
+   "county": "Walton",
+   "location": "Monroe Jersey Road Southeast near Monroe (30655)",
+   "first_seen": 1795903224014,
+   "customers": 187,
+   "start": 1795903224014,
+   "cause": null,
+   "last_seen": 1795903224014,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.0514,-83.1938",
+   "utility": "Georgia Power",
+   "lat": 34.05142,
+   "lon": -83.19381,
+   "county": "Madison",
+   "location": "Linda Street near Colbert (30628)",
+   "first_seen": 1795903224014,
+   "customers": 4,
+   "start": 1795903224014,
+   "cause": null,
+   "last_seen": 1795903224014,
+   "cleared": null
+  },
   {
    "key": "walton:C1208903",
    "utility": "Walton EMC",
@@ -12,7 +40,21 @@
    "customers": 1,
    "start": 1795901422309,
    "cause": null,
-   "last_seen": 1795902616074,
+   "last_seen": 1795903224014,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.0641,-83.0003",
+   "utility": "Georgia Power",
+   "lat": 34.06413,
+   "lon": -83.00028,
+   "county": "Madison",
+   "location": "Broad River Road near Smiths Store (30629)",
+   "first_seen": 1795889416570,
+   "customers": 4,
+   "start": 1795889416570,
+   "cause": null,
+   "last_seen": 1795903224014,
    "cleared": null
   },
   {
@@ -27,21 +69,7 @@
    "start": 1795896617586,
    "cause": null,
    "last_seen": 1795902616074,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0641,-83.0003",
-   "utility": "Georgia Power",
-   "lat": 34.06413,
-   "lon": -83.00028,
-   "county": "Madison",
-   "location": "Broad River Road near Smiths Store (30629)",
-   "first_seen": 1795889416570,
-   "customers": 4,
-   "start": 1795889416570,
-   "cause": null,
-   "last_seen": 1795902616074,
-   "cleared": null
+   "cleared": 1795903224014
   },
   {
    "key": "walton:D1208897",
@@ -385,27 +413,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795902616074,
+   "last_ok": 1795903224014,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1795902616074
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1795903224014
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795902616074
+   "last_ok": 1795903224014
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795902616074
+   "last_ok": 1795903224014
   }
  },
  "skipped": {
