@@ -1,5 +1,5 @@
 {
- "checked": 1795906217830,
+ "checked": 1795906825555,
  "outages": [
   {
    "key": "walton:C1208956",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1795905617000,
    "cause": null,
-   "last_seen": 1795906217830,
+   "last_seen": 1795906825555,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 187,
    "start": 1795903224014,
    "cause": null,
-   "last_seen": 1795906217830,
+   "last_seen": 1795906825555,
    "cleared": null
   },
   {
@@ -392,20 +392,6 @@
    "cause": null,
    "last_seen": 1795825219712,
    "cleared": 1795825821743
-  },
-  {
-   "key": "walton:C1208874",
-   "utility": "Walton EMC",
-   "lat": 33.81508459244955,
-   "lon": -83.85753484810223,
-   "county": "Walton",
-   "location": "Tom Brewer Spur (30052)",
-   "first_seen": 1795815616138,
-   "customers": 1,
-   "start": 1795815616138,
-   "cause": null,
-   "last_seen": 1795819818444,
-   "cleared": 1795820424828
   }
  ],
  "sources": {
@@ -413,27 +399,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795906217830,
+   "last_ok": 1795906825555,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1795906217830
+   "last_ok": 1795906825555
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795906217830
+   "last_ok": 1795906825555
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795906217830
+   "last_ok": 1795906825555
   }
  },
  "skipped": {
