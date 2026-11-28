@@ -1,5 +1,5 @@
 {
- "checked": 1795894815638,
+ "checked": 1795895415937,
  "outages": [
   {
    "key": "walton:D1208897",
@@ -12,7 +12,7 @@
    "customers": 6,
    "start": 1795891818536,
    "cause": null,
-   "last_seen": 1795894815638,
+   "last_seen": 1795895415937,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1795889416570,
    "cause": null,
-   "last_seen": 1795894815638,
+   "last_seen": 1795895415937,
    "cleared": null
   },
   {
@@ -366,20 +366,6 @@
    "cleared": 1795813223773
   },
   {
-   "key": "walton:C1208873",
-   "utility": "Walton EMC",
-   "lat": 33.87892645552695,
-   "lon": -83.8596937599533,
-   "county": "Walton",
-   "location": "Watson Fain Trail",
-   "first_seen": 1795808420289,
-   "customers": 1,
-   "start": 1795808420289,
-   "cause": null,
-   "last_seen": 1795808420289,
-   "cleared": 1795809015543
-  },
-  {
    "key": "walton:C1208870",
    "utility": "Walton EMC",
    "lat": 33.78638639054002,
@@ -406,20 +392,6 @@
    "cause": null,
    "last_seen": 1795817420241,
    "cleared": 1795818017149
-  },
-  {
-   "key": "rayle:2026-11-27-0377",
-   "utility": "Rayle EMC",
-   "lat": 33.6920293877384,
-   "lon": -83.07795859568344,
-   "county": "Greene",
-   "location": "Ham Fork Road (30669)",
-   "first_seen": 1795790418508,
-   "customers": 1,
-   "start": 1795789860000,
-   "cause": null,
-   "last_seen": 1795807820916,
-   "cleared": 1795808420289
   }
  ],
  "sources": {
@@ -427,27 +399,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795894815638,
+   "last_ok": 1795895415937,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1795894815638
+   "last_ok": 1795895415937
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795894815638
+   "last_ok": 1795895415937
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795894815638
+   "last_ok": 1795895415937
   }
  },
  "skipped": {
