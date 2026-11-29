@@ -1,6 +1,34 @@
 {
- "checked": 1795965015601,
+ "checked": 1795965619871,
  "outages": [
+  {
+   "key": "gapower:34.2563,-83.6195",
+   "utility": "Georgia Power",
+   "lat": 34.25633,
+   "lon": -83.61945,
+   "county": "Jackson",
+   "location": "Unity Church Road (30558)",
+   "first_seen": 1795965619871,
+   "customers": 42,
+   "start": 1795965619871,
+   "cause": null,
+   "last_seen": 1795965619871,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.2462,-83.5977",
+   "utility": "Georgia Power",
+   "lat": 34.24615,
+   "lon": -83.59768,
+   "county": "Jackson",
+   "location": "ZIP 30558",
+   "first_seen": 1795965619871,
+   "customers": 4,
+   "start": 1795965619871,
+   "cause": null,
+   "last_seen": 1795965619871,
+   "cleared": null
+  },
   {
    "key": "gapower:34.1485,-83.6077",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 9,
    "start": 1795957816656,
    "cause": null,
-   "last_seen": 1795965015601,
+   "last_seen": 1795965619871,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 4,
    "start": 1795957149000,
    "cause": null,
-   "last_seen": 1795965015601,
+   "last_seen": 1795965619871,
    "cleared": null
   },
   {
@@ -212,20 +240,6 @@
    "cleared": 1795890021665
   },
   {
-   "key": "gapower:33.8391,-83.9013",
-   "utility": "Georgia Power",
-   "lat": 33.83908,
-   "lon": -83.90135,
-   "county": "Walton",
-   "location": "Main Street near Loganville (30052)",
-   "first_seen": 1795873216889,
-   "customers": 4,
-   "start": 1795873216889,
-   "cause": null,
-   "last_seen": 1795878615842,
-   "cleared": 1795879216770
-  },
-  {
    "key": "walton:C1208883",
    "utility": "Walton EMC",
    "lat": 33.90112549623778,
@@ -259,31 +273,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795965015601,
+   "last_ok": 1795965619871,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795965015601
+   "last_ok": 1795965619871
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1795965015601
+   "last_ok": 1795965619871
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795965015601
+   "last_ok": 1795965619871
   }
  },
  "skipped": {
-  "gapower:33.9948,-83.8402": 1795878615842,
   "gapower:34.3258,-83.8217": 1795885223313,
   "gapower:33.9930,-83.7353": 1795893016932,
   "gapower:33.6234,-83.4303": 1795903816464,
