@@ -1,5 +1,5 @@
 {
- "checked": 1795920615523,
+ "checked": 1795921221769,
  "outages": [
   {
    "key": "walton:C1208957",
@@ -310,20 +310,6 @@
    "cleared": 1795838424626
   },
   {
-   "key": "gapower:33.9350,-83.3925",
-   "utility": "Georgia Power",
-   "lat": 33.93495,
-   "lon": -83.39254,
-   "county": "Clarke",
-   "location": "Ridgewood Place near Athens (30606)",
-   "first_seen": 1795833620399,
-   "customers": 4,
-   "start": 1795833620399,
-   "cause": null,
-   "last_seen": 1795833620399,
-   "cleared": 1795834216116
-  },
-  {
    "key": "gapower:33.9389,-83.3893",
    "utility": "Georgia Power",
    "lat": 33.93894,
@@ -371,27 +357,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795920615523,
+   "last_ok": 1795921221769,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795920615523
+   "last_ok": 1795921221769
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795920615523
+   "last_ok": 1795921221769
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795920615523
+   "last_ok": 1795921221769
   }
  },
  "skipped": {
