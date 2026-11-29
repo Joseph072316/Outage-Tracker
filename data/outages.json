@@ -1,5 +1,5 @@
 {
- "checked": 1795912220891,
+ "checked": 1795912453701,
  "outages": [
   {
    "key": "walton:C1208957",
@@ -364,20 +364,6 @@
    "cause": null,
    "last_seen": 1795837814776,
    "cleared": 1795838424626
-  },
-  {
-   "key": "jackson:607531",
-   "utility": "Jackson EMC",
-   "lat": 34.11543739283818,
-   "lon": -83.6151686911787,
-   "county": "Jackson",
-   "location": "Jefferson Walk Circle near Jefferson (30549)",
-   "first_seen": 1795816215785,
-   "customers": 1,
-   "start": 1795815923005,
-   "cause": null,
-   "last_seen": 1795825219712,
-   "cleared": 1795825821743
   }
  ],
  "sources": {
@@ -385,27 +371,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795912220891,
+   "last_ok": 1795912453701,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795912220891
+   "last_ok": 1795912453701
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795912220891
+   "last_ok": 1795912453701
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795912220891
+   "last_ok": 1795912453701
   }
  },
  "skipped": {
