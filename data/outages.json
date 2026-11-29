@@ -1,5 +1,5 @@
 {
- "checked": 1795977736068,
+ "checked": 1795978220989,
  "outages": [
   {
    "key": "gapower:34.1430,-83.6008",
@@ -12,7 +12,7 @@
    "customers": 81,
    "start": 1795969216824,
    "cause": null,
-   "last_seen": 1795977736068,
+   "last_seen": 1795978220989,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 42,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795977736068,
+   "last_seen": 1795978220989,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795977736068,
+   "last_seen": 1795978220989,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 9,
    "start": 1795957816656,
    "cause": null,
-   "last_seen": 1795977736068,
+   "last_seen": 1795978220989,
    "cleared": null
   },
   {
@@ -212,20 +212,6 @@
    "cleared": 1795896023886
   },
   {
-   "key": "walton:C1208895",
-   "utility": "Walton EMC",
-   "lat": 33.830387871344904,
-   "lon": -83.3214326813665,
-   "county": "Oconee",
-   "location": "Flat Rock Loop near Pioneer Woods (30677)",
-   "first_seen": 1795891217531,
-   "customers": 1,
-   "start": 1795891217531,
-   "cause": null,
-   "last_seen": 1795891217531,
-   "cleared": 1795891818536
-  },
-  {
    "key": "gapower:34.0641,-83.0003",
    "utility": "Georgia Power",
    "lat": 34.06413,
@@ -245,27 +231,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795977736068,
+   "last_ok": 1795978220989,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795977736068
+   "last_ok": 1795978220989
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795977736068
+   "last_ok": 1795978220989
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795977736068
+   "last_ok": 1795978220989
   }
  },
  "skipped": {
