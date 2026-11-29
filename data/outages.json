@@ -1,5 +1,5 @@
 {
- "checked": 1795965619871,
+ "checked": 1795966225314,
  "outages": [
   {
    "key": "gapower:34.2563,-83.6195",
@@ -12,7 +12,7 @@
    "customers": 42,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795965619871,
+   "last_seen": 1795966225314,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795965619871,
+   "last_seen": 1795966225314,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 9,
    "start": 1795957816656,
    "cause": null,
-   "last_seen": 1795965619871,
+   "last_seen": 1795966225314,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1795957149000,
    "cause": null,
-   "last_seen": 1795965619871,
+   "last_seen": 1795966225314,
    "cleared": null
   },
   {
@@ -252,20 +252,6 @@
    "cause": null,
    "last_seen": 1795883420125,
    "cleared": 1795884016061
-  },
-  {
-   "key": "rayle:2026-11-28-0383",
-   "utility": "Rayle EMC",
-   "lat": 33.81183209331714,
-   "lon": -83.17249429841932,
-   "county": "Oglethorpe",
-   "location": "Bull Bray Road (30630)",
-   "first_seen": 1795869020906,
-   "customers": 1,
-   "start": 1795868040000,
-   "cause": null,
-   "last_seen": 1795879216770,
-   "cleared": 1795879370772
   }
  ],
  "sources": {
@@ -273,27 +259,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795965619871,
+   "last_ok": 1795966225314,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795965619871
+   "last_ok": 1795966225314
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1795965619871
+   "last_ok": 1795966225314
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795965619871
+   "last_ok": 1795966225314
   }
  },
  "skipped": {
