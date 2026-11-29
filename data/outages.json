@@ -1,5 +1,5 @@
 {
- "checked": 1795959021487,
+ "checked": 1795959617088,
  "outages": [
   {
    "key": "gapower:34.1485,-83.6077",
@@ -12,7 +12,7 @@
    "customers": 9,
    "start": 1795957816656,
    "cause": null,
-   "last_seen": 1795959021487,
+   "last_seen": 1795959617088,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1795957149000,
    "cause": null,
-   "last_seen": 1795959021487,
+   "last_seen": 1795959617088,
    "cleared": null
   },
   {
@@ -226,20 +226,6 @@
    "cleared": 1795884016061
   },
   {
-   "key": "gapower:34.1322,-83.5790",
-   "utility": "Georgia Power",
-   "lat": 34.13225,
-   "lon": -83.57905,
-   "county": "Jackson",
-   "location": "Hickory Hollow Drive near Jefferson (30549)",
-   "first_seen": 1795870215912,
-   "customers": 22,
-   "start": 1795870215912,
-   "cause": null,
-   "last_seen": 1795872620363,
-   "cleared": 1795873216889
-  },
-  {
    "key": "rayle:2026-11-28-0383",
    "utility": "Rayle EMC",
    "lat": 33.81183209331714,
@@ -259,27 +245,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795959021487,
+   "last_ok": 1795959617088,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795959021487
+   "last_ok": 1795959617088
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1795959021487
+   "last_ok": 1795959617088
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795959021487
+   "last_ok": 1795959617088
   }
  },
  "skipped": {
