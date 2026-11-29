@@ -1,6 +1,20 @@
 {
- "checked": 1795982422918,
+ "checked": 1795983016473,
  "outages": [
+  {
+   "key": "walton:C1208966",
+   "utility": "Walton EMC",
+   "lat": 33.912085686418266,
+   "lon": -83.4349068039973,
+   "county": "Oconee",
+   "location": "Dowdy Road (30606)",
+   "first_seen": 1795983016473,
+   "customers": 1,
+   "start": 1795983016473,
+   "cause": null,
+   "last_seen": 1795983016473,
+   "cleared": null
+  },
   {
    "key": "gapower:33.8624,-83.4168",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1795979420715,
    "cause": null,
-   "last_seen": 1795982422918,
+   "last_seen": 1795983016473,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 42,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795982422918,
+   "last_seen": 1795983016473,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795982422918,
+   "last_seen": 1795983016473,
    "cleared": null
   },
   {
@@ -212,20 +226,6 @@
    "cleared": 1795903224014
   },
   {
-   "key": "walton:D1208897",
-   "utility": "Walton EMC",
-   "lat": 33.833573363218775,
-   "lon": -83.32141466587792,
-   "county": "Oconee",
-   "location": "Flat Rock Loop near Pioneer Woods (30677)",
-   "first_seen": 1795891818536,
-   "customers": 6,
-   "start": 1795891818536,
-   "cause": null,
-   "last_seen": 1795895415937,
-   "cleared": 1795896023886
-  },
-  {
    "key": "gapower:34.0641,-83.0003",
    "utility": "Georgia Power",
    "lat": 34.06413,
@@ -245,27 +245,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795982422918,
+   "last_ok": 1795983016473,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1795982422918
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1795983016473
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795982422918
+   "last_ok": 1795983016473
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795982422918
+   "last_ok": 1795983016473
   }
  },
  "skipped": {
