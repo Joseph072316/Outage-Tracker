@@ -1,6 +1,20 @@
 {
- "checked": 1795956622046,
+ "checked": 1795957224557,
  "outages": [
+  {
+   "key": "jackson:607574",
+   "utility": "Jackson EMC",
+   "lat": 34.14735941670702,
+   "lon": -83.40994856449304,
+   "county": "Jackson",
+   "location": "Swain Road (30530)",
+   "first_seen": 1795957224557,
+   "customers": 1,
+   "start": 1795956555549,
+   "cause": null,
+   "last_seen": 1795957224557,
+   "cleared": null
+  },
   {
    "key": "walton:C1208957",
    "utility": "Walton EMC",
@@ -216,28 +230,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1795956622046,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1795957224557,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795956622046
+   "last_ok": 1795957224557
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795956622046
+   "last_ok": 1795957224557
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795956622046
+   "last_ok": 1795957224557
   }
  },
  "skipped": {
