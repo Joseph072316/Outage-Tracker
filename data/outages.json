@@ -1,5 +1,5 @@
 {
- "checked": 1795995019433,
+ "checked": 1795995616812,
  "outages": [
   {
    "key": "gapower:33.8692,-83.1144",
@@ -12,21 +12,7 @@
    "customers": 4,
    "start": 1795993816946,
    "cause": null,
-   "last_seen": 1795995019433,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607590",
-   "utility": "Jackson EMC",
-   "lat": 34.117125628407905,
-   "lon": -83.48652095932204,
-   "county": "Jackson",
-   "location": "Brockton Road near Brockton (30549)",
-   "first_seen": 1795992016061,
-   "customers": 1,
-   "start": 1795991761429,
-   "cause": "Planned",
-   "last_seen": 1795995019433,
+   "last_seen": 1795995616812,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 42,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795995019433,
+   "last_seen": 1795995616812,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 4,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795995019433,
+   "last_seen": 1795995616812,
    "cleared": null
   },
   {
@@ -70,6 +56,20 @@
    "cause": "Planned",
    "last_seen": 1795992615749,
    "cleared": 1795993225033
+  },
+  {
+   "key": "jackson:607590",
+   "utility": "Jackson EMC",
+   "lat": 34.117125628407905,
+   "lon": -83.48652095932204,
+   "county": "Jackson",
+   "location": "Brockton Road near Brockton (30549)",
+   "first_seen": 1795992016061,
+   "customers": 1,
+   "start": 1795991761429,
+   "cause": "Planned",
+   "last_seen": 1795995019433,
+   "cleared": 1795995616812
   },
   {
    "key": "gapower:33.9475,-83.5246",
@@ -272,28 +272,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1795995019433,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1795995616812,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795995019433
+   "last_ok": 1795995616812
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795995019433
+   "last_ok": 1795995616812
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795995019433
+   "last_ok": 1795995616812
   }
  },
  "skipped": {
