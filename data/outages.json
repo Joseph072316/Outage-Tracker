@@ -1,5 +1,5 @@
 {
- "checked": 1795967190246,
+ "checked": 1795967418759,
  "outages": [
   {
    "key": "gapower:34.2563,-83.6195",
@@ -12,7 +12,7 @@
    "customers": 42,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795967190246,
+   "last_seen": 1795967418759,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795967190246,
+   "last_seen": 1795967418759,
    "cleared": null
   },
   {
@@ -40,21 +40,7 @@
    "customers": 9,
    "start": 1795957816656,
    "cause": null,
-   "last_seen": 1795967190246,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-11-29-0390",
-   "utility": "Rayle EMC",
-   "lat": 33.98478395583013,
-   "lon": -83.25867407868134,
-   "county": "Oglethorpe",
-   "location": "Smithonia Road (30683)",
-   "first_seen": 1795957816656,
-   "customers": 4,
-   "start": 1795957149000,
-   "cause": null,
-   "last_seen": 1795967190246,
+   "last_seen": 1795967418759,
    "cleared": null
   },
   {
@@ -70,6 +56,20 @@
    "cause": null,
    "last_seen": 1795963815797,
    "cleared": 1795964422325
+  },
+  {
+   "key": "rayle:2026-11-29-0390",
+   "utility": "Rayle EMC",
+   "lat": 33.98478395583013,
+   "lon": -83.25867407868134,
+   "county": "Oglethorpe",
+   "location": "Smithonia Road (30683)",
+   "first_seen": 1795957816656,
+   "customers": 4,
+   "start": 1795957149000,
+   "cause": null,
+   "last_seen": 1795967190246,
+   "cleared": 1795967418759
   },
   {
    "key": "jackson:607574",
@@ -259,27 +259,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795967190246,
+   "last_ok": 1795967418759,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795967190246
+   "last_ok": 1795967418759
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1795967190246
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1795967418759
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795967190246
+   "last_ok": 1795967418759
   }
  },
  "skipped": {
