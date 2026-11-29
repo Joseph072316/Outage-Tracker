@@ -1,20 +1,6 @@
 {
- "checked": 1795963815797,
+ "checked": 1795964422325,
  "outages": [
-  {
-   "key": "gapower:33.6113,-83.0718",
-   "utility": "Georgia Power",
-   "lat": 33.61133,
-   "lon": -83.07178,
-   "county": "Greene",
-   "location": "South Hilliard Street near Union Point (30669)",
-   "first_seen": 1795963815797,
-   "customers": 4,
-   "start": 1795963815797,
-   "cause": null,
-   "last_seen": 1795963815797,
-   "cleared": null
-  },
   {
    "key": "gapower:34.1485,-83.6077",
    "utility": "Georgia Power",
@@ -26,7 +12,7 @@
    "customers": 9,
    "start": 1795957816656,
    "cause": null,
-   "last_seen": 1795963815797,
+   "last_seen": 1795964422325,
    "cleared": null
   },
   {
@@ -40,8 +26,22 @@
    "customers": 4,
    "start": 1795957149000,
    "cause": null,
-   "last_seen": 1795963815797,
+   "last_seen": 1795964422325,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.6113,-83.0718",
+   "utility": "Georgia Power",
+   "lat": 33.61133,
+   "lon": -83.07178,
+   "county": "Greene",
+   "location": "South Hilliard Street near Union Point (30669)",
+   "first_seen": 1795963815797,
+   "customers": 4,
+   "start": 1795963815797,
+   "cause": null,
+   "last_seen": 1795963815797,
+   "cleared": 1795964422325
   },
   {
    "key": "jackson:607574",
@@ -259,31 +259,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795963815797,
+   "last_ok": 1795964422325,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795963815797
+   "last_ok": 1795964422325
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1795963815797
+   "last_ok": 1795964422325
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795963815797
+   "last_ok": 1795964422325
   }
  },
  "skipped": {
-  "walton:D1208892": 1795877418198,
   "gapower:33.9948,-83.8402": 1795878615842,
   "gapower:34.3258,-83.8217": 1795885223313,
   "gapower:33.9930,-83.7353": 1795893016932,
@@ -293,6 +292,7 @@
   "gapower:34.1928,-83.9305": 1795939223206,
   "gapower:34.2805,-83.5610": 1795945216122,
   "gapower:33.8458,-83.9133": 1795958416164,
-  "gapower:34.3445,-83.8655": 1795958416164
+  "gapower:34.3445,-83.8655": 1795958416164,
+  "walton:C1208964": 1795964422325
  }
 }
