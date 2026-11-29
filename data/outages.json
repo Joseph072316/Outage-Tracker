@@ -1,20 +1,6 @@
 {
- "checked": 1795992615749,
+ "checked": 1795993225033,
  "outages": [
-  {
-   "key": "jackson:607591",
-   "utility": "Jackson EMC",
-   "lat": 34.078332328688404,
-   "lon": -83.66231227729585,
-   "county": "Jackson",
-   "location": "Bell Wood Road (30549)",
-   "first_seen": 1795992564441,
-   "customers": 1,
-   "start": 1795992185000,
-   "cause": "Planned",
-   "last_seen": 1795992615749,
-   "cleared": null
-  },
   {
    "key": "jackson:607590",
    "utility": "Jackson EMC",
@@ -26,7 +12,7 @@
    "customers": 1,
    "start": 1795991761429,
    "cause": "Planned",
-   "last_seen": 1795992615749,
+   "last_seen": 1795993225033,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 42,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795992615749,
+   "last_seen": 1795993225033,
    "cleared": null
   },
   {
@@ -54,8 +40,22 @@
    "customers": 4,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795992615749,
+   "last_seen": 1795993225033,
    "cleared": null
+  },
+  {
+   "key": "jackson:607591",
+   "utility": "Jackson EMC",
+   "lat": 34.078332328688404,
+   "lon": -83.66231227729585,
+   "county": "Jackson",
+   "location": "Bell Wood Road (30549)",
+   "first_seen": 1795992564441,
+   "customers": 1,
+   "start": 1795992185000,
+   "cause": "Planned",
+   "last_seen": 1795992615749,
+   "cleared": 1795993225033
   },
   {
    "key": "gapower:33.9475,-83.5246",
@@ -258,28 +258,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1795992615749,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1795993225033,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795992615749
+   "last_ok": 1795993225033
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795992615749
+   "last_ok": 1795993225033
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795992615749
+   "last_ok": 1795993225033
   }
  },
  "skipped": {
