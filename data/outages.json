@@ -1,5 +1,5 @@
 {
- "checked": 1795990816291,
+ "checked": 1795991419647,
  "outages": [
   {
    "key": "gapower:34.2563,-83.6195",
@@ -12,7 +12,7 @@
    "customers": 42,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795990816291,
+   "last_seen": 1795991419647,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795990816291,
+   "last_seen": 1795991419647,
    "cleared": null
   },
   {
@@ -224,34 +224,6 @@
    "cause": null,
    "last_seen": 1795909816484,
    "cleared": 1795910102379
-  },
-  {
-   "key": "gapower:34.0514,-83.1938",
-   "utility": "Georgia Power",
-   "lat": 34.05142,
-   "lon": -83.19381,
-   "county": "Madison",
-   "location": "Linda Street near Colbert (30628)",
-   "first_seen": 1795903224014,
-   "customers": 4,
-   "start": 1795903224014,
-   "cause": null,
-   "last_seen": 1795903816464,
-   "cleared": 1795904416885
-  },
-  {
-   "key": "gapower:34.0641,-83.0003",
-   "utility": "Georgia Power",
-   "lat": 34.06413,
-   "lon": -83.00028,
-   "county": "Madison",
-   "location": "Broad River Road near Smiths Store (30629)",
-   "first_seen": 1795889416570,
-   "customers": 4,
-   "start": 1795889416570,
-   "cause": null,
-   "last_seen": 1795903816464,
-   "cleared": 1795904416885
   }
  ],
  "sources": {
@@ -259,31 +231,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795990816291,
+   "last_ok": 1795991419647,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795990816291
+   "last_ok": 1795991419647
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795990816291
+   "last_ok": 1795991419647
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795990816291
+   "last_ok": 1795991419647
   }
  },
  "skipped": {
-  "gapower:33.8937,-83.9103": 1795904416885,
   "gapower:33.6305,-83.6153": 1795910427879,
   "gapower:34.1928,-83.9305": 1795939223206,
   "gapower:34.2805,-83.5610": 1795945216122,
