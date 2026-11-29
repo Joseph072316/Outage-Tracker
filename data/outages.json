@@ -1,5 +1,5 @@
 {
- "checked": 1795990216350,
+ "checked": 1795990816291,
  "outages": [
   {
    "key": "gapower:34.2563,-83.6195",
@@ -12,7 +12,7 @@
    "customers": 42,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795990216350,
+   "last_seen": 1795990816291,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795990216350,
+   "last_seen": 1795990816291,
    "cleared": null
   },
   {
@@ -240,20 +240,6 @@
    "cleared": 1795904416885
   },
   {
-   "key": "walton:C1208903",
-   "utility": "Walton EMC",
-   "lat": 33.852675608135215,
-   "lon": -83.76614809438661,
-   "county": "Walton",
-   "location": "Dewey Hogan Road (30656)",
-   "first_seen": 1795901422309,
-   "customers": 1,
-   "start": 1795901422309,
-   "cause": null,
-   "last_seen": 1795903224014,
-   "cleared": 1795903816464
-  },
-  {
    "key": "gapower:34.0641,-83.0003",
    "utility": "Georgia Power",
    "lat": 34.06413,
@@ -273,31 +259,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795990216350,
+   "last_ok": 1795990816291,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795990216350
+   "last_ok": 1795990816291
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795990216350
+   "last_ok": 1795990816291
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795990216350
+   "last_ok": 1795990816291
   }
  },
  "skipped": {
-  "gapower:33.6234,-83.4303": 1795903816464,
   "gapower:33.8937,-83.9103": 1795904416885,
   "gapower:33.6305,-83.6153": 1795910427879,
   "gapower:34.1928,-83.9305": 1795939223206,
