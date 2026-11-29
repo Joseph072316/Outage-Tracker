@@ -1,5 +1,5 @@
 {
- "checked": 1795976416812,
+ "checked": 1795977022039,
  "outages": [
   {
    "key": "gapower:34.1430,-83.6008",
@@ -12,7 +12,7 @@
    "customers": 81,
    "start": 1795969216824,
    "cause": null,
-   "last_seen": 1795976416812,
+   "last_seen": 1795977022039,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 42,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795976416812,
+   "last_seen": 1795977022039,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795976416812,
+   "last_seen": 1795977022039,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 9,
    "start": 1795957816656,
    "cause": null,
-   "last_seen": 1795976416812,
+   "last_seen": 1795977022039,
    "cleared": null
   },
   {
@@ -238,34 +238,6 @@
    "cause": null,
    "last_seen": 1795903816464,
    "cleared": 1795904416885
-  },
-  {
-   "key": "jackson:607562",
-   "utility": "Jackson EMC",
-   "lat": 34.13681674130615,
-   "lon": -83.4075949784483,
-   "county": "Jackson",
-   "location": "Berea Road near Nicholson (30530)",
-   "first_seen": 1795887020510,
-   "customers": 1,
-   "start": 1795886100000,
-   "cause": null,
-   "last_seen": 1795890021665,
-   "cleared": 1795890361875
-  },
-  {
-   "key": "rayle:2026-11-28-0384",
-   "utility": "Rayle EMC",
-   "lat": 33.895693135502064,
-   "lon": -83.19120030139662,
-   "county": "Oglethorpe",
-   "location": "Smokey Road (30630)",
-   "first_seen": 1795886415956,
-   "customers": 1,
-   "start": 1795885860000,
-   "cause": null,
-   "last_seen": 1795889416570,
-   "cleared": 1795890021665
   }
  ],
  "sources": {
@@ -273,27 +245,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795976416812,
+   "last_ok": 1795977022039,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795976416812
+   "last_ok": 1795977022039
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795976416812
+   "last_ok": 1795977022039
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795976416812
+   "last_ok": 1795977022039
   }
  },
  "skipped": {
