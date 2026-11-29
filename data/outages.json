@@ -1,6 +1,20 @@
 {
- "checked": 1795971017097,
+ "checked": 1795971626825,
  "outages": [
+  {
+   "key": "jackson:607576",
+   "utility": "Jackson EMC",
+   "lat": 34.078518340899315,
+   "lon": -83.66175532181961,
+   "county": "Jackson",
+   "location": "Bell Wood Road (30549)",
+   "first_seen": 1795971626825,
+   "customers": 1,
+   "start": 1795971411409,
+   "cause": null,
+   "last_seen": 1795971626825,
+   "cleared": null
+  },
   {
    "key": "gapower:34.1430,-83.6008",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 81,
    "start": 1795969216824,
    "cause": null,
-   "last_seen": 1795971017097,
+   "last_seen": 1795971626825,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 42,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795971017097,
+   "last_seen": 1795971626825,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1795965619871,
    "cause": null,
-   "last_seen": 1795971017097,
+   "last_seen": 1795971626825,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 9,
    "start": 1795957816656,
    "cause": null,
-   "last_seen": 1795971017097,
+   "last_seen": 1795971626825,
    "cleared": null
   },
   {
@@ -258,32 +272,31 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1795971017097,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1795971626825,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795971017097
+   "last_ok": 1795971626825
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795971017097
+   "last_ok": 1795971626825
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795971017097
+   "last_ok": 1795971626825
   }
  },
  "skipped": {
-  "gapower:34.3258,-83.8217": 1795885223313,
   "gapower:33.9930,-83.7353": 1795893016932,
   "gapower:33.6234,-83.4303": 1795903816464,
   "gapower:33.8937,-83.9103": 1795904416885,
