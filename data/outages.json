@@ -1,5 +1,5 @@
 {
- "checked": 1796007014723,
+ "checked": 1796007621989,
  "outages": [
   {
    "key": "gapower:33.6663,-83.1838",
@@ -12,7 +12,7 @@
    "customers": 44,
    "start": 1796007014723,
    "cause": null,
-   "last_seen": 1796007014723,
+   "last_seen": 1796007621989,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796007014723,
    "cause": null,
-   "last_seen": 1796007014723,
+   "last_seen": 1796007621989,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 92,
    "start": 1796006415659,
    "cause": null,
-   "last_seen": 1796007014723,
+   "last_seen": 1796007621989,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1796005663898,
    "cause": null,
-   "last_seen": 1796007014723,
+   "last_seen": 1796007621989,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 38,
    "start": 1796003416676,
    "cause": null,
-   "last_seen": 1796007014723,
+   "last_seen": 1796007621989,
    "cleared": null
   },
   {
@@ -343,27 +343,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796007014723,
+   "last_ok": 1796007621989,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796007014723
+   "last_ok": 1796007621989
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796007014723
+   "last_ok": 1796007621989
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796007014723
+   "last_ok": 1796007621989
   }
  },
  "skipped": {
@@ -374,6 +374,7 @@
   "walton:C1208964": 1795964422325,
   "gapower:33.9800,-83.8280": 1795974016988,
   "gapower:33.9861,-83.8894": 1795976416812,
-  "gapower:34.2911,-83.8075": 1795992016061
+  "gapower:34.2911,-83.8075": 1795992016061,
+  "gapower:33.5362,-83.8916": 1796007621989
  }
 }
