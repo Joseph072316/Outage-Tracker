@@ -1,5 +1,5 @@
 {
- "checked": 1795997727827,
+ "checked": 1795998024957,
  "outages": [
   {
    "key": "gapower:33.8692,-83.1144",
@@ -13,7 +13,7 @@
    "start": 1795993816946,
    "cause": null,
    "last_seen": 1795997727827,
-   "cleared": null
+   "cleared": 1795998024957
   },
   {
    "key": "jackson:607591",
@@ -224,34 +224,6 @@
    "cause": null,
    "last_seen": 1795957224557,
    "cleared": 1795957816656
-  },
-  {
-   "key": "walton:C1208957",
-   "utility": "Walton EMC",
-   "lat": 33.759361917936175,
-   "lon": -83.74261455583189,
-   "county": "Walton",
-   "location": "ZIP 30655",
-   "first_seen": 1795910102379,
-   "customers": 1,
-   "start": 1795910102379,
-   "cause": null,
-   "last_seen": 1795911017803,
-   "cleared": 1795911616894
-  },
-  {
-   "key": "walton:C1208956",
-   "utility": "Walton EMC",
-   "lat": 33.79496153478874,
-   "lon": -83.83015885490283,
-   "county": "Walton",
-   "location": "Thompson Mill Road (30052)",
-   "first_seen": 1795905617000,
-   "customers": 1,
-   "start": 1795905617000,
-   "cause": null,
-   "last_seen": 1795911017803,
-   "cleared": 1795911616894
   }
  ],
  "sources": {
@@ -259,27 +231,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795997727827,
+   "last_ok": 1795998024957,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795997727827
+   "last_ok": 1795998024957
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1795997727827
+   "last_ok": 1795998024957
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1795997727827
+   "last_ok": 1795998024957
   }
  },
  "skipped": {
