@@ -1,5 +1,5 @@
 {
- "checked": 1796080217375,
+ "checked": 1796080824930,
  "outages": [
   {
    "key": "jackson:607705",
@@ -12,21 +12,7 @@
    "customers": 12,
    "start": 1796079573000,
    "cause": null,
-   "last_seen": 1796080217375,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607700",
-   "utility": "Jackson EMC",
-   "lat": 34.11702894622333,
-   "lon": -83.59081536382283,
-   "county": "Jackson",
-   "location": "Longview Drive near Jefferson (30549)",
-   "first_seen": 1796076024990,
-   "customers": 1,
-   "start": 1796075629261,
-   "cause": null,
-   "last_seen": 1796080217375,
+   "last_seen": 1796080824930,
    "cleared": null
   },
   {
@@ -42,6 +28,20 @@
    "cause": null,
    "last_seen": 1796076024990,
    "cleared": 1796076621187
+  },
+  {
+   "key": "jackson:607700",
+   "utility": "Jackson EMC",
+   "lat": 34.11702894622333,
+   "lon": -83.59081536382283,
+   "county": "Jackson",
+   "location": "Longview Drive near Jefferson (30549)",
+   "first_seen": 1796076024990,
+   "customers": 1,
+   "start": 1796075629261,
+   "cause": null,
+   "last_seen": 1796080217375,
+   "cleared": 1796080824930
   },
   {
    "key": "gapower:34.1590,-83.3026",
@@ -958,28 +958,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796080217375,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796080824930,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796080217375
+   "last_ok": 1796080824930
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796080217375
+   "last_ok": 1796080824930
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796080217375
+   "last_ok": 1796080824930
   }
  },
  "skipped": {
