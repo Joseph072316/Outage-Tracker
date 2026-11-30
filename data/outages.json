@@ -1,5 +1,5 @@
 {
- "checked": 1796053219010,
+ "checked": 1796053823547,
  "outages": [
   {
    "key": "rayle:2026-11-30-0396",
@@ -12,7 +12,7 @@
    "customers": 3,
    "start": 1796052275000,
    "cause": null,
-   "last_seen": 1796053219010,
+   "last_seen": 1796053823547,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796052017082,
    "cause": null,
-   "last_seen": 1796053219010,
+   "last_seen": 1796053823547,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1796052017082,
    "cause": null,
-   "last_seen": 1796053219010,
+   "last_seen": 1796053823547,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796051337000,
    "cause": null,
-   "last_seen": 1796053219010,
+   "last_seen": 1796053823547,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1796049619932,
    "cause": null,
-   "last_seen": 1796053219010,
+   "last_seen": 1796053823547,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 2,
    "start": 1796049022839,
    "cause": null,
-   "last_seen": 1796053219010,
+   "last_seen": 1796053823547,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1796048418521,
    "cause": null,
-   "last_seen": 1796053219010,
+   "last_seen": 1796053823547,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1796048418521,
    "cause": null,
-   "last_seen": 1796053219010,
+   "last_seen": 1796053823547,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 4,
    "start": 1796047228797,
    "cause": null,
-   "last_seen": 1796053219010,
+   "last_seen": 1796053823547,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 2,
    "start": 1796039100000,
    "cause": null,
-   "last_seen": 1796053219010,
+   "last_seen": 1796053823547,
    "cleared": null
   },
   {
@@ -798,20 +798,6 @@
    "cause": null,
    "last_seen": 1795978220989,
    "cleared": 1795978824100
-  },
-  {
-   "key": "rayle:2026-11-29-0390",
-   "utility": "Rayle EMC",
-   "lat": 33.98478395583013,
-   "lon": -83.25867407868134,
-   "county": "Oglethorpe",
-   "location": "Smithonia Road (30683)",
-   "first_seen": 1795957816656,
-   "customers": 4,
-   "start": 1795957149000,
-   "cause": null,
-   "last_seen": 1795967190246,
-   "cleared": 1795967418759
   }
  ],
  "sources": {
@@ -819,27 +805,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796053219010,
+   "last_ok": 1796053823547,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796053219010
+   "last_ok": 1796053823547
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796053219010
+   "last_ok": 1796053823547
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796053219010
+   "last_ok": 1796053823547
   }
  },
  "skipped": {
