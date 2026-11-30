@@ -1,5 +1,5 @@
 {
- "checked": 1796073618078,
+ "checked": 1796074133868,
  "outages": [
   {
    "key": "walton:C1209125",
@@ -12,7 +12,35 @@
    "customers": 1,
    "start": 1796071818669,
    "cause": null,
-   "last_seen": 1796073618078,
+   "last_seen": 1796074133868,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1589,-83.3024",
+   "utility": "Georgia Power",
+   "lat": 34.15885,
+   "lon": -83.30245,
+   "county": "Madison",
+   "location": "GA 106 near Neese (30646)",
+   "first_seen": 1796069423111,
+   "customers": 16,
+   "start": 1796069423111,
+   "cause": null,
+   "last_seen": 1796074133868,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8340,-83.9053",
+   "utility": "Georgia Power",
+   "lat": 33.83405,
+   "lon": -83.90535,
+   "county": "Walton",
+   "location": "Fresco Way near Loganville (30502)",
+   "first_seen": 1796035217495,
+   "customers": 4,
+   "start": 1796035217495,
+   "cause": null,
+   "last_seen": 1796074133868,
    "cleared": null
   },
   {
@@ -27,63 +55,7 @@
    "start": 1796071344052,
    "cause": null,
    "last_seen": 1796073618078,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1589,-83.3024",
-   "utility": "Georgia Power",
-   "lat": 34.15885,
-   "lon": -83.30245,
-   "county": "Madison",
-   "location": "GA 106 near Neese (30646)",
-   "first_seen": 1796069423111,
-   "customers": 16,
-   "start": 1796069423111,
-   "cause": null,
-   "last_seen": 1796073618078,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607692",
-   "utility": "Jackson EMC",
-   "lat": 34.06394862764222,
-   "lon": -83.5687796899003,
-   "county": "Jackson",
-   "location": "GA 82 near Arcade (30549)",
-   "first_seen": 1796064617845,
-   "customers": 2,
-   "start": 1796064323231,
-   "cause": "Planned",
-   "last_seen": 1796073618078,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9065,-83.3749",
-   "utility": "Georgia Power",
-   "lat": 33.90646,
-   "lon": -83.37491,
-   "county": "Clarke",
-   "location": "South Milledge Avenue near Athens (30605)",
-   "first_seen": 1796055018104,
-   "customers": 4,
-   "start": 1796055018104,
-   "cause": null,
-   "last_seen": 1796073618078,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8340,-83.9053",
-   "utility": "Georgia Power",
-   "lat": 33.83405,
-   "lon": -83.90535,
-   "county": "Walton",
-   "location": "Fresco Way near Loganville (30502)",
-   "first_seen": 1796035217495,
-   "customers": 4,
-   "start": 1796035217495,
-   "cause": null,
-   "last_seen": 1796073618078,
-   "cleared": null
+   "cleared": 1796074133868
   },
   {
    "key": "gapower:33.8785,-83.3519",
@@ -156,6 +128,20 @@
    "cleared": 1796065817628
   },
   {
+   "key": "jackson:607692",
+   "utility": "Jackson EMC",
+   "lat": 34.06394862764222,
+   "lon": -83.5687796899003,
+   "county": "Jackson",
+   "location": "GA 82 near Arcade (30549)",
+   "first_seen": 1796064617845,
+   "customers": 2,
+   "start": 1796064323231,
+   "cause": "Planned",
+   "last_seen": 1796073618078,
+   "cleared": 1796074133868
+  },
+  {
    "key": "gapower:33.9616,-83.3878",
    "utility": "Georgia Power",
    "lat": 33.96162,
@@ -224,6 +210,20 @@
    "cause": null,
    "last_seen": 1796055617730,
    "cleared": 1796056222773
+  },
+  {
+   "key": "gapower:33.9065,-83.3749",
+   "utility": "Georgia Power",
+   "lat": 33.90646,
+   "lon": -83.37491,
+   "county": "Clarke",
+   "location": "South Milledge Avenue near Athens (30605)",
+   "first_seen": 1796055018104,
+   "customers": 4,
+   "start": 1796055018104,
+   "cause": null,
+   "last_seen": 1796073618078,
+   "cleared": 1796074133868
   },
   {
    "key": "gapower:33.9593,-83.2899",
@@ -958,28 +958,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796073618078,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796074133868,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796073618078
+   "last_ok": 1796074133868
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796073618078
+   "last_ok": 1796074133868
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796073618078
+   "last_ok": 1796074133868
   }
  },
  "skipped": {
