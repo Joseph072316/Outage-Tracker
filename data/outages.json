@@ -1,5 +1,5 @@
 {
- "checked": 1796011817715,
+ "checked": 1796012415542,
  "outages": [
   {
    "key": "walton:C1209027",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796010622227,
    "cause": null,
-   "last_seen": 1796011817715,
+   "last_seen": 1796012415542,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796010012000,
    "cause": null,
-   "last_seen": 1796011817715,
+   "last_seen": 1796012415542,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 22,
    "start": 1796008817377,
    "cause": null,
-   "last_seen": 1796011817715,
+   "last_seen": 1796012415542,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 44,
    "start": 1796007014723,
    "cause": null,
-   "last_seen": 1796011817715,
+   "last_seen": 1796012415542,
    "cleared": null
   },
   {
@@ -68,21 +68,7 @@
    "customers": 92,
    "start": 1796006415659,
    "cause": null,
-   "last_seen": 1796011817715,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607614",
-   "utility": "Jackson EMC",
-   "lat": 34.26485301405974,
-   "lon": -83.62517592344518,
-   "county": "Jackson",
-   "location": "Unity Church Road (30558)",
-   "first_seen": 1796006415659,
-   "customers": 1,
-   "start": 1796005663898,
-   "cause": null,
-   "last_seen": 1796011817715,
+   "last_seen": 1796012415542,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 38,
    "start": 1796003416676,
    "cause": null,
-   "last_seen": 1796011817715,
+   "last_seen": 1796012415542,
    "cleared": null
   },
   {
@@ -210,6 +196,20 @@
    "cause": null,
    "last_seen": 1796008817377,
    "cleared": 1796009421515
+  },
+  {
+   "key": "jackson:607614",
+   "utility": "Jackson EMC",
+   "lat": 34.26485301405974,
+   "lon": -83.62517592344518,
+   "county": "Jackson",
+   "location": "Unity Church Road (30558)",
+   "first_seen": 1796006415659,
+   "customers": 1,
+   "start": 1796005663898,
+   "cause": null,
+   "last_seen": 1796011817715,
+   "cleared": 1796012415542
   },
   {
    "key": "walton:C1208990",
@@ -482,28 +482,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796011817715,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796012415542,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796011817715
+   "last_ok": 1796012415542
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796011817715
+   "last_ok": 1796012415542
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796011817715
+   "last_ok": 1796012415542
   }
  },
  "skipped": {
