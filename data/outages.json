@@ -1,18 +1,18 @@
 {
- "checked": 1796044818577,
+ "checked": 1796045429105,
  "outages": [
   {
-   "key": "walton:D1209079",
-   "utility": "Walton EMC",
-   "lat": 33.880729562926696,
-   "lon": -83.46383089944479,
-   "county": "Oconee",
-   "location": "Pine Hill Road near Northwest Woods (30677)",
-   "first_seen": 1796044217984,
-   "customers": 5,
-   "start": 1796044217984,
+   "key": "jackson:607662",
+   "utility": "Jackson EMC",
+   "lat": 34.192191975476426,
+   "lon": -83.55428986436544,
+   "county": "Jackson",
+   "location": "Apple Valley Road near Apple Valley (30599)",
+   "first_seen": 1796045429105,
+   "customers": 57,
+   "start": 1796044983000,
    "cause": null,
-   "last_seen": 1796044818577,
+   "last_seen": 1796045429105,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796043988000,
    "cause": null,
-   "last_seen": 1796044818577,
+   "last_seen": 1796045429105,
    "cleared": null
   },
   {
@@ -40,8 +40,22 @@
    "customers": 2,
    "start": 1796039100000,
    "cause": null,
-   "last_seen": 1796044818577,
+   "last_seen": 1796045429105,
    "cleared": null
+  },
+  {
+   "key": "walton:D1209079",
+   "utility": "Walton EMC",
+   "lat": 33.880729562926696,
+   "lon": -83.46383089944479,
+   "county": "Oconee",
+   "location": "Pine Hill Road near Northwest Woods (30677)",
+   "first_seen": 1796044217984,
+   "customers": 5,
+   "start": 1796044217984,
+   "cause": null,
+   "last_seen": 1796044818577,
+   "cleared": 1796045429105
   },
   {
    "key": "walton:C1209078",
@@ -566,28 +580,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796044818577,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796045429105,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796044818577
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796045429105
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796044818577
+   "last_ok": 1796045429105
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796044818577
+   "last_ok": 1796045429105
   }
  },
  "skipped": {
