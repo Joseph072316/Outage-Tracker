@@ -1,6 +1,34 @@
 {
- "checked": 1796050829058,
+ "checked": 1796051422346,
  "outages": [
+  {
+   "key": "gapower:34.1300,-83.5962",
+   "utility": "Georgia Power",
+   "lat": 34.13005,
+   "lon": -83.59617,
+   "county": "Jackson",
+   "location": "Holders Siding Road near Jefferson (30549)",
+   "first_seen": 1796051422346,
+   "customers": 4,
+   "start": 1796051422346,
+   "cause": null,
+   "last_seen": 1796051422346,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1300,-83.5971",
+   "utility": "Georgia Power",
+   "lat": 34.13005,
+   "lon": -83.59709,
+   "county": "Jackson",
+   "location": "Holders Siding Road near Jefferson (30549)",
+   "first_seen": 1796051422346,
+   "customers": 4,
+   "start": 1796051422346,
+   "cause": null,
+   "last_seen": 1796051422346,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9314,-83.2780",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 4,
    "start": 1796050220162,
    "cause": null,
-   "last_seen": 1796050829058,
+   "last_seen": 1796051422346,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 1,
    "start": 1796049619932,
    "cause": null,
-   "last_seen": 1796050829058,
+   "last_seen": 1796051422346,
    "cleared": null
   },
   {
@@ -40,7 +68,7 @@
    "customers": 4,
    "start": 1796049619932,
    "cause": null,
-   "last_seen": 1796050829058,
+   "last_seen": 1796051422346,
    "cleared": null
   },
   {
@@ -54,7 +82,7 @@
    "customers": 2,
    "start": 1796049022839,
    "cause": null,
-   "last_seen": 1796050829058,
+   "last_seen": 1796051422346,
    "cleared": null
   },
   {
@@ -68,7 +96,7 @@
    "customers": 4,
    "start": 1796048418521,
    "cause": null,
-   "last_seen": 1796050829058,
+   "last_seen": 1796051422346,
    "cleared": null
   },
   {
@@ -82,7 +110,7 @@
    "customers": 4,
    "start": 1796048418521,
    "cause": null,
-   "last_seen": 1796050829058,
+   "last_seen": 1796051422346,
    "cleared": null
   },
   {
@@ -96,7 +124,7 @@
    "customers": 1,
    "start": 1796047740000,
    "cause": "Planned",
-   "last_seen": 1796050829058,
+   "last_seen": 1796051422346,
    "cleared": null
   },
   {
@@ -110,7 +138,7 @@
    "customers": 1,
    "start": 1796047302000,
    "cause": null,
-   "last_seen": 1796050829058,
+   "last_seen": 1796051422346,
    "cleared": null
   },
   {
@@ -124,35 +152,7 @@
    "customers": 4,
    "start": 1796047228797,
    "cause": null,
-   "last_seen": 1796050829058,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1300,-83.5953",
-   "utility": "Georgia Power",
-   "lat": 34.13,
-   "lon": -83.59535,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1796046619154,
-   "customers": 4,
-   "start": 1796046619154,
-   "cause": null,
-   "last_seen": 1796050829058,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607662",
-   "utility": "Jackson EMC",
-   "lat": 34.192191975476426,
-   "lon": -83.55428986436544,
-   "county": "Jackson",
-   "location": "Apple Valley Road near Apple Valley (30599)",
-   "first_seen": 1796045429105,
-   "customers": 57,
-   "start": 1796044983000,
-   "cause": null,
-   "last_seen": 1796050829058,
+   "last_seen": 1796051422346,
    "cleared": null
   },
   {
@@ -166,7 +166,7 @@
    "customers": 2,
    "start": 1796039100000,
    "cause": null,
-   "last_seen": 1796050829058,
+   "last_seen": 1796051422346,
    "cleared": null
   },
   {
@@ -196,6 +196,34 @@
    "cause": null,
    "last_seen": 1796048418521,
    "cleared": 1796049022839
+  },
+  {
+   "key": "gapower:34.1300,-83.5953",
+   "utility": "Georgia Power",
+   "lat": 34.13,
+   "lon": -83.59535,
+   "county": "Jackson",
+   "location": "Holders Siding Road near Jefferson (30549)",
+   "first_seen": 1796046619154,
+   "customers": 4,
+   "start": 1796046619154,
+   "cause": null,
+   "last_seen": 1796050829058,
+   "cleared": 1796051422346
+  },
+  {
+   "key": "jackson:607662",
+   "utility": "Jackson EMC",
+   "lat": 34.192191975476426,
+   "lon": -83.55428986436544,
+   "county": "Jackson",
+   "location": "Apple Valley Road near Apple Valley (30599)",
+   "first_seen": 1796045429105,
+   "customers": 57,
+   "start": 1796044983000,
+   "cause": null,
+   "last_seen": 1796050829058,
+   "cleared": 1796051422346
   },
   {
    "key": "walton:D1209079",
@@ -734,28 +762,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796050829058,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796051422346,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796050829058
+   "last_ok": 1796051422346
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796050829058
+   "last_ok": 1796051422346
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
+   "message": "7 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796050829058
+   "last_ok": 1796051422346
   }
  },
  "skipped": {
