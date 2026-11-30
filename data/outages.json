@@ -1,6 +1,20 @@
 {
- "checked": 1796076024990,
+ "checked": 1796076621187,
  "outages": [
+  {
+   "key": "jackson:607700",
+   "utility": "Jackson EMC",
+   "lat": 34.11702894622333,
+   "lon": -83.59081536382283,
+   "county": "Jackson",
+   "location": "Longview Drive near Jefferson (30549)",
+   "first_seen": 1796076024990,
+   "customers": 1,
+   "start": 1796075629261,
+   "cause": null,
+   "last_seen": 1796076621187,
+   "cleared": null
+  },
   {
    "key": "gapower:33.8226,-83.4519",
    "utility": "Georgia Power",
@@ -13,21 +27,7 @@
    "start": 1796076024990,
    "cause": null,
    "last_seen": 1796076024990,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607700",
-   "utility": "Jackson EMC",
-   "lat": 34.11702894622333,
-   "lon": -83.59081536382283,
-   "county": "Jackson",
-   "location": "Longview Drive near Jefferson (30549)",
-   "first_seen": 1796076024990,
-   "customers": 1,
-   "start": 1796075629261,
-   "cause": null,
-   "last_seen": 1796076024990,
-   "cleared": null
+   "cleared": 1796076621187
   },
   {
    "key": "gapower:34.1590,-83.3026",
@@ -926,20 +926,6 @@
    "cleared": 1795995616812
   },
   {
-   "key": "walton:D1208967",
-   "utility": "Walton EMC",
-   "lat": 33.911610242760005,
-   "lon": -83.43561318395567,
-   "county": "Oconee",
-   "location": "Dowdy Road (30606)",
-   "first_seen": 1795983617437,
-   "customers": 8,
-   "start": 1795983617437,
-   "cause": null,
-   "last_seen": 1795989696519,
-   "cleared": 1795990216350
-  },
-  {
    "key": "gapower:34.2563,-83.6195",
    "utility": "Georgia Power",
    "lat": 34.25633,
@@ -973,27 +959,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796076024990,
+   "last_ok": 1796076621187,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796076024990
+   "last_ok": 1796076621187
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796076024990
+   "last_ok": 1796076621187
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796076024990
+   "last_ok": 1796076621187
   }
  },
  "skipped": {
