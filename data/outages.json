@@ -1,20 +1,6 @@
 {
- "checked": 1796000423143,
+ "checked": 1796001017596,
  "outages": [
-  {
-   "key": "walton:C1208990",
-   "utility": "Walton EMC",
-   "lat": 33.72442481085164,
-   "lon": -83.73774074253637,
-   "county": "Walton",
-   "location": "Mountain Trail",
-   "first_seen": 1796000423143,
-   "customers": 1,
-   "start": 1796000423143,
-   "cause": null,
-   "last_seen": 1796000423143,
-   "cleared": null
-  },
   {
    "key": "gapower:34.2561,-83.6315",
    "utility": "Georgia Power",
@@ -26,7 +12,7 @@
    "customers": 4,
    "start": 1795998623036,
    "cause": null,
-   "last_seen": 1796000423143,
+   "last_seen": 1796001017596,
    "cleared": null
   },
   {
@@ -40,8 +26,22 @@
    "customers": 65,
    "start": 1795998221000,
    "cause": null,
-   "last_seen": 1796000423143,
+   "last_seen": 1796001017596,
    "cleared": null
+  },
+  {
+   "key": "walton:C1208990",
+   "utility": "Walton EMC",
+   "lat": 33.72442481085164,
+   "lon": -83.73774074253637,
+   "county": "Walton",
+   "location": "Mountain Trail",
+   "first_seen": 1796000423143,
+   "customers": 1,
+   "start": 1796000423143,
+   "cause": null,
+   "last_seen": 1796000423143,
+   "cleared": 1796001017596
   },
   {
    "key": "gapower:33.8692,-83.1144",
@@ -273,27 +273,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796000423143,
+   "last_ok": 1796001017596,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796000423143
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796001017596
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796000423143
+   "last_ok": 1796001017596
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796000423143
+   "last_ok": 1796001017596
   }
  },
  "skipped": {
