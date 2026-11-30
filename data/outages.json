@@ -1,5 +1,5 @@
 {
- "checked": 1796053846067,
+ "checked": 1796054427736,
  "outages": [
   {
    "key": "rayle:2026-11-30-0396",
@@ -9,10 +9,10 @@
    "county": "Greene",
    "location": "Wrightsville Church Road (30642)",
    "first_seen": 1796052621962,
-   "customers": 3,
+   "customers": 31,
    "start": 1796052275000,
    "cause": null,
-   "last_seen": 1796053846067,
+   "last_seen": 1796054427736,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796052017082,
    "cause": null,
-   "last_seen": 1796053846067,
+   "last_seen": 1796054427736,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1796052017082,
    "cause": null,
-   "last_seen": 1796053846067,
+   "last_seen": 1796054427736,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796051337000,
    "cause": null,
-   "last_seen": 1796053846067,
+   "last_seen": 1796054427736,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1796049619932,
    "cause": null,
-   "last_seen": 1796053846067,
+   "last_seen": 1796054427736,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 2,
    "start": 1796049022839,
    "cause": null,
-   "last_seen": 1796053846067,
+   "last_seen": 1796054427736,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1796048418521,
    "cause": null,
-   "last_seen": 1796053846067,
+   "last_seen": 1796054427736,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1796048418521,
    "cause": null,
-   "last_seen": 1796053846067,
+   "last_seen": 1796054427736,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 4,
    "start": 1796047228797,
    "cause": null,
-   "last_seen": 1796053846067,
+   "last_seen": 1796054427736,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 2,
    "start": 1796039100000,
    "cause": null,
-   "last_seen": 1796053846067,
+   "last_seen": 1796054427736,
    "cleared": null
   },
   {
@@ -805,27 +805,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796053846067,
+   "last_ok": 1796054427736,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796053846067
+   "last_ok": 1796054427736
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796053846067
+   "last_ok": 1796054427736
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796053846067
+   "last_ok": 1796054427736
   }
  },
  "skipped": {
@@ -849,6 +849,9 @@
   "gapower:34.2795,-83.8421": 1796049619932,
   "walton:C1209105": 1796050468035,
   "rayle:2026-11-30-0395": 1796052017082,
-  "gapower:34.3177,-83.8260": 1796053219010
+  "gapower:34.3177,-83.8260": 1796053219010,
+  "gapower:34.2811,-83.5366": 1796054427736,
+  "gapower:34.0135,-83.8274": 1796054427736,
+  "gapower:34.3163,-83.8340": 1796054427736
  }
 }
