@@ -1,5 +1,5 @@
 {
- "checked": 1796059218375,
+ "checked": 1796059826032,
  "outages": [
   {
    "key": "walton:C1209114",
@@ -12,7 +12,21 @@
    "customers": 1,
    "start": 1796059218375,
    "cause": null,
-   "last_seen": 1796059218375,
+   "last_seen": 1796059826032,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607689",
+   "utility": "Jackson EMC",
+   "lat": 34.00688834442327,
+   "lon": -83.2313634859852,
+   "county": "Oglethorpe",
+   "location": "Williams McCurley Road (30628)",
+   "first_seen": 1796059826032,
+   "customers": 1,
+   "start": 1796059167955,
+   "cause": null,
+   "last_seen": 1796059826032,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796055018104,
    "cause": null,
-   "last_seen": 1796059218375,
+   "last_seen": 1796059826032,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 31,
    "start": 1796052275000,
    "cause": null,
-   "last_seen": 1796059218375,
+   "last_seen": 1796059826032,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1796052017082,
    "cause": null,
-   "last_seen": 1796059218375,
+   "last_seen": 1796059826032,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 2,
    "start": 1796049022839,
    "cause": null,
-   "last_seen": 1796059218375,
+   "last_seen": 1796059826032,
    "cleared": null
   },
   {
@@ -82,21 +96,7 @@
    "customers": 4,
    "start": 1796048418521,
    "cause": null,
-   "last_seen": 1796059218375,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9186,-83.3791",
-   "utility": "Georgia Power",
-   "lat": 33.91859,
-   "lon": -83.37907,
-   "county": "Clarke",
-   "location": "Weymanda Circle near Athens (30606)",
-   "first_seen": 1796048418521,
-   "customers": 4,
-   "start": 1796048418521,
-   "cause": null,
-   "last_seen": 1796059218375,
+   "last_seen": 1796059826032,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1796047228797,
    "cause": null,
-   "last_seen": 1796059218375,
+   "last_seen": 1796059826032,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 2,
    "start": 1796039100000,
    "cause": null,
-   "last_seen": 1796059218375,
+   "last_seen": 1796059826032,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 4,
    "start": 1796035217495,
    "cause": null,
-   "last_seen": 1796059218375,
+   "last_seen": 1796059826032,
    "cleared": null
   },
   {
@@ -266,6 +266,20 @@
    "cause": null,
    "last_seen": 1796051422346,
    "cleared": 1796052017082
+  },
+  {
+   "key": "gapower:33.9186,-83.3791",
+   "utility": "Georgia Power",
+   "lat": 33.91859,
+   "lon": -83.37907,
+   "county": "Clarke",
+   "location": "Weymanda Circle near Athens (30606)",
+   "first_seen": 1796048418521,
+   "customers": 4,
+   "start": 1796048418521,
+   "cause": null,
+   "last_seen": 1796059218375,
+   "cleared": 1796059826032
   },
   {
    "key": "gapower:33.9680,-83.3865",
@@ -860,28 +874,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796059218375,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796059826032,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796059218375
+   "last_ok": 1796059826032
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796059218375
+   "last_ok": 1796059826032
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796059218375
+   "last_ok": 1796059826032
   }
  },
  "skipped": {
