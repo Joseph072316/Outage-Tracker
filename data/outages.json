@@ -1,102 +1,18 @@
 {
- "checked": 1796008219860,
+ "checked": 1796008817377,
  "outages": [
   {
-   "key": "walton:C1209004",
+   "key": "walton:D1209013",
    "utility": "Walton EMC",
-   "lat": 33.85117230498757,
-   "lon": -83.6577369688188,
+   "lat": 33.848159710433144,
+   "lon": -83.65284167355914,
    "county": "Walton",
    "location": "John W Breedlove Road near Mount Vernon (30656)",
-   "first_seen": 1796008219860,
-   "customers": 1,
-   "start": 1796008219860,
+   "first_seen": 1796008817377,
+   "customers": 22,
+   "start": 1796008817377,
    "cause": null,
-   "last_seen": 1796008219860,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1209003",
-   "utility": "Walton EMC",
-   "lat": 33.849350014582626,
-   "lon": -83.6541409473587,
-   "county": "Walton",
-   "location": "John W Breedlove Road near Mount Vernon (30656)",
-   "first_seen": 1796008219860,
-   "customers": 1,
-   "start": 1796008219860,
-   "cause": null,
-   "last_seen": 1796008219860,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1209002",
-   "utility": "Walton EMC",
-   "lat": 33.8530376974278,
-   "lon": -83.6554501491077,
-   "county": "Walton",
-   "location": "John W Breedlove Road near Mount Vernon (30656)",
-   "first_seen": 1796008219860,
-   "customers": 1,
-   "start": 1796008219860,
-   "cause": null,
-   "last_seen": 1796008219860,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1209001",
-   "utility": "Walton EMC",
-   "lat": 33.84997737512296,
-   "lon": -83.65364116041069,
-   "county": "Walton",
-   "location": "John W Breedlove Road near Mount Vernon (30656)",
-   "first_seen": 1796008219860,
-   "customers": 1,
-   "start": 1796008219860,
-   "cause": null,
-   "last_seen": 1796008219860,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1209000",
-   "utility": "Walton EMC",
-   "lat": 33.848675967214724,
-   "lon": -83.65289181358632,
-   "county": "Walton",
-   "location": "John W Breedlove Road near Mount Vernon (30656)",
-   "first_seen": 1796008219860,
-   "customers": 1,
-   "start": 1796008219860,
-   "cause": null,
-   "last_seen": 1796008219860,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1208997",
-   "utility": "Walton EMC",
-   "lat": 33.85335170620347,
-   "lon": -83.6572441826341,
-   "county": "Walton",
-   "location": "John W Breedlove Road near Mount Vernon (30656)",
-   "first_seen": 1796008219860,
-   "customers": 1,
-   "start": 1796008219860,
-   "cause": null,
-   "last_seen": 1796008219860,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1208999",
-   "utility": "Walton EMC",
-   "lat": 33.85575195615415,
-   "lon": -83.6577740810783,
-   "county": "Walton",
-   "location": "John W Breedlove Road near Mount Vernon (30656)",
-   "first_seen": 1796008219860,
-   "customers": 1,
-   "start": 1796008219860,
-   "cause": null,
-   "last_seen": 1796008219860,
+   "last_seen": 1796008817377,
    "cleared": null
   },
   {
@@ -110,7 +26,7 @@
    "customers": 44,
    "start": 1796007014723,
    "cause": null,
-   "last_seen": 1796008219860,
+   "last_seen": 1796008817377,
    "cleared": null
   },
   {
@@ -124,7 +40,7 @@
    "customers": 4,
    "start": 1796007014723,
    "cause": null,
-   "last_seen": 1796008219860,
+   "last_seen": 1796008817377,
    "cleared": null
   },
   {
@@ -138,7 +54,7 @@
    "customers": 92,
    "start": 1796006415659,
    "cause": null,
-   "last_seen": 1796008219860,
+   "last_seen": 1796008817377,
    "cleared": null
   },
   {
@@ -152,7 +68,7 @@
    "customers": 1,
    "start": 1796005663898,
    "cause": null,
-   "last_seen": 1796008219860,
+   "last_seen": 1796008817377,
    "cleared": null
   },
   {
@@ -166,8 +82,106 @@
    "customers": 38,
    "start": 1796003416676,
    "cause": null,
-   "last_seen": 1796008219860,
+   "last_seen": 1796008817377,
    "cleared": null
+  },
+  {
+   "key": "walton:C1209004",
+   "utility": "Walton EMC",
+   "lat": 33.85117230498757,
+   "lon": -83.6577369688188,
+   "county": "Walton",
+   "location": "John W Breedlove Road near Mount Vernon (30656)",
+   "first_seen": 1796008219860,
+   "customers": 1,
+   "start": 1796008219860,
+   "cause": null,
+   "last_seen": 1796008219860,
+   "cleared": 1796008817377
+  },
+  {
+   "key": "walton:C1209003",
+   "utility": "Walton EMC",
+   "lat": 33.849350014582626,
+   "lon": -83.6541409473587,
+   "county": "Walton",
+   "location": "John W Breedlove Road near Mount Vernon (30656)",
+   "first_seen": 1796008219860,
+   "customers": 1,
+   "start": 1796008219860,
+   "cause": null,
+   "last_seen": 1796008219860,
+   "cleared": 1796008817377
+  },
+  {
+   "key": "walton:C1209002",
+   "utility": "Walton EMC",
+   "lat": 33.8530376974278,
+   "lon": -83.6554501491077,
+   "county": "Walton",
+   "location": "John W Breedlove Road near Mount Vernon (30656)",
+   "first_seen": 1796008219860,
+   "customers": 1,
+   "start": 1796008219860,
+   "cause": null,
+   "last_seen": 1796008219860,
+   "cleared": 1796008817377
+  },
+  {
+   "key": "walton:C1209001",
+   "utility": "Walton EMC",
+   "lat": 33.84997737512296,
+   "lon": -83.65364116041069,
+   "county": "Walton",
+   "location": "John W Breedlove Road near Mount Vernon (30656)",
+   "first_seen": 1796008219860,
+   "customers": 1,
+   "start": 1796008219860,
+   "cause": null,
+   "last_seen": 1796008219860,
+   "cleared": 1796008817377
+  },
+  {
+   "key": "walton:C1209000",
+   "utility": "Walton EMC",
+   "lat": 33.848675967214724,
+   "lon": -83.65289181358632,
+   "county": "Walton",
+   "location": "John W Breedlove Road near Mount Vernon (30656)",
+   "first_seen": 1796008219860,
+   "customers": 1,
+   "start": 1796008219860,
+   "cause": null,
+   "last_seen": 1796008219860,
+   "cleared": 1796008817377
+  },
+  {
+   "key": "walton:C1208997",
+   "utility": "Walton EMC",
+   "lat": 33.85335170620347,
+   "lon": -83.6572441826341,
+   "county": "Walton",
+   "location": "John W Breedlove Road near Mount Vernon (30656)",
+   "first_seen": 1796008219860,
+   "customers": 1,
+   "start": 1796008219860,
+   "cause": null,
+   "last_seen": 1796008219860,
+   "cleared": 1796008817377
+  },
+  {
+   "key": "walton:C1208999",
+   "utility": "Walton EMC",
+   "lat": 33.85575195615415,
+   "lon": -83.6577740810783,
+   "county": "Walton",
+   "location": "John W Breedlove Road near Mount Vernon (30656)",
+   "first_seen": 1796008219860,
+   "customers": 1,
+   "start": 1796008219860,
+   "cause": null,
+   "last_seen": 1796008219860,
+   "cleared": 1796008817377
   },
   {
    "key": "walton:C1208990",
@@ -441,27 +455,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796008219860,
+   "last_ok": 1796008817377,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
-   "last_ok": 1796008219860
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796008817377
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796008219860
+   "last_ok": 1796008817377
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796008219860
+   "last_ok": 1796008817377
   }
  },
  "skipped": {
