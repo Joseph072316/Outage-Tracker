@@ -1,6 +1,20 @@
 {
- "checked": 1796062219373,
+ "checked": 1796062819529,
  "outages": [
+  {
+   "key": "gapower:33.9616,-83.3878",
+   "utility": "Georgia Power",
+   "lat": 33.96162,
+   "lon": -83.38782,
+   "county": "Clarke",
+   "location": "Grady Avenue near Athens (30601)",
+   "first_seen": 1796062819529,
+   "customers": 4,
+   "start": 1796062819529,
+   "cause": null,
+   "last_seen": 1796062819529,
+   "cleared": null
+  },
   {
    "key": "walton:C1209116",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796060981040,
    "cause": null,
-   "last_seen": 1796062219373,
+   "last_seen": 1796062819529,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1796059218375,
    "cause": null,
-   "last_seen": 1796062219373,
+   "last_seen": 1796062819529,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1796059167955,
    "cause": null,
-   "last_seen": 1796062219373,
+   "last_seen": 1796062819529,
    "cleared": null
   },
   {
@@ -54,21 +68,7 @@
    "customers": 4,
    "start": 1796055018104,
    "cause": null,
-   "last_seen": 1796062219373,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8878,-83.3510",
-   "utility": "Georgia Power",
-   "lat": 33.88777,
-   "lon": -83.351,
-   "county": "Clarke",
-   "location": "Devils Ford Road near Athens (30605)",
-   "first_seen": 1796052017082,
-   "customers": 4,
-   "start": 1796052017082,
-   "cause": null,
-   "last_seen": 1796062219373,
+   "last_seen": 1796062819529,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1796047228797,
    "cause": null,
-   "last_seen": 1796062219373,
+   "last_seen": 1796062819529,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1796035217495,
    "cause": null,
-   "last_seen": 1796062219373,
+   "last_seen": 1796062819529,
    "cleared": null
   },
   {
@@ -140,6 +140,20 @@
    "cause": null,
    "last_seen": 1796059826032,
    "cleared": 1796060418268
+  },
+  {
+   "key": "gapower:33.8878,-83.3510",
+   "utility": "Georgia Power",
+   "lat": 33.88777,
+   "lon": -83.351,
+   "county": "Clarke",
+   "location": "Devils Ford Road near Athens (30605)",
+   "first_seen": 1796052017082,
+   "customers": 4,
+   "start": 1796052017082,
+   "cause": null,
+   "last_seen": 1796062219373,
+   "cleared": 1796062819529
   },
   {
    "key": "gapower:33.9416,-83.3838",
@@ -875,31 +889,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796062219373,
+   "last_ok": 1796062819529,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796062219373
+   "last_ok": 1796062819529
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796062219373
+   "last_ok": 1796062819529
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796062219373
+   "last_ok": 1796062819529
   }
  },
  "skipped": {
-  "gapower:33.9861,-83.8894": 1795976416812,
   "gapower:34.2911,-83.8075": 1795992016061,
   "gapower:33.5362,-83.8916": 1796007621989,
   "gapower:33.9625,-83.8761": 1796009421515,
@@ -928,6 +941,7 @@
   "gapower:34.3243,-83.8210": 1796058618778,
   "gapower:33.5811,-83.4617": 1796061627114,
   "gapower:34.3029,-83.6268": 1796061627114,
-  "gapower:34.2204,-83.9226": 1796062219373
+  "gapower:34.2204,-83.9226": 1796062219373,
+  "gapower:33.4896,-83.3274": 1796062819529
  }
 }
