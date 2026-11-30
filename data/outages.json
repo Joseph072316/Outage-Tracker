@@ -1,6 +1,20 @@
 {
- "checked": 1796043629457,
+ "checked": 1796044217984,
  "outages": [
+  {
+   "key": "walton:D1209079",
+   "utility": "Walton EMC",
+   "lat": 33.880729562926696,
+   "lon": -83.46383089944479,
+   "county": "Oconee",
+   "location": "Pine Hill Road near Northwest Woods (30677)",
+   "first_seen": 1796044217984,
+   "customers": 5,
+   "start": 1796044217984,
+   "cause": null,
+   "last_seen": 1796044217984,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-11-30-0392",
    "utility": "Rayle EMC",
@@ -12,7 +26,7 @@
    "customers": 2,
    "start": 1796039100000,
    "cause": null,
-   "last_seen": 1796043629457,
+   "last_seen": 1796044217984,
    "cleared": null
   },
   {
@@ -532,20 +546,6 @@
    "cause": null,
    "last_seen": 1795967190246,
    "cleared": 1795967418759
-  },
-  {
-   "key": "jackson:607574",
-   "utility": "Jackson EMC",
-   "lat": 34.14735941670702,
-   "lon": -83.40994856449304,
-   "county": "Jackson",
-   "location": "Swain Road (30530)",
-   "first_seen": 1795957224557,
-   "customers": 1,
-   "start": 1795956555549,
-   "cause": null,
-   "last_seen": 1795957224557,
-   "cleared": 1795957816656
   }
  ],
  "sources": {
@@ -553,27 +553,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796043629457,
+   "last_ok": 1796044217984,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796043629457
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796044217984
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796043629457
+   "last_ok": 1796044217984
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796043629457
+   "last_ok": 1796044217984
   }
  },
  "skipped": {
