@@ -1,46 +1,18 @@
 {
- "checked": 1796068188239,
+ "checked": 1796068825793,
  "outages": [
   {
-   "key": "gapower:33.8785,-83.3513",
+   "key": "gapower:33.8785,-83.3519",
    "utility": "Georgia Power",
-   "lat": 33.87849,
-   "lon": -83.35129,
+   "lat": 33.87845,
+   "lon": -83.35193,
    "county": "Clarke",
    "location": "Phoenix Road near Athens (30605)",
-   "first_seen": 1796068188239,
+   "first_seen": 1796068825793,
    "customers": 4,
-   "start": 1796068188239,
+   "start": 1796068825793,
    "cause": null,
-   "last_seen": 1796068188239,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8784,-83.3522",
-   "utility": "Georgia Power",
-   "lat": 33.87842,
-   "lon": -83.35225,
-   "county": "Clarke",
-   "location": "Phoenix Road near Athens (30605)",
-   "first_seen": 1796068188239,
-   "customers": 4,
-   "start": 1796068188239,
-   "cause": null,
-   "last_seen": 1796068188239,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9757,-83.4301",
-   "utility": "Georgia Power",
-   "lat": 33.97569,
-   "lon": -83.43014,
-   "county": "Clarke",
-   "location": "Clifton Drive near Athens (30606)",
-   "first_seen": 1796064617845,
-   "customers": 4,
-   "start": 1796064617845,
-   "cause": null,
-   "last_seen": 1796068188239,
+   "last_seen": 1796068825793,
    "cleared": null
   },
   {
@@ -54,7 +26,7 @@
    "customers": 2,
    "start": 1796064323231,
    "cause": "Planned",
-   "last_seen": 1796068188239,
+   "last_seen": 1796068825793,
    "cleared": null
   },
   {
@@ -68,7 +40,7 @@
    "customers": 1,
    "start": 1796059218375,
    "cause": null,
-   "last_seen": 1796068188239,
+   "last_seen": 1796068825793,
    "cleared": null
   },
   {
@@ -82,7 +54,7 @@
    "customers": 4,
    "start": 1796055018104,
    "cause": null,
-   "last_seen": 1796068188239,
+   "last_seen": 1796068825793,
    "cleared": null
   },
   {
@@ -96,8 +68,50 @@
    "customers": 4,
    "start": 1796035217495,
    "cause": null,
-   "last_seen": 1796068188239,
+   "last_seen": 1796068825793,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.8785,-83.3513",
+   "utility": "Georgia Power",
+   "lat": 33.87849,
+   "lon": -83.35129,
+   "county": "Clarke",
+   "location": "Phoenix Road near Athens (30605)",
+   "first_seen": 1796068188239,
+   "customers": 4,
+   "start": 1796068188239,
+   "cause": null,
+   "last_seen": 1796068188239,
+   "cleared": 1796068825793
+  },
+  {
+   "key": "gapower:33.8784,-83.3522",
+   "utility": "Georgia Power",
+   "lat": 33.87842,
+   "lon": -83.35225,
+   "county": "Clarke",
+   "location": "Phoenix Road near Athens (30605)",
+   "first_seen": 1796068188239,
+   "customers": 4,
+   "start": 1796068188239,
+   "cause": null,
+   "last_seen": 1796068188239,
+   "cleared": 1796068825793
+  },
+  {
+   "key": "gapower:33.9757,-83.4301",
+   "utility": "Georgia Power",
+   "lat": 33.97569,
+   "lon": -83.43014,
+   "county": "Clarke",
+   "location": "Clifton Drive near Athens (30606)",
+   "first_seen": 1796064617845,
+   "customers": 4,
+   "start": 1796064617845,
+   "cause": null,
+   "last_seen": 1796068188239,
+   "cleared": 1796068825793
   },
   {
    "key": "walton:C1209117",
@@ -931,27 +945,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796068188239,
+   "last_ok": 1796068825793,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796068188239
+   "last_ok": 1796068825793
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796068188239
+   "last_ok": 1796068825793
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796068188239
+   "last_ok": 1796068825793
   }
  },
  "skipped": {
