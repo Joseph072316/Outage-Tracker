@@ -1,5 +1,5 @@
 {
- "checked": 1796002659667,
+ "checked": 1796002821888,
  "outages": [
   {
    "key": "gapower:34.2561,-83.6315",
@@ -12,21 +12,7 @@
    "customers": 4,
    "start": 1795998623036,
    "cause": null,
-   "last_seen": 1796002659667,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607605",
-   "utility": "Jackson EMC",
-   "lat": 34.14048229172926,
-   "lon": -83.63083530973593,
-   "county": "Jackson",
-   "location": "Academy Church Road near Jefferson (30549)",
-   "first_seen": 1795999215896,
-   "customers": 65,
-   "start": 1795998221000,
-   "cause": null,
-   "last_seen": 1796002659667,
+   "last_seen": 1796002821888,
    "cleared": null
   },
   {
@@ -42,6 +28,20 @@
    "cause": null,
    "last_seen": 1796000423143,
    "cleared": 1796001017596
+  },
+  {
+   "key": "jackson:607605",
+   "utility": "Jackson EMC",
+   "lat": 34.14048229172926,
+   "lon": -83.63083530973593,
+   "county": "Jackson",
+   "location": "Academy Church Road near Jefferson (30549)",
+   "first_seen": 1795999215896,
+   "customers": 65,
+   "start": 1795998221000,
+   "cause": null,
+   "last_seen": 1796002659667,
+   "cleared": 1796002821888
   },
   {
    "key": "gapower:33.8692,-83.1144",
@@ -272,28 +272,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796002659667,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796002821888,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796002659667
+   "last_ok": 1796002821888
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796002659667
+   "last_ok": 1796002821888
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796002659667
+   "last_ok": 1796002821888
   }
  },
  "skipped": {
