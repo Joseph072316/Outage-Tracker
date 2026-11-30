@@ -1,5 +1,5 @@
 {
- "checked": 1796081706258,
+ "checked": 1796082024922,
  "outages": [
   {
    "key": "jackson:607705",
@@ -12,7 +12,7 @@
    "customers": 12,
    "start": 1796079573000,
    "cause": null,
-   "last_seen": 1796081706258,
+   "last_seen": 1796082024922,
    "cleared": null
   },
   {
@@ -912,20 +912,6 @@
    "cleared": 1795998024957
   },
   {
-   "key": "jackson:607590",
-   "utility": "Jackson EMC",
-   "lat": 34.117125628407905,
-   "lon": -83.48652095932204,
-   "county": "Jackson",
-   "location": "Brockton Road near Brockton (30549)",
-   "first_seen": 1795992016061,
-   "customers": 1,
-   "start": 1795991761429,
-   "cause": "Planned",
-   "last_seen": 1795995019433,
-   "cleared": 1795995616812
-  },
-  {
    "key": "gapower:34.2563,-83.6195",
    "utility": "Georgia Power",
    "lat": 34.25633,
@@ -959,27 +945,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796081706258,
+   "last_ok": 1796082024922,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796081706258
+   "last_ok": 1796082024922
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796081706258
+   "last_ok": 1796082024922
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796081706258
+   "last_ok": 1796082024922
   }
  },
  "skipped": {
