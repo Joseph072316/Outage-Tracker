@@ -1,20 +1,6 @@
 {
- "checked": 1796016022498,
+ "checked": 1796016620968,
  "outages": [
-  {
-   "key": "jackson:607646",
-   "utility": "Jackson EMC",
-   "lat": 34.14484654297067,
-   "lon": -83.48895539374233,
-   "county": "Jackson",
-   "location": "South Apple Valley Road near Apple Valley (30529)",
-   "first_seen": 1796014823615,
-   "customers": 1,
-   "start": 1796013539444,
-   "cause": null,
-   "last_seen": 1796016022498,
-   "cleared": null
-  },
   {
    "key": "walton:C1209027",
    "utility": "Walton EMC",
@@ -26,7 +12,7 @@
    "customers": 1,
    "start": 1796010622227,
    "cause": null,
-   "last_seen": 1796016022498,
+   "last_seen": 1796016620968,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 22,
    "start": 1796008817377,
    "cause": null,
-   "last_seen": 1796016022498,
+   "last_seen": 1796016620968,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 44,
    "start": 1796007014723,
    "cause": null,
-   "last_seen": 1796016022498,
+   "last_seen": 1796016620968,
    "cleared": null
   },
   {
@@ -68,8 +54,22 @@
    "customers": 38,
    "start": 1796003416676,
    "cause": null,
-   "last_seen": 1796016022498,
+   "last_seen": 1796016620968,
    "cleared": null
+  },
+  {
+   "key": "jackson:607646",
+   "utility": "Jackson EMC",
+   "lat": 34.14484654297067,
+   "lon": -83.48895539374233,
+   "county": "Jackson",
+   "location": "South Apple Valley Road near Apple Valley (30529)",
+   "first_seen": 1796014823615,
+   "customers": 1,
+   "start": 1796013539444,
+   "cause": null,
+   "last_seen": 1796016022498,
+   "cleared": 1796016620968
   },
   {
    "key": "jackson:607642",
@@ -496,28 +496,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796016022498,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796016620968,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796016022498
+   "last_ok": 1796016620968
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796016022498
+   "last_ok": 1796016620968
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796016022498
+   "last_ok": 1796016620968
   }
  },
  "skipped": {
