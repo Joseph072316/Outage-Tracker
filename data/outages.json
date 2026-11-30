@@ -1,6 +1,20 @@
 {
- "checked": 1796034622556,
+ "checked": 1796035217495,
  "outages": [
+  {
+   "key": "gapower:33.8340,-83.9053",
+   "utility": "Georgia Power",
+   "lat": 33.83405,
+   "lon": -83.90535,
+   "county": "Walton",
+   "location": "Fresco Way near Loganville (30502)",
+   "first_seen": 1796035217495,
+   "customers": 4,
+   "start": 1796035217495,
+   "cause": null,
+   "last_seen": 1796035217495,
+   "cleared": null
+  },
   {
    "key": "jackson:607646",
    "utility": "Jackson EMC",
@@ -497,27 +511,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796034622556,
+   "last_ok": 1796035217495,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796034622556
+   "last_ok": 1796035217495
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796034622556
+   "last_ok": 1796035217495
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796034622556
+   "last_ok": 1796035217495
   }
  },
  "skipped": {
