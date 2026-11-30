@@ -1,6 +1,20 @@
 {
- "checked": 1796074223251,
+ "checked": 1796074819907,
  "outages": [
+  {
+   "key": "gapower:34.1590,-83.3026",
+   "utility": "Georgia Power",
+   "lat": 34.15896,
+   "lon": -83.30258,
+   "county": "Madison",
+   "location": "GA 106 near Neese (30646)",
+   "first_seen": 1796074819907,
+   "customers": 17,
+   "start": 1796074819907,
+   "cause": null,
+   "last_seen": 1796074819907,
+   "cleared": null
+  },
   {
    "key": "walton:C1209125",
    "utility": "Walton EMC",
@@ -12,35 +26,7 @@
    "customers": 1,
    "start": 1796071818669,
    "cause": null,
-   "last_seen": 1796074223251,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1589,-83.3024",
-   "utility": "Georgia Power",
-   "lat": 34.15885,
-   "lon": -83.30245,
-   "county": "Madison",
-   "location": "GA 106 near Neese (30646)",
-   "first_seen": 1796069423111,
-   "customers": 16,
-   "start": 1796069423111,
-   "cause": null,
-   "last_seen": 1796074223251,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8340,-83.9053",
-   "utility": "Georgia Power",
-   "lat": 33.83405,
-   "lon": -83.90535,
-   "county": "Walton",
-   "location": "Fresco Way near Loganville (30502)",
-   "first_seen": 1796035217495,
-   "customers": 4,
-   "start": 1796035217495,
-   "cause": null,
-   "last_seen": 1796074223251,
+   "last_seen": 1796074819907,
    "cleared": null
   },
   {
@@ -56,6 +42,20 @@
    "cause": null,
    "last_seen": 1796073618078,
    "cleared": 1796074133868
+  },
+  {
+   "key": "gapower:34.1589,-83.3024",
+   "utility": "Georgia Power",
+   "lat": 34.15885,
+   "lon": -83.30245,
+   "county": "Madison",
+   "location": "GA 106 near Neese (30646)",
+   "first_seen": 1796069423111,
+   "customers": 16,
+   "start": 1796069423111,
+   "cause": null,
+   "last_seen": 1796074223251,
+   "cleared": 1796074819907
   },
   {
    "key": "gapower:33.8785,-83.3519",
@@ -576,6 +576,20 @@
    "cleared": 1796060418268
   },
   {
+   "key": "gapower:33.8340,-83.9053",
+   "utility": "Georgia Power",
+   "lat": 33.83405,
+   "lon": -83.90535,
+   "county": "Walton",
+   "location": "Fresco Way near Loganville (30502)",
+   "first_seen": 1796035217495,
+   "customers": 4,
+   "start": 1796035217495,
+   "cause": null,
+   "last_seen": 1796074223251,
+   "cleared": 1796074819907
+  },
+  {
    "key": "jackson:607646",
    "utility": "Jackson EMC",
    "lat": 34.14484654297067,
@@ -884,34 +898,6 @@
    "cleared": 1795995616812
   },
   {
-   "key": "gapower:33.9475,-83.5246",
-   "utility": "Georgia Power",
-   "lat": 33.94753,
-   "lon": -83.52465,
-   "county": "Oconee",
-   "location": "Atlanta Highway near Bogart (30622)",
-   "first_seen": 1795984815794,
-   "customers": 5,
-   "start": 1795984815794,
-   "cause": null,
-   "last_seen": 1795987215210,
-   "cleared": 1795987826633
-  },
-  {
-   "key": "jackson:607587",
-   "utility": "Jackson EMC",
-   "lat": 34.13968673952883,
-   "lon": -83.1468140514321,
-   "county": "Madison",
-   "location": "Transco Road near Transco",
-   "first_seen": 1795984815794,
-   "customers": 117,
-   "start": 1795984167000,
-   "cause": null,
-   "last_seen": 1795987826633,
-   "cleared": 1795988416772
-  },
-  {
    "key": "walton:D1208967",
    "utility": "Walton EMC",
    "lat": 33.911610242760005,
@@ -959,27 +945,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796074223251,
+   "last_ok": 1796074819907,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796074223251
+   "last_ok": 1796074819907
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796074223251
+   "last_ok": 1796074819907
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796074223251
+   "last_ok": 1796074819907
   }
  },
  "skipped": {
@@ -1019,6 +1005,7 @@
   "gapower:34.3243,-83.8204": 1796069423111,
   "gapower:33.5250,-83.3203": 1796070019438,
   "gapower:33.5052,-83.3264": 1796070622201,
-  "gapower:33.9629,-83.8762": 1796070622201
+  "gapower:33.9629,-83.8762": 1796070622201,
+  "walton:C1209131": 1796074819907
  }
 }
