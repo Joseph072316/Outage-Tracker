@@ -1,5 +1,5 @@
 {
- "checked": 1796073019039,
+ "checked": 1796073618078,
  "outages": [
   {
    "key": "walton:C1209125",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796071818669,
    "cause": null,
-   "last_seen": 1796073019039,
+   "last_seen": 1796073618078,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796071344052,
    "cause": null,
-   "last_seen": 1796073019039,
+   "last_seen": 1796073618078,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 16,
    "start": 1796069423111,
    "cause": null,
-   "last_seen": 1796073019039,
+   "last_seen": 1796073618078,
    "cleared": null
   },
   {
@@ -54,21 +54,7 @@
    "customers": 2,
    "start": 1796064323231,
    "cause": "Planned",
-   "last_seen": 1796073019039,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1209114",
-   "utility": "Walton EMC",
-   "lat": 33.75833795575193,
-   "lon": -83.86030311156854,
-   "county": "Walton",
-   "location": "Bunny Court (30052)",
-   "first_seen": 1796059218375,
-   "customers": 1,
-   "start": 1796059218375,
-   "cause": null,
-   "last_seen": 1796073019039,
+   "last_seen": 1796073618078,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 4,
    "start": 1796055018104,
    "cause": null,
-   "last_seen": 1796073019039,
+   "last_seen": 1796073618078,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 4,
    "start": 1796035217495,
    "cause": null,
-   "last_seen": 1796073019039,
+   "last_seen": 1796073618078,
    "cleared": null
   },
   {
@@ -196,6 +182,20 @@
    "cause": null,
    "last_seen": 1796067617485,
    "cleared": 1796068188239
+  },
+  {
+   "key": "walton:C1209114",
+   "utility": "Walton EMC",
+   "lat": 33.75833795575193,
+   "lon": -83.86030311156854,
+   "county": "Walton",
+   "location": "Bunny Court (30052)",
+   "first_seen": 1796059218375,
+   "customers": 1,
+   "start": 1796059218375,
+   "cause": null,
+   "last_seen": 1796073019039,
+   "cleared": 1796073618078
   },
   {
    "key": "jackson:607689",
@@ -959,27 +959,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796073019039,
+   "last_ok": 1796073618078,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796073019039
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796073618078
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796073019039
+   "last_ok": 1796073618078
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796073019039
+   "last_ok": 1796073618078
   }
  },
  "skipped": {
