@@ -1,5 +1,5 @@
 {
- "checked": 1796018289046,
+ "checked": 1796018425617,
  "outages": [
   {
    "key": "walton:C1209027",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796010622227,
    "cause": null,
-   "last_seen": 1796018289046,
+   "last_seen": 1796018425617,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 22,
    "start": 1796008817377,
    "cause": null,
-   "last_seen": 1796018289046,
+   "last_seen": 1796018425617,
    "cleared": null
   },
   {
@@ -40,21 +40,7 @@
    "customers": 44,
    "start": 1796007014723,
    "cause": null,
-   "last_seen": 1796018289046,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.7055,-83.6775",
-   "utility": "Georgia Power",
-   "lat": 33.70552,
-   "lon": -83.6775,
-   "county": "Walton",
-   "location": "Whitney Road near Herndonville (30025)",
-   "first_seen": 1796003416676,
-   "customers": 38,
-   "start": 1796003416676,
-   "cause": null,
-   "last_seen": 1796018289046,
+   "last_seen": 1796018425617,
    "cleared": null
   },
   {
@@ -224,6 +210,20 @@
    "cause": null,
    "last_seen": 1796011817715,
    "cleared": 1796012415542
+  },
+  {
+   "key": "gapower:33.7055,-83.6775",
+   "utility": "Georgia Power",
+   "lat": 33.70552,
+   "lon": -83.6775,
+   "county": "Walton",
+   "location": "Whitney Road near Herndonville (30025)",
+   "first_seen": 1796003416676,
+   "customers": 38,
+   "start": 1796003416676,
+   "cause": null,
+   "last_seen": 1796018289046,
+   "cleared": 1796018425617
   },
   {
    "key": "walton:C1208990",
@@ -497,27 +497,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796018289046,
+   "last_ok": 1796018425617,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796018289046
+   "last_ok": 1796018425617
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796018289046
+   "last_ok": 1796018425617
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796018289046
+   "last_ok": 1796018425617
   }
  },
  "skipped": {
@@ -531,6 +531,7 @@
   "gapower:34.2911,-83.8075": 1795992016061,
   "gapower:33.5362,-83.8916": 1796007621989,
   "gapower:33.9625,-83.8761": 1796009421515,
-  "rayle:2026-11-30-0391": 1796016022498
+  "rayle:2026-11-30-0391": 1796016022498,
+  "gapower:34.3071,-83.8294": 1796018425617
  }
 }
