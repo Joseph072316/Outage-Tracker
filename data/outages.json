@@ -1,5 +1,5 @@
 {
- "checked": 1796062819529,
+ "checked": 1796063423595,
  "outages": [
   {
    "key": "gapower:33.9616,-83.3878",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796062819529,
    "cause": null,
-   "last_seen": 1796062819529,
+   "last_seen": 1796063423595,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796060981040,
    "cause": null,
-   "last_seen": 1796062819529,
+   "last_seen": 1796063423595,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796059218375,
    "cause": null,
-   "last_seen": 1796062819529,
+   "last_seen": 1796063423595,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1796059167955,
    "cause": null,
-   "last_seen": 1796062819529,
+   "last_seen": 1796063423595,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1796055018104,
    "cause": null,
-   "last_seen": 1796062819529,
+   "last_seen": 1796063423595,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1796047228797,
    "cause": null,
-   "last_seen": 1796062819529,
+   "last_seen": 1796063423595,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1796035217495,
    "cause": null,
-   "last_seen": 1796062819529,
+   "last_seen": 1796063423595,
    "cleared": null
   },
   {
@@ -889,27 +889,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796062819529,
+   "last_ok": 1796063423595,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796062819529
+   "last_ok": 1796063423595
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796062819529
+   "last_ok": 1796063423595
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796062819529
+   "last_ok": 1796063423595
   }
  },
  "skipped": {
