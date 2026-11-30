@@ -1,5 +1,5 @@
 {
- "checked": 1796065817628,
+ "checked": 1796066417221,
  "outages": [
   {
    "key": "gapower:33.9757,-83.4301",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796064617845,
    "cause": null,
-   "last_seen": 1796065817628,
+   "last_seen": 1796066417221,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 2,
    "start": 1796064323231,
    "cause": "Planned",
-   "last_seen": 1796065817628,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9616,-83.3878",
-   "utility": "Georgia Power",
-   "lat": 33.96162,
-   "lon": -83.38782,
-   "county": "Clarke",
-   "location": "Grady Avenue near Athens (30601)",
-   "first_seen": 1796062819529,
-   "customers": 4,
-   "start": 1796062819529,
-   "cause": null,
-   "last_seen": 1796065817628,
+   "last_seen": 1796066417221,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 1,
    "start": 1796060981040,
    "cause": null,
-   "last_seen": 1796065817628,
+   "last_seen": 1796066417221,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 1,
    "start": 1796059218375,
    "cause": null,
-   "last_seen": 1796065817628,
+   "last_seen": 1796066417221,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 4,
    "start": 1796055018104,
    "cause": null,
-   "last_seen": 1796065817628,
+   "last_seen": 1796066417221,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 4,
    "start": 1796035217495,
    "cause": null,
-   "last_seen": 1796065817628,
+   "last_seen": 1796066417221,
    "cleared": null
   },
   {
@@ -112,6 +98,20 @@
    "cause": null,
    "last_seen": 1796065229013,
    "cleared": 1796065817628
+  },
+  {
+   "key": "gapower:33.9616,-83.3878",
+   "utility": "Georgia Power",
+   "lat": 33.96162,
+   "lon": -83.38782,
+   "county": "Clarke",
+   "location": "Grady Avenue near Athens (30601)",
+   "first_seen": 1796062819529,
+   "customers": 4,
+   "start": 1796062819529,
+   "cause": null,
+   "last_seen": 1796065817628,
+   "cleared": 1796066417221
   },
   {
    "key": "jackson:607689",
@@ -903,27 +903,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796065817628,
+   "last_ok": 1796066417221,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796065817628
+   "last_ok": 1796066417221
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796065817628
+   "last_ok": 1796066417221
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796065817628
+   "last_ok": 1796066417221
   }
  },
  "skipped": {
