@@ -1,6 +1,20 @@
 {
- "checked": 1796002821888,
+ "checked": 1796003416676,
  "outages": [
+  {
+   "key": "gapower:33.7055,-83.6775",
+   "utility": "Georgia Power",
+   "lat": 33.70552,
+   "lon": -83.6775,
+   "county": "Walton",
+   "location": "Whitney Road near Herndonville (30025)",
+   "first_seen": 1796003416676,
+   "customers": 38,
+   "start": 1796003416676,
+   "cause": null,
+   "last_seen": 1796003416676,
+   "cleared": null
+  },
   {
    "key": "gapower:34.2561,-83.6315",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1795998623036,
    "cause": null,
-   "last_seen": 1796002821888,
+   "last_seen": 1796003416676,
    "cleared": null
   },
   {
@@ -273,27 +287,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796002821888,
+   "last_ok": 1796003416676,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796002821888
+   "last_ok": 1796003416676
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796002821888
+   "last_ok": 1796003416676
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796002821888
+   "last_ok": 1796003416676
   }
  },
  "skipped": {
