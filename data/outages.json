@@ -1,5 +1,5 @@
 {
- "checked": 1796014823615,
+ "checked": 1796015416512,
  "outages": [
   {
    "key": "jackson:607646",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796013539444,
    "cause": null,
-   "last_seen": 1796014823615,
+   "last_seen": 1796015416512,
    "cleared": null
   },
   {
@@ -26,7 +26,49 @@
    "customers": 1,
    "start": 1796010622227,
    "cause": null,
-   "last_seen": 1796014823615,
+   "last_seen": 1796015416512,
+   "cleared": null
+  },
+  {
+   "key": "walton:D1209013",
+   "utility": "Walton EMC",
+   "lat": 33.848159710433144,
+   "lon": -83.65284167355914,
+   "county": "Walton",
+   "location": "John W Breedlove Road near Mount Vernon (30656)",
+   "first_seen": 1796008817377,
+   "customers": 22,
+   "start": 1796008817377,
+   "cause": null,
+   "last_seen": 1796015416512,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6663,-83.1838",
+   "utility": "Georgia Power",
+   "lat": 33.66629,
+   "lon": -83.18376,
+   "county": "Greene",
+   "location": "Callaway Road near Penfield (30630)",
+   "first_seen": 1796007014723,
+   "customers": 44,
+   "start": 1796007014723,
+   "cause": null,
+   "last_seen": 1796015416512,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.7055,-83.6775",
+   "utility": "Georgia Power",
+   "lat": 33.70552,
+   "lon": -83.6775,
+   "county": "Walton",
+   "location": "Whitney Road near Herndonville (30025)",
+   "first_seen": 1796003416676,
+   "customers": 38,
+   "start": 1796003416676,
+   "cause": null,
+   "last_seen": 1796015416512,
    "cleared": null
   },
   {
@@ -41,49 +83,7 @@
    "start": 1796010012000,
    "cause": null,
    "last_seen": 1796014823615,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1209013",
-   "utility": "Walton EMC",
-   "lat": 33.848159710433144,
-   "lon": -83.65284167355914,
-   "county": "Walton",
-   "location": "John W Breedlove Road near Mount Vernon (30656)",
-   "first_seen": 1796008817377,
-   "customers": 22,
-   "start": 1796008817377,
-   "cause": null,
-   "last_seen": 1796014823615,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6663,-83.1838",
-   "utility": "Georgia Power",
-   "lat": 33.66629,
-   "lon": -83.18376,
-   "county": "Greene",
-   "location": "Callaway Road near Penfield (30630)",
-   "first_seen": 1796007014723,
-   "customers": 44,
-   "start": 1796007014723,
-   "cause": null,
-   "last_seen": 1796014823615,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.7055,-83.6775",
-   "utility": "Georgia Power",
-   "lat": 33.70552,
-   "lon": -83.6775,
-   "county": "Walton",
-   "location": "Whitney Road near Herndonville (30025)",
-   "first_seen": 1796003416676,
-   "customers": 38,
-   "start": 1796003416676,
-   "cause": null,
-   "last_seen": 1796014823615,
-   "cleared": null
+   "cleared": 1796015416512
   },
   {
    "key": "walton:C1209004",
@@ -496,28 +496,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796014823615,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796015416512,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796014823615
+   "last_ok": 1796015416512
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796014823615
+   "last_ok": 1796015416512
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796014823615
+   "last_ok": 1796015416512
   }
  },
  "skipped": {
