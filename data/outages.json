@@ -1,6 +1,34 @@
 {
- "checked": 1796067617485,
+ "checked": 1796068188239,
  "outages": [
+  {
+   "key": "gapower:33.8785,-83.3513",
+   "utility": "Georgia Power",
+   "lat": 33.87849,
+   "lon": -83.35129,
+   "county": "Clarke",
+   "location": "Phoenix Road near Athens (30605)",
+   "first_seen": 1796068188239,
+   "customers": 4,
+   "start": 1796068188239,
+   "cause": null,
+   "last_seen": 1796068188239,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8784,-83.3522",
+   "utility": "Georgia Power",
+   "lat": 33.87842,
+   "lon": -83.35225,
+   "county": "Clarke",
+   "location": "Phoenix Road near Athens (30605)",
+   "first_seen": 1796068188239,
+   "customers": 4,
+   "start": 1796068188239,
+   "cause": null,
+   "last_seen": 1796068188239,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9757,-83.4301",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 4,
    "start": 1796064617845,
    "cause": null,
-   "last_seen": 1796067617485,
+   "last_seen": 1796068188239,
    "cleared": null
   },
   {
@@ -26,21 +54,7 @@
    "customers": 2,
    "start": 1796064323231,
    "cause": "Planned",
-   "last_seen": 1796067617485,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1209116",
-   "utility": "Walton EMC",
-   "lat": 33.90395012593855,
-   "lon": -83.67956893315453,
-   "county": "Walton",
-   "location": "Spring Hill Court",
-   "first_seen": 1796060981040,
-   "customers": 1,
-   "start": 1796060981040,
-   "cause": null,
-   "last_seen": 1796067617485,
+   "last_seen": 1796068188239,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1796059218375,
    "cause": null,
-   "last_seen": 1796067617485,
+   "last_seen": 1796068188239,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 4,
    "start": 1796055018104,
    "cause": null,
-   "last_seen": 1796067617485,
+   "last_seen": 1796068188239,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 4,
    "start": 1796035217495,
    "cause": null,
-   "last_seen": 1796067617485,
+   "last_seen": 1796068188239,
    "cleared": null
   },
   {
@@ -112,6 +126,20 @@
    "cause": null,
    "last_seen": 1796065817628,
    "cleared": 1796066417221
+  },
+  {
+   "key": "walton:C1209116",
+   "utility": "Walton EMC",
+   "lat": 33.90395012593855,
+   "lon": -83.67956893315453,
+   "county": "Walton",
+   "location": "Spring Hill Court",
+   "first_seen": 1796060981040,
+   "customers": 1,
+   "start": 1796060981040,
+   "cause": null,
+   "last_seen": 1796067617485,
+   "cleared": 1796068188239
   },
   {
    "key": "jackson:607689",
@@ -903,27 +931,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796067617485,
+   "last_ok": 1796068188239,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796067617485
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796068188239
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796067617485
+   "last_ok": 1796068188239
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796067617485
+   "last_ok": 1796068188239
   }
  },
  "skipped": {
