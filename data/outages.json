@@ -1,5 +1,5 @@
 {
- "checked": 1796064617845,
+ "checked": 1796065229013,
  "outages": [
   {
    "key": "walton:C1209117",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796064617845,
    "cause": null,
-   "last_seen": 1796064617845,
+   "last_seen": 1796065229013,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796064617845,
    "cause": null,
-   "last_seen": 1796064617845,
+   "last_seen": 1796065229013,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 2,
    "start": 1796064323231,
    "cause": "Planned",
-   "last_seen": 1796064617845,
+   "last_seen": 1796065229013,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796062819529,
    "cause": null,
-   "last_seen": 1796064617845,
+   "last_seen": 1796065229013,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1796060981040,
    "cause": null,
-   "last_seen": 1796064617845,
+   "last_seen": 1796065229013,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 1,
    "start": 1796059218375,
    "cause": null,
-   "last_seen": 1796064617845,
+   "last_seen": 1796065229013,
    "cleared": null
   },
   {
@@ -96,21 +96,7 @@
    "customers": 4,
    "start": 1796055018104,
    "cause": null,
-   "last_seen": 1796064617845,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8364,-83.8785",
-   "utility": "Georgia Power",
-   "lat": 33.83642,
-   "lon": -83.87854,
-   "county": "Walton",
-   "location": "Zion Wood Road near Loganville (30052)",
-   "first_seen": 1796047228797,
-   "customers": 4,
-   "start": 1796047228797,
-   "cause": null,
-   "last_seen": 1796064617845,
+   "last_seen": 1796065229013,
    "cleared": null
   },
   {
@@ -124,7 +110,7 @@
    "customers": 4,
    "start": 1796035217495,
    "cause": null,
-   "last_seen": 1796064617845,
+   "last_seen": 1796065229013,
    "cleared": null
   },
   {
@@ -378,6 +364,20 @@
    "cause": null,
    "last_seen": 1796052017082,
    "cleared": 1796052621962
+  },
+  {
+   "key": "gapower:33.8364,-83.8785",
+   "utility": "Georgia Power",
+   "lat": 33.83642,
+   "lon": -83.87854,
+   "county": "Walton",
+   "location": "Zion Wood Road near Loganville (30052)",
+   "first_seen": 1796047228797,
+   "customers": 4,
+   "start": 1796047228797,
+   "cause": null,
+   "last_seen": 1796064617845,
+   "cleared": 1796065229013
   },
   {
    "key": "gapower:33.8623,-83.3775",
@@ -870,20 +870,6 @@
    "cleared": 1795985417312
   },
   {
-   "key": "gapower:34.1430,-83.6008",
-   "utility": "Georgia Power",
-   "lat": 34.14304,
-   "lon": -83.60077,
-   "county": "Jackson",
-   "location": "Storey Lane near Jefferson (30549)",
-   "first_seen": 1795969216824,
-   "customers": 81,
-   "start": 1795969216824,
-   "cause": null,
-   "last_seen": 1795978220989,
-   "cleared": 1795978824100
-  },
-  {
    "key": "gapower:34.2563,-83.6195",
    "utility": "Georgia Power",
    "lat": 34.25633,
@@ -910,20 +896,6 @@
    "cause": null,
    "last_seen": 1795996827702,
    "cleared": 1795997416810
-  },
-  {
-   "key": "gapower:34.1485,-83.6077",
-   "utility": "Georgia Power",
-   "lat": 34.14846,
-   "lon": -83.60767,
-   "county": "Jackson",
-   "location": "Storey Lane near Jefferson (30549)",
-   "first_seen": 1795957816656,
-   "customers": 9,
-   "start": 1795957816656,
-   "cause": null,
-   "last_seen": 1795978220989,
-   "cleared": 1795978824100
   }
  ],
  "sources": {
@@ -931,27 +903,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796064617845,
+   "last_ok": 1796065229013,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796064617845
+   "last_ok": 1796065229013
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796064617845
+   "last_ok": 1796065229013
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796064617845
+   "last_ok": 1796065229013
   }
  },
  "skipped": {
@@ -985,6 +957,7 @@
   "gapower:34.3029,-83.6268": 1796061627114,
   "gapower:34.2204,-83.9226": 1796062219373,
   "gapower:33.4896,-83.3274": 1796062819529,
-  "gapower:33.5784,-83.4797": 1796064017589
+  "gapower:33.5784,-83.4797": 1796064017589,
+  "gapower:33.4898,-83.3220": 1796065229013
  }
 }
