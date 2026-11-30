@@ -1,6 +1,20 @@
 {
- "checked": 1796048418521,
+ "checked": 1796049022839,
  "outages": [
+  {
+   "key": "walton:D1209098",
+   "utility": "Walton EMC",
+   "lat": 33.9345692449485,
+   "lon": -83.45067460608259,
+   "county": "Clarke",
+   "location": "Kings Road near Athens (30606)",
+   "first_seen": 1796049022839,
+   "customers": 2,
+   "start": 1796049022839,
+   "cause": null,
+   "last_seen": 1796049022839,
+   "cleared": null
+  },
   {
    "key": "gapower:33.6610,-83.7073",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796048418521,
    "cause": null,
-   "last_seen": 1796048418521,
+   "last_seen": 1796049022839,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796048418521,
    "cause": null,
-   "last_seen": 1796048418521,
+   "last_seen": 1796049022839,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 9,
    "start": 1796048418521,
    "cause": null,
-   "last_seen": 1796048418521,
+   "last_seen": 1796049022839,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1796047740000,
    "cause": "Planned",
-   "last_seen": 1796048418521,
+   "last_seen": 1796049022839,
    "cleared": null
   },
   {
@@ -68,7 +82,63 @@
    "customers": 1,
    "start": 1796047302000,
    "cause": null,
-   "last_seen": 1796048418521,
+   "last_seen": 1796049022839,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8364,-83.8785",
+   "utility": "Georgia Power",
+   "lat": 33.83642,
+   "lon": -83.87854,
+   "county": "Walton",
+   "location": "Zion Wood Road near Loganville (30052)",
+   "first_seen": 1796047228797,
+   "customers": 4,
+   "start": 1796047228797,
+   "cause": null,
+   "last_seen": 1796049022839,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1300,-83.5953",
+   "utility": "Georgia Power",
+   "lat": 34.13,
+   "lon": -83.59535,
+   "county": "Jackson",
+   "location": "Holders Siding Road near Jefferson (30549)",
+   "first_seen": 1796046619154,
+   "customers": 4,
+   "start": 1796046619154,
+   "cause": null,
+   "last_seen": 1796049022839,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607662",
+   "utility": "Jackson EMC",
+   "lat": 34.192191975476426,
+   "lon": -83.55428986436544,
+   "county": "Jackson",
+   "location": "Apple Valley Road near Apple Valley (30599)",
+   "first_seen": 1796045429105,
+   "customers": 57,
+   "start": 1796044983000,
+   "cause": null,
+   "last_seen": 1796049022839,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-11-30-0392",
+   "utility": "Rayle EMC",
+   "lat": 33.92543551888683,
+   "lon": -83.2648125964433,
+   "county": "Clarke",
+   "location": "Landfill Road near Athens (30683)",
+   "first_seen": 1796040027512,
+   "customers": 2,
+   "start": 1796039100000,
+   "cause": null,
+   "last_seen": 1796049022839,
    "cleared": null
   },
   {
@@ -83,63 +153,7 @@
    "start": 1796047228797,
    "cause": null,
    "last_seen": 1796048418521,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8364,-83.8785",
-   "utility": "Georgia Power",
-   "lat": 33.83642,
-   "lon": -83.87854,
-   "county": "Walton",
-   "location": "Zion Wood Road near Loganville (30052)",
-   "first_seen": 1796047228797,
-   "customers": 4,
-   "start": 1796047228797,
-   "cause": null,
-   "last_seen": 1796048418521,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1300,-83.5953",
-   "utility": "Georgia Power",
-   "lat": 34.13,
-   "lon": -83.59535,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1796046619154,
-   "customers": 4,
-   "start": 1796046619154,
-   "cause": null,
-   "last_seen": 1796048418521,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607662",
-   "utility": "Jackson EMC",
-   "lat": 34.192191975476426,
-   "lon": -83.55428986436544,
-   "county": "Jackson",
-   "location": "Apple Valley Road near Apple Valley (30599)",
-   "first_seen": 1796045429105,
-   "customers": 57,
-   "start": 1796044983000,
-   "cause": null,
-   "last_seen": 1796048418521,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-11-30-0392",
-   "utility": "Rayle EMC",
-   "lat": 33.92543551888683,
-   "lon": -83.2648125964433,
-   "county": "Clarke",
-   "location": "Landfill Road near Athens (30683)",
-   "first_seen": 1796040027512,
-   "customers": 2,
-   "start": 1796039100000,
-   "cause": null,
-   "last_seen": 1796048418521,
-   "cleared": null
+   "cleared": 1796049022839
   },
   {
    "key": "walton:D1209079",
@@ -693,27 +707,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796048418521,
+   "last_ok": 1796049022839,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796048418521
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796049022839
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796048418521
+   "last_ok": 1796049022839
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796048418521
+   "last_ok": 1796049022839
   }
  },
  "skipped": {
