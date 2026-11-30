@@ -1,6 +1,34 @@
 {
- "checked": 1796005821486,
+ "checked": 1796006415659,
  "outages": [
+  {
+   "key": "gapower:34.0852,-83.7746",
+   "utility": "Georgia Power",
+   "lat": 34.08519,
+   "lon": -83.77465,
+   "county": "Jackson",
+   "location": "Buck Trail near Hoschton (30517)",
+   "first_seen": 1796006415659,
+   "customers": 92,
+   "start": 1796006415659,
+   "cause": null,
+   "last_seen": 1796006415659,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607614",
+   "utility": "Jackson EMC",
+   "lat": 34.26485301405974,
+   "lon": -83.62517592344518,
+   "county": "Jackson",
+   "location": "Unity Church Road (30558)",
+   "first_seen": 1796006415659,
+   "customers": 1,
+   "start": 1796005663898,
+   "cause": null,
+   "last_seen": 1796006415659,
+   "cleared": null
+  },
   {
    "key": "gapower:33.7055,-83.6775",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 38,
    "start": 1796003416676,
    "cause": null,
-   "last_seen": 1796005821486,
+   "last_seen": 1796006415659,
    "cleared": null
   },
   {
@@ -286,28 +314,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796005821486,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796006415659,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796005821486
+   "last_ok": 1796006415659
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796005821486
+   "last_ok": 1796006415659
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796005821486
+   "last_ok": 1796006415659
   }
  },
  "skipped": {
