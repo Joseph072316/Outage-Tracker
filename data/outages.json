@@ -1,6 +1,20 @@
 {
- "checked": 1796135421556,
+ "checked": 1796136018370,
  "outages": [
+  {
+   "key": "gapower:33.4520,-83.2032",
+   "utility": "Georgia Power",
+   "lat": 33.45197,
+   "lon": -83.20322,
+   "county": "Greene",
+   "location": "Swift Creek",
+   "first_seen": 1796136018370,
+   "customers": 4,
+   "start": 1796136018370,
+   "cause": null,
+   "last_seen": 1796136018370,
+   "cleared": null
+  },
   {
    "key": "walton:C1209149",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796134821200,
    "cause": null,
-   "last_seen": 1796135421556,
+   "last_seen": 1796136018370,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796133629024,
    "cause": null,
-   "last_seen": 1796135421556,
+   "last_seen": 1796136018370,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1796133017079,
    "cause": null,
-   "last_seen": 1796135421556,
+   "last_seen": 1796136018370,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1796133017079,
    "cause": null,
-   "last_seen": 1796135421556,
+   "last_seen": 1796136018370,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 19,
    "start": 1796133017079,
    "cause": null,
-   "last_seen": 1796135421556,
+   "last_seen": 1796136018370,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 9,
    "start": 1796130617906,
    "cause": null,
-   "last_seen": 1796135421556,
+   "last_seen": 1796136018370,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 4,
    "start": 1796130617906,
    "cause": null,
-   "last_seen": 1796135421556,
+   "last_seen": 1796136018370,
    "cleared": null
   },
   {
@@ -674,20 +688,6 @@
    "cleared": 1796065229013
   },
   {
-   "key": "gapower:33.8623,-83.3775",
-   "utility": "Georgia Power",
-   "lat": 33.86234,
-   "lon": -83.37747,
-   "county": "Oconee",
-   "location": "Barnett Shoals Road near River Farms (30677)",
-   "first_seen": 1796047228797,
-   "customers": 81,
-   "start": 1796047228797,
-   "cause": null,
-   "last_seen": 1796048418521,
-   "cleared": 1796049022839
-  },
-  {
    "key": "gapower:34.1300,-83.5953",
    "utility": "Georgia Power",
    "lat": 34.13,
@@ -749,27 +749,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796135421556,
+   "last_ok": 1796136018370,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796135421556
+   "last_ok": 1796136018370
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796135421556
+   "last_ok": 1796136018370
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
+   "message": "7 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796135421556
+   "last_ok": 1796136018370
   }
  },
  "skipped": {
