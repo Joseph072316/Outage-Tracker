@@ -1,5 +1,5 @@
 {
- "checked": 1796101815882,
+ "checked": 1796102416445,
  "outages": [
   {
    "key": "jackson:607705",
@@ -660,20 +660,6 @@
    "cleared": 1796028019863
   },
   {
-   "key": "jackson:607642",
-   "utility": "Jackson EMC",
-   "lat": 34.10128314989512,
-   "lon": -83.62252589335665,
-   "county": "Jackson",
-   "location": "State Route 124 (30548)",
-   "first_seen": 1796010622227,
-   "customers": 1,
-   "start": 1796010012000,
-   "cause": null,
-   "last_seen": 1796014823615,
-   "cleared": 1796015416512
-  },
-  {
    "key": "walton:D1209013",
    "utility": "Walton EMC",
    "lat": 33.848159710433144,
@@ -721,27 +707,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796101815882,
+   "last_ok": 1796102416445,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796101815882
+   "last_ok": 1796102416445
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796101815882
+   "last_ok": 1796102416445
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796101815882
+   "last_ok": 1796102416445
   }
  },
  "skipped": {
