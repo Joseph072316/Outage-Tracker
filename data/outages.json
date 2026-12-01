@@ -1,5 +1,5 @@
 {
- "checked": 1796139619380,
+ "checked": 1796140033900,
  "outages": [
   {
    "key": "gapower:33.5748,-83.1774",
@@ -12,7 +12,21 @@
    "customers": 4,
    "start": 1796139619380,
    "cause": null,
-   "last_seen": 1796139619380,
+   "last_seen": 1796140033900,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607733",
+   "utility": "Jackson EMC",
+   "lat": 34.14070534240366,
+   "lon": -83.15025459897076,
+   "county": "Madison",
+   "location": "Cedar Grove Church Road near Cedar Grove (30629)",
+   "first_seen": 1796140033900,
+   "customers": 3,
+   "start": 1796139598000,
+   "cause": "Planned",
+   "last_seen": 1796140033900,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796139024362,
    "cause": null,
-   "last_seen": 1796139619380,
+   "last_seen": 1796140033900,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1796139024362,
    "cause": null,
-   "last_seen": 1796139619380,
+   "last_seen": 1796140033900,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 2,
    "start": 1796136670000,
    "cause": "Planned",
-   "last_seen": 1796139619380,
+   "last_seen": 1796140033900,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 4,
    "start": 1796136616903,
    "cause": null,
-   "last_seen": 1796139619380,
+   "last_seen": 1796140033900,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 4,
    "start": 1796136018370,
    "cause": null,
-   "last_seen": 1796139619380,
+   "last_seen": 1796140033900,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 1,
    "start": 1796135944000,
    "cause": "Planned",
-   "last_seen": 1796139619380,
+   "last_seen": 1796140033900,
    "cleared": null
   },
   {
@@ -110,7 +124,7 @@
    "customers": 4,
    "start": 1796133629024,
    "cause": null,
-   "last_seen": 1796139619380,
+   "last_seen": 1796140033900,
    "cleared": null
   },
   {
@@ -124,7 +138,7 @@
    "customers": 4,
    "start": 1796133017079,
    "cause": null,
-   "last_seen": 1796139619380,
+   "last_seen": 1796140033900,
    "cleared": null
   },
   {
@@ -138,7 +152,7 @@
    "customers": 9,
    "start": 1796130617906,
    "cause": null,
-   "last_seen": 1796139619380,
+   "last_seen": 1796140033900,
    "cleared": null
   },
   {
@@ -152,7 +166,7 @@
    "customers": 4,
    "start": 1796130617906,
    "cause": null,
-   "last_seen": 1796139619380,
+   "last_seen": 1796140033900,
    "cleared": null
   },
   {
@@ -720,28 +734,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796139619380,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1796140033900,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796139619380
+   "last_ok": 1796140033900
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796139619380
+   "last_ok": 1796140033900
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "9 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796139619380
+   "last_ok": 1796140033900
   }
  },
  "skipped": {
