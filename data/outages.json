@@ -1,6 +1,20 @@
 {
- "checked": 1796143817322,
+ "checked": 1796144426455,
  "outages": [
+  {
+   "key": "walton:C1209155",
+   "utility": "Walton EMC",
+   "lat": 33.86588639788774,
+   "lon": -83.65367444685941,
+   "county": "Walton",
+   "location": "Hearn Road Northwest (30656)",
+   "first_seen": 1796144426455,
+   "customers": 1,
+   "start": 1796144426455,
+   "cause": null,
+   "last_seen": 1796144426455,
+   "cleared": null
+  },
   {
    "key": "jackson:607737",
    "utility": "Jackson EMC",
@@ -11,8 +25,8 @@
    "first_seen": 1796143219206,
    "customers": 1,
    "start": 1796142759000,
-   "cause": null,
-   "last_seen": 1796143817322,
+   "cause": "Planned",
+   "last_seen": 1796144426455,
    "cleared": null
   },
   {
@@ -26,7 +40,91 @@
    "customers": 1,
    "start": 1796142016731,
    "cause": null,
-   "last_seen": 1796143817322,
+   "last_seen": 1796144426455,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-01-0003",
+   "utility": "Rayle EMC",
+   "lat": 33.590004159640465,
+   "lon": -83.25673298701781,
+   "county": "Greene",
+   "location": "ZIP 30650",
+   "first_seen": 1796144426455,
+   "customers": 5,
+   "start": 1796141957000,
+   "cause": null,
+   "last_seen": 1796144426455,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1209152",
+   "utility": "Walton EMC",
+   "lat": 33.75452626285261,
+   "lon": -83.86307768628086,
+   "county": "Walton",
+   "location": "Guthrie Cemetery Road near Walnut Grove (30052)",
+   "first_seen": 1796141417864,
+   "customers": 1,
+   "start": 1796141417864,
+   "cause": null,
+   "last_seen": 1796144426455,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607733",
+   "utility": "Jackson EMC",
+   "lat": 34.14070534240366,
+   "lon": -83.15025459897076,
+   "county": "Madison",
+   "location": "Cedar Grove Church Road near Cedar Grove (30629)",
+   "first_seen": 1796140033900,
+   "customers": 3,
+   "start": 1796139598000,
+   "cause": "Planned",
+   "last_seen": 1796144426455,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607720",
+   "utility": "Jackson EMC",
+   "lat": 34.054727785411394,
+   "lon": -83.4213931012143,
+   "county": "Jackson",
+   "location": "Abby Lane near Center (30565)",
+   "first_seen": 1796137229781,
+   "customers": 2,
+   "start": 1796136670000,
+   "cause": "Planned",
+   "last_seen": 1796144426455,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9140,-83.3786",
+   "utility": "Georgia Power",
+   "lat": 33.91396,
+   "lon": -83.37859,
+   "county": "Clarke",
+   "location": "Ferguson Road near Athens (30606)",
+   "first_seen": 1796136616903,
+   "customers": 4,
+   "start": 1796136616903,
+   "cause": null,
+   "last_seen": 1796144426455,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.4893,-83.2578",
+   "utility": "Georgia Power",
+   "lat": 33.48928,
+   "lon": -83.25777,
+   "county": "Unknown",
+   "location": null,
+   "first_seen": 1796133629024,
+   "customers": 4,
+   "start": 1796133629024,
+   "cause": null,
+   "last_seen": 1796144426455,
    "cleared": null
   },
   {
@@ -41,77 +139,7 @@
    "start": 1796141957000,
    "cause": null,
    "last_seen": 1796143817322,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1209152",
-   "utility": "Walton EMC",
-   "lat": 33.75452626285261,
-   "lon": -83.86307768628086,
-   "county": "Walton",
-   "location": "Guthrie Cemetery Road near Walnut Grove (30052)",
-   "first_seen": 1796141417864,
-   "customers": 1,
-   "start": 1796141417864,
-   "cause": null,
-   "last_seen": 1796143817322,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607733",
-   "utility": "Jackson EMC",
-   "lat": 34.14070534240366,
-   "lon": -83.15025459897076,
-   "county": "Madison",
-   "location": "Cedar Grove Church Road near Cedar Grove (30629)",
-   "first_seen": 1796140033900,
-   "customers": 3,
-   "start": 1796139598000,
-   "cause": "Planned",
-   "last_seen": 1796143817322,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607720",
-   "utility": "Jackson EMC",
-   "lat": 34.054727785411394,
-   "lon": -83.4213931012143,
-   "county": "Jackson",
-   "location": "Abby Lane near Center (30565)",
-   "first_seen": 1796137229781,
-   "customers": 2,
-   "start": 1796136670000,
-   "cause": "Planned",
-   "last_seen": 1796143817322,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9140,-83.3786",
-   "utility": "Georgia Power",
-   "lat": 33.91396,
-   "lon": -83.37859,
-   "county": "Clarke",
-   "location": "Ferguson Road near Athens (30606)",
-   "first_seen": 1796136616903,
-   "customers": 4,
-   "start": 1796136616903,
-   "cause": null,
-   "last_seen": 1796143817322,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.4893,-83.2578",
-   "utility": "Georgia Power",
-   "lat": 33.48928,
-   "lon": -83.25777,
-   "county": "Unknown",
-   "location": null,
-   "first_seen": 1796133629024,
-   "customers": 4,
-   "start": 1796133629024,
-   "cause": null,
-   "last_seen": 1796143817322,
-   "cleared": null
+   "cleared": 1796144426455
   },
   {
    "key": "gapower:33.5748,-83.1774",
@@ -721,27 +749,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796143817322,
+   "last_ok": 1796144426455,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796143817322
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1796144426455
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796143817322
+   "last_ok": 1796144426455
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796143817322
+   "last_ok": 1796144426455
   }
  },
  "skipped": {
@@ -773,6 +801,7 @@
   "gapower:34.3103,-83.5821": 1796139024362,
   "gapower:34.2622,-83.5314": 1796139619380,
   "walton:C1209151": 1796140827232,
-  "gapower:34.3243,-83.8216": 1796142016731
+  "gapower:34.3243,-83.8216": 1796142016731,
+  "gapower:34.2621,-83.1002": 1796144426455
  }
 }
