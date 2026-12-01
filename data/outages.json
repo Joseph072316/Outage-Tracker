@@ -1,6 +1,20 @@
 {
- "checked": 1796146223273,
+ "checked": 1796146446706,
  "outages": [
+  {
+   "key": "rayle:2026-12-01-0004",
+   "utility": "Rayle EMC",
+   "lat": 33.95488498494019,
+   "lon": -83.20627152991223,
+   "county": "Oglethorpe",
+   "location": "Hargrove Lake Road (30630)",
+   "first_seen": 1796146446706,
+   "customers": 1,
+   "start": 1796146280000,
+   "cause": null,
+   "last_seen": 1796146446706,
+   "cleared": null
+  },
   {
    "key": "walton:D1209156",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 5,
    "start": 1796145618523,
    "cause": null,
-   "last_seen": 1796146223273,
+   "last_seen": 1796146446706,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796145618523,
    "cause": null,
-   "last_seen": 1796146223273,
+   "last_seen": 1796146446706,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1796144426455,
    "cause": null,
-   "last_seen": 1796146223273,
+   "last_seen": 1796146446706,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1796142759000,
    "cause": "Planned",
-   "last_seen": 1796146223273,
+   "last_seen": 1796146446706,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 5,
    "start": 1796141957000,
    "cause": null,
-   "last_seen": 1796146223273,
+   "last_seen": 1796146446706,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 1,
    "start": 1796141417864,
    "cause": null,
-   "last_seen": 1796146223273,
+   "last_seen": 1796146446706,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 3,
    "start": 1796139598000,
    "cause": "Planned",
-   "last_seen": 1796146223273,
+   "last_seen": 1796146446706,
    "cleared": null
   },
   {
@@ -110,7 +124,7 @@
    "customers": 2,
    "start": 1796136670000,
    "cause": "Planned",
-   "last_seen": 1796146223273,
+   "last_seen": 1796146446706,
    "cleared": null
   },
   {
@@ -124,7 +138,7 @@
    "customers": 4,
    "start": 1796136616903,
    "cause": null,
-   "last_seen": 1796146223273,
+   "last_seen": 1796146446706,
    "cleared": null
   },
   {
@@ -138,7 +152,7 @@
    "customers": 4,
    "start": 1796133629024,
    "cause": null,
-   "last_seen": 1796146223273,
+   "last_seen": 1796146446706,
    "cleared": null
   },
   {
@@ -716,20 +730,6 @@
    "cleared": 1796060418268
   },
   {
-   "key": "gapower:33.9186,-83.3791",
-   "utility": "Georgia Power",
-   "lat": 33.91859,
-   "lon": -83.37907,
-   "county": "Clarke",
-   "location": "Weymanda Circle near Athens (30606)",
-   "first_seen": 1796048418521,
-   "customers": 4,
-   "start": 1796048418521,
-   "cause": null,
-   "last_seen": 1796059218375,
-   "cleared": 1796059826032
-  },
-  {
    "key": "gapower:33.8364,-83.8785",
    "utility": "Georgia Power",
    "lat": 33.83642,
@@ -777,27 +777,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796146223273,
+   "last_ok": 1796146446706,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796146223273
+   "last_ok": 1796146446706
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796146223273
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796146446706
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796146223273
+   "last_ok": 1796146446706
   }
  },
  "skipped": {
