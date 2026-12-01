@@ -1,5 +1,5 @@
 {
- "checked": 1796151017642,
+ "checked": 1796151627118,
  "outages": [
   {
    "key": "gapower:34.1426,-83.5989",
@@ -12,7 +12,21 @@
    "customers": 4,
    "start": 1796151017642,
    "cause": null,
-   "last_seen": 1796151017642,
+   "last_seen": 1796151627118,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607756",
+   "utility": "Jackson EMC",
+   "lat": 34.151046812069275,
+   "lon": -83.56900426872137,
+   "county": "Jackson",
+   "location": "Vandiver Road near Jefferson (30549)",
+   "first_seen": 1796151627118,
+   "customers": 1,
+   "start": 1796150543000,
+   "cause": "Planned",
+   "last_seen": 1796151627118,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796150417306,
    "cause": null,
-   "last_seen": 1796151017642,
+   "last_seen": 1796151627118,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1796149821068,
    "cause": null,
-   "last_seen": 1796151017642,
+   "last_seen": 1796151627118,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1796146817689,
    "cause": null,
-   "last_seen": 1796151017642,
+   "last_seen": 1796151627118,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 1,
    "start": 1796146428000,
    "cause": null,
-   "last_seen": 1796151017642,
+   "last_seen": 1796151627118,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 4,
    "start": 1796145618523,
    "cause": null,
-   "last_seen": 1796151017642,
+   "last_seen": 1796151627118,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 1,
    "start": 1796144426455,
    "cause": null,
-   "last_seen": 1796151017642,
+   "last_seen": 1796151627118,
    "cleared": null
   },
   {
@@ -110,7 +124,7 @@
    "customers": 5,
    "start": 1796141957000,
    "cause": null,
-   "last_seen": 1796151017642,
+   "last_seen": 1796151627118,
    "cleared": null
   },
   {
@@ -124,7 +138,7 @@
    "customers": 3,
    "start": 1796139598000,
    "cause": "Planned",
-   "last_seen": 1796151017642,
+   "last_seen": 1796151627118,
    "cleared": null
   },
   {
@@ -776,28 +790,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796151017642,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1796151627118,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796151017642
+   "last_ok": 1796151627118
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796151017642
+   "last_ok": 1796151627118
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796151017642
+   "last_ok": 1796151627118
   }
  },
  "skipped": {
@@ -829,6 +843,7 @@
   "walton:C1209157": 1796147417570,
   "gapower:34.3252,-83.8200": 1796148617489,
   "gapower:33.8544,-83.9231": 1796149821068,
-  "gapower:34.3182,-83.8263": 1796150417306
+  "gapower:34.3182,-83.8263": 1796150417306,
+  "gapower:33.5196,-83.3152": 1796151627118
  }
 }
