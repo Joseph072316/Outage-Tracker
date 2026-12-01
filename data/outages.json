@@ -1,5 +1,5 @@
 {
- "checked": 1796114417219,
+ "checked": 1796115016246,
  "outages": [
   {
    "key": "jackson:607705",
@@ -630,20 +630,6 @@
    "cause": null,
    "last_seen": 1796074223251,
    "cleared": 1796074819907
-  },
-  {
-   "key": "walton:C1209027",
-   "utility": "Walton EMC",
-   "lat": 33.78973218742073,
-   "lon": -83.80454817635606,
-   "county": "Walton",
-   "location": "Nunnally Farm Road near Between (30655)",
-   "first_seen": 1796010622227,
-   "customers": 1,
-   "start": 1796010622227,
-   "cause": null,
-   "last_seen": 1796027422805,
-   "cleared": 1796028019863
   }
  ],
  "sources": {
@@ -651,27 +637,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796114417219,
+   "last_ok": 1796115016246,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796114417219
+   "last_ok": 1796115016246
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796114417219
+   "last_ok": 1796115016246
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796114417219
+   "last_ok": 1796115016246
   }
  },
  "skipped": {
