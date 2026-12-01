@@ -1,6 +1,20 @@
 {
- "checked": 1796155816982,
+ "checked": 1796156418986,
  "outages": [
+  {
+   "key": "walton:C1209164",
+   "utility": "Walton EMC",
+   "lat": 33.82452127136234,
+   "lon": -83.90908813850197,
+   "county": "Walton",
+   "location": "Chandler Haulk Road near Loganville (30052)",
+   "first_seen": 1796156418986,
+   "customers": 1,
+   "start": 1796156418986,
+   "cause": null,
+   "last_seen": 1796156418986,
+   "cleared": null
+  },
   {
    "key": "walton:C1209158",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796152816444,
    "cause": null,
-   "last_seen": 1796155816982,
+   "last_seen": 1796156418986,
    "cleared": null
   },
   {
@@ -26,21 +40,7 @@
    "customers": 4,
    "start": 1796151017642,
    "cause": null,
-   "last_seen": 1796155816982,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.4747,-83.0415",
-   "utility": "Georgia Power",
-   "lat": 33.47468,
-   "lon": -83.04149,
-   "county": "Greene",
-   "location": "White Plains-Veazey Road near White Plains (30678)",
-   "first_seen": 1796149821068,
-   "customers": 4,
-   "start": 1796149821068,
-   "cause": null,
-   "last_seen": 1796155816982,
+   "last_seen": 1796156418986,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796145618523,
    "cause": null,
-   "last_seen": 1796155816982,
+   "last_seen": 1796156418986,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1796144426455,
    "cause": null,
-   "last_seen": 1796155816982,
+   "last_seen": 1796156418986,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 5,
    "start": 1796141957000,
    "cause": null,
-   "last_seen": 1796155816982,
+   "last_seen": 1796156418986,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 3,
    "start": 1796139598000,
    "cause": "Planned",
-   "last_seen": 1796155816982,
+   "last_seen": 1796156418986,
    "cleared": null
   },
   {
@@ -140,6 +140,20 @@
    "cause": null,
    "last_seen": 1796152218578,
    "cleared": 1796152816444
+  },
+  {
+   "key": "gapower:33.4747,-83.0415",
+   "utility": "Georgia Power",
+   "lat": 33.47468,
+   "lon": -83.04149,
+   "county": "Greene",
+   "location": "White Plains-Veazey Road near White Plains (30678)",
+   "first_seen": 1796149821068,
+   "customers": 4,
+   "start": 1796149821068,
+   "cause": null,
+   "last_seen": 1796155816982,
+   "cleared": 1796156418986
   },
   {
    "key": "gapower:33.9339,-83.4804",
@@ -721,31 +735,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796155816982,
+   "last_ok": 1796156418986,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796155816982
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1796156418986
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796155816982
+   "last_ok": 1796156418986
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796155816982
+   "last_ok": 1796156418986
   }
  },
  "skipped": {
-  "gapower:34.3243,-83.8204": 1796069423111,
   "gapower:33.5250,-83.3203": 1796070019438,
   "gapower:33.5052,-83.3264": 1796070622201,
   "gapower:33.9629,-83.8762": 1796070622201,
