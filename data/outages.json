@@ -1,6 +1,20 @@
 {
- "checked": 1796127616592,
+ "checked": 1796128223070,
  "outages": [
+  {
+   "key": "walton:C1209146",
+   "utility": "Walton EMC",
+   "lat": 33.91816009518497,
+   "lon": -83.46956145338326,
+   "county": "Oconee",
+   "location": "Lake Pointe Drive (30622)",
+   "first_seen": 1796128223070,
+   "customers": 1,
+   "start": 1796128223070,
+   "cause": null,
+   "last_seen": 1796128223070,
+   "cleared": null
+  },
   {
    "key": "jackson:607705",
    "utility": "Jackson EMC",
@@ -637,27 +651,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796127616592,
+   "last_ok": 1796128223070,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796127616592
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796128223070
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796127616592
+   "last_ok": 1796128223070
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796127616592
+   "last_ok": 1796128223070
   }
  },
  "skipped": {
