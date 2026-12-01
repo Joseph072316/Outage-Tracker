@@ -1,18 +1,18 @@
 {
- "checked": 1796160621834,
+ "checked": 1796161223164,
  "outages": [
   {
-   "key": "gapower:33.9095,-83.3409",
+   "key": "gapower:33.8225,-83.5093",
    "utility": "Georgia Power",
-   "lat": 33.90946,
-   "lon": -83.34093,
-   "county": "Clarke",
-   "location": "Rebecca Place near Athens (30605)",
-   "first_seen": 1796158825674,
+   "lat": 33.82255,
+   "lon": -83.50935,
+   "county": "Oconee",
+   "location": "Jefferson Road near North High Shoals (30666)",
+   "first_seen": 1796161223164,
    "customers": 4,
-   "start": 1796158825674,
+   "start": 1796161223164,
    "cause": null,
-   "last_seen": 1796160621834,
+   "last_seen": 1796161223164,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796158441536,
    "cause": null,
-   "last_seen": 1796160621834,
+   "last_seen": 1796161223164,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796157617124,
    "cause": null,
-   "last_seen": 1796160621834,
+   "last_seen": 1796161223164,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796151017642,
    "cause": null,
-   "last_seen": 1796160621834,
+   "last_seen": 1796161223164,
    "cleared": null
   },
   {
@@ -68,8 +68,22 @@
    "customers": 5,
    "start": 1796141957000,
    "cause": null,
-   "last_seen": 1796160621834,
+   "last_seen": 1796161223164,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.9095,-83.3409",
+   "utility": "Georgia Power",
+   "lat": 33.90946,
+   "lon": -83.34093,
+   "county": "Clarke",
+   "location": "Rebecca Place near Athens (30605)",
+   "first_seen": 1796158825674,
+   "customers": 4,
+   "start": 1796158825674,
+   "cause": null,
+   "last_seen": 1796160621834,
+   "cleared": 1796161223164
   },
   {
    "key": "gapower:34.0697,-83.5841",
@@ -686,34 +700,6 @@
    "cause": null,
    "last_seen": 1796074819907,
    "cleared": 1796075417578
-  },
-  {
-   "key": "gapower:34.1589,-83.3024",
-   "utility": "Georgia Power",
-   "lat": 34.15885,
-   "lon": -83.30245,
-   "county": "Madison",
-   "location": "GA 106 near Neese (30646)",
-   "first_seen": 1796069423111,
-   "customers": 16,
-   "start": 1796069423111,
-   "cause": null,
-   "last_seen": 1796074223251,
-   "cleared": 1796074819907
-  },
-  {
-   "key": "gapower:33.8340,-83.9053",
-   "utility": "Georgia Power",
-   "lat": 33.83405,
-   "lon": -83.90535,
-   "county": "Walton",
-   "location": "Fresco Way near Loganville (30502)",
-   "first_seen": 1796035217495,
-   "customers": 4,
-   "start": 1796035217495,
-   "cause": null,
-   "last_seen": 1796074223251,
-   "cleared": 1796074819907
   }
  ],
  "sources": {
@@ -721,31 +707,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796160621834,
+   "last_ok": 1796161223164,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796160621834
+   "last_ok": 1796161223164
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796160621834
+   "last_ok": 1796161223164
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796160621834
+   "last_ok": 1796161223164
   }
  },
  "skipped": {
-  "walton:C1209131": 1796074819907,
   "gapower:34.3383,-83.8005": 1796080217375,
   "gapower:34.3269,-83.8064": 1796119229676,
   "gapower:34.3254,-83.8146": 1796129417467,
