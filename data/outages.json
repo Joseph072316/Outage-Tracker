@@ -1,5 +1,5 @@
 {
- "checked": 1796154018150,
+ "checked": 1796154616862,
  "outages": [
   {
    "key": "walton:C1209158",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796152816444,
    "cause": null,
-   "last_seen": 1796154018150,
+   "last_seen": 1796154616862,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 4,
    "start": 1796151017642,
    "cause": null,
-   "last_seen": 1796154018150,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607756",
-   "utility": "Jackson EMC",
-   "lat": 34.151046812069275,
-   "lon": -83.56900426872137,
-   "county": "Jackson",
-   "location": "Vandiver Road near Jefferson (30549)",
-   "first_seen": 1796151627118,
-   "customers": 1,
-   "start": 1796150543000,
-   "cause": "Planned",
-   "last_seen": 1796154018150,
+   "last_seen": 1796154616862,
    "cleared": null
   },
   {
@@ -54,21 +40,7 @@
    "customers": 4,
    "start": 1796149821068,
    "cause": null,
-   "last_seen": 1796154018150,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9339,-83.4804",
-   "utility": "Georgia Power",
-   "lat": 33.93386,
-   "lon": -83.48042,
-   "county": "Clarke",
-   "location": "Summit Ridge near Athens (30622)",
-   "first_seen": 1796146817689,
-   "customers": 4,
-   "start": 1796146817689,
-   "cause": null,
-   "last_seen": 1796154018150,
+   "last_seen": 1796154616862,
    "cleared": null
   },
   {
@@ -82,7 +54,7 @@
    "customers": 1,
    "start": 1796146428000,
    "cause": null,
-   "last_seen": 1796154018150,
+   "last_seen": 1796154616862,
    "cleared": null
   },
   {
@@ -96,7 +68,7 @@
    "customers": 4,
    "start": 1796145618523,
    "cause": null,
-   "last_seen": 1796154018150,
+   "last_seen": 1796154616862,
    "cleared": null
   },
   {
@@ -110,7 +82,7 @@
    "customers": 1,
    "start": 1796144426455,
    "cause": null,
-   "last_seen": 1796154018150,
+   "last_seen": 1796154616862,
    "cleared": null
   },
   {
@@ -124,7 +96,7 @@
    "customers": 5,
    "start": 1796141957000,
    "cause": null,
-   "last_seen": 1796154018150,
+   "last_seen": 1796154616862,
    "cleared": null
   },
   {
@@ -138,7 +110,7 @@
    "customers": 3,
    "start": 1796139598000,
    "cause": "Planned",
-   "last_seen": 1796154018150,
+   "last_seen": 1796154616862,
    "cleared": null
   },
   {
@@ -156,6 +128,20 @@
    "cleared": 1796154018150
   },
   {
+   "key": "jackson:607756",
+   "utility": "Jackson EMC",
+   "lat": 34.151046812069275,
+   "lon": -83.56900426872137,
+   "county": "Jackson",
+   "location": "Vandiver Road near Jefferson (30549)",
+   "first_seen": 1796151627118,
+   "customers": 1,
+   "start": 1796150543000,
+   "cause": "Planned",
+   "last_seen": 1796154018150,
+   "cleared": 1796154616862
+  },
+  {
    "key": "gapower:34.2908,-83.6157",
    "utility": "Georgia Power",
    "lat": 34.29085,
@@ -168,6 +154,20 @@
    "cause": null,
    "last_seen": 1796152218578,
    "cleared": 1796152816444
+  },
+  {
+   "key": "gapower:33.9339,-83.4804",
+   "utility": "Georgia Power",
+   "lat": 33.93386,
+   "lon": -83.48042,
+   "county": "Clarke",
+   "location": "Summit Ridge near Athens (30622)",
+   "first_seen": 1796146817689,
+   "customers": 4,
+   "start": 1796146817689,
+   "cause": null,
+   "last_seen": 1796154018150,
+   "cleared": 1796154616862
   },
   {
    "key": "gapower:34.1217,-83.5794",
@@ -716,20 +716,6 @@
    "cleared": 1796074133868
   },
   {
-   "key": "walton:C1209116",
-   "utility": "Walton EMC",
-   "lat": 33.90395012593855,
-   "lon": -83.67956893315453,
-   "county": "Walton",
-   "location": "Spring Hill Court",
-   "first_seen": 1796060981040,
-   "customers": 1,
-   "start": 1796060981040,
-   "cause": null,
-   "last_seen": 1796067617485,
-   "cleared": 1796068188239
-  },
-  {
    "key": "walton:C1209114",
    "utility": "Walton EMC",
    "lat": 33.75833795575193,
@@ -776,28 +762,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796154018150,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796154616862,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796154018150
+   "last_ok": 1796154616862
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796154018150
+   "last_ok": 1796154616862
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796154018150
+   "last_ok": 1796154616862
   }
  },
  "skipped": {
@@ -829,6 +815,10 @@
   "gapower:33.8544,-83.9231": 1796149821068,
   "gapower:34.3182,-83.8263": 1796150417306,
   "gapower:33.5196,-83.3152": 1796151627118,
-  "gapower:34.3177,-83.8260": 1796152816444
+  "gapower:34.3177,-83.8260": 1796152816444,
+  "walton:C1209163": 1796154616862,
+  "walton:C1209162": 1796154616862,
+  "walton:C1209161": 1796154616862,
+  "walton:C1209160": 1796154616862
  }
 }
