@@ -1,5 +1,5 @@
 {
- "checked": 1796084417358,
+ "checked": 1796085014030,
  "outages": [
   {
    "key": "jackson:607705",
@@ -896,20 +896,6 @@
    "cause": null,
    "last_seen": 1796002659667,
    "cleared": 1796002821888
-  },
-  {
-   "key": "gapower:33.8692,-83.1144",
-   "utility": "Georgia Power",
-   "lat": 33.86917,
-   "lon": -83.11437,
-   "county": "Oglethorpe",
-   "location": "Shaking Rock Road near Lexington (30648)",
-   "first_seen": 1795993816946,
-   "customers": 4,
-   "start": 1795993816946,
-   "cause": null,
-   "last_seen": 1795997727827,
-   "cleared": 1795998024957
   }
  ],
  "sources": {
@@ -917,27 +903,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796084417358,
+   "last_ok": 1796085014030,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796084417358
+   "last_ok": 1796085014030
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796084417358
+   "last_ok": 1796085014030
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796084417358
+   "last_ok": 1796085014030
   }
  },
  "skipped": {
