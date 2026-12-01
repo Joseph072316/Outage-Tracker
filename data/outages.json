@@ -1,5 +1,5 @@
 {
- "checked": 1796109016355,
+ "checked": 1796109616215,
  "outages": [
   {
    "key": "jackson:607705",
@@ -644,20 +644,6 @@
    "cause": null,
    "last_seen": 1796027422805,
    "cleared": 1796028019863
-  },
-  {
-   "key": "walton:D1209013",
-   "utility": "Walton EMC",
-   "lat": 33.848159710433144,
-   "lon": -83.65284167355914,
-   "county": "Walton",
-   "location": "John W Breedlove Road near Mount Vernon (30656)",
-   "first_seen": 1796008817377,
-   "customers": 22,
-   "start": 1796008817377,
-   "cause": null,
-   "last_seen": 1796022023787,
-   "cleared": 1796022616480
   }
  ],
  "sources": {
@@ -665,27 +651,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796109016355,
+   "last_ok": 1796109616215,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796109016355
+   "last_ok": 1796109616215
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796109016355
+   "last_ok": 1796109616215
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796109016355
+   "last_ok": 1796109616215
   }
  },
  "skipped": {
