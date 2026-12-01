@@ -1,5 +1,5 @@
 {
- "checked": 1796161817099,
+ "checked": 1796162428956,
  "outages": [
   {
    "key": "gapower:33.5779,-83.1713",
@@ -12,7 +12,49 @@
    "customers": 4,
    "start": 1796161817099,
    "cause": null,
-   "last_seen": 1796161817099,
+   "last_seen": 1796162428956,
+   "cleared": null
+  },
+  {
+   "key": "walton:D1209165",
+   "utility": "Walton EMC",
+   "lat": 33.824937442279754,
+   "lon": -83.909345634303,
+   "county": "Walton",
+   "location": "Chandler Haulk Road near Loganville (30052)",
+   "first_seen": 1796157617124,
+   "customers": 1,
+   "start": 1796157617124,
+   "cause": null,
+   "last_seen": 1796162428956,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1426,-83.5989",
+   "utility": "Georgia Power",
+   "lat": 34.14258,
+   "lon": -83.59889,
+   "county": "Jackson",
+   "location": "Storey Lane near Jefferson (30549)",
+   "first_seen": 1796151017642,
+   "customers": 4,
+   "start": 1796151017642,
+   "cause": null,
+   "last_seen": 1796162428956,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-01-0003",
+   "utility": "Rayle EMC",
+   "lat": 33.590004159640465,
+   "lon": -83.25673298701781,
+   "county": "Greene",
+   "location": "ZIP 30650",
+   "first_seen": 1796144426455,
+   "customers": 5,
+   "start": 1796141957000,
+   "cause": null,
+   "last_seen": 1796162428956,
    "cleared": null
   },
   {
@@ -27,49 +69,7 @@
    "start": 1796161223164,
    "cause": null,
    "last_seen": 1796161817099,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1209165",
-   "utility": "Walton EMC",
-   "lat": 33.824937442279754,
-   "lon": -83.909345634303,
-   "county": "Walton",
-   "location": "Chandler Haulk Road near Loganville (30052)",
-   "first_seen": 1796157617124,
-   "customers": 1,
-   "start": 1796157617124,
-   "cause": null,
-   "last_seen": 1796161817099,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1426,-83.5989",
-   "utility": "Georgia Power",
-   "lat": 34.14258,
-   "lon": -83.59889,
-   "county": "Jackson",
-   "location": "Storey Lane near Jefferson (30549)",
-   "first_seen": 1796151017642,
-   "customers": 4,
-   "start": 1796151017642,
-   "cause": null,
-   "last_seen": 1796161817099,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-01-0003",
-   "utility": "Rayle EMC",
-   "lat": 33.590004159640465,
-   "lon": -83.25673298701781,
-   "county": "Greene",
-   "location": "ZIP 30650",
-   "first_seen": 1796144426455,
-   "customers": 5,
-   "start": 1796141957000,
-   "cause": null,
-   "last_seen": 1796161817099,
-   "cleared": null
+   "cleared": 1796162428956
   },
   {
    "key": "gapower:33.9095,-83.3409",
@@ -686,34 +686,6 @@
    "cause": null,
    "last_seen": 1796080217375,
    "cleared": 1796080824930
-  },
-  {
-   "key": "gapower:34.1590,-83.3026",
-   "utility": "Georgia Power",
-   "lat": 34.15896,
-   "lon": -83.30258,
-   "county": "Madison",
-   "location": "GA 106 near Neese (30646)",
-   "first_seen": 1796074819907,
-   "customers": 17,
-   "start": 1796074819907,
-   "cause": null,
-   "last_seen": 1796074819907,
-   "cleared": 1796075417578
-  },
-  {
-   "key": "walton:C1209125",
-   "utility": "Walton EMC",
-   "lat": 33.83338025612334,
-   "lon": -83.67147187513714,
-   "county": "Walton",
-   "location": "Jim Daws Road (30656)",
-   "first_seen": 1796071818669,
-   "customers": 1,
-   "start": 1796071818669,
-   "cause": null,
-   "last_seen": 1796074819907,
-   "cleared": 1796075417578
   }
  ],
  "sources": {
@@ -721,27 +693,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796161817099,
+   "last_ok": 1796162428956,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796161817099
+   "last_ok": 1796162428956
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796161817099
+   "last_ok": 1796162428956
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796161817099
+   "last_ok": 1796162428956
   }
  },
  "skipped": {
