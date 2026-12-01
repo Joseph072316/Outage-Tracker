@@ -1,5 +1,5 @@
 {
- "checked": 1796148029854,
+ "checked": 1796148617489,
  "outages": [
   {
    "key": "gapower:34.1217,-83.5794",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796146817689,
    "cause": null,
-   "last_seen": 1796148029854,
+   "last_seen": 1796148617489,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796146817689,
    "cause": null,
-   "last_seen": 1796148029854,
+   "last_seen": 1796148617489,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796146428000,
    "cause": null,
-   "last_seen": 1796148029854,
+   "last_seen": 1796148617489,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 17,
    "start": 1796146280000,
    "cause": null,
-   "last_seen": 1796148029854,
+   "last_seen": 1796148617489,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 5,
    "start": 1796145618523,
    "cause": null,
-   "last_seen": 1796148029854,
+   "last_seen": 1796148617489,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1796145618523,
    "cause": null,
-   "last_seen": 1796148029854,
+   "last_seen": 1796148617489,
    "cleared": null
   },
   {
@@ -96,7 +96,77 @@
    "customers": 1,
    "start": 1796144426455,
    "cause": null,
-   "last_seen": 1796148029854,
+   "last_seen": 1796148617489,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-01-0003",
+   "utility": "Rayle EMC",
+   "lat": 33.590004159640465,
+   "lon": -83.25673298701781,
+   "county": "Greene",
+   "location": "ZIP 30650",
+   "first_seen": 1796144426455,
+   "customers": 5,
+   "start": 1796141957000,
+   "cause": null,
+   "last_seen": 1796148617489,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1209152",
+   "utility": "Walton EMC",
+   "lat": 33.75452626285261,
+   "lon": -83.86307768628086,
+   "county": "Walton",
+   "location": "Guthrie Cemetery Road near Walnut Grove (30052)",
+   "first_seen": 1796141417864,
+   "customers": 1,
+   "start": 1796141417864,
+   "cause": null,
+   "last_seen": 1796148617489,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607733",
+   "utility": "Jackson EMC",
+   "lat": 34.14070534240366,
+   "lon": -83.15025459897076,
+   "county": "Madison",
+   "location": "Cedar Grove Church Road near Cedar Grove (30629)",
+   "first_seen": 1796140033900,
+   "customers": 3,
+   "start": 1796139598000,
+   "cause": "Planned",
+   "last_seen": 1796148617489,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9140,-83.3786",
+   "utility": "Georgia Power",
+   "lat": 33.91396,
+   "lon": -83.37859,
+   "county": "Clarke",
+   "location": "Ferguson Road near Athens (30606)",
+   "first_seen": 1796136616903,
+   "customers": 4,
+   "start": 1796136616903,
+   "cause": null,
+   "last_seen": 1796148617489,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.4893,-83.2578",
+   "utility": "Georgia Power",
+   "lat": 33.48928,
+   "lon": -83.25777,
+   "county": "Unknown",
+   "location": null,
+   "first_seen": 1796133629024,
+   "customers": 4,
+   "start": 1796133629024,
+   "cause": null,
+   "last_seen": 1796148617489,
    "cleared": null
   },
   {
@@ -111,77 +181,7 @@
    "start": 1796142759000,
    "cause": "Planned",
    "last_seen": 1796148029854,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-01-0003",
-   "utility": "Rayle EMC",
-   "lat": 33.590004159640465,
-   "lon": -83.25673298701781,
-   "county": "Greene",
-   "location": "ZIP 30650",
-   "first_seen": 1796144426455,
-   "customers": 5,
-   "start": 1796141957000,
-   "cause": null,
-   "last_seen": 1796148029854,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1209152",
-   "utility": "Walton EMC",
-   "lat": 33.75452626285261,
-   "lon": -83.86307768628086,
-   "county": "Walton",
-   "location": "Guthrie Cemetery Road near Walnut Grove (30052)",
-   "first_seen": 1796141417864,
-   "customers": 1,
-   "start": 1796141417864,
-   "cause": null,
-   "last_seen": 1796148029854,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607733",
-   "utility": "Jackson EMC",
-   "lat": 34.14070534240366,
-   "lon": -83.15025459897076,
-   "county": "Madison",
-   "location": "Cedar Grove Church Road near Cedar Grove (30629)",
-   "first_seen": 1796140033900,
-   "customers": 3,
-   "start": 1796139598000,
-   "cause": "Planned",
-   "last_seen": 1796148029854,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9140,-83.3786",
-   "utility": "Georgia Power",
-   "lat": 33.91396,
-   "lon": -83.37859,
-   "county": "Clarke",
-   "location": "Ferguson Road near Athens (30606)",
-   "first_seen": 1796136616903,
-   "customers": 4,
-   "start": 1796136616903,
-   "cause": null,
-   "last_seen": 1796148029854,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.4893,-83.2578",
-   "utility": "Georgia Power",
-   "lat": 33.48928,
-   "lon": -83.25777,
-   "county": "Unknown",
-   "location": null,
-   "first_seen": 1796133629024,
-   "customers": 4,
-   "start": 1796133629024,
-   "cause": null,
-   "last_seen": 1796148029854,
-   "cleared": null
+   "cleared": 1796148617489
   },
   {
    "key": "walton:C1209153",
@@ -762,28 +762,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796148029854,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796148617489,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796148029854
+   "last_ok": 1796148617489
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796148029854
+   "last_ok": 1796148617489
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796148029854
+   "last_ok": 1796148617489
   }
  },
  "skipped": {
@@ -815,6 +815,7 @@
   "gapower:34.3243,-83.8216": 1796142016731,
   "gapower:34.2621,-83.1002": 1796144426455,
   "gapower:34.3243,-83.8210": 1796145618523,
-  "walton:C1209157": 1796147417570
+  "walton:C1209157": 1796147417570,
+  "gapower:34.3252,-83.8200": 1796148617489
  }
 }
