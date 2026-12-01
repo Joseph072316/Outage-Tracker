@@ -1,6 +1,20 @@
 {
- "checked": 1796161223164,
+ "checked": 1796161817099,
  "outages": [
+  {
+   "key": "gapower:33.5779,-83.1713",
+   "utility": "Georgia Power",
+   "lat": 33.5779,
+   "lon": -83.17127,
+   "county": "Greene",
+   "location": "East Broad Street near Greensboro (30642)",
+   "first_seen": 1796161817099,
+   "customers": 4,
+   "start": 1796161817099,
+   "cause": null,
+   "last_seen": 1796161817099,
+   "cleared": null
+  },
   {
    "key": "gapower:33.8225,-83.5093",
    "utility": "Georgia Power",
@@ -12,21 +26,7 @@
    "customers": 4,
    "start": 1796161223164,
    "cause": null,
-   "last_seen": 1796161223164,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607766",
-   "utility": "Jackson EMC",
-   "lat": 34.085244267961215,
-   "lon": -83.6175402435291,
-   "county": "Jackson",
-   "location": "Hamilton Drive near Jefferson (30549)",
-   "first_seen": 1796158825674,
-   "customers": 1,
-   "start": 1796158441536,
-   "cause": null,
-   "last_seen": 1796161223164,
+   "last_seen": 1796161817099,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796157617124,
    "cause": null,
-   "last_seen": 1796161223164,
+   "last_seen": 1796161817099,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796151017642,
    "cause": null,
-   "last_seen": 1796161223164,
+   "last_seen": 1796161817099,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 5,
    "start": 1796141957000,
    "cause": null,
-   "last_seen": 1796161223164,
+   "last_seen": 1796161817099,
    "cleared": null
   },
   {
@@ -84,6 +84,20 @@
    "cause": null,
    "last_seen": 1796160621834,
    "cleared": 1796161223164
+  },
+  {
+   "key": "jackson:607766",
+   "utility": "Jackson EMC",
+   "lat": 34.085244267961215,
+   "lon": -83.6175402435291,
+   "county": "Jackson",
+   "location": "Hamilton Drive near Jefferson (30549)",
+   "first_seen": 1796158825674,
+   "customers": 1,
+   "start": 1796158441536,
+   "cause": null,
+   "last_seen": 1796161223164,
+   "cleared": 1796161817099
   },
   {
    "key": "gapower:34.0697,-83.5841",
@@ -706,28 +720,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796161223164,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796161817099,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796161223164
+   "last_ok": 1796161817099
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796161223164
+   "last_ok": 1796161817099
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796161223164
+   "last_ok": 1796161817099
   }
  },
  "skipped": {
