@@ -1,6 +1,20 @@
 {
- "checked": 1796137818866,
+ "checked": 1796138417789,
  "outages": [
+  {
+   "key": "walton:C1209150",
+   "utility": "Walton EMC",
+   "lat": 33.837919325478104,
+   "lon": -83.81124385835014,
+   "county": "Walton",
+   "location": "Seths Ridge",
+   "first_seen": 1796138417789,
+   "customers": 1,
+   "start": 1796138417789,
+   "cause": null,
+   "last_seen": 1796138417789,
+   "cleared": null
+  },
   {
    "key": "jackson:607720",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 2,
    "start": 1796136670000,
    "cause": "Planned",
-   "last_seen": 1796137818866,
+   "last_seen": 1796138417789,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796136616903,
    "cause": null,
-   "last_seen": 1796137818866,
+   "last_seen": 1796138417789,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1796136018370,
    "cause": null,
-   "last_seen": 1796137818866,
+   "last_seen": 1796138417789,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1796135944000,
    "cause": "Planned",
-   "last_seen": 1796137818866,
+   "last_seen": 1796138417789,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 1,
    "start": 1796134821200,
    "cause": null,
-   "last_seen": 1796137818866,
+   "last_seen": 1796138417789,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 4,
    "start": 1796133629024,
    "cause": null,
-   "last_seen": 1796137818866,
+   "last_seen": 1796138417789,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 4,
    "start": 1796133017079,
    "cause": null,
-   "last_seen": 1796137818866,
+   "last_seen": 1796138417789,
    "cleared": null
   },
   {
@@ -110,7 +124,7 @@
    "customers": 9,
    "start": 1796130617906,
    "cause": null,
-   "last_seen": 1796137818866,
+   "last_seen": 1796138417789,
    "cleared": null
   },
   {
@@ -124,7 +138,7 @@
    "customers": 4,
    "start": 1796130617906,
    "cause": null,
-   "last_seen": 1796137818866,
+   "last_seen": 1796138417789,
    "cleared": null
   },
   {
@@ -590,20 +604,6 @@
    "cleared": 1796055018104
   },
   {
-   "key": "gapower:33.9314,-83.2780",
-   "utility": "Georgia Power",
-   "lat": 33.93137,
-   "lon": -83.27805,
-   "county": "Clarke",
-   "location": "Robert Hardeman Road near Athens (30683)",
-   "first_seen": 1796050220162,
-   "customers": 4,
-   "start": 1796050220162,
-   "cause": null,
-   "last_seen": 1796051422346,
-   "cleared": 1796052017082
-  },
-  {
    "key": "gapower:33.9590,-83.2888",
    "utility": "Georgia Power",
    "lat": 33.95905,
@@ -616,20 +616,6 @@
    "cause": null,
    "last_seen": 1796054427736,
    "cleared": 1796055018104
-  },
-  {
-   "key": "walton:C1209103",
-   "utility": "Walton EMC",
-   "lat": 33.76039034350802,
-   "lon": -83.71660997321734,
-   "county": "Walton",
-   "location": "Hickory Nut Way (30655)",
-   "first_seen": 1796049619932,
-   "customers": 1,
-   "start": 1796049619932,
-   "cause": null,
-   "last_seen": 1796051422346,
-   "cleared": 1796052017082
   },
   {
    "key": "walton:D1209098",
@@ -716,34 +702,6 @@
    "cleared": 1796065229013
   },
   {
-   "key": "gapower:34.1300,-83.5953",
-   "utility": "Georgia Power",
-   "lat": 34.13,
-   "lon": -83.59535,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1796046619154,
-   "customers": 4,
-   "start": 1796046619154,
-   "cause": null,
-   "last_seen": 1796050829058,
-   "cleared": 1796051422346
-  },
-  {
-   "key": "jackson:607662",
-   "utility": "Jackson EMC",
-   "lat": 34.192191975476426,
-   "lon": -83.55428986436544,
-   "county": "Jackson",
-   "location": "Apple Valley Road near Apple Valley (30599)",
-   "first_seen": 1796045429105,
-   "customers": 57,
-   "start": 1796044983000,
-   "cause": null,
-   "last_seen": 1796050829058,
-   "cleared": 1796051422346
-  },
-  {
    "key": "rayle:2026-11-30-0392",
    "utility": "Rayle EMC",
    "lat": 33.92543551888683,
@@ -777,31 +735,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796137818866,
+   "last_ok": 1796138417789,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796137818866
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796138417789
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796137818866
+   "last_ok": 1796138417789
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796137818866
+   "last_ok": 1796138417789
   }
  },
  "skipped": {
-  "rayle:2026-11-30-0395": 1796052017082,
   "gapower:34.3177,-83.8260": 1796053219010,
   "gapower:34.2811,-83.5366": 1796054427736,
   "gapower:34.0135,-83.8274": 1796054427736,
@@ -831,6 +788,7 @@
   "gapower:33.9939,-83.7702": 1796134821200,
   "rayle:2026-12-01-0001": 1796136616903,
   "gapower:34.2862,-83.5913": 1796136616903,
-  "gapower:34.2977,-83.6219": 1796137818866
+  "gapower:34.2977,-83.6219": 1796137818866,
+  "gapower:34.3245,-83.8199": 1796138417789
  }
 }
