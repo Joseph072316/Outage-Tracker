@@ -1,5 +1,5 @@
 {
- "checked": 1796098217260,
+ "checked": 1796098821975,
  "outages": [
   {
    "key": "jackson:607705",
@@ -716,20 +716,6 @@
    "cleared": 1796013619873
   },
   {
-   "key": "jackson:607614",
-   "utility": "Jackson EMC",
-   "lat": 34.26485301405974,
-   "lon": -83.62517592344518,
-   "county": "Jackson",
-   "location": "Unity Church Road (30558)",
-   "first_seen": 1796006415659,
-   "customers": 1,
-   "start": 1796005663898,
-   "cause": null,
-   "last_seen": 1796011817715,
-   "cleared": 1796012415542
-  },
-  {
    "key": "gapower:33.7055,-83.6775",
    "utility": "Georgia Power",
    "lat": 33.70552,
@@ -749,27 +735,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796098217260,
+   "last_ok": 1796098821975,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796098217260
+   "last_ok": 1796098821975
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796098217260
+   "last_ok": 1796098821975
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796098217260
+   "last_ok": 1796098821975
   }
  },
  "skipped": {
