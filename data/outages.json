@@ -1,5 +1,5 @@
 {
- "checked": 1796089215862,
+ "checked": 1796089814910,
  "outages": [
   {
    "key": "jackson:607705",
@@ -868,20 +868,6 @@
    "cause": null,
    "last_seen": 1796004616884,
    "cleared": 1796005218506
-  },
-  {
-   "key": "jackson:607605",
-   "utility": "Jackson EMC",
-   "lat": 34.14048229172926,
-   "lon": -83.63083530973593,
-   "county": "Jackson",
-   "location": "Academy Church Road near Jefferson (30549)",
-   "first_seen": 1795999215896,
-   "customers": 65,
-   "start": 1795998221000,
-   "cause": null,
-   "last_seen": 1796002659667,
-   "cleared": 1796002821888
   }
  ],
  "sources": {
@@ -889,27 +875,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796089215862,
+   "last_ok": 1796089814910,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796089215862
+   "last_ok": 1796089814910
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796089215862
+   "last_ok": 1796089814910
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796089215862
+   "last_ok": 1796089814910
   }
  },
  "skipped": {
