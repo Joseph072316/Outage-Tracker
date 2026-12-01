@@ -1,5 +1,5 @@
 {
- "checked": 1796157617124,
+ "checked": 1796158217436,
  "outages": [
   {
    "key": "walton:D1209165",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796157617124,
    "cause": null,
-   "last_seen": 1796157617124,
+   "last_seen": 1796158217436,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796157617124,
    "cause": null,
-   "last_seen": 1796157617124,
+   "last_seen": 1796158217436,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796152816444,
    "cause": null,
-   "last_seen": 1796157617124,
+   "last_seen": 1796158217436,
    "cleared": null
   },
   {
@@ -54,21 +54,7 @@
    "customers": 4,
    "start": 1796151017642,
    "cause": null,
-   "last_seen": 1796157617124,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9823,-83.3470",
-   "utility": "Georgia Power",
-   "lat": 33.98225,
-   "lon": -83.34696,
-   "county": "Clarke",
-   "location": "Athena Drive near Athens (30601)",
-   "first_seen": 1796145618523,
-   "customers": 4,
-   "start": 1796145618523,
-   "cause": null,
-   "last_seen": 1796157617124,
+   "last_seen": 1796158217436,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 5,
    "start": 1796141957000,
    "cause": null,
-   "last_seen": 1796157617124,
+   "last_seen": 1796158217436,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 3,
    "start": 1796139598000,
    "cause": "Planned",
-   "last_seen": 1796157617124,
+   "last_seen": 1796158217436,
    "cleared": null
   },
   {
@@ -224,6 +210,20 @@
    "cause": null,
    "last_seen": 1796148617489,
    "cleared": 1796149222835
+  },
+  {
+   "key": "gapower:33.9823,-83.3470",
+   "utility": "Georgia Power",
+   "lat": 33.98225,
+   "lon": -83.34696,
+   "county": "Clarke",
+   "location": "Athena Drive near Athens (30601)",
+   "first_seen": 1796145618523,
+   "customers": 4,
+   "start": 1796145618523,
+   "cause": null,
+   "last_seen": 1796157617124,
+   "cleared": 1796158217436
   },
   {
    "key": "walton:D1209156",
@@ -763,27 +763,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796157617124,
+   "last_ok": 1796158217436,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796157617124
+   "last_ok": 1796158217436
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796157617124
+   "last_ok": 1796158217436
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796157617124
+   "last_ok": 1796158217436
   }
  },
  "skipped": {
