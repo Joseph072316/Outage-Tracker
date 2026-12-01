@@ -1,5 +1,5 @@
 {
- "checked": 1796087416615,
+ "checked": 1796088018855,
  "outages": [
   {
    "key": "jackson:607705",
@@ -856,20 +856,6 @@
    "cleared": 1796018425617
   },
   {
-   "key": "walton:C1208990",
-   "utility": "Walton EMC",
-   "lat": 33.72442481085164,
-   "lon": -83.73774074253637,
-   "county": "Walton",
-   "location": "Mountain Trail",
-   "first_seen": 1796000423143,
-   "customers": 1,
-   "start": 1796000423143,
-   "cause": null,
-   "last_seen": 1796000423143,
-   "cleared": 1796001017596
-  },
-  {
    "key": "gapower:34.2561,-83.6315",
    "utility": "Georgia Power",
    "lat": 34.25608,
@@ -903,27 +889,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796087416615,
+   "last_ok": 1796088018855,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796087416615
+   "last_ok": 1796088018855
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796087416615
+   "last_ok": 1796088018855
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796087416615
+   "last_ok": 1796088018855
   }
  },
  "skipped": {
