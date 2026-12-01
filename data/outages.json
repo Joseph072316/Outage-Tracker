@@ -1,5 +1,5 @@
 {
- "checked": 1796154616862,
+ "checked": 1796155228100,
  "outages": [
   {
    "key": "walton:C1209158",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796152816444,
    "cause": null,
-   "last_seen": 1796154616862,
+   "last_seen": 1796155228100,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796151017642,
    "cause": null,
-   "last_seen": 1796154616862,
+   "last_seen": 1796155228100,
    "cleared": null
   },
   {
@@ -40,21 +40,7 @@
    "customers": 4,
    "start": 1796149821068,
    "cause": null,
-   "last_seen": 1796154616862,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607745",
-   "utility": "Jackson EMC",
-   "lat": 34.16918407441505,
-   "lon": -83.47914579083839,
-   "county": "Jackson",
-   "location": "Sheep Pasture Road (30529)",
-   "first_seen": 1796147417570,
-   "customers": 1,
-   "start": 1796146428000,
-   "cause": null,
-   "last_seen": 1796154616862,
+   "last_seen": 1796155228100,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 4,
    "start": 1796145618523,
    "cause": null,
-   "last_seen": 1796154616862,
+   "last_seen": 1796155228100,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 1,
    "start": 1796144426455,
    "cause": null,
-   "last_seen": 1796154616862,
+   "last_seen": 1796155228100,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 5,
    "start": 1796141957000,
    "cause": null,
-   "last_seen": 1796154616862,
+   "last_seen": 1796155228100,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 3,
    "start": 1796139598000,
    "cause": "Planned",
-   "last_seen": 1796154616862,
+   "last_seen": 1796155228100,
    "cleared": null
   },
   {
@@ -182,6 +168,20 @@
    "cause": null,
    "last_seen": 1796148617489,
    "cleared": 1796149222835
+  },
+  {
+   "key": "jackson:607745",
+   "utility": "Jackson EMC",
+   "lat": 34.16918407441505,
+   "lon": -83.47914579083839,
+   "county": "Jackson",
+   "location": "Sheep Pasture Road (30529)",
+   "first_seen": 1796147417570,
+   "customers": 1,
+   "start": 1796146428000,
+   "cause": null,
+   "last_seen": 1796154616862,
+   "cleared": 1796155228100
   },
   {
    "key": "rayle:2026-12-01-0004",
@@ -660,48 +660,6 @@
    "cleared": 1796073019039
   },
   {
-   "key": "gapower:33.8785,-83.3513",
-   "utility": "Georgia Power",
-   "lat": 33.87849,
-   "lon": -83.35129,
-   "county": "Clarke",
-   "location": "Phoenix Road near Athens (30605)",
-   "first_seen": 1796068188239,
-   "customers": 4,
-   "start": 1796068188239,
-   "cause": null,
-   "last_seen": 1796068188239,
-   "cleared": 1796068825793
-  },
-  {
-   "key": "gapower:33.8784,-83.3522",
-   "utility": "Georgia Power",
-   "lat": 33.87842,
-   "lon": -83.35225,
-   "county": "Clarke",
-   "location": "Phoenix Road near Athens (30605)",
-   "first_seen": 1796068188239,
-   "customers": 4,
-   "start": 1796068188239,
-   "cause": null,
-   "last_seen": 1796068188239,
-   "cleared": 1796068825793
-  },
-  {
-   "key": "gapower:33.9757,-83.4301",
-   "utility": "Georgia Power",
-   "lat": 33.97569,
-   "lon": -83.43014,
-   "county": "Clarke",
-   "location": "Clifton Drive near Athens (30606)",
-   "first_seen": 1796064617845,
-   "customers": 4,
-   "start": 1796064617845,
-   "cause": null,
-   "last_seen": 1796068188239,
-   "cleared": 1796068825793
-  },
-  {
    "key": "jackson:607692",
    "utility": "Jackson EMC",
    "lat": 34.06394862764222,
@@ -762,28 +720,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796154616862,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796155228100,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796154616862
+   "last_ok": 1796155228100
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796154616862
+   "last_ok": 1796155228100
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796154616862
+   "last_ok": 1796155228100
   }
  },
  "skipped": {
