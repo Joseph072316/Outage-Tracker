@@ -1,5 +1,5 @@
 {
- "checked": 1796095820387,
+ "checked": 1796096416585,
  "outages": [
   {
    "key": "jackson:607705",
@@ -702,20 +702,6 @@
    "cleared": 1796019016107
   },
   {
-   "key": "gapower:34.0749,-83.7437",
-   "utility": "Georgia Power",
-   "lat": 34.0749,
-   "lon": -83.74367,
-   "county": "Jackson",
-   "location": "Angel Drive near Hoschton (30548)",
-   "first_seen": 1796007014723,
-   "customers": 4,
-   "start": 1796007014723,
-   "cause": null,
-   "last_seen": 1796008817377,
-   "cleared": 1796009421515
-  },
-  {
    "key": "gapower:34.0852,-83.7746",
    "utility": "Georgia Power",
    "lat": 34.08519,
@@ -763,31 +749,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796095820387,
+   "last_ok": 1796096416585,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796095820387
+   "last_ok": 1796096416585
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796095820387
+   "last_ok": 1796096416585
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796095820387
+   "last_ok": 1796096416585
   }
  },
  "skipped": {
-  "gapower:33.9625,-83.8761": 1796009421515,
   "rayle:2026-11-30-0391": 1796016022498,
   "gapower:34.3071,-83.8294": 1796018425617,
   "gapower:34.3156,-83.8356": 1796023218934,
