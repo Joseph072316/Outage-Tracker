@@ -1,6 +1,20 @@
 {
- "checked": 1796150417306,
+ "checked": 1796151017642,
  "outages": [
+  {
+   "key": "gapower:34.1426,-83.5989",
+   "utility": "Georgia Power",
+   "lat": 34.14258,
+   "lon": -83.59889,
+   "county": "Jackson",
+   "location": "Storey Lane near Jefferson (30549)",
+   "first_seen": 1796151017642,
+   "customers": 4,
+   "start": 1796151017642,
+   "cause": null,
+   "last_seen": 1796151017642,
+   "cleared": null
+  },
   {
    "key": "gapower:34.2908,-83.6157",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796150417306,
    "cause": null,
-   "last_seen": 1796150417306,
+   "last_seen": 1796151017642,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796149821068,
    "cause": null,
-   "last_seen": 1796150417306,
+   "last_seen": 1796151017642,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1796146817689,
    "cause": null,
-   "last_seen": 1796150417306,
+   "last_seen": 1796151017642,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1796146428000,
    "cause": null,
-   "last_seen": 1796150417306,
+   "last_seen": 1796151017642,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 4,
    "start": 1796145618523,
    "cause": null,
-   "last_seen": 1796150417306,
+   "last_seen": 1796151017642,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 1,
    "start": 1796144426455,
    "cause": null,
-   "last_seen": 1796150417306,
+   "last_seen": 1796151017642,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 5,
    "start": 1796141957000,
    "cause": null,
-   "last_seen": 1796150417306,
+   "last_seen": 1796151017642,
    "cleared": null
   },
   {
@@ -110,7 +124,7 @@
    "customers": 3,
    "start": 1796139598000,
    "cause": "Planned",
-   "last_seen": 1796150417306,
+   "last_seen": 1796151017642,
    "cleared": null
   },
   {
@@ -716,20 +730,6 @@
    "cleared": 1796073618078
   },
   {
-   "key": "jackson:607689",
-   "utility": "Jackson EMC",
-   "lat": 34.00688834442327,
-   "lon": -83.2313634859852,
-   "county": "Oglethorpe",
-   "location": "Williams McCurley Road (30628)",
-   "first_seen": 1796059826032,
-   "customers": 1,
-   "start": 1796059167955,
-   "cause": null,
-   "last_seen": 1796063423595,
-   "cleared": 1796064017589
-  },
-  {
    "key": "gapower:33.9065,-83.3749",
    "utility": "Georgia Power",
    "lat": 33.90646,
@@ -777,31 +777,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796150417306,
+   "last_ok": 1796151017642,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796150417306
+   "last_ok": 1796151017642
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796150417306
+   "last_ok": 1796151017642
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796150417306
+   "last_ok": 1796151017642
   }
  },
  "skipped": {
-  "gapower:33.5784,-83.4797": 1796064017589,
   "gapower:33.4898,-83.3220": 1796065229013,
   "gapower:34.3189,-83.8255": 1796067617485,
   "gapower:34.3243,-83.8204": 1796069423111,
