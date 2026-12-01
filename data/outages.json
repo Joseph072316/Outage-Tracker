@@ -1,5 +1,5 @@
 {
- "checked": 1796134821200,
+ "checked": 1796135421556,
  "outages": [
   {
    "key": "walton:C1209149",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796134821200,
    "cause": null,
-   "last_seen": 1796134821200,
+   "last_seen": 1796135421556,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796133629024,
    "cause": null,
-   "last_seen": 1796134821200,
+   "last_seen": 1796135421556,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1796133017079,
    "cause": null,
-   "last_seen": 1796134821200,
+   "last_seen": 1796135421556,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796133017079,
    "cause": null,
-   "last_seen": 1796134821200,
+   "last_seen": 1796135421556,
    "cleared": null
   },
   {
@@ -68,21 +68,7 @@
    "customers": 19,
    "start": 1796133017079,
    "cause": null,
-   "last_seen": 1796134821200,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607712",
-   "utility": "Jackson EMC",
-   "lat": 34.09942350952282,
-   "lon": -83.3960156944344,
-   "county": "Jackson",
-   "location": "Watkins Farm Road (30565)",
-   "first_seen": 1796134235385,
-   "customers": 1,
-   "start": 1796132681498,
-   "cause": null,
-   "last_seen": 1796134821200,
+   "last_seen": 1796135421556,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 9,
    "start": 1796130617906,
    "cause": null,
-   "last_seen": 1796134821200,
+   "last_seen": 1796135421556,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 4,
    "start": 1796130617906,
    "cause": null,
-   "last_seen": 1796134821200,
+   "last_seen": 1796135421556,
    "cleared": null
   },
   {
@@ -126,6 +112,20 @@
    "cause": null,
    "last_seen": 1796133629024,
    "cleared": 1796134235385
+  },
+  {
+   "key": "jackson:607712",
+   "utility": "Jackson EMC",
+   "lat": 34.09942350952282,
+   "lon": -83.3960156944344,
+   "county": "Jackson",
+   "location": "Watkins Farm Road (30565)",
+   "first_seen": 1796134235385,
+   "customers": 1,
+   "start": 1796132681498,
+   "cause": null,
+   "last_seen": 1796134821200,
+   "cleared": 1796135421556
   },
   {
    "key": "jackson:607710",
@@ -748,28 +748,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796134821200,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796135421556,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796134821200
+   "last_ok": 1796135421556
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796134821200
+   "last_ok": 1796135421556
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796134821200
+   "last_ok": 1796135421556
   }
  },
  "skipped": {
