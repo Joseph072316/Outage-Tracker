@@ -1,5 +1,5 @@
 {
- "checked": 1796122826533,
+ "checked": 1796123419274,
  "outages": [
   {
    "key": "jackson:607705",
@@ -637,27 +637,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796122826533,
+   "last_ok": 1796123419274,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796122826533
+   "last_ok": 1796123419274
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796122826533
+   "last_ok": 1796123419274
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796122826533
+   "last_ok": 1796123419274
   }
  },
  "skipped": {
