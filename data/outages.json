@@ -1,6 +1,20 @@
 {
- "checked": 1796132202038,
+ "checked": 1796132419061,
  "outages": [
+  {
+   "key": "jackson:607710",
+   "utility": "Jackson EMC",
+   "lat": 34.16179584029686,
+   "lon": -83.7137947262359,
+   "county": "Jackson",
+   "location": "Brooks Road (30567)",
+   "first_seen": 1796132419061,
+   "customers": 1,
+   "start": 1796132153041,
+   "cause": null,
+   "last_seen": 1796132419061,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9252,-83.3192",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 9,
    "start": 1796130617906,
    "cause": null,
-   "last_seen": 1796132202038,
+   "last_seen": 1796132419061,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796130617906,
    "cause": null,
-   "last_seen": 1796132202038,
+   "last_seen": 1796132419061,
    "cleared": null
   },
   {
@@ -41,7 +55,7 @@
    "start": 1796128818236,
    "cause": null,
    "last_seen": 1796132202038,
-   "cleared": null
+   "cleared": 1796132419061
   },
   {
    "key": "walton:C1209146",
@@ -650,28 +664,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796132202038,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796132419061,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796132202038
+   "last_ok": 1796132419061
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796132202038
+   "last_ok": 1796132419061
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796132202038
+   "last_ok": 1796132419061
   }
  },
  "skipped": {
@@ -703,6 +717,7 @@
   "walton:C1209131": 1796074819907,
   "gapower:34.3383,-83.8005": 1796080217375,
   "gapower:34.3269,-83.8064": 1796119229676,
-  "gapower:34.3254,-83.8146": 1796129417467
+  "gapower:34.3254,-83.8146": 1796129417467,
+  "gapower:34.3469,-83.8280": 1796132419061
  }
 }
