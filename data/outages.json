@@ -1,6 +1,20 @@
 {
- "checked": 1796136616903,
+ "checked": 1796137229781,
  "outages": [
+  {
+   "key": "jackson:607720",
+   "utility": "Jackson EMC",
+   "lat": 34.054727785411394,
+   "lon": -83.4213931012143,
+   "county": "Jackson",
+   "location": "Abby Lane near Center (30565)",
+   "first_seen": 1796137229781,
+   "customers": 2,
+   "start": 1796136670000,
+   "cause": "Planned",
+   "last_seen": 1796137229781,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9140,-83.3786",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796136616903,
    "cause": null,
-   "last_seen": 1796136616903,
+   "last_seen": 1796137229781,
    "cleared": null
   },
   {
@@ -26,7 +40,21 @@
    "customers": 4,
    "start": 1796136018370,
    "cause": null,
-   "last_seen": 1796136616903,
+   "last_seen": 1796137229781,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607716",
+   "utility": "Jackson EMC",
+   "lat": 34.12733613220603,
+   "lon": -83.67651464193976,
+   "county": "Jackson",
+   "location": "Old Pendergrass Road (30549)",
+   "first_seen": 1796137229781,
+   "customers": 1,
+   "start": 1796135944000,
+   "cause": "Planned",
+   "last_seen": 1796137229781,
    "cleared": null
   },
   {
@@ -40,7 +68,7 @@
    "customers": 1,
    "start": 1796134821200,
    "cause": null,
-   "last_seen": 1796136616903,
+   "last_seen": 1796137229781,
    "cleared": null
   },
   {
@@ -54,7 +82,7 @@
    "customers": 4,
    "start": 1796133629024,
    "cause": null,
-   "last_seen": 1796136616903,
+   "last_seen": 1796137229781,
    "cleared": null
   },
   {
@@ -68,7 +96,35 @@
    "customers": 4,
    "start": 1796133017079,
    "cause": null,
-   "last_seen": 1796136616903,
+   "last_seen": 1796137229781,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9252,-83.3192",
+   "utility": "Georgia Power",
+   "lat": 33.92516,
+   "lon": -83.31922,
+   "county": "Clarke",
+   "location": "Horseshoe Circle near Athens (30605)",
+   "first_seen": 1796130617906,
+   "customers": 9,
+   "start": 1796130617906,
+   "cause": null,
+   "last_seen": 1796137229781,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9254,-83.3185",
+   "utility": "Georgia Power",
+   "lat": 33.92542,
+   "lon": -83.31854,
+   "county": "Clarke",
+   "location": "Horseshoe Circle near Athens (30605)",
+   "first_seen": 1796130617906,
+   "customers": 4,
+   "start": 1796130617906,
+   "cause": null,
+   "last_seen": 1796137229781,
    "cleared": null
   },
   {
@@ -83,7 +139,7 @@
    "start": 1796133017079,
    "cause": null,
    "last_seen": 1796136616903,
-   "cleared": null
+   "cleared": 1796137229781
   },
   {
    "key": "gapower:33.8416,-83.8896",
@@ -97,35 +153,7 @@
    "start": 1796133017079,
    "cause": null,
    "last_seen": 1796136616903,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9252,-83.3192",
-   "utility": "Georgia Power",
-   "lat": 33.92516,
-   "lon": -83.31922,
-   "county": "Clarke",
-   "location": "Horseshoe Circle near Athens (30605)",
-   "first_seen": 1796130617906,
-   "customers": 9,
-   "start": 1796130617906,
-   "cause": null,
-   "last_seen": 1796136616903,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9254,-83.3185",
-   "utility": "Georgia Power",
-   "lat": 33.92542,
-   "lon": -83.31854,
-   "county": "Clarke",
-   "location": "Horseshoe Circle near Athens (30605)",
-   "first_seen": 1796130617906,
-   "customers": 4,
-   "start": 1796130617906,
-   "cause": null,
-   "last_seen": 1796136616903,
-   "cleared": null
+   "cleared": 1796137229781
   },
   {
    "key": "walton:C1209148",
@@ -646,20 +674,6 @@
    "cleared": 1796059826032
   },
   {
-   "key": "gapower:33.9680,-83.3865",
-   "utility": "Georgia Power",
-   "lat": 33.96799,
-   "lon": -83.38649,
-   "county": "Clarke",
-   "location": "Barber Street near Athens (30609)",
-   "first_seen": 1796048418521,
-   "customers": 9,
-   "start": 1796048418521,
-   "cause": null,
-   "last_seen": 1796050468035,
-   "cleared": 1796050829058
-  },
-  {
    "key": "jackson:607665",
    "utility": "Jackson EMC",
    "lat": 34.14037820121304,
@@ -762,32 +776,31 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796136616903,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796137229781,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796136616903
+   "last_ok": 1796137229781
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796136616903
+   "last_ok": 1796137229781
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "8 outage(s) in your counties",
+   "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796136616903
+   "last_ok": 1796137229781
   }
  },
  "skipped": {
-  "walton:C1209105": 1796050468035,
   "rayle:2026-11-30-0395": 1796052017082,
   "gapower:34.3177,-83.8260": 1796053219010,
   "gapower:34.2811,-83.5366": 1796054427736,
