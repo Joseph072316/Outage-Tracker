@@ -1,5 +1,5 @@
 {
- "checked": 1796143219206,
+ "checked": 1796143817322,
  "outages": [
   {
    "key": "jackson:607737",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796142759000,
    "cause": null,
-   "last_seen": 1796143219206,
+   "last_seen": 1796143817322,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796142016731,
    "cause": null,
-   "last_seen": 1796143219206,
+   "last_seen": 1796143817322,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 91,
    "start": 1796141957000,
    "cause": null,
-   "last_seen": 1796143219206,
+   "last_seen": 1796143817322,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1796141417864,
    "cause": null,
-   "last_seen": 1796143219206,
+   "last_seen": 1796143817322,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 3,
    "start": 1796139598000,
    "cause": "Planned",
-   "last_seen": 1796143219206,
+   "last_seen": 1796143817322,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 2,
    "start": 1796136670000,
    "cause": "Planned",
-   "last_seen": 1796143219206,
+   "last_seen": 1796143817322,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1796136616903,
    "cause": null,
-   "last_seen": 1796143219206,
+   "last_seen": 1796143817322,
    "cleared": null
   },
   {
@@ -110,21 +110,7 @@
    "customers": 4,
    "start": 1796133629024,
    "cause": null,
-   "last_seen": 1796143219206,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9252,-83.3192",
-   "utility": "Georgia Power",
-   "lat": 33.92516,
-   "lon": -83.31922,
-   "county": "Clarke",
-   "location": "Horseshoe Circle near Athens (30605)",
-   "first_seen": 1796130617906,
-   "customers": 9,
-   "start": 1796130617906,
-   "cause": null,
-   "last_seen": 1796143219206,
+   "last_seen": 1796143817322,
    "cleared": null
   },
   {
@@ -308,6 +294,20 @@
    "cause": null,
    "last_seen": 1796133629024,
    "cleared": 1796134235385
+  },
+  {
+   "key": "gapower:33.9252,-83.3192",
+   "utility": "Georgia Power",
+   "lat": 33.92516,
+   "lon": -83.31922,
+   "county": "Clarke",
+   "location": "Horseshoe Circle near Athens (30605)",
+   "first_seen": 1796130617906,
+   "customers": 9,
+   "start": 1796130617906,
+   "cause": null,
+   "last_seen": 1796143219206,
+   "cleared": 1796143817322
   },
   {
    "key": "gapower:33.9254,-83.3185",
@@ -721,31 +721,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796143219206,
+   "last_ok": 1796143817322,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796143219206
+   "last_ok": 1796143817322
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796143219206
+   "last_ok": 1796143817322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796143219206
+   "last_ok": 1796143817322
   }
  },
  "skipped": {
-  "gapower:34.3268,-83.8322": 1796056820231,
   "gapower:34.3243,-83.8210": 1796058618778,
   "gapower:33.5811,-83.4617": 1796061627114,
   "gapower:34.3029,-83.6268": 1796061627114,
