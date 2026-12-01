@@ -1,5 +1,5 @@
 {
- "checked": 1796159417993,
+ "checked": 1796160018226,
  "outages": [
   {
    "key": "gapower:33.9095,-83.3409",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796158825674,
    "cause": null,
-   "last_seen": 1796159417993,
+   "last_seen": 1796160018226,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796158441536,
    "cause": null,
-   "last_seen": 1796159417993,
+   "last_seen": 1796160018226,
    "cleared": null
   },
   {
@@ -40,7 +40,35 @@
    "customers": 1,
    "start": 1796157617124,
    "cause": null,
-   "last_seen": 1796159417993,
+   "last_seen": 1796160018226,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1426,-83.5989",
+   "utility": "Georgia Power",
+   "lat": 34.14258,
+   "lon": -83.59889,
+   "county": "Jackson",
+   "location": "Storey Lane near Jefferson (30549)",
+   "first_seen": 1796151017642,
+   "customers": 4,
+   "start": 1796151017642,
+   "cause": null,
+   "last_seen": 1796160018226,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-01-0003",
+   "utility": "Rayle EMC",
+   "lat": 33.590004159640465,
+   "lon": -83.25673298701781,
+   "county": "Greene",
+   "location": "ZIP 30650",
+   "first_seen": 1796144426455,
+   "customers": 5,
+   "start": 1796141957000,
+   "cause": null,
+   "last_seen": 1796160018226,
    "cleared": null
   },
   {
@@ -55,35 +83,7 @@
    "start": 1796157617124,
    "cause": null,
    "last_seen": 1796159417993,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1426,-83.5989",
-   "utility": "Georgia Power",
-   "lat": 34.14258,
-   "lon": -83.59889,
-   "county": "Jackson",
-   "location": "Storey Lane near Jefferson (30549)",
-   "first_seen": 1796151017642,
-   "customers": 4,
-   "start": 1796151017642,
-   "cause": null,
-   "last_seen": 1796159417993,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-01-0003",
-   "utility": "Rayle EMC",
-   "lat": 33.590004159640465,
-   "lon": -83.25673298701781,
-   "county": "Greene",
-   "location": "ZIP 30650",
-   "first_seen": 1796144426455,
-   "customers": 5,
-   "start": 1796141957000,
-   "cause": null,
-   "last_seen": 1796159417993,
-   "cleared": null
+   "cleared": 1796160018226
   },
   {
    "key": "walton:C1209164",
@@ -716,20 +716,6 @@
    "cleared": 1796074819907
   },
   {
-   "key": "gapower:33.8785,-83.3519",
-   "utility": "Georgia Power",
-   "lat": 33.87845,
-   "lon": -83.35193,
-   "county": "Clarke",
-   "location": "Phoenix Road near Athens (30605)",
-   "first_seen": 1796068825793,
-   "customers": 4,
-   "start": 1796068825793,
-   "cause": null,
-   "last_seen": 1796072427152,
-   "cleared": 1796073019039
-  },
-  {
    "key": "jackson:607692",
    "utility": "Jackson EMC",
    "lat": 34.06394862764222,
@@ -742,20 +728,6 @@
    "cause": "Planned",
    "last_seen": 1796073618078,
    "cleared": 1796074133868
-  },
-  {
-   "key": "walton:C1209114",
-   "utility": "Walton EMC",
-   "lat": 33.75833795575193,
-   "lon": -83.86030311156854,
-   "county": "Walton",
-   "location": "Bunny Court (30052)",
-   "first_seen": 1796059218375,
-   "customers": 1,
-   "start": 1796059218375,
-   "cause": null,
-   "last_seen": 1796073019039,
-   "cleared": 1796073618078
   },
   {
    "key": "gapower:33.9065,-83.3749",
@@ -791,27 +763,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796159417993,
+   "last_ok": 1796160018226,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796159417993
+   "last_ok": 1796160018226
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796159417993
+   "last_ok": 1796160018226
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796159417993
+   "last_ok": 1796160018226
   }
  },
  "skipped": {
