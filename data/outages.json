@@ -1,5 +1,5 @@
 {
- "checked": 1796102416445,
+ "checked": 1796103023273,
  "outages": [
   {
    "key": "jackson:607705",
@@ -632,20 +632,6 @@
    "cleared": 1796074819907
   },
   {
-   "key": "jackson:607646",
-   "utility": "Jackson EMC",
-   "lat": 34.14484654297067,
-   "lon": -83.48895539374233,
-   "county": "Jackson",
-   "location": "South Apple Valley Road near Apple Valley (30529)",
-   "first_seen": 1796014823615,
-   "customers": 1,
-   "start": 1796013539444,
-   "cause": null,
-   "last_seen": 1796016022498,
-   "cleared": 1796016620968
-  },
-  {
    "key": "walton:C1209027",
    "utility": "Walton EMC",
    "lat": 33.78973218742073,
@@ -707,31 +693,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796102416445,
+   "last_ok": 1796103023273,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796102416445
+   "last_ok": 1796103023273
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796102416445
+   "last_ok": 1796103023273
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796102416445
+   "last_ok": 1796103023273
   }
  },
  "skipped": {
-  "rayle:2026-11-30-0391": 1796016022498,
   "gapower:34.3071,-83.8294": 1796018425617,
   "gapower:34.3156,-83.8356": 1796023218934,
   "gapower:34.3111,-83.8355": 1796024417817,
