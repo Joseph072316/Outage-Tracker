@@ -1,6 +1,34 @@
 {
- "checked": 1796130026337,
+ "checked": 1796130617906,
  "outages": [
+  {
+   "key": "gapower:33.9252,-83.3192",
+   "utility": "Georgia Power",
+   "lat": 33.92516,
+   "lon": -83.31922,
+   "county": "Clarke",
+   "location": "Horseshoe Circle near Athens (30605)",
+   "first_seen": 1796130617906,
+   "customers": 9,
+   "start": 1796130617906,
+   "cause": null,
+   "last_seen": 1796130617906,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9254,-83.3185",
+   "utility": "Georgia Power",
+   "lat": 33.92542,
+   "lon": -83.31854,
+   "county": "Clarke",
+   "location": "Horseshoe Circle near Athens (30605)",
+   "first_seen": 1796130617906,
+   "customers": 4,
+   "start": 1796130617906,
+   "cause": null,
+   "last_seen": 1796130617906,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9278,-83.3810",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 49,
    "start": 1796128818236,
    "cause": null,
-   "last_seen": 1796130026337,
+   "last_seen": 1796130617906,
    "cleared": null
   },
   {
@@ -604,34 +632,6 @@
    "cleared": 1796046619154
   },
   {
-   "key": "walton:C1209078",
-   "utility": "Walton EMC",
-   "lat": 33.881318324095815,
-   "lon": -83.4640510843124,
-   "county": "Oconee",
-   "location": "Pine Hill Road near Northwest Woods (30677)",
-   "first_seen": 1796043017493,
-   "customers": 1,
-   "start": 1796043017493,
-   "cause": null,
-   "last_seen": 1796043017493,
-   "cleared": 1796043629457
-  },
-  {
-   "key": "walton:C1209076",
-   "utility": "Walton EMC",
-   "lat": 33.8807143387836,
-   "lon": -83.46347810119522,
-   "county": "Oconee",
-   "location": "Pine Hill Road near Northwest Woods (30677)",
-   "first_seen": 1796043017493,
-   "customers": 1,
-   "start": 1796043017493,
-   "cause": null,
-   "last_seen": 1796043017493,
-   "cleared": 1796043629457
-  },
-  {
    "key": "rayle:2026-11-30-0392",
    "utility": "Rayle EMC",
    "lat": 33.92543551888683,
@@ -665,27 +665,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796130026337,
+   "last_ok": 1796130617906,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796130026337
+   "last_ok": 1796130617906
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796130026337
+   "last_ok": 1796130617906
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796130026337
+   "last_ok": 1796130617906
   }
  },
  "skipped": {
