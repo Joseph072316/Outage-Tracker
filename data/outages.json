@@ -1,6 +1,34 @@
 {
- "checked": 1796152218578,
+ "checked": 1796152816444,
  "outages": [
+  {
+   "key": "walton:C1209158",
+   "utility": "Walton EMC",
+   "lat": 33.91423042782824,
+   "lon": -83.46988964486955,
+   "county": "Oconee",
+   "location": "University Parkway (30622)",
+   "first_seen": 1796152816444,
+   "customers": 1,
+   "start": 1796152816444,
+   "cause": null,
+   "last_seen": 1796152816444,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.2906,-83.6151",
+   "utility": "Georgia Power",
+   "lat": 34.29055,
+   "lon": -83.61509,
+   "county": "Jackson",
+   "location": "GA 52 near Gillsville (30543)",
+   "first_seen": 1796152816444,
+   "customers": 4,
+   "start": 1796152816444,
+   "cause": null,
+   "last_seen": 1796152816444,
+   "cleared": null
+  },
   {
    "key": "gapower:34.1426,-83.5989",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 4,
    "start": 1796151017642,
    "cause": null,
-   "last_seen": 1796152218578,
+   "last_seen": 1796152816444,
    "cleared": null
   },
   {
@@ -26,7 +54,105 @@
    "customers": 1,
    "start": 1796150543000,
    "cause": "Planned",
-   "last_seen": 1796152218578,
+   "last_seen": 1796152816444,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.4747,-83.0415",
+   "utility": "Georgia Power",
+   "lat": 33.47468,
+   "lon": -83.04149,
+   "county": "Greene",
+   "location": "White Plains-Veazey Road near White Plains (30678)",
+   "first_seen": 1796149821068,
+   "customers": 4,
+   "start": 1796149821068,
+   "cause": null,
+   "last_seen": 1796152816444,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9339,-83.4804",
+   "utility": "Georgia Power",
+   "lat": 33.93386,
+   "lon": -83.48042,
+   "county": "Clarke",
+   "location": "Summit Ridge near Athens (30622)",
+   "first_seen": 1796146817689,
+   "customers": 4,
+   "start": 1796146817689,
+   "cause": null,
+   "last_seen": 1796152816444,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607745",
+   "utility": "Jackson EMC",
+   "lat": 34.16918407441505,
+   "lon": -83.47914579083839,
+   "county": "Jackson",
+   "location": "Sheep Pasture Road (30529)",
+   "first_seen": 1796147417570,
+   "customers": 1,
+   "start": 1796146428000,
+   "cause": null,
+   "last_seen": 1796152816444,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9823,-83.3470",
+   "utility": "Georgia Power",
+   "lat": 33.98225,
+   "lon": -83.34696,
+   "county": "Clarke",
+   "location": "Athena Drive near Athens (30601)",
+   "first_seen": 1796145618523,
+   "customers": 4,
+   "start": 1796145618523,
+   "cause": null,
+   "last_seen": 1796152816444,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1209155",
+   "utility": "Walton EMC",
+   "lat": 33.86588639788774,
+   "lon": -83.65367444685941,
+   "county": "Walton",
+   "location": "Hearn Road Northwest (30656)",
+   "first_seen": 1796144426455,
+   "customers": 1,
+   "start": 1796144426455,
+   "cause": null,
+   "last_seen": 1796152816444,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-01-0003",
+   "utility": "Rayle EMC",
+   "lat": 33.590004159640465,
+   "lon": -83.25673298701781,
+   "county": "Greene",
+   "location": "ZIP 30650",
+   "first_seen": 1796144426455,
+   "customers": 5,
+   "start": 1796141957000,
+   "cause": null,
+   "last_seen": 1796152816444,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607733",
+   "utility": "Jackson EMC",
+   "lat": 34.14070534240366,
+   "lon": -83.15025459897076,
+   "county": "Madison",
+   "location": "Cedar Grove Church Road near Cedar Grove (30629)",
+   "first_seen": 1796140033900,
+   "customers": 3,
+   "start": 1796139598000,
+   "cause": "Planned",
+   "last_seen": 1796152816444,
    "cleared": null
   },
   {
@@ -41,105 +167,7 @@
    "start": 1796150417306,
    "cause": null,
    "last_seen": 1796152218578,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.4747,-83.0415",
-   "utility": "Georgia Power",
-   "lat": 33.47468,
-   "lon": -83.04149,
-   "county": "Greene",
-   "location": "White Plains-Veazey Road near White Plains (30678)",
-   "first_seen": 1796149821068,
-   "customers": 4,
-   "start": 1796149821068,
-   "cause": null,
-   "last_seen": 1796152218578,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9339,-83.4804",
-   "utility": "Georgia Power",
-   "lat": 33.93386,
-   "lon": -83.48042,
-   "county": "Clarke",
-   "location": "Summit Ridge near Athens (30622)",
-   "first_seen": 1796146817689,
-   "customers": 4,
-   "start": 1796146817689,
-   "cause": null,
-   "last_seen": 1796152218578,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607745",
-   "utility": "Jackson EMC",
-   "lat": 34.16918407441505,
-   "lon": -83.47914579083839,
-   "county": "Jackson",
-   "location": "Sheep Pasture Road (30529)",
-   "first_seen": 1796147417570,
-   "customers": 1,
-   "start": 1796146428000,
-   "cause": null,
-   "last_seen": 1796152218578,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9823,-83.3470",
-   "utility": "Georgia Power",
-   "lat": 33.98225,
-   "lon": -83.34696,
-   "county": "Clarke",
-   "location": "Athena Drive near Athens (30601)",
-   "first_seen": 1796145618523,
-   "customers": 4,
-   "start": 1796145618523,
-   "cause": null,
-   "last_seen": 1796152218578,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1209155",
-   "utility": "Walton EMC",
-   "lat": 33.86588639788774,
-   "lon": -83.65367444685941,
-   "county": "Walton",
-   "location": "Hearn Road Northwest (30656)",
-   "first_seen": 1796144426455,
-   "customers": 1,
-   "start": 1796144426455,
-   "cause": null,
-   "last_seen": 1796152218578,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-01-0003",
-   "utility": "Rayle EMC",
-   "lat": 33.590004159640465,
-   "lon": -83.25673298701781,
-   "county": "Greene",
-   "location": "ZIP 30650",
-   "first_seen": 1796144426455,
-   "customers": 5,
-   "start": 1796141957000,
-   "cause": null,
-   "last_seen": 1796152218578,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607733",
-   "utility": "Jackson EMC",
-   "lat": 34.14070534240366,
-   "lon": -83.15025459897076,
-   "county": "Madison",
-   "location": "Cedar Grove Church Road near Cedar Grove (30629)",
-   "first_seen": 1796140033900,
-   "customers": 3,
-   "start": 1796139598000,
-   "cause": "Planned",
-   "last_seen": 1796152218578,
-   "cleared": null
+   "cleared": 1796152816444
   },
   {
    "key": "gapower:34.1217,-83.5794",
@@ -763,27 +791,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796152218578,
+   "last_ok": 1796152816444,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796152218578
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796152816444
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796152218578
+   "last_ok": 1796152816444
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796152218578
+   "last_ok": 1796152816444
   }
  },
  "skipped": {
@@ -815,6 +843,7 @@
   "gapower:34.3252,-83.8200": 1796148617489,
   "gapower:33.8544,-83.9231": 1796149821068,
   "gapower:34.3182,-83.8263": 1796150417306,
-  "gapower:33.5196,-83.3152": 1796151627118
+  "gapower:33.5196,-83.3152": 1796151627118,
+  "gapower:34.3177,-83.8260": 1796152816444
  }
 }
