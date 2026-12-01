@@ -1,5 +1,5 @@
 {
- "checked": 1796163018171,
+ "checked": 1796163617274,
  "outages": [
   {
    "key": "gapower:33.5779,-83.1713",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796161817099,
    "cause": null,
-   "last_seen": 1796163018171,
+   "last_seen": 1796163617274,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796157617124,
    "cause": null,
-   "last_seen": 1796163018171,
+   "last_seen": 1796163617274,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1796151017642,
    "cause": null,
-   "last_seen": 1796163018171,
+   "last_seen": 1796163617274,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 5,
    "start": 1796141957000,
    "cause": null,
-   "last_seen": 1796163018171,
+   "last_seen": 1796163617274,
    "cleared": null
   },
   {
@@ -660,20 +660,6 @@
    "cleared": 1796084417358
   },
   {
-   "key": "gapower:33.8226,-83.4519",
-   "utility": "Georgia Power",
-   "lat": 33.82261,
-   "lon": -83.4519,
-   "county": "Oconee",
-   "location": "Cemetery Road (30621)",
-   "first_seen": 1796076024990,
-   "customers": 4,
-   "start": 1796076024990,
-   "cause": null,
-   "last_seen": 1796076024990,
-   "cleared": 1796076621187
-  },
-  {
    "key": "jackson:607700",
    "utility": "Jackson EMC",
    "lat": 34.11702894622333,
@@ -693,27 +679,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796163018171,
+   "last_ok": 1796163617274,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796163018171
+   "last_ok": 1796163617274
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796163018171
+   "last_ok": 1796163617274
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796163018171
+   "last_ok": 1796163617274
   }
  },
  "skipped": {
