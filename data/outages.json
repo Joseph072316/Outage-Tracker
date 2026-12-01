@@ -1,5 +1,5 @@
 {
- "checked": 1796158825674,
+ "checked": 1796159417993,
  "outages": [
   {
    "key": "gapower:33.9095,-83.3409",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796158825674,
    "cause": null,
-   "last_seen": 1796158825674,
+   "last_seen": 1796159417993,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796158441536,
    "cause": null,
-   "last_seen": 1796158825674,
+   "last_seen": 1796159417993,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796157617124,
    "cause": null,
-   "last_seen": 1796158825674,
+   "last_seen": 1796159417993,
    "cleared": null
   },
   {
@@ -54,21 +54,7 @@
    "customers": 4,
    "start": 1796157617124,
    "cause": null,
-   "last_seen": 1796158825674,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1209158",
-   "utility": "Walton EMC",
-   "lat": 33.91423042782824,
-   "lon": -83.46988964486955,
-   "county": "Oconee",
-   "location": "University Parkway (30622)",
-   "first_seen": 1796152816444,
-   "customers": 1,
-   "start": 1796152816444,
-   "cause": null,
-   "last_seen": 1796158825674,
+   "last_seen": 1796159417993,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 4,
    "start": 1796151017642,
    "cause": null,
-   "last_seen": 1796158825674,
+   "last_seen": 1796159417993,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 5,
    "start": 1796141957000,
    "cause": null,
-   "last_seen": 1796158825674,
+   "last_seen": 1796159417993,
    "cleared": null
   },
   {
@@ -112,6 +98,20 @@
    "cause": null,
    "last_seen": 1796156418986,
    "cleared": 1796157026118
+  },
+  {
+   "key": "walton:C1209158",
+   "utility": "Walton EMC",
+   "lat": 33.91423042782824,
+   "lon": -83.46988964486955,
+   "county": "Oconee",
+   "location": "University Parkway (30622)",
+   "first_seen": 1796152816444,
+   "customers": 1,
+   "start": 1796152816444,
+   "cause": null,
+   "last_seen": 1796158825674,
+   "cleared": 1796159417993
   },
   {
    "key": "gapower:34.2906,-83.6151",
@@ -791,27 +791,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796158825674,
+   "last_ok": 1796159417993,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796158825674
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796159417993
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796158825674
+   "last_ok": 1796159417993
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796158825674
+   "last_ok": 1796159417993
   }
  },
  "skipped": {
