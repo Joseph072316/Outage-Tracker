@@ -1,6 +1,20 @@
 {
- "checked": 1796149222835,
+ "checked": 1796149821068,
  "outages": [
+  {
+   "key": "gapower:33.4747,-83.0415",
+   "utility": "Georgia Power",
+   "lat": 33.47468,
+   "lon": -83.04149,
+   "county": "Greene",
+   "location": "White Plains-Veazey Road near White Plains (30678)",
+   "first_seen": 1796149821068,
+   "customers": 4,
+   "start": 1796149821068,
+   "cause": null,
+   "last_seen": 1796149821068,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9339,-83.4804",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796146817689,
    "cause": null,
-   "last_seen": 1796149222835,
+   "last_seen": 1796149821068,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1796146428000,
    "cause": null,
-   "last_seen": 1796149222835,
+   "last_seen": 1796149821068,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1796145618523,
    "cause": null,
-   "last_seen": 1796149222835,
+   "last_seen": 1796149821068,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1796144426455,
    "cause": null,
-   "last_seen": 1796149222835,
+   "last_seen": 1796149821068,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 5,
    "start": 1796141957000,
    "cause": null,
-   "last_seen": 1796149222835,
+   "last_seen": 1796149821068,
    "cleared": null
   },
   {
@@ -82,21 +96,7 @@
    "customers": 3,
    "start": 1796139598000,
    "cause": "Planned",
-   "last_seen": 1796149222835,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9140,-83.3786",
-   "utility": "Georgia Power",
-   "lat": 33.91396,
-   "lon": -83.37859,
-   "county": "Clarke",
-   "location": "Ferguson Road near Athens (30606)",
-   "first_seen": 1796136616903,
-   "customers": 4,
-   "start": 1796136616903,
-   "cause": null,
-   "last_seen": 1796149222835,
+   "last_seen": 1796149821068,
    "cleared": null
   },
   {
@@ -266,6 +266,20 @@
    "cause": "Planned",
    "last_seen": 1796146817689,
    "cleared": 1796147417570
+  },
+  {
+   "key": "gapower:33.9140,-83.3786",
+   "utility": "Georgia Power",
+   "lat": 33.91396,
+   "lon": -83.37859,
+   "county": "Clarke",
+   "location": "Ferguson Road near Athens (30606)",
+   "first_seen": 1796136616903,
+   "customers": 4,
+   "start": 1796136616903,
+   "cause": null,
+   "last_seen": 1796149222835,
+   "cleared": 1796149821068
   },
   {
    "key": "gapower:33.4520,-83.2032",
@@ -749,27 +763,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796149222835,
+   "last_ok": 1796149821068,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796149222835
+   "last_ok": 1796149821068
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796149222835
+   "last_ok": 1796149821068
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796149222835
+   "last_ok": 1796149821068
   }
  },
  "skipped": {
@@ -800,6 +814,7 @@
   "gapower:34.2621,-83.1002": 1796144426455,
   "gapower:34.3243,-83.8210": 1796145618523,
   "walton:C1209157": 1796147417570,
-  "gapower:34.3252,-83.8200": 1796148617489
+  "gapower:34.3252,-83.8200": 1796148617489,
+  "gapower:33.8544,-83.9231": 1796149821068
  }
 }
