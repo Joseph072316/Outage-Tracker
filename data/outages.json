@@ -1,5 +1,5 @@
 {
- "checked": 1796160246915,
+ "checked": 1796160621834,
  "outages": [
   {
    "key": "gapower:33.9095,-83.3409",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796158825674,
    "cause": null,
-   "last_seen": 1796160246915,
+   "last_seen": 1796160621834,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796158441536,
    "cause": null,
-   "last_seen": 1796160246915,
+   "last_seen": 1796160621834,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796157617124,
    "cause": null,
-   "last_seen": 1796160246915,
+   "last_seen": 1796160621834,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796151017642,
    "cause": null,
-   "last_seen": 1796160246915,
+   "last_seen": 1796160621834,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 5,
    "start": 1796141957000,
    "cause": null,
-   "last_seen": 1796160246915,
+   "last_seen": 1796160621834,
    "cleared": null
   },
   {
@@ -688,20 +688,6 @@
    "cleared": 1796075417578
   },
   {
-   "key": "jackson:607699",
-   "utility": "Jackson EMC",
-   "lat": 34.02966494988893,
-   "lon": -83.30990319128671,
-   "county": "Madison",
-   "location": "Sweetgum Alley near Dogsboro (30646)",
-   "first_seen": 1796072427152,
-   "customers": 1,
-   "start": 1796071344052,
-   "cause": null,
-   "last_seen": 1796073618078,
-   "cleared": 1796074133868
-  },
-  {
    "key": "gapower:34.1589,-83.3024",
    "utility": "Georgia Power",
    "lat": 34.15885,
@@ -714,34 +700,6 @@
    "cause": null,
    "last_seen": 1796074223251,
    "cleared": 1796074819907
-  },
-  {
-   "key": "jackson:607692",
-   "utility": "Jackson EMC",
-   "lat": 34.06394862764222,
-   "lon": -83.5687796899003,
-   "county": "Jackson",
-   "location": "GA 82 near Arcade (30549)",
-   "first_seen": 1796064617845,
-   "customers": 2,
-   "start": 1796064323231,
-   "cause": "Planned",
-   "last_seen": 1796073618078,
-   "cleared": 1796074133868
-  },
-  {
-   "key": "gapower:33.9065,-83.3749",
-   "utility": "Georgia Power",
-   "lat": 33.90646,
-   "lon": -83.37491,
-   "county": "Clarke",
-   "location": "South Milledge Avenue near Athens (30605)",
-   "first_seen": 1796055018104,
-   "customers": 4,
-   "start": 1796055018104,
-   "cause": null,
-   "last_seen": 1796073618078,
-   "cleared": 1796074133868
   },
   {
    "key": "gapower:33.8340,-83.9053",
@@ -763,27 +721,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796160246915,
+   "last_ok": 1796160621834,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796160246915
+   "last_ok": 1796160621834
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796160246915
+   "last_ok": 1796160621834
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796160246915
+   "last_ok": 1796160621834
   }
  },
  "skipped": {
