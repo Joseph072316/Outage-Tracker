@@ -1,6 +1,34 @@
 {
- "checked": 1796158217436,
+ "checked": 1796158825674,
  "outages": [
+  {
+   "key": "gapower:33.9095,-83.3409",
+   "utility": "Georgia Power",
+   "lat": 33.90946,
+   "lon": -83.34093,
+   "county": "Clarke",
+   "location": "Rebecca Place near Athens (30605)",
+   "first_seen": 1796158825674,
+   "customers": 4,
+   "start": 1796158825674,
+   "cause": null,
+   "last_seen": 1796158825674,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607766",
+   "utility": "Jackson EMC",
+   "lat": 34.085244267961215,
+   "lon": -83.6175402435291,
+   "county": "Jackson",
+   "location": "Hamilton Drive near Jefferson (30549)",
+   "first_seen": 1796158825674,
+   "customers": 1,
+   "start": 1796158441536,
+   "cause": null,
+   "last_seen": 1796158825674,
+   "cleared": null
+  },
   {
    "key": "walton:D1209165",
    "utility": "Walton EMC",
@@ -12,7 +40,7 @@
    "customers": 1,
    "start": 1796157617124,
    "cause": null,
-   "last_seen": 1796158217436,
+   "last_seen": 1796158825674,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 4,
    "start": 1796157617124,
    "cause": null,
-   "last_seen": 1796158217436,
+   "last_seen": 1796158825674,
    "cleared": null
   },
   {
@@ -40,7 +68,7 @@
    "customers": 1,
    "start": 1796152816444,
    "cause": null,
-   "last_seen": 1796158217436,
+   "last_seen": 1796158825674,
    "cleared": null
   },
   {
@@ -54,7 +82,7 @@
    "customers": 4,
    "start": 1796151017642,
    "cause": null,
-   "last_seen": 1796158217436,
+   "last_seen": 1796158825674,
    "cleared": null
   },
   {
@@ -68,21 +96,7 @@
    "customers": 5,
    "start": 1796141957000,
    "cause": null,
-   "last_seen": 1796158217436,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607733",
-   "utility": "Jackson EMC",
-   "lat": 34.14070534240366,
-   "lon": -83.15025459897076,
-   "county": "Madison",
-   "location": "Cedar Grove Church Road near Cedar Grove (30629)",
-   "first_seen": 1796140033900,
-   "customers": 3,
-   "start": 1796139598000,
-   "cause": "Planned",
-   "last_seen": 1796158217436,
+   "last_seen": 1796158825674,
    "cleared": null
   },
   {
@@ -322,6 +336,20 @@
    "cause": null,
    "last_seen": 1796142624077,
    "cleared": 1796143219206
+  },
+  {
+   "key": "jackson:607733",
+   "utility": "Jackson EMC",
+   "lat": 34.14070534240366,
+   "lon": -83.15025459897076,
+   "county": "Madison",
+   "location": "Cedar Grove Church Road near Cedar Grove (30629)",
+   "first_seen": 1796140033900,
+   "customers": 3,
+   "start": 1796139598000,
+   "cause": "Planned",
+   "last_seen": 1796158217436,
+   "cleared": 1796158825674
   },
   {
    "key": "gapower:33.5747,-83.1771",
@@ -763,27 +791,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796158217436,
+   "last_ok": 1796158825674,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796158217436
+   "last_ok": 1796158825674
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796158217436
+   "last_ok": 1796158825674
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796158217436
+   "last_ok": 1796158825674
   }
  },
  "skipped": {
@@ -815,6 +843,7 @@
   "walton:C1209163": 1796154616862,
   "walton:C1209162": 1796154616862,
   "walton:C1209161": 1796154616862,
-  "walton:C1209160": 1796154616862
+  "walton:C1209160": 1796154616862,
+  "gapower:34.3186,-83.8264": 1796158825674
  }
 }
