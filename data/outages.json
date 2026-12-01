@@ -1,6 +1,34 @@
 {
- "checked": 1796157026118,
+ "checked": 1796157617124,
  "outages": [
+  {
+   "key": "walton:D1209165",
+   "utility": "Walton EMC",
+   "lat": 33.824937442279754,
+   "lon": -83.909345634303,
+   "county": "Walton",
+   "location": "Chandler Haulk Road near Loganville (30052)",
+   "first_seen": 1796157617124,
+   "customers": 1,
+   "start": 1796157617124,
+   "cause": null,
+   "last_seen": 1796157617124,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.0697,-83.5841",
+   "utility": "Georgia Power",
+   "lat": 34.06965,
+   "lon": -83.58408,
+   "county": "Jackson",
+   "location": "Swann Court (30549)",
+   "first_seen": 1796157617124,
+   "customers": 4,
+   "start": 1796157617124,
+   "cause": null,
+   "last_seen": 1796157617124,
+   "cleared": null
+  },
   {
    "key": "walton:C1209158",
    "utility": "Walton EMC",
@@ -12,7 +40,7 @@
    "customers": 1,
    "start": 1796152816444,
    "cause": null,
-   "last_seen": 1796157026118,
+   "last_seen": 1796157617124,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 4,
    "start": 1796151017642,
    "cause": null,
-   "last_seen": 1796157026118,
+   "last_seen": 1796157617124,
    "cleared": null
   },
   {
@@ -40,21 +68,7 @@
    "customers": 4,
    "start": 1796145618523,
    "cause": null,
-   "last_seen": 1796157026118,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1209155",
-   "utility": "Walton EMC",
-   "lat": 33.86588639788774,
-   "lon": -83.65367444685941,
-   "county": "Walton",
-   "location": "Hearn Road Northwest (30656)",
-   "first_seen": 1796144426455,
-   "customers": 1,
-   "start": 1796144426455,
-   "cause": null,
-   "last_seen": 1796157026118,
+   "last_seen": 1796157617124,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 5,
    "start": 1796141957000,
    "cause": null,
-   "last_seen": 1796157026118,
+   "last_seen": 1796157617124,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 3,
    "start": 1796139598000,
    "cause": "Planned",
-   "last_seen": 1796157026118,
+   "last_seen": 1796157617124,
    "cleared": null
   },
   {
@@ -224,6 +238,20 @@
    "cause": null,
    "last_seen": 1796148617489,
    "cleared": 1796149222835
+  },
+  {
+   "key": "walton:C1209155",
+   "utility": "Walton EMC",
+   "lat": 33.86588639788774,
+   "lon": -83.65367444685941,
+   "county": "Walton",
+   "location": "Hearn Road Northwest (30656)",
+   "first_seen": 1796144426455,
+   "customers": 1,
+   "start": 1796144426455,
+   "cause": null,
+   "last_seen": 1796157026118,
+   "cleared": 1796157617124
   },
   {
    "key": "jackson:607737",
@@ -735,27 +763,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796157026118,
+   "last_ok": 1796157617124,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796157026118
+   "last_ok": 1796157617124
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796157026118
+   "last_ok": 1796157617124
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796157026118
+   "last_ok": 1796157617124
   }
  },
  "skipped": {
