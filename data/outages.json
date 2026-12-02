@@ -1,5 +1,5 @@
 {
- "checked": 1796232018520,
+ "checked": 1796232621841,
  "outages": [
   {
    "key": "gapower:33.9130,-83.3779",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796230833547,
    "cause": null,
-   "last_seen": 1796232018520,
+   "last_seen": 1796232621841,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796230425000,
    "cause": "Planned",
-   "last_seen": 1796232018520,
+   "last_seen": 1796232621841,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1796228419481,
    "cause": null,
-   "last_seen": 1796232018520,
+   "last_seen": 1796232621841,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1796227402000,
    "cause": "Planned",
-   "last_seen": 1796232018520,
+   "last_seen": 1796232621841,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 72,
    "start": 1796225587000,
    "cause": null,
-   "last_seen": 1796232018520,
+   "last_seen": 1796232621841,
    "cleared": null
   },
   {
@@ -82,21 +82,7 @@
    "customers": 4,
    "start": 1796223018737,
    "cause": null,
-   "last_seen": 1796232018520,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607792",
-   "utility": "Jackson EMC",
-   "lat": 34.1074196731697,
-   "lon": -83.43488579678365,
-   "county": "Jackson",
-   "location": "Main Street near Nicholson (30565)",
-   "first_seen": 1796221829770,
-   "customers": 1,
-   "start": 1796221743125,
-   "cause": null,
-   "last_seen": 1796232018520,
+   "last_seen": 1796232621841,
    "cleared": null
   },
   {
@@ -154,6 +140,20 @@
    "cause": null,
    "last_seen": 1796225422089,
    "cleared": 1796226020785
+  },
+  {
+   "key": "jackson:607792",
+   "utility": "Jackson EMC",
+   "lat": 34.1074196731697,
+   "lon": -83.43488579678365,
+   "county": "Jackson",
+   "location": "Main Street near Nicholson (30565)",
+   "first_seen": 1796221829770,
+   "customers": 1,
+   "start": 1796221743125,
+   "cause": null,
+   "last_seen": 1796232018520,
+   "cleared": 1796232621841
   },
   {
    "key": "jackson:607793",
@@ -604,20 +604,6 @@
    "cleared": 1796148617489
   },
   {
-   "key": "walton:C1209153",
-   "utility": "Walton EMC",
-   "lat": 33.9521103792582,
-   "lon": -83.46811026176898,
-   "county": "Clarke",
-   "location": "Carlisle Court near Athens (30622)",
-   "first_seen": 1796142016731,
-   "customers": 1,
-   "start": 1796142016731,
-   "cause": null,
-   "last_seen": 1796145017793,
-   "cleared": 1796145618523
-  },
-  {
    "key": "rayle:2026-12-01-0003",
    "utility": "Rayle EMC",
    "lat": 33.590004159640465,
@@ -706,32 +692,31 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796232018520,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796232621841,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796232018520
+   "last_ok": 1796232621841
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796232018520
+   "last_ok": 1796232621841
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796232018520
+   "last_ok": 1796232621841
   }
  },
  "skipped": {
-  "gapower:34.3243,-83.8210": 1796145618523,
   "walton:C1209157": 1796147417570,
   "gapower:34.3252,-83.8200": 1796148617489,
   "gapower:33.8544,-83.9231": 1796149821068,
