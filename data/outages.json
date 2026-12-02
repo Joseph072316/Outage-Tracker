@@ -1,6 +1,20 @@
 {
- "checked": 1796224217665,
+ "checked": 1796224825499,
  "outages": [
+  {
+   "key": "gapower:34.0656,-83.1287",
+   "utility": "Georgia Power",
+   "lat": 34.06558,
+   "lon": -83.12869,
+   "county": "Madison",
+   "location": "College Avenue near Comer (30629)",
+   "first_seen": 1796224825499,
+   "customers": 4,
+   "start": 1796224825499,
+   "cause": null,
+   "last_seen": 1796224825499,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9128,-83.3429",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796223018737,
    "cause": null,
-   "last_seen": 1796224217665,
+   "last_seen": 1796224825499,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1796221743125,
    "cause": null,
-   "last_seen": 1796224217665,
+   "last_seen": 1796224825499,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1796221653000,
    "cause": "Planned",
-   "last_seen": 1796224217665,
+   "last_seen": 1796224825499,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1796221607000,
    "cause": "Planned",
-   "last_seen": 1796224217665,
+   "last_seen": 1796224825499,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 2,
    "start": 1796221443000,
    "cause": "Planned",
-   "last_seen": 1796224217665,
+   "last_seen": 1796224825499,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 1,
    "start": 1796221337000,
    "cause": null,
-   "last_seen": 1796224217665,
+   "last_seen": 1796224825499,
    "cleared": null
   },
   {
@@ -735,32 +749,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "4 outage(s) in your counties",
-   "last_ok": 1796224217665,
+   "last_ok": 1796224825499,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796224217665
+   "last_ok": 1796224825499
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796224217665
+   "last_ok": 1796224825499
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796224217665
+   "last_ok": 1796224825499
   }
  },
  "skipped": {
-  "gapower:34.2977,-83.6219": 1796137818866,
-  "gapower:34.3245,-83.8199": 1796138417789,
   "gapower:33.9812,-83.8948": 1796139024362,
   "gapower:34.3103,-83.5821": 1796139024362,
   "gapower:34.2622,-83.5314": 1796139619380,
