@@ -1,5 +1,5 @@
 {
- "checked": 1796229617822,
+ "checked": 1796230218100,
  "outages": [
   {
    "key": "gapower:34.1317,-83.5893",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796228419481,
    "cause": null,
-   "last_seen": 1796229617822,
+   "last_seen": 1796230218100,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796227402000,
    "cause": "Planned",
-   "last_seen": 1796229617822,
+   "last_seen": 1796230218100,
    "cleared": null
   },
   {
@@ -40,21 +40,7 @@
    "customers": 72,
    "start": 1796225587000,
    "cause": null,
-   "last_seen": 1796229617822,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2495,-83.5587",
-   "utility": "Georgia Power",
-   "lat": 34.24955,
-   "lon": -83.55871,
-   "county": "Jackson",
-   "location": "Maysville Road near Maysville (30558)",
-   "first_seen": 1796225422089,
-   "customers": 4,
-   "start": 1796225422089,
-   "cause": null,
-   "last_seen": 1796229617822,
+   "last_seen": 1796230218100,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 4,
    "start": 1796223018737,
    "cause": null,
-   "last_seen": 1796229617822,
+   "last_seen": 1796230218100,
    "cleared": null
   },
   {
@@ -82,35 +68,7 @@
    "customers": 1,
    "start": 1796221743125,
    "cause": null,
-   "last_seen": 1796229617822,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-02-0005",
-   "utility": "Rayle EMC",
-   "lat": 33.60537722150991,
-   "lon": -83.0342170957617,
-   "county": "Greene",
-   "location": "Cecil Corry Road",
-   "first_seen": 1796221829770,
-   "customers": 1,
-   "start": 1796221337000,
-   "cause": null,
-   "last_seen": 1796229617822,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9577,-83.4056",
-   "utility": "Georgia Power",
-   "lat": 33.95766,
-   "lon": -83.40565,
-   "county": "Clarke",
-   "location": "Westover Drive near Athens (30606)",
-   "first_seen": 1796171421020,
-   "customers": 4,
-   "start": 1796171421020,
-   "cause": null,
-   "last_seen": 1796229617822,
+   "last_seen": 1796230218100,
    "cleared": null
   },
   {
@@ -140,6 +98,20 @@
    "cause": null,
    "last_seen": 1796227226458,
    "cleared": 1796227818202
+  },
+  {
+   "key": "gapower:34.2495,-83.5587",
+   "utility": "Georgia Power",
+   "lat": 34.24955,
+   "lon": -83.55871,
+   "county": "Jackson",
+   "location": "Maysville Road near Maysville (30558)",
+   "first_seen": 1796225422089,
+   "customers": 4,
+   "start": 1796225422089,
+   "cause": null,
+   "last_seen": 1796229617822,
+   "cleared": 1796230218100
   },
   {
    "key": "gapower:34.0656,-83.1287",
@@ -198,6 +170,20 @@
    "cleared": 1796229617822
   },
   {
+   "key": "rayle:2026-12-02-0005",
+   "utility": "Rayle EMC",
+   "lat": 33.60537722150991,
+   "lon": -83.0342170957617,
+   "county": "Greene",
+   "location": "Cecil Corry Road",
+   "first_seen": 1796221829770,
+   "customers": 1,
+   "start": 1796221337000,
+   "cause": null,
+   "last_seen": 1796229617822,
+   "cleared": 1796230218100
+  },
+  {
    "key": "gapower:33.9517,-83.4371",
    "utility": "Georgia Power",
    "lat": 33.95166,
@@ -252,6 +238,20 @@
    "cause": null,
    "last_seen": 1796172617039,
    "cleared": 1796173223178
+  },
+  {
+   "key": "gapower:33.9577,-83.4056",
+   "utility": "Georgia Power",
+   "lat": 33.95766,
+   "lon": -83.40565,
+   "county": "Clarke",
+   "location": "Westover Drive near Athens (30606)",
+   "first_seen": 1796171421020,
+   "customers": 4,
+   "start": 1796171421020,
+   "cause": null,
+   "last_seen": 1796229617822,
+   "cleared": 1796230218100
   },
   {
    "key": "jackson:607777",
@@ -632,20 +632,6 @@
    "cleared": 1796149222835
   },
   {
-   "key": "gapower:33.5748,-83.1774",
-   "utility": "Georgia Power",
-   "lat": 33.57481,
-   "lon": -83.17742,
-   "county": "Greene",
-   "location": "Siloam Road near Greensboro (30642)",
-   "first_seen": 1796139619380,
-   "customers": 4,
-   "start": 1796139619380,
-   "cause": null,
-   "last_seen": 1796142624077,
-   "cleared": 1796143219206
-  },
-  {
    "key": "jackson:607733",
    "utility": "Jackson EMC",
    "lat": 34.14070534240366,
@@ -658,34 +644,6 @@
    "cause": "Planned",
    "last_seen": 1796158217436,
    "cleared": 1796158825674
-  },
-  {
-   "key": "gapower:33.5747,-83.1771",
-   "utility": "Georgia Power",
-   "lat": 33.57471,
-   "lon": -83.17712,
-   "county": "Greene",
-   "location": "Siloam Road near Greensboro (30642)",
-   "first_seen": 1796139024362,
-   "customers": 4,
-   "start": 1796139024362,
-   "cause": null,
-   "last_seen": 1796142624077,
-   "cleared": 1796143219206
-  },
-  {
-   "key": "gapower:33.5745,-83.1766",
-   "utility": "Georgia Power",
-   "lat": 33.5745,
-   "lon": -83.17665,
-   "county": "Greene",
-   "location": "Siloam Road near Greensboro (30642)",
-   "first_seen": 1796139024362,
-   "customers": 4,
-   "start": 1796139024362,
-   "cause": null,
-   "last_seen": 1796142624077,
-   "cleared": 1796143219206
   },
   {
    "key": "jackson:607720",
@@ -728,20 +686,6 @@
    "cause": null,
    "last_seen": 1796148617489,
    "cleared": 1796149222835
-  },
-  {
-   "key": "gapower:33.9252,-83.3192",
-   "utility": "Georgia Power",
-   "lat": 33.92516,
-   "lon": -83.31922,
-   "county": "Clarke",
-   "location": "Horseshoe Circle near Athens (30605)",
-   "first_seen": 1796130617906,
-   "customers": 9,
-   "start": 1796130617906,
-   "cause": null,
-   "last_seen": 1796143219206,
-   "cleared": 1796143817322
   }
  ],
  "sources": {
@@ -749,27 +693,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796229617822,
+   "last_ok": 1796230218100,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796229617822
+   "last_ok": 1796230218100
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796229617822
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796230218100
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796229617822
+   "last_ok": 1796230218100
   }
  },
  "skipped": {
