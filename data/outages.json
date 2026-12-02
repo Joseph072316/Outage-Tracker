@@ -1,6 +1,20 @@
 {
- "checked": 1796222417524,
+ "checked": 1796223018737,
  "outages": [
+  {
+   "key": "gapower:33.9128,-83.3429",
+   "utility": "Georgia Power",
+   "lat": 33.91276,
+   "lon": -83.34288,
+   "county": "Clarke",
+   "location": "Dement Street near Athens (30605)",
+   "first_seen": 1796223018737,
+   "customers": 4,
+   "start": 1796223018737,
+   "cause": null,
+   "last_seen": 1796223018737,
+   "cleared": null
+  },
   {
    "key": "jackson:607792",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796221743125,
    "cause": null,
-   "last_seen": 1796222417524,
+   "last_seen": 1796223018737,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1796221653000,
    "cause": "Planned",
-   "last_seen": 1796222417524,
+   "last_seen": 1796223018737,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1796221607000,
    "cause": "Planned",
-   "last_seen": 1796222417524,
+   "last_seen": 1796223018737,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 2,
    "start": 1796221443000,
    "cause": "Planned",
-   "last_seen": 1796222417524,
+   "last_seen": 1796223018737,
    "cleared": null
   },
   {
@@ -68,21 +82,7 @@
    "customers": 1,
    "start": 1796221337000,
    "cause": null,
-   "last_seen": 1796222417524,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9240,-83.3194",
-   "utility": "Georgia Power",
-   "lat": 33.92403,
-   "lon": -83.31935,
-   "county": "Clarke",
-   "location": "Cedar Creek Drive near Athens (30605)",
-   "first_seen": 1796218818558,
-   "customers": 4,
-   "start": 1796218818558,
-   "cause": null,
-   "last_seen": 1796222417524,
+   "last_seen": 1796223018737,
    "cleared": null
   },
   {
@@ -98,6 +98,20 @@
    "cause": null,
    "last_seen": 1796220034316,
    "cleared": 1796220619009
+  },
+  {
+   "key": "gapower:33.9240,-83.3194",
+   "utility": "Georgia Power",
+   "lat": 33.92403,
+   "lon": -83.31935,
+   "county": "Clarke",
+   "location": "Cedar Creek Drive near Athens (30605)",
+   "first_seen": 1796218818558,
+   "customers": 4,
+   "start": 1796218818558,
+   "cause": null,
+   "last_seen": 1796222417524,
+   "cleared": 1796223018737
   },
   {
    "key": "walton:C1209170",
@@ -749,32 +763,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "4 outage(s) in your counties",
-   "last_ok": 1796222417524,
+   "last_ok": 1796223018737,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796222417524
+   "last_ok": 1796223018737
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796222417524
+   "last_ok": 1796223018737
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796222417524
+   "last_ok": 1796223018737
   }
  },
  "skipped": {
-  "rayle:2026-12-01-0001": 1796136616903,
-  "gapower:34.2862,-83.5913": 1796136616903,
   "gapower:34.2977,-83.6219": 1796137818866,
   "gapower:34.3245,-83.8199": 1796138417789,
   "gapower:33.9812,-83.8948": 1796139024362,
@@ -808,6 +820,7 @@
   "gapower:34.2619,-83.5330": 1796220034316,
   "gapower:34.2863,-83.8537": 1796220034316,
   "gapower:33.5224,-83.2841": 1796221829770,
-  "gapower:33.9903,-83.7459": 1796222417524
+  "gapower:33.9903,-83.7459": 1796222417524,
+  "gapower:34.3268,-83.8322": 1796223018737
  }
 }
