@@ -1,20 +1,6 @@
 {
- "checked": 1796245817206,
+ "checked": 1796246419069,
  "outages": [
-  {
-   "key": "jackson:607838",
-   "utility": "Jackson EMC",
-   "lat": 34.14964918922211,
-   "lon": -83.5388298583236,
-   "county": "Jackson",
-   "location": "Akers Road near Thyatira (30549)",
-   "first_seen": 1796243423920,
-   "customers": 1,
-   "start": 1796243015365,
-   "cause": null,
-   "last_seen": 1796245817206,
-   "cleared": null
-  },
   {
    "key": "walton:C1209192",
    "utility": "Walton EMC",
@@ -26,7 +12,7 @@
    "customers": 1,
    "start": 1796238036311,
    "cause": null,
-   "last_seen": 1796245817206,
+   "last_seen": 1796246419069,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 2,
    "start": 1796237296000,
    "cause": "Planned",
-   "last_seen": 1796245817206,
+   "last_seen": 1796246419069,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 1,
    "start": 1796237165000,
    "cause": "Planned",
-   "last_seen": 1796245817206,
+   "last_seen": 1796246419069,
    "cleared": null
   },
   {
@@ -70,6 +56,20 @@
    "cause": null,
    "last_seen": 1796245227375,
    "cleared": 1796245817206
+  },
+  {
+   "key": "jackson:607838",
+   "utility": "Jackson EMC",
+   "lat": 34.14964918922211,
+   "lon": -83.5388298583236,
+   "county": "Jackson",
+   "location": "Akers Road near Thyatira (30549)",
+   "first_seen": 1796243423920,
+   "customers": 1,
+   "start": 1796243015365,
+   "cause": null,
+   "last_seen": 1796245817206,
+   "cleared": 1796246419069
   },
   {
    "key": "gapower:33.9456,-83.4560",
@@ -520,34 +520,6 @@
    "cleared": 1796165417071
   },
   {
-   "key": "gapower:34.0697,-83.5841",
-   "utility": "Georgia Power",
-   "lat": 34.06965,
-   "lon": -83.58408,
-   "county": "Jackson",
-   "location": "Swann Court (30549)",
-   "first_seen": 1796157617124,
-   "customers": 4,
-   "start": 1796157617124,
-   "cause": null,
-   "last_seen": 1796159417993,
-   "cleared": 1796160018226
-  },
-  {
-   "key": "walton:C1209158",
-   "utility": "Walton EMC",
-   "lat": 33.91423042782824,
-   "lon": -83.46988964486955,
-   "county": "Oconee",
-   "location": "University Parkway (30622)",
-   "first_seen": 1796152816444,
-   "customers": 1,
-   "start": 1796152816444,
-   "cause": null,
-   "last_seen": 1796158825674,
-   "cleared": 1796159417993
-  },
-  {
    "key": "gapower:34.1426,-83.5989",
    "utility": "Georgia Power",
    "lat": 34.14258,
@@ -580,28 +552,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796245817206,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796246419069,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796245817206
+   "last_ok": 1796246419069
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796245817206
+   "last_ok": 1796246419069
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796245817206
+   "last_ok": 1796246419069
   }
  },
  "skipped": {
@@ -630,6 +602,7 @@
   "gapower:34.1926,-83.9195": 1796233220385,
   "gapower:33.6416,-83.4523": 1796233818783,
   "gapower:33.6043,-83.4721": 1796235619042,
-  "gapower:33.5790,-83.4804": 1796241625417
+  "gapower:33.5790,-83.4804": 1796241625417,
+  "gapower:34.0078,-83.8987": 1796246419069
  }
 }
