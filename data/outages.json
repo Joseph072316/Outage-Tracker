@@ -1,5 +1,5 @@
 {
- "checked": 1796221829770,
+ "checked": 1796222417524,
  "outages": [
   {
    "key": "jackson:607792",
@@ -12,7 +12,21 @@
    "customers": 1,
    "start": 1796221743125,
    "cause": null,
-   "last_seen": 1796221829770,
+   "last_seen": 1796222417524,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607793",
+   "utility": "Jackson EMC",
+   "lat": 34.08529634717051,
+   "lon": -83.24022087468786,
+   "county": "Madison",
+   "location": "Christmas Circle",
+   "first_seen": 1796222417524,
+   "customers": 1,
+   "start": 1796221653000,
+   "cause": "Planned",
+   "last_seen": 1796222417524,
    "cleared": null
   },
   {
@@ -25,8 +39,8 @@
    "first_seen": 1796221829770,
    "customers": 1,
    "start": 1796221607000,
-   "cause": null,
-   "last_seen": 1796221829770,
+   "cause": "Planned",
+   "last_seen": 1796222417524,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 2,
    "start": 1796221443000,
    "cause": "Planned",
-   "last_seen": 1796221829770,
+   "last_seen": 1796222417524,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1796221337000,
    "cause": null,
-   "last_seen": 1796221829770,
+   "last_seen": 1796222417524,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 4,
    "start": 1796218818558,
    "cause": null,
-   "last_seen": 1796221829770,
+   "last_seen": 1796222417524,
    "cleared": null
   },
   {
@@ -734,28 +748,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796221829770,
+   "message": "4 outage(s) in your counties",
+   "last_ok": 1796222417524,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796221829770
+   "last_ok": 1796222417524
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796221829770
+   "last_ok": 1796222417524
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796221829770
+   "last_ok": 1796222417524
   }
  },
  "skipped": {
@@ -793,6 +807,7 @@
   "gapower:33.6050,-83.4721": 1796219423762,
   "gapower:34.2619,-83.5330": 1796220034316,
   "gapower:34.2863,-83.8537": 1796220034316,
-  "gapower:33.5224,-83.2841": 1796221829770
+  "gapower:33.5224,-83.2841": 1796221829770,
+  "gapower:33.9903,-83.7459": 1796222417524
  }
 }
