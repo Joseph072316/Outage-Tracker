@@ -1,5 +1,5 @@
 {
- "checked": 1796234437448,
+ "checked": 1796235025843,
  "outages": [
   {
    "key": "jackson:607827",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796234262457,
    "cause": "Planned",
-   "last_seen": 1796234437448,
+   "last_seen": 1796235025843,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796233220385,
    "cause": null,
-   "last_seen": 1796234437448,
+   "last_seen": 1796235025843,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1796230833547,
    "cause": null,
-   "last_seen": 1796234437448,
+   "last_seen": 1796235025843,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1796230425000,
    "cause": "Planned",
-   "last_seen": 1796234437448,
+   "last_seen": 1796235025843,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1796228419481,
    "cause": null,
-   "last_seen": 1796234437448,
+   "last_seen": 1796235025843,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 1,
    "start": 1796227402000,
    "cause": "Planned",
-   "last_seen": 1796234437448,
+   "last_seen": 1796235025843,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 72,
    "start": 1796225587000,
    "cause": null,
-   "last_seen": 1796234437448,
+   "last_seen": 1796235025843,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1796223018737,
    "cause": null,
-   "last_seen": 1796234437448,
+   "last_seen": 1796235025843,
    "cleared": null
   },
   {
@@ -618,20 +618,6 @@
    "cleared": 1796157617124
   },
   {
-   "key": "jackson:607737",
-   "utility": "Jackson EMC",
-   "lat": 34.140132844488924,
-   "lon": -83.43537088703715,
-   "county": "Jackson",
-   "location": "US 441;GA 15 (30607)",
-   "first_seen": 1796143219206,
-   "customers": 1,
-   "start": 1796142759000,
-   "cause": "Planned",
-   "last_seen": 1796148029854,
-   "cleared": 1796148617489
-  },
-  {
    "key": "rayle:2026-12-01-0003",
    "utility": "Rayle EMC",
    "lat": 33.590004159640465,
@@ -707,31 +693,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796234437448,
+   "last_ok": 1796235025843,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796234437448
+   "last_ok": 1796235025843
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796234437448
+   "last_ok": 1796235025843
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796234437448
+   "last_ok": 1796235025843
   }
  },
  "skipped": {
-  "gapower:34.3252,-83.8200": 1796148617489,
   "gapower:33.8544,-83.9231": 1796149821068,
   "gapower:34.3182,-83.8263": 1796150417306,
   "gapower:33.5196,-83.3152": 1796151627118,
