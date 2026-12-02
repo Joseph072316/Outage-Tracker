@@ -1,5 +1,5 @@
 {
- "checked": 1796241625417,
+ "checked": 1796242219523,
  "outages": [
   {
    "key": "walton:C1209192",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796238036311,
    "cause": null,
-   "last_seen": 1796241625417,
+   "last_seen": 1796242219523,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 2,
    "start": 1796237296000,
    "cause": "Planned",
-   "last_seen": 1796241625417,
+   "last_seen": 1796242219523,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796237165000,
    "cause": "Planned",
-   "last_seen": 1796241625417,
+   "last_seen": 1796242219523,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796223018737,
    "cause": null,
-   "last_seen": 1796241625417,
+   "last_seen": 1796242219523,
    "cleared": null
   },
   {
@@ -548,20 +548,6 @@
    "cleared": 1796156418986
   },
   {
-   "key": "jackson:607745",
-   "utility": "Jackson EMC",
-   "lat": 34.16918407441505,
-   "lon": -83.47914579083839,
-   "county": "Jackson",
-   "location": "Sheep Pasture Road (30529)",
-   "first_seen": 1796147417570,
-   "customers": 1,
-   "start": 1796146428000,
-   "cause": null,
-   "last_seen": 1796154616862,
-   "cleared": 1796155228100
-  },
-  {
    "key": "gapower:33.9823,-83.3470",
    "utility": "Georgia Power",
    "lat": 33.98225,
@@ -623,27 +609,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796241625417,
+   "last_ok": 1796242219523,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796241625417
+   "last_ok": 1796242219523
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796241625417
+   "last_ok": 1796242219523
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796241625417
+   "last_ok": 1796242219523
   }
  },
  "skipped": {
