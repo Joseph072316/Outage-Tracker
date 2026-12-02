@@ -1,5 +1,5 @@
 {
- "checked": 1796175019288,
+ "checked": 1796175615608,
  "outages": [
   {
    "key": "walton:C1209170",
@@ -12,21 +12,7 @@
    "customers": 1,
    "start": 1796174418274,
    "cause": null,
-   "last_seen": 1796175019288,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607777",
-   "utility": "Jackson EMC",
-   "lat": 34.09641824430314,
-   "lon": -83.43134643456372,
-   "county": "Jackson",
-   "location": "Commerce Road (30565)",
-   "first_seen": 1796172015450,
-   "customers": 11,
-   "start": 1796171385000,
-   "cause": null,
-   "last_seen": 1796175019288,
+   "last_seen": 1796175615608,
    "cleared": null
   },
   {
@@ -56,6 +42,20 @@
    "cause": null,
    "last_seen": 1796173817045,
    "cleared": 1796174418274
+  },
+  {
+   "key": "jackson:607777",
+   "utility": "Jackson EMC",
+   "lat": 34.09641824430314,
+   "lon": -83.43134643456372,
+   "county": "Jackson",
+   "location": "Commerce Road (30565)",
+   "first_seen": 1796172015450,
+   "customers": 11,
+   "start": 1796171385000,
+   "cause": null,
+   "last_seen": 1796175019288,
+   "cleared": 1796175615608
   },
   {
    "key": "jackson:607772",
@@ -720,28 +720,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796175019288,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796175615608,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796175019288
+   "last_ok": 1796175615608
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796175019288
+   "last_ok": 1796175615608
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796175019288
+   "last_ok": 1796175615608
   }
  },
  "skipped": {
