@@ -1,5 +1,5 @@
 {
- "checked": 1796239218228,
+ "checked": 1796239823066,
  "outages": [
   {
    "key": "gapower:33.9231,-83.2120",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796238617972,
    "cause": null,
-   "last_seen": 1796239218228,
+   "last_seen": 1796239823066,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796238036311,
    "cause": null,
-   "last_seen": 1796239218228,
+   "last_seen": 1796239823066,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 2,
    "start": 1796237296000,
    "cause": "Planned",
-   "last_seen": 1796239218228,
+   "last_seen": 1796239823066,
    "cleared": null
   },
   {
@@ -54,21 +54,7 @@
    "customers": 1,
    "start": 1796237165000,
    "cause": "Planned",
-   "last_seen": 1796239218228,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607814",
-   "utility": "Jackson EMC",
-   "lat": 34.1124029463915,
-   "lon": -83.29282621773322,
-   "county": "Madison",
-   "location": "Moons Grove Church Road (30647)",
-   "first_seen": 1796228419481,
-   "customers": 1,
-   "start": 1796227402000,
-   "cause": "Planned",
-   "last_seen": 1796239218228,
+   "last_seen": 1796239823066,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 4,
    "start": 1796223018737,
    "cause": null,
-   "last_seen": 1796239218228,
+   "last_seen": 1796239823066,
    "cleared": null
   },
   {
@@ -168,6 +154,20 @@
    "cause": null,
    "last_seen": 1796236224186,
    "cleared": 1796236816780
+  },
+  {
+   "key": "jackson:607814",
+   "utility": "Jackson EMC",
+   "lat": 34.1124029463915,
+   "lon": -83.29282621773322,
+   "county": "Madison",
+   "location": "Moons Grove Church Road (30647)",
+   "first_seen": 1796228419481,
+   "customers": 1,
+   "start": 1796227402000,
+   "cause": "Planned",
+   "last_seen": 1796239218228,
+   "cleared": 1796239823066
   },
   {
    "key": "jackson:607813",
@@ -664,28 +664,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796239218228,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796239823066,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796239218228
+   "last_ok": 1796239823066
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796239218228
+   "last_ok": 1796239823066
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796239218228
+   "last_ok": 1796239823066
   }
  },
  "skipped": {
