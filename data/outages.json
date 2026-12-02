@@ -1,6 +1,20 @@
 {
- "checked": 1796219423762,
+ "checked": 1796220034316,
  "outages": [
+  {
+   "key": "gapower:33.9517,-83.4371",
+   "utility": "Georgia Power",
+   "lat": 33.95166,
+   "lon": -83.43707,
+   "county": "Clarke",
+   "location": "Rivermont Road near Athens (30606)",
+   "first_seen": 1796220034316,
+   "customers": 38,
+   "start": 1796220034316,
+   "cause": null,
+   "last_seen": 1796220034316,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9240,-83.3194",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796218818558,
    "cause": null,
-   "last_seen": 1796219423762,
+   "last_seen": 1796220034316,
    "cleared": null
   },
   {
@@ -707,31 +721,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796219423762,
+   "last_ok": 1796220034316,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796219423762
+   "last_ok": 1796220034316
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796219423762
+   "last_ok": 1796220034316
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796219423762
+   "last_ok": 1796220034316
   }
  },
  "skipped": {
-  "gapower:34.2819,-83.5981": 1796133629024,
   "gapower:33.9939,-83.7702": 1796134821200,
   "rayle:2026-12-01-0001": 1796136616903,
   "gapower:34.2862,-83.5913": 1796136616903,
@@ -764,6 +777,8 @@
   "gapower:34.2759,-83.8376": 1796218818558,
   "gapower:34.3240,-83.8182": 1796218818558,
   "gapower:34.3238,-83.8176": 1796218818558,
-  "gapower:33.6050,-83.4721": 1796219423762
+  "gapower:33.6050,-83.4721": 1796219423762,
+  "gapower:34.2619,-83.5330": 1796220034316,
+  "gapower:34.2863,-83.8537": 1796220034316
  }
 }
