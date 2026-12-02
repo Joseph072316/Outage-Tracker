@@ -1,20 +1,6 @@
 {
- "checked": 1796240417887,
+ "checked": 1796241017515,
  "outages": [
-  {
-   "key": "gapower:33.9231,-83.2120",
-   "utility": "Georgia Power",
-   "lat": 33.92311,
-   "lon": -83.21201,
-   "county": "Oglethorpe",
-   "location": "Meyer Farm Road near Arnoldsville (30683)",
-   "first_seen": 1796238617972,
-   "customers": 4,
-   "start": 1796238617972,
-   "cause": null,
-   "last_seen": 1796240417887,
-   "cleared": null
-  },
   {
    "key": "walton:C1209192",
    "utility": "Walton EMC",
@@ -26,7 +12,7 @@
    "customers": 1,
    "start": 1796238036311,
    "cause": null,
-   "last_seen": 1796240417887,
+   "last_seen": 1796241017515,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 2,
    "start": 1796237296000,
    "cause": "Planned",
-   "last_seen": 1796240417887,
+   "last_seen": 1796241017515,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 1,
    "start": 1796237165000,
    "cause": "Planned",
-   "last_seen": 1796240417887,
+   "last_seen": 1796241017515,
    "cleared": null
   },
   {
@@ -68,8 +54,22 @@
    "customers": 4,
    "start": 1796223018737,
    "cause": null,
-   "last_seen": 1796240417887,
+   "last_seen": 1796241017515,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.9231,-83.2120",
+   "utility": "Georgia Power",
+   "lat": 33.92311,
+   "lon": -83.21201,
+   "county": "Oglethorpe",
+   "location": "Meyer Farm Road near Arnoldsville (30683)",
+   "first_seen": 1796238617972,
+   "customers": 4,
+   "start": 1796238617972,
+   "cause": null,
+   "last_seen": 1796240417887,
+   "cleared": 1796241017515
   },
   {
    "key": "walton:C1209193",
@@ -520,20 +520,6 @@
    "cleared": 1796159417993
   },
   {
-   "key": "gapower:34.2906,-83.6151",
-   "utility": "Georgia Power",
-   "lat": 34.29055,
-   "lon": -83.61509,
-   "county": "Jackson",
-   "location": "GA 52 near Gillsville (30543)",
-   "first_seen": 1796152816444,
-   "customers": 4,
-   "start": 1796152816444,
-   "cause": null,
-   "last_seen": 1796153422107,
-   "cleared": 1796154018150
-  },
-  {
    "key": "gapower:34.1426,-83.5989",
    "utility": "Georgia Power",
    "lat": 34.14258,
@@ -548,20 +534,6 @@
    "cleared": 1796166026083
   },
   {
-   "key": "jackson:607756",
-   "utility": "Jackson EMC",
-   "lat": 34.151046812069275,
-   "lon": -83.56900426872137,
-   "county": "Jackson",
-   "location": "Vandiver Road near Jefferson (30549)",
-   "first_seen": 1796151627118,
-   "customers": 1,
-   "start": 1796150543000,
-   "cause": "Planned",
-   "last_seen": 1796154018150,
-   "cleared": 1796154616862
-  },
-  {
    "key": "gapower:33.4747,-83.0415",
    "utility": "Georgia Power",
    "lat": 33.47468,
@@ -574,20 +546,6 @@
    "cause": null,
    "last_seen": 1796155816982,
    "cleared": 1796156418986
-  },
-  {
-   "key": "gapower:33.9339,-83.4804",
-   "utility": "Georgia Power",
-   "lat": 33.93386,
-   "lon": -83.48042,
-   "county": "Clarke",
-   "location": "Summit Ridge near Athens (30622)",
-   "first_seen": 1796146817689,
-   "customers": 4,
-   "start": 1796146817689,
-   "cause": null,
-   "last_seen": 1796154018150,
-   "cleared": 1796154616862
   },
   {
    "key": "jackson:607745",
@@ -665,34 +623,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796240417887,
+   "last_ok": 1796241017515,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796240417887
+   "last_ok": 1796241017515
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796240417887
+   "last_ok": 1796241017515
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796240417887
+   "last_ok": 1796241017515
   }
  },
  "skipped": {
-  "walton:C1209163": 1796154616862,
-  "walton:C1209162": 1796154616862,
-  "walton:C1209161": 1796154616862,
-  "walton:C1209160": 1796154616862,
   "gapower:34.3186,-83.8264": 1796158825674,
   "gapower:33.9998,-83.7016": 1796166618053,
   "walton:D1209173": 1796197822777,
