@@ -1,6 +1,20 @@
 {
- "checked": 1796233818783,
+ "checked": 1796234437448,
  "outages": [
+  {
+   "key": "jackson:607827",
+   "utility": "Jackson EMC",
+   "lat": 34.10773950399785,
+   "lon": -83.43482291471375,
+   "county": "Jackson",
+   "location": "Main Street near Nicholson (30565)",
+   "first_seen": 1796234437448,
+   "customers": 1,
+   "start": 1796234262457,
+   "cause": "Planned",
+   "last_seen": 1796234437448,
+   "cleared": null
+  },
   {
    "key": "walton:C1209189",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796233220385,
    "cause": null,
-   "last_seen": 1796233818783,
+   "last_seen": 1796234437448,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796230833547,
    "cause": null,
-   "last_seen": 1796233818783,
+   "last_seen": 1796234437448,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1796230425000,
    "cause": "Planned",
-   "last_seen": 1796233818783,
+   "last_seen": 1796234437448,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1796228419481,
    "cause": null,
-   "last_seen": 1796233818783,
+   "last_seen": 1796234437448,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 1,
    "start": 1796227402000,
    "cause": "Planned",
-   "last_seen": 1796233818783,
+   "last_seen": 1796234437448,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 72,
    "start": 1796225587000,
    "cause": null,
-   "last_seen": 1796233818783,
+   "last_seen": 1796234437448,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 4,
    "start": 1796223018737,
    "cause": null,
-   "last_seen": 1796233818783,
+   "last_seen": 1796234437448,
    "cleared": null
   },
   {
@@ -692,28 +706,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796233818783,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1796234437448,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796233818783
+   "last_ok": 1796234437448
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796233818783
+   "last_ok": 1796234437448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796233818783
+   "last_ok": 1796234437448
   }
  },
  "skipped": {
