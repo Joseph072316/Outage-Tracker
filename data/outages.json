@@ -1,5 +1,5 @@
 {
- "checked": 1796244616614,
+ "checked": 1796245227375,
  "outages": [
   {
    "key": "gapower:33.6624,-83.7031",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796243423920,
    "cause": null,
-   "last_seen": 1796244616614,
+   "last_seen": 1796245227375,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796243015365,
    "cause": null,
-   "last_seen": 1796244616614,
+   "last_seen": 1796245227375,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796238036311,
    "cause": null,
-   "last_seen": 1796244616614,
+   "last_seen": 1796245227375,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 2,
    "start": 1796237296000,
    "cause": "Planned",
-   "last_seen": 1796244616614,
+   "last_seen": 1796245227375,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1796237165000,
    "cause": "Planned",
-   "last_seen": 1796244616614,
+   "last_seen": 1796245227375,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1796223018737,
    "cause": null,
-   "last_seen": 1796244616614,
+   "last_seen": 1796245227375,
    "cleared": null
   },
   {
@@ -562,20 +562,6 @@
    "cleared": 1796166026083
   },
   {
-   "key": "gapower:33.9823,-83.3470",
-   "utility": "Georgia Power",
-   "lat": 33.98225,
-   "lon": -83.34696,
-   "county": "Clarke",
-   "location": "Athena Drive near Athens (30601)",
-   "first_seen": 1796145618523,
-   "customers": 4,
-   "start": 1796145618523,
-   "cause": null,
-   "last_seen": 1796157617124,
-   "cleared": 1796158217436
-  },
-  {
    "key": "rayle:2026-12-01-0003",
    "utility": "Rayle EMC",
    "lat": 33.590004159640465,
@@ -588,20 +574,6 @@
    "cause": null,
    "last_seen": 1796173223178,
    "cleared": 1796173817045
-  },
-  {
-   "key": "jackson:607733",
-   "utility": "Jackson EMC",
-   "lat": 34.14070534240366,
-   "lon": -83.15025459897076,
-   "county": "Madison",
-   "location": "Cedar Grove Church Road near Cedar Grove (30629)",
-   "first_seen": 1796140033900,
-   "customers": 3,
-   "start": 1796139598000,
-   "cause": "Planned",
-   "last_seen": 1796158217436,
-   "cleared": 1796158825674
   }
  ],
  "sources": {
@@ -609,31 +581,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796244616614,
+   "last_ok": 1796245227375,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796244616614
+   "last_ok": 1796245227375
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796244616614
+   "last_ok": 1796245227375
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796244616614
+   "last_ok": 1796245227375
   }
  },
  "skipped": {
-  "gapower:34.3186,-83.8264": 1796158825674,
   "gapower:33.9998,-83.7016": 1796166618053,
   "walton:D1209173": 1796197822777,
   "gapower:34.3269,-83.8064": 1796206218540,
