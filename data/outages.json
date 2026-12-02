@@ -1,48 +1,6 @@
 {
- "checked": 1796246419069,
+ "checked": 1796247021756,
  "outages": [
-  {
-   "key": "walton:C1209192",
-   "utility": "Walton EMC",
-   "lat": 33.806410247943404,
-   "lon": -83.9071267793211,
-   "county": "Walton",
-   "location": "Johnson Road (30052)",
-   "first_seen": 1796238036311,
-   "customers": 1,
-   "start": 1796238036311,
-   "cause": null,
-   "last_seen": 1796246419069,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607835",
-   "utility": "Jackson EMC",
-   "lat": 34.084373796435045,
-   "lon": -83.23734626577827,
-   "county": "Madison",
-   "location": "Christmas Circle",
-   "first_seen": 1796238036311,
-   "customers": 2,
-   "start": 1796237296000,
-   "cause": "Planned",
-   "last_seen": 1796246419069,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607833",
-   "utility": "Jackson EMC",
-   "lat": 34.08564602103199,
-   "lon": -83.23873865446886,
-   "county": "Madison",
-   "location": "Christmas Circle",
-   "first_seen": 1796238036311,
-   "customers": 1,
-   "start": 1796237165000,
-   "cause": "Planned",
-   "last_seen": 1796246419069,
-   "cleared": null
-  },
   {
    "key": "gapower:33.6624,-83.7031",
    "utility": "Georgia Power",
@@ -100,6 +58,20 @@
    "cleared": 1796241017515
   },
   {
+   "key": "walton:C1209192",
+   "utility": "Walton EMC",
+   "lat": 33.806410247943404,
+   "lon": -83.9071267793211,
+   "county": "Walton",
+   "location": "Johnson Road (30052)",
+   "first_seen": 1796238036311,
+   "customers": 1,
+   "start": 1796238036311,
+   "cause": null,
+   "last_seen": 1796246419069,
+   "cleared": 1796247021756
+  },
+  {
    "key": "walton:C1209193",
    "utility": "Walton EMC",
    "lat": 33.7573466439169,
@@ -112,6 +84,34 @@
    "cause": null,
    "last_seen": 1796238036311,
    "cleared": 1796238617972
+  },
+  {
+   "key": "jackson:607835",
+   "utility": "Jackson EMC",
+   "lat": 34.084373796435045,
+   "lon": -83.23734626577827,
+   "county": "Madison",
+   "location": "Christmas Circle",
+   "first_seen": 1796238036311,
+   "customers": 2,
+   "start": 1796237296000,
+   "cause": "Planned",
+   "last_seen": 1796246419069,
+   "cleared": 1796247021756
+  },
+  {
+   "key": "jackson:607833",
+   "utility": "Jackson EMC",
+   "lat": 34.08564602103199,
+   "lon": -83.23873865446886,
+   "county": "Madison",
+   "location": "Christmas Circle",
+   "first_seen": 1796238036311,
+   "customers": 1,
+   "start": 1796237165000,
+   "cause": "Planned",
+   "last_seen": 1796246419069,
+   "cleared": 1796247021756
   },
   {
    "key": "jackson:607827",
@@ -552,28 +552,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796246419069,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796247021756,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796246419069
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796247021756
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796246419069
+   "last_ok": 1796247021756
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796246419069
+   "last_ok": 1796247021756
   }
  },
  "skipped": {
