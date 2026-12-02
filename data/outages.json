@@ -1,5 +1,5 @@
 {
- "checked": 1796251817537,
+ "checked": 1796252426220,
  "outages": [
   {
    "key": "walton:C1209204",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796251817537,
    "cause": null,
-   "last_seen": 1796251817537,
+   "last_seen": 1796252426220,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796249418328,
    "cause": null,
-   "last_seen": 1796251817537,
+   "last_seen": 1796252426220,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796248217448,
    "cause": null,
-   "last_seen": 1796251817537,
+   "last_seen": 1796252426220,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 2,
    "start": 1796247930000,
    "cause": "Planned",
-   "last_seen": 1796251817537,
+   "last_seen": 1796252426220,
    "cleared": null
   },
   {
@@ -520,20 +520,6 @@
    "cleared": 1796169021307
   },
   {
-   "key": "gapower:34.1426,-83.5989",
-   "utility": "Georgia Power",
-   "lat": 34.14258,
-   "lon": -83.59889,
-   "county": "Jackson",
-   "location": "Storey Lane near Jefferson (30549)",
-   "first_seen": 1796151017642,
-   "customers": 4,
-   "start": 1796151017642,
-   "cause": null,
-   "last_seen": 1796165417071,
-   "cleared": 1796166026083
-  },
-  {
    "key": "rayle:2026-12-01-0003",
    "utility": "Rayle EMC",
    "lat": 33.590004159640465,
@@ -553,27 +539,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796251817537,
+   "last_ok": 1796252426220,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796251817537
+   "last_ok": 1796252426220
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796251817537
+   "last_ok": 1796252426220
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796251817537
+   "last_ok": 1796252426220
   }
  },
  "skipped": {
