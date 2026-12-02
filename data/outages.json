@@ -1,6 +1,20 @@
 {
- "checked": 1796172164173,
+ "checked": 1796172617039,
  "outages": [
+  {
+   "key": "walton:C1209169",
+   "utility": "Walton EMC",
+   "lat": 33.86126661139359,
+   "lon": -83.54239844836026,
+   "county": "Oconee",
+   "location": "Snows Mill Road (30666)",
+   "first_seen": 1796172617039,
+   "customers": 1,
+   "start": 1796172617039,
+   "cause": null,
+   "last_seen": 1796172617039,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9577,-83.4056",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796171421020,
    "cause": null,
-   "last_seen": 1796172164173,
+   "last_seen": 1796172617039,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 11,
    "start": 1796171385000,
    "cause": null,
-   "last_seen": 1796172164173,
+   "last_seen": 1796172617039,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 5,
    "start": 1796141957000,
    "cause": null,
-   "last_seen": 1796172164173,
+   "last_seen": 1796172617039,
    "cleared": null
   },
   {
@@ -693,27 +707,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796172164173,
+   "last_ok": 1796172617039,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796172164173
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796172617039
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796172164173
+   "last_ok": 1796172617039
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796172164173
+   "last_ok": 1796172617039
   }
  },
  "skipped": {
