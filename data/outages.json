@@ -1,20 +1,6 @@
 {
- "checked": 1796245227375,
+ "checked": 1796245817206,
  "outages": [
-  {
-   "key": "gapower:33.6624,-83.7031",
-   "utility": "Georgia Power",
-   "lat": 33.66238,
-   "lon": -83.70305,
-   "county": "Walton",
-   "location": "Fairplay Drive near Social Circle (30025)",
-   "first_seen": 1796243423920,
-   "customers": 4,
-   "start": 1796243423920,
-   "cause": null,
-   "last_seen": 1796245227375,
-   "cleared": null
-  },
   {
    "key": "jackson:607838",
    "utility": "Jackson EMC",
@@ -26,7 +12,7 @@
    "customers": 1,
    "start": 1796243015365,
    "cause": null,
-   "last_seen": 1796245227375,
+   "last_seen": 1796245817206,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 1,
    "start": 1796238036311,
    "cause": null,
-   "last_seen": 1796245227375,
+   "last_seen": 1796245817206,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 2,
    "start": 1796237296000,
    "cause": "Planned",
-   "last_seen": 1796245227375,
+   "last_seen": 1796245817206,
    "cleared": null
   },
   {
@@ -68,22 +54,22 @@
    "customers": 1,
    "start": 1796237165000,
    "cause": "Planned",
-   "last_seen": 1796245227375,
+   "last_seen": 1796245817206,
    "cleared": null
   },
   {
-   "key": "gapower:33.9128,-83.3429",
+   "key": "gapower:33.6624,-83.7031",
    "utility": "Georgia Power",
-   "lat": 33.91276,
-   "lon": -83.34288,
-   "county": "Clarke",
-   "location": "Dement Street near Athens (30605)",
-   "first_seen": 1796223018737,
+   "lat": 33.66238,
+   "lon": -83.70305,
+   "county": "Walton",
+   "location": "Fairplay Drive near Social Circle (30025)",
+   "first_seen": 1796243423920,
    "customers": 4,
-   "start": 1796223018737,
+   "start": 1796243423920,
    "cause": null,
    "last_seen": 1796245227375,
-   "cleared": null
+   "cleared": 1796245817206
   },
   {
    "key": "gapower:33.9456,-83.4560",
@@ -280,6 +266,20 @@
    "cause": null,
    "last_seen": 1796225422089,
    "cleared": 1796226020785
+  },
+  {
+   "key": "gapower:33.9128,-83.3429",
+   "utility": "Georgia Power",
+   "lat": 33.91276,
+   "lon": -83.34288,
+   "county": "Clarke",
+   "location": "Dement Street near Athens (30605)",
+   "first_seen": 1796223018737,
+   "customers": 4,
+   "start": 1796223018737,
+   "cause": null,
+   "last_seen": 1796245227375,
+   "cleared": 1796245817206
   },
   {
    "key": "jackson:607792",
@@ -581,27 +581,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796245227375,
+   "last_ok": 1796245817206,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796245227375
+   "last_ok": 1796245817206
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796245227375
+   "last_ok": 1796245817206
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796245227375
+   "last_ok": 1796245817206
   }
  },
  "skipped": {
