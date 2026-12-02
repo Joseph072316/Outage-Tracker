@@ -1,5 +1,5 @@
 {
- "checked": 1796238617972,
+ "checked": 1796239218228,
  "outages": [
   {
    "key": "gapower:33.9231,-83.2120",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796238617972,
    "cause": null,
-   "last_seen": 1796238617972,
+   "last_seen": 1796239218228,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796238036311,
    "cause": null,
-   "last_seen": 1796238617972,
+   "last_seen": 1796239218228,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 2,
    "start": 1796237296000,
    "cause": "Planned",
-   "last_seen": 1796238617972,
+   "last_seen": 1796239218228,
    "cleared": null
   },
   {
@@ -54,35 +54,7 @@
    "customers": 1,
    "start": 1796237165000,
    "cause": "Planned",
-   "last_seen": 1796238617972,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607827",
-   "utility": "Jackson EMC",
-   "lat": 34.10773950399785,
-   "lon": -83.43482291471375,
-   "county": "Jackson",
-   "location": "Main Street near Nicholson (30565)",
-   "first_seen": 1796234437448,
-   "customers": 1,
-   "start": 1796234262457,
-   "cause": "Planned",
-   "last_seen": 1796238617972,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9130,-83.3779",
-   "utility": "Georgia Power",
-   "lat": 33.91297,
-   "lon": -83.37789,
-   "county": "Clarke",
-   "location": "South Milledge Avenue near Athens (30605)",
-   "first_seen": 1796230833547,
-   "customers": 4,
-   "start": 1796230833547,
-   "cause": null,
-   "last_seen": 1796238617972,
+   "last_seen": 1796239218228,
    "cleared": null
   },
   {
@@ -96,21 +68,7 @@
    "customers": 1,
    "start": 1796227402000,
    "cause": "Planned",
-   "last_seen": 1796238617972,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-02-0009",
-   "utility": "Rayle EMC",
-   "lat": 33.62359855715182,
-   "lon": -83.25841972547859,
-   "county": "Greene",
-   "location": "Cold Springs Road (30650)",
-   "first_seen": 1796227818202,
-   "customers": 72,
-   "start": 1796225587000,
-   "cause": null,
-   "last_seen": 1796238617972,
+   "last_seen": 1796239218228,
    "cleared": null
   },
   {
@@ -124,7 +82,7 @@
    "customers": 4,
    "start": 1796223018737,
    "cause": null,
-   "last_seen": 1796238617972,
+   "last_seen": 1796239218228,
    "cleared": null
   },
   {
@@ -142,6 +100,20 @@
    "cleared": 1796238617972
   },
   {
+   "key": "jackson:607827",
+   "utility": "Jackson EMC",
+   "lat": 34.10773950399785,
+   "lon": -83.43482291471375,
+   "county": "Jackson",
+   "location": "Main Street near Nicholson (30565)",
+   "first_seen": 1796234437448,
+   "customers": 1,
+   "start": 1796234262457,
+   "cause": "Planned",
+   "last_seen": 1796238617972,
+   "cleared": 1796239218228
+  },
+  {
    "key": "walton:C1209189",
    "utility": "Walton EMC",
    "lat": 33.79528033331884,
@@ -154,6 +126,20 @@
    "cause": null,
    "last_seen": 1796235619042,
    "cleared": 1796236117739
+  },
+  {
+   "key": "gapower:33.9130,-83.3779",
+   "utility": "Georgia Power",
+   "lat": 33.91297,
+   "lon": -83.37789,
+   "county": "Clarke",
+   "location": "South Milledge Avenue near Athens (30605)",
+   "first_seen": 1796230833547,
+   "customers": 4,
+   "start": 1796230833547,
+   "cause": null,
+   "last_seen": 1796238617972,
+   "cleared": 1796239218228
   },
   {
    "key": "jackson:607821",
@@ -196,6 +182,20 @@
    "cause": "Planned",
    "last_seen": 1796229116050,
    "cleared": 1796229617822
+  },
+  {
+   "key": "rayle:2026-12-02-0009",
+   "utility": "Rayle EMC",
+   "lat": 33.62359855715182,
+   "lon": -83.25841972547859,
+   "county": "Greene",
+   "location": "Cold Springs Road (30650)",
+   "first_seen": 1796227818202,
+   "customers": 72,
+   "start": 1796225587000,
+   "cause": null,
+   "last_seen": 1796238617972,
+   "cleared": 1796239218228
   },
   {
    "key": "rayle:2026-12-02-0008",
@@ -562,20 +562,6 @@
    "cleared": 1796154616862
   },
   {
-   "key": "gapower:34.2908,-83.6157",
-   "utility": "Georgia Power",
-   "lat": 34.29085,
-   "lon": -83.61567,
-   "county": "Jackson",
-   "location": "GA 52 near Gillsville (30543)",
-   "first_seen": 1796150417306,
-   "customers": 4,
-   "start": 1796150417306,
-   "cause": null,
-   "last_seen": 1796152218578,
-   "cleared": 1796152816444
-  },
-  {
    "key": "gapower:33.4747,-83.0415",
    "utility": "Georgia Power",
    "lat": 33.47468,
@@ -678,32 +664,31 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
-   "last_ok": 1796238617972,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1796239218228,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796238617972
+   "last_ok": 1796239218228
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796238617972
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796239218228
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796238617972
+   "last_ok": 1796239218228
   }
  },
  "skipped": {
-  "gapower:34.3177,-83.8260": 1796152816444,
   "walton:C1209163": 1796154616862,
   "walton:C1209162": 1796154616862,
   "walton:C1209161": 1796154616862,
