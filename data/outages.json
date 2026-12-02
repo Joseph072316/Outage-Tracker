@@ -1,18 +1,32 @@
 {
- "checked": 1796227226458,
+ "checked": 1796227818202,
  "outages": [
   {
-   "key": "rayle:2026-12-02-0008",
+   "key": "jackson:607813",
+   "utility": "Jackson EMC",
+   "lat": 34.106251908484175,
+   "lon": -83.24906928023766,
+   "county": "Madison",
+   "location": "Holman-Autry Road (30633)",
+   "first_seen": 1796227818202,
+   "customers": 1,
+   "start": 1796226880000,
+   "cause": "Planned",
+   "last_seen": 1796227818202,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-02-0009",
    "utility": "Rayle EMC",
-   "lat": 33.613843715454614,
-   "lon": -83.2703685428323,
+   "lat": 33.62359855715182,
+   "lon": -83.25841972547859,
    "county": "Greene",
-   "location": "Arrowhead Road (30650)",
-   "first_seen": 1796226020785,
-   "customers": 52,
+   "location": "Cold Springs Road (30650)",
+   "first_seen": 1796227818202,
+   "customers": 72,
    "start": 1796225587000,
    "cause": null,
-   "last_seen": 1796227226458,
+   "last_seen": 1796227818202,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796225422089,
    "cause": null,
-   "last_seen": 1796227226458,
+   "last_seen": 1796227818202,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1796223018737,
    "cause": null,
-   "last_seen": 1796227226458,
+   "last_seen": 1796227818202,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1796221743125,
    "cause": null,
-   "last_seen": 1796227226458,
+   "last_seen": 1796227818202,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 1,
    "start": 1796221653000,
    "cause": "Planned",
-   "last_seen": 1796227226458,
+   "last_seen": 1796227818202,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 1,
    "start": 1796221607000,
    "cause": "Planned",
-   "last_seen": 1796227226458,
+   "last_seen": 1796227818202,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 2,
    "start": 1796221443000,
    "cause": "Planned",
-   "last_seen": 1796227226458,
+   "last_seen": 1796227818202,
    "cleared": null
   },
   {
@@ -110,8 +124,36 @@
    "customers": 1,
    "start": 1796221337000,
    "cause": null,
-   "last_seen": 1796227226458,
+   "last_seen": 1796227818202,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.9577,-83.4056",
+   "utility": "Georgia Power",
+   "lat": 33.95766,
+   "lon": -83.40565,
+   "county": "Clarke",
+   "location": "Westover Drive near Athens (30606)",
+   "first_seen": 1796171421020,
+   "customers": 4,
+   "start": 1796171421020,
+   "cause": null,
+   "last_seen": 1796227818202,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-02-0008",
+   "utility": "Rayle EMC",
+   "lat": 33.613843715454614,
+   "lon": -83.2703685428323,
+   "county": "Greene",
+   "location": "Arrowhead Road (30650)",
+   "first_seen": 1796226020785,
+   "customers": 52,
+   "start": 1796225587000,
+   "cause": null,
+   "last_seen": 1796227226458,
+   "cleared": 1796227818202
   },
   {
    "key": "gapower:34.0656,-83.1287",
@@ -182,20 +224,6 @@
    "cause": null,
    "last_seen": 1796172617039,
    "cleared": 1796173223178
-  },
-  {
-   "key": "gapower:33.9577,-83.4056",
-   "utility": "Georgia Power",
-   "lat": 33.95766,
-   "lon": -83.40565,
-   "county": "Clarke",
-   "location": "Westover Drive near Athens (30606)",
-   "first_seen": 1796171421020,
-   "customers": 4,
-   "start": 1796171421020,
-   "cause": null,
-   "last_seen": 1796173817045,
-   "cleared": 1796174418274
   },
   {
    "key": "jackson:607777",
@@ -674,20 +702,6 @@
    "cleared": 1796142016731
   },
   {
-   "key": "jackson:607716",
-   "utility": "Jackson EMC",
-   "lat": 34.12733613220603,
-   "lon": -83.67651464193976,
-   "county": "Jackson",
-   "location": "Old Pendergrass Road (30549)",
-   "first_seen": 1796137229781,
-   "customers": 1,
-   "start": 1796135944000,
-   "cause": "Planned",
-   "last_seen": 1796140225570,
-   "cleared": 1796140827232
-  },
-  {
    "key": "gapower:33.4893,-83.2578",
    "utility": "Georgia Power",
    "lat": 33.48928,
@@ -748,32 +762,31 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
-   "last_ok": 1796227226458,
+   "message": "5 outage(s) in your counties",
+   "last_ok": 1796227818202,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796227226458
+   "last_ok": 1796227818202
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796227226458
+   "last_ok": 1796227818202
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796227226458
+   "last_ok": 1796227818202
   }
  },
  "skipped": {
-  "walton:C1209151": 1796140827232,
   "gapower:34.3243,-83.8216": 1796142016731,
   "gapower:34.2621,-83.1002": 1796144426455,
   "gapower:34.3243,-83.8210": 1796145618523,
