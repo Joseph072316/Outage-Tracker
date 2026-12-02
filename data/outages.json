@@ -1,20 +1,6 @@
 {
- "checked": 1796253016456,
+ "checked": 1796253616642,
  "outages": [
-  {
-   "key": "walton:C1209204",
-   "utility": "Walton EMC",
-   "lat": 33.828750203568596,
-   "lon": -83.69615253876064,
-   "county": "Walton",
-   "location": "Gratis Road (30656)",
-   "first_seen": 1796251817537,
-   "customers": 1,
-   "start": 1796251817537,
-   "cause": null,
-   "last_seen": 1796253016456,
-   "cleared": null
-  },
   {
    "key": "walton:C1209203",
    "utility": "Walton EMC",
@@ -26,7 +12,7 @@
    "customers": 1,
    "start": 1796249418328,
    "cause": null,
-   "last_seen": 1796253016456,
+   "last_seen": 1796253616642,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 1,
    "start": 1796248217448,
    "cause": null,
-   "last_seen": 1796253016456,
+   "last_seen": 1796253616642,
    "cleared": null
   },
   {
@@ -54,8 +40,22 @@
    "customers": 2,
    "start": 1796247930000,
    "cause": "Planned",
-   "last_seen": 1796253016456,
+   "last_seen": 1796253616642,
    "cleared": null
+  },
+  {
+   "key": "walton:C1209204",
+   "utility": "Walton EMC",
+   "lat": 33.828750203568596,
+   "lon": -83.69615253876064,
+   "county": "Walton",
+   "location": "Gratis Road (30656)",
+   "first_seen": 1796251817537,
+   "customers": 1,
+   "start": 1796251817537,
+   "cause": null,
+   "last_seen": 1796253016456,
+   "cleared": 1796253616642
   },
   {
    "key": "gapower:34.1416,-83.6009",
@@ -539,31 +539,30 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796253016456,
+   "last_ok": 1796253616642,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796253016456
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796253616642
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796253016456
+   "last_ok": 1796253616642
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796253016456
+   "last_ok": 1796253616642
   }
  },
  "skipped": {
-  "gapower:33.9998,-83.7016": 1796166618053,
   "walton:D1209173": 1796197822777,
   "gapower:34.3269,-83.8064": 1796206218540,
   "gapower:34.3112,-83.7708": 1796215217763,
