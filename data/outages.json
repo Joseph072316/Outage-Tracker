@@ -1,5 +1,5 @@
 {
- "checked": 1796173223178,
+ "checked": 1796173817045,
  "outages": [
   {
    "key": "gapower:33.9577,-83.4056",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796171421020,
    "cause": null,
-   "last_seen": 1796173223178,
+   "last_seen": 1796173817045,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 11,
    "start": 1796171385000,
    "cause": null,
-   "last_seen": 1796173223178,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-01-0003",
-   "utility": "Rayle EMC",
-   "lat": 33.590004159640465,
-   "lon": -83.25673298701781,
-   "county": "Greene",
-   "location": "ZIP 30650",
-   "first_seen": 1796144426455,
-   "customers": 5,
-   "start": 1796141957000,
-   "cause": null,
-   "last_seen": 1796173223178,
+   "last_seen": 1796173817045,
    "cleared": null
   },
   {
@@ -380,6 +366,20 @@
    "cleared": 1796145618523
   },
   {
+   "key": "rayle:2026-12-01-0003",
+   "utility": "Rayle EMC",
+   "lat": 33.590004159640465,
+   "lon": -83.25673298701781,
+   "county": "Greene",
+   "location": "ZIP 30650",
+   "first_seen": 1796144426455,
+   "customers": 5,
+   "start": 1796141957000,
+   "cause": null,
+   "last_seen": 1796173223178,
+   "cleared": 1796173817045
+  },
+  {
    "key": "rayle:2026-12-01-0002",
    "utility": "Rayle EMC",
    "lat": 33.589188672284386,
@@ -707,27 +707,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796173223178,
+   "last_ok": 1796173817045,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796173223178
+   "last_ok": 1796173817045
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796173223178
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796173817045
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796173223178
+   "last_ok": 1796173817045
   }
  },
  "skipped": {
