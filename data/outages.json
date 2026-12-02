@@ -1,5 +1,5 @@
 {
- "checked": 1796235025843,
+ "checked": 1796235619042,
  "outages": [
   {
    "key": "jackson:607827",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796234262457,
    "cause": "Planned",
-   "last_seen": 1796235025843,
+   "last_seen": 1796235619042,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796233220385,
    "cause": null,
-   "last_seen": 1796235025843,
+   "last_seen": 1796235619042,
    "cleared": null
   },
   {
@@ -40,7 +40,63 @@
    "customers": 4,
    "start": 1796230833547,
    "cause": null,
-   "last_seen": 1796235025843,
+   "last_seen": 1796235619042,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1317,-83.5893",
+   "utility": "Georgia Power",
+   "lat": 34.13167,
+   "lon": -83.5893,
+   "county": "Jackson",
+   "location": "Jett Roberts Road near Jefferson (30549)",
+   "first_seen": 1796228419481,
+   "customers": 4,
+   "start": 1796228419481,
+   "cause": null,
+   "last_seen": 1796235619042,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607814",
+   "utility": "Jackson EMC",
+   "lat": 34.1124029463915,
+   "lon": -83.29282621773322,
+   "county": "Madison",
+   "location": "Moons Grove Church Road (30647)",
+   "first_seen": 1796228419481,
+   "customers": 1,
+   "start": 1796227402000,
+   "cause": "Planned",
+   "last_seen": 1796235619042,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-02-0009",
+   "utility": "Rayle EMC",
+   "lat": 33.62359855715182,
+   "lon": -83.25841972547859,
+   "county": "Greene",
+   "location": "Cold Springs Road (30650)",
+   "first_seen": 1796227818202,
+   "customers": 72,
+   "start": 1796225587000,
+   "cause": null,
+   "last_seen": 1796235619042,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9128,-83.3429",
+   "utility": "Georgia Power",
+   "lat": 33.91276,
+   "lon": -83.34288,
+   "county": "Clarke",
+   "location": "Dement Street near Athens (30605)",
+   "first_seen": 1796223018737,
+   "customers": 4,
+   "start": 1796223018737,
+   "cause": null,
+   "last_seen": 1796235619042,
    "cleared": null
   },
   {
@@ -55,63 +111,7 @@
    "start": 1796230425000,
    "cause": "Planned",
    "last_seen": 1796235025843,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1317,-83.5893",
-   "utility": "Georgia Power",
-   "lat": 34.13167,
-   "lon": -83.5893,
-   "county": "Jackson",
-   "location": "Jett Roberts Road near Jefferson (30549)",
-   "first_seen": 1796228419481,
-   "customers": 4,
-   "start": 1796228419481,
-   "cause": null,
-   "last_seen": 1796235025843,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607814",
-   "utility": "Jackson EMC",
-   "lat": 34.1124029463915,
-   "lon": -83.29282621773322,
-   "county": "Madison",
-   "location": "Moons Grove Church Road (30647)",
-   "first_seen": 1796228419481,
-   "customers": 1,
-   "start": 1796227402000,
-   "cause": "Planned",
-   "last_seen": 1796235025843,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-02-0009",
-   "utility": "Rayle EMC",
-   "lat": 33.62359855715182,
-   "lon": -83.25841972547859,
-   "county": "Greene",
-   "location": "Cold Springs Road (30650)",
-   "first_seen": 1796227818202,
-   "customers": 72,
-   "start": 1796225587000,
-   "cause": null,
-   "last_seen": 1796235025843,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9128,-83.3429",
-   "utility": "Georgia Power",
-   "lat": 33.91276,
-   "lon": -83.34288,
-   "county": "Clarke",
-   "location": "Dement Street near Athens (30605)",
-   "first_seen": 1796223018737,
-   "customers": 4,
-   "start": 1796223018737,
-   "cause": null,
-   "last_seen": 1796235025843,
-   "cleared": null
+   "cleared": 1796235619042
   },
   {
    "key": "jackson:607813",
@@ -692,28 +692,28 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796235025843,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796235619042,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796235025843
+   "last_ok": 1796235619042
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796235025843
+   "last_ok": 1796235619042
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796235025843
+   "last_ok": 1796235619042
   }
  },
  "skipped": {
@@ -749,6 +749,7 @@
   "gapower:34.3256,-83.8421": 1796232018520,
   "gapower:34.2780,-83.1412": 1796233220385,
   "gapower:34.1926,-83.9195": 1796233220385,
-  "gapower:33.6416,-83.4523": 1796233818783
+  "gapower:33.6416,-83.4523": 1796233818783,
+  "gapower:33.6043,-83.4721": 1796235619042
  }
 }
