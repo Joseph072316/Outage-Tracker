@@ -1,6 +1,48 @@
 {
- "checked": 1796311825053,
+ "checked": 1796312417403,
  "outages": [
+  {
+   "key": "rayle:2026-12-03-0011",
+   "utility": "Rayle EMC",
+   "lat": 33.98949590940424,
+   "lon": -83.20857887623978,
+   "county": "Oglethorpe",
+   "location": "Long Br Lane (30628)",
+   "first_seen": 1796312417403,
+   "customers": 2,
+   "start": 1796311780000,
+   "cause": null,
+   "last_seen": 1796312417403,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607871",
+   "utility": "Jackson EMC",
+   "lat": 34.01977027452006,
+   "lon": -83.32844441875352,
+   "county": "Clarke",
+   "location": "near Athens (30646)",
+   "first_seen": 1796312417403,
+   "customers": 9,
+   "start": 1796311681000,
+   "cause": "Planned",
+   "last_seen": 1796312417403,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607870",
+   "utility": "Jackson EMC",
+   "lat": 34.11461929299535,
+   "lon": -83.29038280016007,
+   "county": "Madison",
+   "location": "Wedgewood Drive (30647)",
+   "first_seen": 1796312417403,
+   "customers": 1,
+   "start": 1796311609000,
+   "cause": "Planned",
+   "last_seen": 1796312417403,
+   "cleared": null
+  },
   {
    "key": "walton:C1209211",
    "utility": "Walton EMC",
@@ -12,7 +54,7 @@
    "customers": 1,
    "start": 1796310616822,
    "cause": null,
-   "last_seen": 1796311825053,
+   "last_seen": 1796312417403,
    "cleared": null
   },
   {
@@ -26,7 +68,7 @@
    "customers": 4,
    "start": 1796310032685,
    "cause": null,
-   "last_seen": 1796311825053,
+   "last_seen": 1796312417403,
    "cleared": null
   },
   {
@@ -40,7 +82,7 @@
    "customers": 4,
    "start": 1796310032685,
    "cause": null,
-   "last_seen": 1796311825053,
+   "last_seen": 1796312417403,
    "cleared": null
   },
   {
@@ -54,7 +96,7 @@
    "customers": 7,
    "start": 1796309379763,
    "cause": null,
-   "last_seen": 1796311825053,
+   "last_seen": 1796312417403,
    "cleared": null
   },
   {
@@ -68,7 +110,7 @@
    "customers": 6,
    "start": 1796309379763,
    "cause": null,
-   "last_seen": 1796311825053,
+   "last_seen": 1796312417403,
    "cleared": null
   },
   {
@@ -82,7 +124,7 @@
    "customers": 4,
    "start": 1796308224728,
    "cause": null,
-   "last_seen": 1796311825053,
+   "last_seen": 1796312417403,
    "cleared": null
   },
   {
@@ -96,7 +138,7 @@
    "customers": 4,
    "start": 1796305216737,
    "cause": null,
-   "last_seen": 1796311825053,
+   "last_seen": 1796312417403,
    "cleared": null
   },
   {
@@ -636,21 +678,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796311825053,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796312417403,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796311825053
+   "last_ok": 1796312417403
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796311825053,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796312417403,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -658,7 +700,7 @@
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796311825053
+   "last_ok": 1796312417403
   }
  },
  "skipped": {
@@ -691,6 +733,7 @@
   "gapower:34.2890,-83.8510": 1796311218002,
   "gapower:34.3161,-83.8195": 1796311218002,
   "gapower:33.9825,-83.8911": 1796311825053,
-  "gapower:34.0025,-83.7328": 1796311825053
+  "gapower:34.0025,-83.7328": 1796311825053,
+  "gapower:34.3253,-83.8314": 1796312417403
  }
 }
