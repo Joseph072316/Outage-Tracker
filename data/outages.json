@@ -1,6 +1,20 @@
 {
- "checked": 1796331632745,
+ "checked": 1796332217909,
  "outages": [
+  {
+   "key": "jackson:607900",
+   "utility": "Jackson EMC",
+   "lat": 34.056513983310154,
+   "lon": -83.4608021927341,
+   "county": "Jackson",
+   "location": "Timber Ridge Drive (30607)",
+   "first_seen": 1796332217909,
+   "customers": 27,
+   "start": 1796331331000,
+   "cause": null,
+   "last_seen": 1796332217909,
+   "cleared": null
+  },
   {
    "key": "walton:C1209228",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796330418380,
    "cause": null,
-   "last_seen": 1796331632745,
+   "last_seen": 1796332217909,
    "cleared": null
   },
   {
@@ -26,21 +40,7 @@
    "customers": 6,
    "start": 1796323818709,
    "cause": null,
-   "last_seen": 1796331632745,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9798,-83.4295",
-   "utility": "Georgia Power",
-   "lat": 33.9798,
-   "lon": -83.42953,
-   "county": "Clarke",
-   "location": "Lakeshore Drive near Athens (30606)",
-   "first_seen": 1796323818709,
-   "customers": 4,
-   "start": 1796323818709,
-   "cause": null,
-   "last_seen": 1796331632745,
+   "last_seen": 1796332217909,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 101,
    "start": 1796318417541,
    "cause": null,
-   "last_seen": 1796331632745,
+   "last_seen": 1796332217909,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1796305216737,
    "cause": null,
-   "last_seen": 1796331632745,
+   "last_seen": 1796332217909,
    "cleared": null
   },
   {
@@ -112,6 +112,20 @@
    "cause": null,
    "last_seen": 1796329828706,
    "cleared": 1796330418380
+  },
+  {
+   "key": "gapower:33.9798,-83.4295",
+   "utility": "Georgia Power",
+   "lat": 33.9798,
+   "lon": -83.42953,
+   "county": "Clarke",
+   "location": "Lakeshore Drive near Athens (30606)",
+   "first_seen": 1796323818709,
+   "customers": 4,
+   "start": 1796323818709,
+   "cause": null,
+   "last_seen": 1796331632745,
+   "cleared": 1796332217909
   },
   {
    "key": "gapower:34.0998,-83.7694",
@@ -590,20 +604,6 @@
    "cleared": 1796248217448
   },
   {
-   "key": "gapower:33.6624,-83.7031",
-   "utility": "Georgia Power",
-   "lat": 33.66238,
-   "lon": -83.70305,
-   "county": "Walton",
-   "location": "Fairplay Drive near Social Circle (30025)",
-   "first_seen": 1796243423920,
-   "customers": 4,
-   "start": 1796243423920,
-   "cause": null,
-   "last_seen": 1796245227375,
-   "cleared": 1796245817206
-  },
-  {
    "key": "jackson:607838",
    "utility": "Jackson EMC",
    "lat": 34.14964918922211,
@@ -658,49 +658,35 @@
    "cause": "Planned",
    "last_seen": 1796246419069,
    "cleared": 1796247021756
-  },
-  {
-   "key": "gapower:33.9128,-83.3429",
-   "utility": "Georgia Power",
-   "lat": 33.91276,
-   "lon": -83.34288,
-   "county": "Clarke",
-   "location": "Dement Street near Athens (30605)",
-   "first_seen": 1796223018737,
-   "customers": 4,
-   "start": 1796223018737,
-   "cause": null,
-   "last_seen": 1796245227375,
-   "cleared": 1796245817206
   }
  ],
  "sources": {
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796331632745,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796332217909,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796331632745
+   "last_ok": 1796332217909
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796331632745,
+   "last_ok": 1796332217909,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796331632745
+   "last_ok": 1796332217909
   }
  },
  "skipped": {
