@@ -1,18 +1,18 @@
 {
- "checked": 1796334616433,
+ "checked": 1796335225962,
  "outages": [
   {
-   "key": "jackson:607900",
+   "key": "jackson:607902",
    "utility": "Jackson EMC",
-   "lat": 34.056513983310154,
-   "lon": -83.4608021927341,
+   "lat": 34.05595580051002,
+   "lon": -83.46379358263064,
    "county": "Jackson",
    "location": "Timber Ridge Drive (30607)",
-   "first_seen": 1796332217909,
-   "customers": 27,
-   "start": 1796331331000,
+   "first_seen": 1796335225962,
+   "customers": 1,
+   "start": 1796334841258,
    "cause": null,
-   "last_seen": 1796334616433,
+   "last_seen": 1796335225962,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 1,
    "start": 1796330418380,
    "cause": null,
-   "last_seen": 1796334616433,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9696,-83.3671",
-   "utility": "Georgia Power",
-   "lat": 33.96956,
-   "lon": -83.3671,
-   "county": "Clarke",
-   "location": "Strickland Avenue near Athens (30601)",
-   "first_seen": 1796323818709,
-   "customers": 6,
-   "start": 1796323818709,
-   "cause": null,
-   "last_seen": 1796334616433,
+   "last_seen": 1796335225962,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 101,
    "start": 1796318417541,
    "cause": null,
-   "last_seen": 1796334616433,
+   "last_seen": 1796335225962,
    "cleared": null
   },
   {
@@ -68,8 +54,22 @@
    "customers": 4,
    "start": 1796305216737,
    "cause": null,
-   "last_seen": 1796334616433,
+   "last_seen": 1796335225962,
    "cleared": null
+  },
+  {
+   "key": "jackson:607900",
+   "utility": "Jackson EMC",
+   "lat": 34.056513983310154,
+   "lon": -83.4608021927341,
+   "county": "Jackson",
+   "location": "Timber Ridge Drive (30607)",
+   "first_seen": 1796332217909,
+   "customers": 27,
+   "start": 1796331331000,
+   "cause": null,
+   "last_seen": 1796334616433,
+   "cleared": 1796335225962
   },
   {
    "key": "gapower:33.9262,-83.3431",
@@ -112,6 +112,20 @@
    "cause": null,
    "last_seen": 1796329828706,
    "cleared": 1796330418380
+  },
+  {
+   "key": "gapower:33.9696,-83.3671",
+   "utility": "Georgia Power",
+   "lat": 33.96956,
+   "lon": -83.3671,
+   "county": "Clarke",
+   "location": "Strickland Avenue near Athens (30601)",
+   "first_seen": 1796323818709,
+   "customers": 6,
+   "start": 1796323818709,
+   "cause": null,
+   "last_seen": 1796334616433,
+   "cleared": 1796335225962
   },
   {
    "key": "gapower:33.9798,-83.4295",
@@ -588,20 +602,6 @@
    "cause": "Planned",
    "last_seen": 1796253616642,
    "cleared": 1796254220014
-  },
-  {
-   "key": "gapower:34.1416,-83.6009",
-   "utility": "Georgia Power",
-   "lat": 34.14157,
-   "lon": -83.60095,
-   "county": "Jackson",
-   "location": "Storey Lane near Jefferson (30549)",
-   "first_seen": 1796247617807,
-   "customers": 4,
-   "start": 1796247617807,
-   "cause": null,
-   "last_seen": 1796247617807,
-   "cleared": 1796248217448
   }
  ],
  "sources": {
@@ -609,28 +609,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796334616433,
+   "last_ok": 1796335225962,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796334616433
+   "last_ok": 1796335225962
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796334616433,
+   "last_ok": 1796335225962,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796334616433
+   "last_ok": 1796335225962
   }
  },
  "skipped": {
