@@ -1,6 +1,20 @@
 {
- "checked": 1796319023920,
+ "checked": 1796319617981,
  "outages": [
+  {
+   "key": "gapower:34.1053,-83.7367",
+   "utility": "Georgia Power",
+   "lat": 34.10533,
+   "lon": -83.73669,
+   "county": "Jackson",
+   "location": "Winding Rose Drive (30517)",
+   "first_seen": 1796319617981,
+   "customers": 4,
+   "start": 1796319617981,
+   "cause": null,
+   "last_seen": 1796319617981,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9846,-83.4009",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 101,
    "start": 1796318417541,
    "cause": null,
-   "last_seen": 1796319023920,
+   "last_seen": 1796319617981,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1796318092000,
    "cause": "Planned",
-   "last_seen": 1796319023920,
+   "last_seen": 1796319617981,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1796316018948,
    "cause": null,
-   "last_seen": 1796319023920,
+   "last_seen": 1796319617981,
    "cleared": null
   },
   {
@@ -54,21 +68,7 @@
    "customers": 6,
    "start": 1796316018948,
    "cause": null,
-   "last_seen": 1796319023920,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607876",
-   "utility": "Jackson EMC",
-   "lat": 34.13380536895467,
-   "lon": -83.42836402782004,
-   "county": "Jackson",
-   "location": "Smith Overhead Bridge Road near Nicholson (30565)",
-   "first_seen": 1796313624895,
-   "customers": 1,
-   "start": 1796313233387,
-   "cause": null,
-   "last_seen": 1796319023920,
+   "last_seen": 1796319617981,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1796313017337,
    "cause": null,
-   "last_seen": 1796319023920,
+   "last_seen": 1796319617981,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 1,
    "start": 1796311609000,
    "cause": "Planned",
-   "last_seen": 1796319023920,
+   "last_seen": 1796319617981,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1796310032685,
    "cause": null,
-   "last_seen": 1796319023920,
+   "last_seen": 1796319617981,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 6,
    "start": 1796309379763,
    "cause": null,
-   "last_seen": 1796319023920,
+   "last_seen": 1796319617981,
    "cleared": null
   },
   {
@@ -182,6 +182,20 @@
    "cause": null,
    "last_seen": 1796315423557,
    "cleared": 1796316018948
+  },
+  {
+   "key": "jackson:607876",
+   "utility": "Jackson EMC",
+   "lat": 34.13380536895467,
+   "lon": -83.42836402782004,
+   "county": "Jackson",
+   "location": "Smith Overhead Bridge Road near Nicholson (30565)",
+   "first_seen": 1796313624895,
+   "customers": 1,
+   "start": 1796313233387,
+   "cause": null,
+   "last_seen": 1796319023920,
+   "cleared": 1796319617981
   },
   {
    "key": "rayle:2026-12-03-0011",
@@ -678,29 +692,29 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796319023920,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796319617981,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796319023920
+   "last_ok": 1796319617981
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796319023920,
+   "last_ok": 1796319617981,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796319023920
+   "last_ok": 1796319617981
   }
  },
  "skipped": {
