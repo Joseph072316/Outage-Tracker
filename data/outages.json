@@ -1,5 +1,5 @@
 {
- "checked": 1796335817235,
+ "checked": 1796336417375,
  "outages": [
   {
    "key": "walton:C1209228",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796330418380,
    "cause": null,
-   "last_seen": 1796335817235,
+   "last_seen": 1796336417375,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 101,
    "start": 1796318417541,
    "cause": null,
-   "last_seen": 1796335817235,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9513,-83.5114",
-   "utility": "Georgia Power",
-   "lat": 33.95134,
-   "lon": -83.51138,
-   "county": "Clarke",
-   "location": "Huff Lake Road near Athens (30622)",
-   "first_seen": 1796305216737,
-   "customers": 4,
-   "start": 1796305216737,
-   "cause": null,
-   "last_seen": 1796335817235,
+   "last_seen": 1796336417375,
    "cleared": null
   },
   {
@@ -492,6 +478,20 @@
    "cleared": 1796310616822
   },
   {
+   "key": "gapower:33.9513,-83.5114",
+   "utility": "Georgia Power",
+   "lat": 33.95134,
+   "lon": -83.51138,
+   "county": "Clarke",
+   "location": "Huff Lake Road near Athens (30622)",
+   "first_seen": 1796305216737,
+   "customers": 4,
+   "start": 1796305216737,
+   "cause": null,
+   "last_seen": 1796335817235,
+   "cleared": 1796336417375
+  },
+  {
    "key": "gapower:34.2904,-83.6257",
    "utility": "Georgia Power",
    "lat": 34.2904,
@@ -609,28 +609,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796335817235,
+   "last_ok": 1796336417375,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796335817235
+   "last_ok": 1796336417375
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796335817235,
+   "last_ok": 1796336417375,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796335817235
+   "last_ok": 1796336417375
   }
  },
  "skipped": {
