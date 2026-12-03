@@ -1,5 +1,5 @@
 {
- "checked": 1796266800822,
+ "checked": 1796267417458,
  "outages": [
   {
    "key": "walton:C1209208",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796266219230,
    "cause": null,
-   "last_seen": 1796266800822,
+   "last_seen": 1796267417458,
    "cleared": null
   },
   {
@@ -478,20 +478,6 @@
    "cleared": 1796223018737
   },
   {
-   "key": "walton:C1209170",
-   "utility": "Walton EMC",
-   "lat": 33.867995904582,
-   "lon": -83.31136285709415,
-   "county": "Clarke",
-   "location": "Barnett Shoals Road near Athens (30605)",
-   "first_seen": 1796174418274,
-   "customers": 1,
-   "start": 1796174418274,
-   "cause": null,
-   "last_seen": 1796179816832,
-   "cleared": 1796180422529
-  },
-  {
    "key": "gapower:33.9577,-83.4056",
    "utility": "Georgia Power",
    "lat": 33.95766,
@@ -511,20 +497,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796266800822,
+   "last_ok": 1796267417458,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796266800822
+   "last_ok": 1796267417458
   },
   "rayle": {
    "name": "Rayle EMC",
-   "state": "error",
-   "message": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
-   "last_ok": 1796266219230,
+   "state": "ok",
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796267417458,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -532,7 +518,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796266800822
+   "last_ok": 1796267417458
   }
  },
  "skipped": {
