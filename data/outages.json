@@ -1,5 +1,5 @@
 {
- "checked": 1796325017500,
+ "checked": 1796325617157,
  "outages": [
   {
    "key": "gapower:33.9696,-83.3671",
@@ -12,7 +12,7 @@
    "customers": 6,
    "start": 1796323818709,
    "cause": null,
-   "last_seen": 1796325017500,
+   "last_seen": 1796325617157,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796323818709,
    "cause": null,
-   "last_seen": 1796325017500,
+   "last_seen": 1796325617157,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 101,
    "start": 1796318417541,
    "cause": null,
-   "last_seen": 1796325017500,
+   "last_seen": 1796325617157,
    "cleared": null
   },
   {
@@ -54,21 +54,7 @@
    "customers": 6,
    "start": 1796316018948,
    "cause": null,
-   "last_seen": 1796325017500,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9162,-83.3777",
-   "utility": "Georgia Power",
-   "lat": 33.91624,
-   "lon": -83.37765,
-   "county": "Clarke",
-   "location": "South Milledge Avenue near Athens (30605)",
-   "first_seen": 1796309379763,
-   "customers": 6,
-   "start": 1796309379763,
-   "cause": null,
-   "last_seen": 1796325017500,
+   "last_seen": 1796325617157,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 4,
    "start": 1796305216737,
    "cause": null,
-   "last_seen": 1796325017500,
+   "last_seen": 1796325617157,
    "cleared": null
   },
   {
@@ -352,6 +338,20 @@
    "cleared": 1796311218002
   },
   {
+   "key": "gapower:33.9162,-83.3777",
+   "utility": "Georgia Power",
+   "lat": 33.91624,
+   "lon": -83.37765,
+   "county": "Clarke",
+   "location": "South Milledge Avenue near Athens (30605)",
+   "first_seen": 1796309379763,
+   "customers": 6,
+   "start": 1796309379763,
+   "cause": null,
+   "last_seen": 1796325017500,
+   "cleared": 1796325617157
+  },
+  {
    "key": "gapower:33.6085,-83.0757",
    "utility": "Georgia Power",
    "lat": 33.60852,
@@ -604,20 +604,6 @@
    "cleared": 1796247021756
   },
   {
-   "key": "walton:C1209193",
-   "utility": "Walton EMC",
-   "lat": 33.7573466439169,
-   "lon": -83.57820061295124,
-   "county": "Walton",
-   "location": "Paul Malcom Road (30641)",
-   "first_seen": 1796238036311,
-   "customers": 1,
-   "start": 1796238036311,
-   "cause": null,
-   "last_seen": 1796238036311,
-   "cleared": 1796238617972
-  },
-  {
    "key": "jackson:607835",
    "utility": "Jackson EMC",
    "lat": 34.084373796435045,
@@ -721,28 +707,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796325017500,
+   "last_ok": 1796325617157,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796325017500
+   "last_ok": 1796325617157
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796325017500,
+   "last_ok": 1796325617157,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796325017500
+   "last_ok": 1796325617157
   }
  },
  "skipped": {
@@ -772,6 +758,7 @@
   "walton:C1209219": 1796316559173,
   "gapower:34.1871,-83.9304": 1796317230597,
   "gapower:34.3000,-83.8211": 1796320218424,
-  "gapower:34.3256,-83.8428": 1796323818709
+  "gapower:34.3256,-83.8428": 1796323818709,
+  "gapower:34.3123,-83.8234": 1796325617157
  }
 }
