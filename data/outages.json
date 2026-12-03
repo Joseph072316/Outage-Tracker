@@ -1,6 +1,20 @@
 {
- "checked": 1796310032685,
+ "checked": 1796310616822,
  "outages": [
+  {
+   "key": "walton:C1209211",
+   "utility": "Walton EMC",
+   "lat": 33.81988046296794,
+   "lon": -83.30903075558298,
+   "county": "Oconee",
+   "location": "Flat Rock Loop near Pioneer Woods (30677)",
+   "first_seen": 1796310616822,
+   "customers": 1,
+   "start": 1796310616822,
+   "cause": null,
+   "last_seen": 1796310616822,
+   "cleared": null
+  },
   {
    "key": "gapower:33.6601,-83.7104",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796310032685,
    "cause": null,
-   "last_seen": 1796310032685,
+   "last_seen": 1796310616822,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796310032685,
    "cause": null,
-   "last_seen": 1796310032685,
+   "last_seen": 1796310616822,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1796310032685,
    "cause": null,
-   "last_seen": 1796310032685,
+   "last_seen": 1796310616822,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 7,
    "start": 1796309379763,
    "cause": null,
-   "last_seen": 1796310032685,
+   "last_seen": 1796310616822,
    "cleared": null
   },
   {
@@ -68,7 +82,35 @@
    "customers": 6,
    "start": 1796309379763,
    "cause": null,
-   "last_seen": 1796310032685,
+   "last_seen": 1796310616822,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1793,-83.7019",
+   "utility": "Georgia Power",
+   "lat": 34.17932,
+   "lon": -83.70188,
+   "county": "Jackson",
+   "location": "North Old Gainesville Highway near Pendergrass (30575)",
+   "first_seen": 1796308224728,
+   "customers": 4,
+   "start": 1796308224728,
+   "cause": null,
+   "last_seen": 1796310616822,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9513,-83.5114",
+   "utility": "Georgia Power",
+   "lat": 33.95134,
+   "lon": -83.51138,
+   "county": "Clarke",
+   "location": "Huff Lake Road near Athens (30622)",
+   "first_seen": 1796305216737,
+   "customers": 4,
+   "start": 1796305216737,
+   "cause": null,
+   "last_seen": 1796310616822,
    "cleared": null
   },
   {
@@ -83,21 +125,7 @@
    "start": 1796308906000,
    "cause": "Planned",
    "last_seen": 1796310032685,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1793,-83.7019",
-   "utility": "Georgia Power",
-   "lat": 34.17932,
-   "lon": -83.70188,
-   "county": "Jackson",
-   "location": "North Old Gainesville Highway near Pendergrass (30575)",
-   "first_seen": 1796308224728,
-   "customers": 4,
-   "start": 1796308224728,
-   "cause": null,
-   "last_seen": 1796310032685,
-   "cleared": null
+   "cleared": 1796310616822
   },
   {
    "key": "jackson:607862",
@@ -111,21 +139,7 @@
    "start": 1796306625000,
    "cause": null,
    "last_seen": 1796310032685,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9513,-83.5114",
-   "utility": "Georgia Power",
-   "lat": 33.95134,
-   "lon": -83.51138,
-   "county": "Clarke",
-   "location": "Huff Lake Road near Athens (30622)",
-   "first_seen": 1796305216737,
-   "customers": 4,
-   "start": 1796305216737,
-   "cause": null,
-   "last_seen": 1796310032685,
-   "cleared": null
+   "cleared": 1796310616822
   },
   {
    "key": "gapower:34.2904,-83.6257",
@@ -622,21 +636,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796310032685,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796310616822,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796310032685
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796310616822
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796310032685,
+   "last_ok": 1796310616822,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -644,7 +658,7 @@
    "state": "ok",
    "message": "7 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796310032685
+   "last_ok": 1796310616822
   }
  },
  "skipped": {
@@ -673,6 +687,7 @@
   "gapower:34.3344,-83.7997": 1796307017184,
   "gapower:34.3349,-83.7990": 1796307017184,
   "gapower:34.3180,-83.8253": 1796308824094,
-  "gapower:33.9620,-83.9493": 1796310032685
+  "gapower:33.9620,-83.9493": 1796310032685,
+  "gapower:33.9938,-83.7482": 1796310616822
  }
 }
