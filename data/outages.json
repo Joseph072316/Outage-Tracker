@@ -1,32 +1,18 @@
 {
- "checked": 1796321417170,
+ "checked": 1796322021969,
  "outages": [
   {
-   "key": "gapower:34.0995,-83.7697",
+   "key": "gapower:34.0998,-83.7694",
    "utility": "Georgia Power",
-   "lat": 34.09952,
-   "lon": -83.76971,
+   "lat": 34.09979,
+   "lon": -83.76943,
    "county": "Jackson",
    "location": "Jefferson Avenue near Hoschton (30517)",
-   "first_seen": 1796320218424,
+   "first_seen": 1796322021969,
    "customers": 4,
-   "start": 1796320218424,
+   "start": 1796322021969,
    "cause": null,
-   "last_seen": 1796321417170,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1001,-83.7691",
-   "utility": "Georgia Power",
-   "lat": 34.10005,
-   "lon": -83.76914,
-   "county": "Jackson",
-   "location": "Jefferson Avenue near Hoschton (30517)",
-   "first_seen": 1796320218424,
-   "customers": 4,
-   "start": 1796320218424,
-   "cause": null,
-   "last_seen": 1796321417170,
+   "last_seen": 1796322021969,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 101,
    "start": 1796318417541,
    "cause": null,
-   "last_seen": 1796321417170,
+   "last_seen": 1796322021969,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 1,
    "start": 1796318092000,
    "cause": "Planned",
-   "last_seen": 1796321417170,
+   "last_seen": 1796322021969,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 6,
    "start": 1796316018948,
    "cause": null,
-   "last_seen": 1796321417170,
+   "last_seen": 1796322021969,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 1,
    "start": 1796311609000,
    "cause": "Planned",
-   "last_seen": 1796321417170,
+   "last_seen": 1796322021969,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 4,
    "start": 1796310032685,
    "cause": null,
-   "last_seen": 1796321417170,
+   "last_seen": 1796322021969,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 6,
    "start": 1796309379763,
    "cause": null,
-   "last_seen": 1796321417170,
+   "last_seen": 1796322021969,
    "cleared": null
   },
   {
@@ -124,8 +110,36 @@
    "customers": 4,
    "start": 1796305216737,
    "cause": null,
-   "last_seen": 1796321417170,
+   "last_seen": 1796322021969,
    "cleared": null
+  },
+  {
+   "key": "gapower:34.0995,-83.7697",
+   "utility": "Georgia Power",
+   "lat": 34.09952,
+   "lon": -83.76971,
+   "county": "Jackson",
+   "location": "Jefferson Avenue near Hoschton (30517)",
+   "first_seen": 1796320218424,
+   "customers": 4,
+   "start": 1796320218424,
+   "cause": null,
+   "last_seen": 1796321417170,
+   "cleared": 1796322021969
+  },
+  {
+   "key": "gapower:34.1001,-83.7691",
+   "utility": "Georgia Power",
+   "lat": 34.10005,
+   "lon": -83.76914,
+   "county": "Jackson",
+   "location": "Jefferson Avenue near Hoschton (30517)",
+   "first_seen": 1796320218424,
+   "customers": 4,
+   "start": 1796320218424,
+   "cause": null,
+   "last_seen": 1796321417170,
+   "cleared": 1796322021969
   },
   {
    "key": "gapower:34.1053,-83.7367",
@@ -646,20 +660,6 @@
    "cleared": 1796239218228
   },
   {
-   "key": "jackson:607821",
-   "utility": "Jackson EMC",
-   "lat": 34.11626292193076,
-   "lon": -83.71631899218464,
-   "county": "Jackson",
-   "location": null,
-   "first_seen": 1796230833547,
-   "customers": 1,
-   "start": 1796230425000,
-   "cause": "Planned",
-   "last_seen": 1796235025843,
-   "cleared": 1796235619042
-  },
-  {
    "key": "gapower:34.1317,-83.5893",
    "utility": "Georgia Power",
    "lat": 34.13167,
@@ -721,32 +721,31 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796321417170,
+   "last_ok": 1796322021969,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796321417170
+   "last_ok": 1796322021969
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796321417170,
+   "last_ok": 1796322021969,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
+   "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796321417170
+   "last_ok": 1796322021969
   }
  },
  "skipped": {
-  "gapower:33.6043,-83.4721": 1796235619042,
   "gapower:33.5790,-83.4804": 1796241625417,
   "gapower:34.0078,-83.8987": 1796246419069,
   "walton:C1209202": 1796248826988,
