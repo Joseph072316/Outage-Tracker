@@ -1,18 +1,32 @@
 {
- "checked": 1796319617981,
+ "checked": 1796320218424,
  "outages": [
   {
-   "key": "gapower:34.1053,-83.7367",
+   "key": "gapower:34.0995,-83.7697",
    "utility": "Georgia Power",
-   "lat": 34.10533,
-   "lon": -83.73669,
+   "lat": 34.09952,
+   "lon": -83.76971,
    "county": "Jackson",
-   "location": "Winding Rose Drive (30517)",
-   "first_seen": 1796319617981,
+   "location": "Jefferson Avenue near Hoschton (30517)",
+   "first_seen": 1796320218424,
    "customers": 4,
-   "start": 1796319617981,
+   "start": 1796320218424,
    "cause": null,
-   "last_seen": 1796319617981,
+   "last_seen": 1796320218424,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1001,-83.7691",
+   "utility": "Georgia Power",
+   "lat": 34.10005,
+   "lon": -83.76914,
+   "county": "Jackson",
+   "location": "Jefferson Avenue near Hoschton (30517)",
+   "first_seen": 1796320218424,
+   "customers": 4,
+   "start": 1796320218424,
+   "cause": null,
+   "last_seen": 1796320218424,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 101,
    "start": 1796318417541,
    "cause": null,
-   "last_seen": 1796319617981,
+   "last_seen": 1796320218424,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1796318092000,
    "cause": "Planned",
-   "last_seen": 1796319617981,
+   "last_seen": 1796320218424,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1796316018948,
    "cause": null,
-   "last_seen": 1796319617981,
+   "last_seen": 1796320218424,
    "cleared": null
   },
   {
@@ -68,21 +82,7 @@
    "customers": 6,
    "start": 1796316018948,
    "cause": null,
-   "last_seen": 1796319617981,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9372,-83.3776",
-   "utility": "Georgia Power",
-   "lat": 33.93724,
-   "lon": -83.37762,
-   "county": "Clarke",
-   "location": "Scott Street near Athens (30605)",
-   "first_seen": 1796313017337,
-   "customers": 4,
-   "start": 1796313017337,
-   "cause": null,
-   "last_seen": 1796319617981,
+   "last_seen": 1796320218424,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 1,
    "start": 1796311609000,
    "cause": "Planned",
-   "last_seen": 1796319617981,
+   "last_seen": 1796320218424,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1796310032685,
    "cause": null,
-   "last_seen": 1796319617981,
+   "last_seen": 1796320218424,
    "cleared": null
   },
   {
@@ -124,8 +124,22 @@
    "customers": 6,
    "start": 1796309379763,
    "cause": null,
-   "last_seen": 1796319617981,
+   "last_seen": 1796320218424,
    "cleared": null
+  },
+  {
+   "key": "gapower:34.1053,-83.7367",
+   "utility": "Georgia Power",
+   "lat": 34.10533,
+   "lon": -83.73669,
+   "county": "Jackson",
+   "location": "Winding Rose Drive (30517)",
+   "first_seen": 1796319617981,
+   "customers": 4,
+   "start": 1796319617981,
+   "cause": null,
+   "last_seen": 1796319617981,
+   "cleared": 1796320218424
   },
   {
    "key": "gapower:33.9263,-83.3442",
@@ -196,6 +210,20 @@
    "cause": null,
    "last_seen": 1796319023920,
    "cleared": 1796319617981
+  },
+  {
+   "key": "gapower:33.9372,-83.3776",
+   "utility": "Georgia Power",
+   "lat": 33.93724,
+   "lon": -83.37762,
+   "county": "Clarke",
+   "location": "Scott Street near Athens (30605)",
+   "first_seen": 1796313017337,
+   "customers": 4,
+   "start": 1796313017337,
+   "cause": null,
+   "last_seen": 1796319617981,
+   "cleared": 1796320218424
   },
   {
    "key": "rayle:2026-12-03-0011",
@@ -693,20 +721,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796319617981,
+   "last_ok": 1796320218424,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796319617981
+   "last_ok": 1796320218424
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796319617981,
+   "last_ok": 1796320218424,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -714,12 +742,10 @@
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796319617981
+   "last_ok": 1796320218424
   }
  },
  "skipped": {
-  "gapower:34.2780,-83.1412": 1796233220385,
-  "gapower:34.1926,-83.9195": 1796233220385,
   "gapower:33.6416,-83.4523": 1796233818783,
   "gapower:33.6043,-83.4721": 1796235619042,
   "gapower:33.5790,-83.4804": 1796241625417,
@@ -746,6 +772,7 @@
   "gapower:34.0025,-83.7328": 1796311825053,
   "gapower:34.3253,-83.8314": 1796312417403,
   "walton:C1209219": 1796316559173,
-  "gapower:34.1871,-83.9304": 1796317230597
+  "gapower:34.1871,-83.9304": 1796317230597,
+  "gapower:34.3000,-83.8211": 1796320218424
  }
 }
