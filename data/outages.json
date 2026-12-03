@@ -1,6 +1,48 @@
 {
- "checked": 1796309418482,
+ "checked": 1796310032685,
  "outages": [
+  {
+   "key": "gapower:33.6601,-83.7104",
+   "utility": "Georgia Power",
+   "lat": 33.6601,
+   "lon": -83.71042,
+   "county": "Walton",
+   "location": "A P Henderson Drive near Social Circle (30025)",
+   "first_seen": 1796310032685,
+   "customers": 4,
+   "start": 1796310032685,
+   "cause": null,
+   "last_seen": 1796310032685,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.2410,-83.5331",
+   "utility": "Georgia Power",
+   "lat": 34.24097,
+   "lon": -83.53305,
+   "county": "Jackson",
+   "location": "Maysville Road near Maysville (30558)",
+   "first_seen": 1796310032685,
+   "customers": 4,
+   "start": 1796310032685,
+   "cause": null,
+   "last_seen": 1796310032685,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1021,-83.7481",
+   "utility": "Georgia Power",
+   "lat": 34.10212,
+   "lon": -83.7481,
+   "county": "Jackson",
+   "location": "Brighton Park Circle near Hoschton (30517)",
+   "first_seen": 1796310032685,
+   "customers": 4,
+   "start": 1796310032685,
+   "cause": null,
+   "last_seen": 1796310032685,
+   "cleared": null
+  },
   {
    "key": "gapower:33.6085,-83.0757",
    "utility": "Georgia Power",
@@ -12,7 +54,7 @@
    "customers": 7,
    "start": 1796309379763,
    "cause": null,
-   "last_seen": 1796309418482,
+   "last_seen": 1796310032685,
    "cleared": null
   },
   {
@@ -26,7 +68,7 @@
    "customers": 6,
    "start": 1796309379763,
    "cause": null,
-   "last_seen": 1796309418482,
+   "last_seen": 1796310032685,
    "cleared": null
   },
   {
@@ -40,7 +82,7 @@
    "customers": 1,
    "start": 1796308906000,
    "cause": "Planned",
-   "last_seen": 1796309418482,
+   "last_seen": 1796310032685,
    "cleared": null
   },
   {
@@ -54,7 +96,7 @@
    "customers": 4,
    "start": 1796308224728,
    "cause": null,
-   "last_seen": 1796309418482,
+   "last_seen": 1796310032685,
    "cleared": null
   },
   {
@@ -68,7 +110,7 @@
    "customers": 1,
    "start": 1796306625000,
    "cause": null,
-   "last_seen": 1796309418482,
+   "last_seen": 1796310032685,
    "cleared": null
   },
   {
@@ -82,7 +124,7 @@
    "customers": 4,
    "start": 1796305216737,
    "cause": null,
-   "last_seen": 1796309418482,
+   "last_seen": 1796310032685,
    "cleared": null
   },
   {
@@ -562,20 +604,6 @@
    "cleared": 1796230218100
   },
   {
-   "key": "gapower:33.9240,-83.3194",
-   "utility": "Georgia Power",
-   "lat": 33.92403,
-   "lon": -83.31935,
-   "county": "Clarke",
-   "location": "Cedar Creek Drive near Athens (30605)",
-   "first_seen": 1796218818558,
-   "customers": 4,
-   "start": 1796218818558,
-   "cause": null,
-   "last_seen": 1796222417524,
-   "cleared": 1796223018737
-  },
-  {
    "key": "gapower:33.9577,-83.4056",
    "utility": "Georgia Power",
    "lat": 33.95766,
@@ -595,33 +623,31 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796309418482,
+   "last_ok": 1796310032685,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796309418482
+   "last_ok": 1796310032685
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796309418482,
+   "last_ok": 1796310032685,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "7 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796309418482
+   "last_ok": 1796310032685
   }
  },
  "skipped": {
-  "gapower:34.3268,-83.8322": 1796223018737,
-  "gapower:34.3195,-83.8267": 1796223628658,
   "gapower:33.9959,-83.9092": 1796224217665,
   "gapower:34.2772,-83.5384": 1796226020785,
   "walton:C1209188": 1796229022567,
@@ -646,6 +672,7 @@
   "gapower:33.5312,-83.2825": 1796306426462,
   "gapower:34.3344,-83.7997": 1796307017184,
   "gapower:34.3349,-83.7990": 1796307017184,
-  "gapower:34.3180,-83.8253": 1796308824094
+  "gapower:34.3180,-83.8253": 1796308824094,
+  "gapower:33.9620,-83.9493": 1796310032685
  }
 }
