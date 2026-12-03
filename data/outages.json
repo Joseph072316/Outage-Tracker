@@ -1,6 +1,48 @@
 {
- "checked": 1796308824094,
+ "checked": 1796309379763,
  "outages": [
+  {
+   "key": "gapower:33.6085,-83.0757",
+   "utility": "Georgia Power",
+   "lat": 33.60852,
+   "lon": -83.07575,
+   "county": "Greene",
+   "location": "Hillcrest Drive near Union Point (30669)",
+   "first_seen": 1796309379763,
+   "customers": 7,
+   "start": 1796309379763,
+   "cause": null,
+   "last_seen": 1796309379763,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9162,-83.3777",
+   "utility": "Georgia Power",
+   "lat": 33.91624,
+   "lon": -83.37765,
+   "county": "Clarke",
+   "location": "South Milledge Avenue near Athens (30605)",
+   "first_seen": 1796309379763,
+   "customers": 6,
+   "start": 1796309379763,
+   "cause": null,
+   "last_seen": 1796309379763,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607866",
+   "utility": "Jackson EMC",
+   "lat": 34.24391452779497,
+   "lon": -83.32706101321578,
+   "county": "Madison",
+   "location": "near Alvin",
+   "first_seen": 1796309379763,
+   "customers": 1,
+   "start": 1796308906000,
+   "cause": "Planned",
+   "last_seen": 1796309379763,
+   "cleared": null
+  },
   {
    "key": "gapower:34.1793,-83.7019",
    "utility": "Georgia Power",
@@ -12,7 +54,7 @@
    "customers": 4,
    "start": 1796308224728,
    "cause": null,
-   "last_seen": 1796308824094,
+   "last_seen": 1796309379763,
    "cleared": null
   },
   {
@@ -26,7 +68,7 @@
    "customers": 1,
    "start": 1796306625000,
    "cause": null,
-   "last_seen": 1796308824094,
+   "last_seen": 1796309379763,
    "cleared": null
   },
   {
@@ -40,7 +82,7 @@
    "customers": 4,
    "start": 1796305216737,
    "cause": null,
-   "last_seen": 1796308824094,
+   "last_seen": 1796309379763,
    "cleared": null
   },
   {
@@ -552,29 +594,29 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796308824094,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796309379763,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796308824094
+   "last_ok": 1796309379763
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796308824094,
+   "last_ok": 1796309379763,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796308824094
+   "last_ok": 1796309379763
   }
  },
  "skipped": {
