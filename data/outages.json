@@ -1,5 +1,5 @@
 {
- "checked": 1796301616748,
+ "checked": 1796302215954,
  "outages": [
   {
    "key": "gapower:34.2904,-83.6257",
@@ -525,20 +525,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796301616748,
+   "last_ok": 1796302215954,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796301616748
+   "last_ok": 1796302215954
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796301616748,
+   "last_ok": 1796302215954,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -546,11 +546,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796301616748
+   "last_ok": 1796302215954
   }
  },
  "skipped": {
-  "gapower:34.3112,-83.7708": 1796215217763,
   "gapower:33.6100,-83.9053": 1796217617648,
   "gapower:34.3189,-83.8266": 1796217617648,
   "gapower:34.2759,-83.8376": 1796218818558,
