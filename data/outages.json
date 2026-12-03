@@ -1,5 +1,5 @@
 {
- "checked": 1796323818709,
+ "checked": 1796324426672,
  "outages": [
   {
    "key": "gapower:33.9696,-83.3671",
@@ -12,7 +12,7 @@
    "customers": 6,
    "start": 1796323818709,
    "cause": null,
-   "last_seen": 1796323818709,
+   "last_seen": 1796324426672,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796323818709,
    "cause": null,
-   "last_seen": 1796323818709,
+   "last_seen": 1796324426672,
    "cleared": null
   },
   {
@@ -40,21 +40,7 @@
    "customers": 101,
    "start": 1796318417541,
    "cause": null,
-   "last_seen": 1796323818709,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607881",
-   "utility": "Jackson EMC",
-   "lat": 34.1458799527573,
-   "lon": -83.33343905173392,
-   "county": "Madison",
-   "location": "Adams Clarke Road near Rogers (30530)",
-   "first_seen": 1796318417541,
-   "customers": 1,
-   "start": 1796318092000,
-   "cause": "Planned",
-   "last_seen": 1796323818709,
+   "last_seen": 1796324426672,
    "cleared": null
   },
   {
@@ -68,21 +54,7 @@
    "customers": 6,
    "start": 1796316018948,
    "cause": null,
-   "last_seen": 1796323818709,
-   "cleared": null
-  },
-  {
-   "key": "jackson:607870",
-   "utility": "Jackson EMC",
-   "lat": 34.11461929299535,
-   "lon": -83.29038280016007,
-   "county": "Madison",
-   "location": "Wedgewood Drive (30647)",
-   "first_seen": 1796312417403,
-   "customers": 1,
-   "start": 1796311609000,
-   "cause": "Planned",
-   "last_seen": 1796323818709,
+   "last_seen": 1796324426672,
    "cleared": null
   },
   {
@@ -96,7 +68,7 @@
    "customers": 6,
    "start": 1796309379763,
    "cause": null,
-   "last_seen": 1796323818709,
+   "last_seen": 1796324426672,
    "cleared": null
   },
   {
@@ -110,7 +82,7 @@
    "customers": 4,
    "start": 1796305216737,
    "cause": null,
-   "last_seen": 1796323818709,
+   "last_seen": 1796324426672,
    "cleared": null
   },
   {
@@ -168,6 +140,20 @@
    "cause": null,
    "last_seen": 1796319617981,
    "cleared": 1796320218424
+  },
+  {
+   "key": "jackson:607881",
+   "utility": "Jackson EMC",
+   "lat": 34.1458799527573,
+   "lon": -83.33343905173392,
+   "county": "Madison",
+   "location": "Adams Clarke Road near Rogers (30530)",
+   "first_seen": 1796318417541,
+   "customers": 1,
+   "start": 1796318092000,
+   "cause": "Planned",
+   "last_seen": 1796323818709,
+   "cleared": 1796324426672
   },
   {
    "key": "gapower:33.9263,-83.3442",
@@ -294,6 +280,20 @@
    "cause": "Planned",
    "last_seen": 1796315423557,
    "cleared": 1796316018948
+  },
+  {
+   "key": "jackson:607870",
+   "utility": "Jackson EMC",
+   "lat": 34.11461929299535,
+   "lon": -83.29038280016007,
+   "county": "Madison",
+   "location": "Wedgewood Drive (30647)",
+   "first_seen": 1796312417403,
+   "customers": 1,
+   "start": 1796311609000,
+   "cause": "Planned",
+   "last_seen": 1796323818709,
+   "cleared": 1796324426672
   },
   {
    "key": "walton:C1209211",
@@ -720,21 +720,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796323818709,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796324426672,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796323818709
+   "last_ok": 1796324426672
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796323818709,
+   "last_ok": 1796324426672,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -742,7 +742,7 @@
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796323818709
+   "last_ok": 1796324426672
   }
  },
  "skipped": {
