@@ -1,5 +1,5 @@
 {
- "checked": 1796318417541,
+ "checked": 1796319023920,
  "outages": [
   {
    "key": "gapower:33.9846,-83.4009",
@@ -12,7 +12,7 @@
    "customers": 101,
    "start": 1796318417541,
    "cause": null,
-   "last_seen": 1796318417541,
+   "last_seen": 1796319023920,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796318092000,
    "cause": "Planned",
-   "last_seen": 1796318417541,
+   "last_seen": 1796319023920,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796316018948,
    "cause": null,
-   "last_seen": 1796318417541,
+   "last_seen": 1796319023920,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 6,
    "start": 1796316018948,
    "cause": null,
-   "last_seen": 1796318417541,
+   "last_seen": 1796319023920,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1796313233387,
    "cause": null,
-   "last_seen": 1796318417541,
+   "last_seen": 1796319023920,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1796313017337,
    "cause": null,
-   "last_seen": 1796318417541,
+   "last_seen": 1796319023920,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 1,
    "start": 1796311609000,
    "cause": "Planned",
-   "last_seen": 1796318417541,
+   "last_seen": 1796319023920,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1796310032685,
    "cause": null,
-   "last_seen": 1796318417541,
+   "last_seen": 1796319023920,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 6,
    "start": 1796309379763,
    "cause": null,
-   "last_seen": 1796318417541,
+   "last_seen": 1796319023920,
    "cleared": null
   },
   {
@@ -672,20 +672,6 @@
    "cause": null,
    "last_seen": 1796245227375,
    "cleared": 1796245817206
-  },
-  {
-   "key": "jackson:607792",
-   "utility": "Jackson EMC",
-   "lat": 34.1074196731697,
-   "lon": -83.43488579678365,
-   "county": "Jackson",
-   "location": "Main Street near Nicholson (30565)",
-   "first_seen": 1796221829770,
-   "customers": 1,
-   "start": 1796221743125,
-   "cause": null,
-   "last_seen": 1796232018520,
-   "cleared": 1796232621841
   }
  ],
  "sources": {
@@ -693,20 +679,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796318417541,
+   "last_ok": 1796319023920,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796318417541
+   "last_ok": 1796319023920
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796318417541,
+   "last_ok": 1796319023920,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -714,11 +700,10 @@
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796318417541
+   "last_ok": 1796319023920
   }
  },
  "skipped": {
-  "gapower:34.3256,-83.8421": 1796232018520,
   "gapower:34.2780,-83.1412": 1796233220385,
   "gapower:34.1926,-83.9195": 1796233220385,
   "gapower:33.6416,-83.4523": 1796233818783,
