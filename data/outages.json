@@ -1,5 +1,5 @@
 {
- "checked": 1796328026187,
+ "checked": 1796328618895,
  "outages": [
   {
    "key": "gapower:33.9262,-83.3431",
@@ -12,7 +12,77 @@
    "customers": 4,
    "start": 1796327417261,
    "cause": null,
-   "last_seen": 1796328026187,
+   "last_seen": 1796328618895,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9385,-83.3027",
+   "utility": "Georgia Power",
+   "lat": 33.93853,
+   "lon": -83.30272,
+   "county": "Clarke",
+   "location": "Honeysuckle Court near Athens (30683)",
+   "first_seen": 1796326222518,
+   "customers": 4,
+   "start": 1796326222518,
+   "cause": null,
+   "last_seen": 1796328618895,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9696,-83.3671",
+   "utility": "Georgia Power",
+   "lat": 33.96956,
+   "lon": -83.3671,
+   "county": "Clarke",
+   "location": "Strickland Avenue near Athens (30601)",
+   "first_seen": 1796323818709,
+   "customers": 6,
+   "start": 1796323818709,
+   "cause": null,
+   "last_seen": 1796328618895,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9798,-83.4295",
+   "utility": "Georgia Power",
+   "lat": 33.9798,
+   "lon": -83.42953,
+   "county": "Clarke",
+   "location": "Lakeshore Drive near Athens (30606)",
+   "first_seen": 1796323818709,
+   "customers": 4,
+   "start": 1796323818709,
+   "cause": null,
+   "last_seen": 1796328618895,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9846,-83.4009",
+   "utility": "Georgia Power",
+   "lat": 33.98462,
+   "lon": -83.40087,
+   "county": "Clarke",
+   "location": "Town Square Court near Athens (30607)",
+   "first_seen": 1796318417541,
+   "customers": 101,
+   "start": 1796318417541,
+   "cause": null,
+   "last_seen": 1796328618895,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9513,-83.5114",
+   "utility": "Georgia Power",
+   "lat": 33.95134,
+   "lon": -83.51138,
+   "county": "Clarke",
+   "location": "Huff Lake Road near Athens (30622)",
+   "first_seen": 1796305216737,
+   "customers": 4,
+   "start": 1796305216737,
+   "cause": null,
+   "last_seen": 1796328618895,
    "cleared": null
   },
   {
@@ -27,77 +97,7 @@
    "start": 1796326955000,
    "cause": null,
    "last_seen": 1796328026187,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9385,-83.3027",
-   "utility": "Georgia Power",
-   "lat": 33.93853,
-   "lon": -83.30272,
-   "county": "Clarke",
-   "location": "Honeysuckle Court near Athens (30683)",
-   "first_seen": 1796326222518,
-   "customers": 4,
-   "start": 1796326222518,
-   "cause": null,
-   "last_seen": 1796328026187,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9696,-83.3671",
-   "utility": "Georgia Power",
-   "lat": 33.96956,
-   "lon": -83.3671,
-   "county": "Clarke",
-   "location": "Strickland Avenue near Athens (30601)",
-   "first_seen": 1796323818709,
-   "customers": 6,
-   "start": 1796323818709,
-   "cause": null,
-   "last_seen": 1796328026187,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9798,-83.4295",
-   "utility": "Georgia Power",
-   "lat": 33.9798,
-   "lon": -83.42953,
-   "county": "Clarke",
-   "location": "Lakeshore Drive near Athens (30606)",
-   "first_seen": 1796323818709,
-   "customers": 4,
-   "start": 1796323818709,
-   "cause": null,
-   "last_seen": 1796328026187,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9846,-83.4009",
-   "utility": "Georgia Power",
-   "lat": 33.98462,
-   "lon": -83.40087,
-   "county": "Clarke",
-   "location": "Town Square Court near Athens (30607)",
-   "first_seen": 1796318417541,
-   "customers": 101,
-   "start": 1796318417541,
-   "cause": null,
-   "last_seen": 1796328026187,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9513,-83.5114",
-   "utility": "Georgia Power",
-   "lat": 33.95134,
-   "lon": -83.51138,
-   "county": "Clarke",
-   "location": "Huff Lake Road near Athens (30622)",
-   "first_seen": 1796305216737,
-   "customers": 4,
-   "start": 1796305216737,
-   "cause": null,
-   "last_seen": 1796328026187,
-   "cleared": null
+   "cleared": 1796328618895
   },
   {
    "key": "gapower:34.0998,-83.7694",
@@ -678,21 +678,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796328026187,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796328618895,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796328026187
+   "last_ok": 1796328618895
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796328026187,
+   "last_ok": 1796328618895,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -700,7 +700,7 @@
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796328026187
+   "last_ok": 1796328618895
   }
  },
  "skipped": {
