@@ -1,5 +1,5 @@
 {
- "checked": 1796310616822,
+ "checked": 1796311218002,
  "outages": [
   {
    "key": "walton:C1209211",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796310616822,
    "cause": null,
-   "last_seen": 1796310616822,
+   "last_seen": 1796311218002,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796310032685,
    "cause": null,
-   "last_seen": 1796310616822,
+   "last_seen": 1796311218002,
    "cleared": null
   },
   {
@@ -40,7 +40,63 @@
    "customers": 4,
    "start": 1796310032685,
    "cause": null,
-   "last_seen": 1796310616822,
+   "last_seen": 1796311218002,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6085,-83.0757",
+   "utility": "Georgia Power",
+   "lat": 33.60852,
+   "lon": -83.07575,
+   "county": "Greene",
+   "location": "Hillcrest Drive near Union Point (30669)",
+   "first_seen": 1796309379763,
+   "customers": 7,
+   "start": 1796309379763,
+   "cause": null,
+   "last_seen": 1796311218002,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9162,-83.3777",
+   "utility": "Georgia Power",
+   "lat": 33.91624,
+   "lon": -83.37765,
+   "county": "Clarke",
+   "location": "South Milledge Avenue near Athens (30605)",
+   "first_seen": 1796309379763,
+   "customers": 6,
+   "start": 1796309379763,
+   "cause": null,
+   "last_seen": 1796311218002,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1793,-83.7019",
+   "utility": "Georgia Power",
+   "lat": 34.17932,
+   "lon": -83.70188,
+   "county": "Jackson",
+   "location": "North Old Gainesville Highway near Pendergrass (30575)",
+   "first_seen": 1796308224728,
+   "customers": 4,
+   "start": 1796308224728,
+   "cause": null,
+   "last_seen": 1796311218002,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9513,-83.5114",
+   "utility": "Georgia Power",
+   "lat": 33.95134,
+   "lon": -83.51138,
+   "county": "Clarke",
+   "location": "Huff Lake Road near Athens (30622)",
+   "first_seen": 1796305216737,
+   "customers": 4,
+   "start": 1796305216737,
+   "cause": null,
+   "last_seen": 1796311218002,
    "cleared": null
   },
   {
@@ -55,63 +111,7 @@
    "start": 1796310032685,
    "cause": null,
    "last_seen": 1796310616822,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6085,-83.0757",
-   "utility": "Georgia Power",
-   "lat": 33.60852,
-   "lon": -83.07575,
-   "county": "Greene",
-   "location": "Hillcrest Drive near Union Point (30669)",
-   "first_seen": 1796309379763,
-   "customers": 7,
-   "start": 1796309379763,
-   "cause": null,
-   "last_seen": 1796310616822,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9162,-83.3777",
-   "utility": "Georgia Power",
-   "lat": 33.91624,
-   "lon": -83.37765,
-   "county": "Clarke",
-   "location": "South Milledge Avenue near Athens (30605)",
-   "first_seen": 1796309379763,
-   "customers": 6,
-   "start": 1796309379763,
-   "cause": null,
-   "last_seen": 1796310616822,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1793,-83.7019",
-   "utility": "Georgia Power",
-   "lat": 34.17932,
-   "lon": -83.70188,
-   "county": "Jackson",
-   "location": "North Old Gainesville Highway near Pendergrass (30575)",
-   "first_seen": 1796308224728,
-   "customers": 4,
-   "start": 1796308224728,
-   "cause": null,
-   "last_seen": 1796310616822,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9513,-83.5114",
-   "utility": "Georgia Power",
-   "lat": 33.95134,
-   "lon": -83.51138,
-   "county": "Clarke",
-   "location": "Huff Lake Road near Athens (30622)",
-   "first_seen": 1796305216737,
-   "customers": 4,
-   "start": 1796305216737,
-   "cause": null,
-   "last_seen": 1796310616822,
-   "cleared": null
+   "cleared": 1796311218002
   },
   {
    "key": "jackson:607866",
@@ -637,32 +637,31 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796310616822,
+   "last_ok": 1796311218002,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796310616822
+   "last_ok": 1796311218002
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796310616822,
+   "last_ok": 1796311218002,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
+   "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796310616822
+   "last_ok": 1796311218002
   }
  },
  "skipped": {
-  "gapower:33.9959,-83.9092": 1796224217665,
   "gapower:34.2772,-83.5384": 1796226020785,
   "walton:C1209188": 1796229022567,
   "gapower:34.3245,-83.8401": 1796229617822,
@@ -688,6 +687,8 @@
   "gapower:34.3349,-83.7990": 1796307017184,
   "gapower:34.3180,-83.8253": 1796308824094,
   "gapower:33.9620,-83.9493": 1796310032685,
-  "gapower:33.9938,-83.7482": 1796310616822
+  "gapower:33.9938,-83.7482": 1796310616822,
+  "gapower:34.2890,-83.8510": 1796311218002,
+  "gapower:34.3161,-83.8195": 1796311218002
  }
 }
