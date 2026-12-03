@@ -1,20 +1,6 @@
 {
- "checked": 1796264416428,
+ "checked": 1796265020702,
  "outages": [
-  {
-   "key": "walton:C1209203",
-   "utility": "Walton EMC",
-   "lat": 33.783483637966604,
-   "lon": -83.84380055228674,
-   "county": "Walton",
-   "location": "Floye Drive near Youth (30052)",
-   "first_seen": 1796249418328,
-   "customers": 1,
-   "start": 1796249418328,
-   "cause": null,
-   "last_seen": 1796264416428,
-   "cleared": null
-  },
   {
    "key": "jackson:607854",
    "utility": "Jackson EMC",
@@ -42,6 +28,20 @@
    "cause": null,
    "last_seen": 1796253016456,
    "cleared": 1796253616642
+  },
+  {
+   "key": "walton:C1209203",
+   "utility": "Walton EMC",
+   "lat": 33.783483637966604,
+   "lon": -83.84380055228674,
+   "county": "Walton",
+   "location": "Floye Drive near Youth (30052)",
+   "first_seen": 1796249418328,
+   "customers": 1,
+   "start": 1796249418328,
+   "cause": null,
+   "last_seen": 1796264416428,
+   "cleared": 1796265020702
   },
   {
    "key": "walton:C1209201",
@@ -497,27 +497,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796264416428,
+   "last_ok": 1796265020702,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796264416428
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796265020702
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796264416428
+   "last_ok": 1796265020702
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796264416428
+   "last_ok": 1796265020702
   }
  },
  "skipped": {
