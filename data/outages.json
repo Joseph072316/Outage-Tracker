@@ -1,20 +1,6 @@
 {
- "checked": 1796335225962,
+ "checked": 1796335817235,
  "outages": [
-  {
-   "key": "jackson:607902",
-   "utility": "Jackson EMC",
-   "lat": 34.05595580051002,
-   "lon": -83.46379358263064,
-   "county": "Jackson",
-   "location": "Timber Ridge Drive (30607)",
-   "first_seen": 1796335225962,
-   "customers": 1,
-   "start": 1796334841258,
-   "cause": null,
-   "last_seen": 1796335225962,
-   "cleared": null
-  },
   {
    "key": "walton:C1209228",
    "utility": "Walton EMC",
@@ -26,7 +12,7 @@
    "customers": 1,
    "start": 1796330418380,
    "cause": null,
-   "last_seen": 1796335225962,
+   "last_seen": 1796335817235,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 101,
    "start": 1796318417541,
    "cause": null,
-   "last_seen": 1796335225962,
+   "last_seen": 1796335817235,
    "cleared": null
   },
   {
@@ -54,8 +40,22 @@
    "customers": 4,
    "start": 1796305216737,
    "cause": null,
-   "last_seen": 1796335225962,
+   "last_seen": 1796335817235,
    "cleared": null
+  },
+  {
+   "key": "jackson:607902",
+   "utility": "Jackson EMC",
+   "lat": 34.05595580051002,
+   "lon": -83.46379358263064,
+   "county": "Jackson",
+   "location": "Timber Ridge Drive (30607)",
+   "first_seen": 1796335225962,
+   "customers": 1,
+   "start": 1796334841258,
+   "cause": null,
+   "last_seen": 1796335225962,
+   "cleared": 1796335817235
   },
   {
    "key": "jackson:607900",
@@ -608,21 +608,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796335225962,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796335817235,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796335225962
+   "last_ok": 1796335817235
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796335225962,
+   "last_ok": 1796335817235,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -630,11 +630,10 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796335225962
+   "last_ok": 1796335817235
   }
  },
  "skipped": {
-  "walton:C1209202": 1796248826988,
   "gapower:34.3194,-83.8194": 1796253016456,
   "gapower:34.3209,-83.8212": 1796253016456,
   "walton:C1209206": 1796256616339,
