@@ -1,5 +1,5 @@
 {
- "checked": 1796331017657,
+ "checked": 1796331632745,
  "outages": [
   {
    "key": "walton:C1209228",
@@ -12,7 +12,63 @@
    "customers": 1,
    "start": 1796330418380,
    "cause": null,
-   "last_seen": 1796331017657,
+   "last_seen": 1796331632745,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9696,-83.3671",
+   "utility": "Georgia Power",
+   "lat": 33.96956,
+   "lon": -83.3671,
+   "county": "Clarke",
+   "location": "Strickland Avenue near Athens (30601)",
+   "first_seen": 1796323818709,
+   "customers": 6,
+   "start": 1796323818709,
+   "cause": null,
+   "last_seen": 1796331632745,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9798,-83.4295",
+   "utility": "Georgia Power",
+   "lat": 33.9798,
+   "lon": -83.42953,
+   "county": "Clarke",
+   "location": "Lakeshore Drive near Athens (30606)",
+   "first_seen": 1796323818709,
+   "customers": 4,
+   "start": 1796323818709,
+   "cause": null,
+   "last_seen": 1796331632745,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9846,-83.4009",
+   "utility": "Georgia Power",
+   "lat": 33.98462,
+   "lon": -83.40087,
+   "county": "Clarke",
+   "location": "Town Square Court near Athens (30607)",
+   "first_seen": 1796318417541,
+   "customers": 101,
+   "start": 1796318417541,
+   "cause": null,
+   "last_seen": 1796331632745,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9513,-83.5114",
+   "utility": "Georgia Power",
+   "lat": 33.95134,
+   "lon": -83.51138,
+   "county": "Clarke",
+   "location": "Huff Lake Road near Athens (30622)",
+   "first_seen": 1796305216737,
+   "customers": 4,
+   "start": 1796305216737,
+   "cause": null,
+   "last_seen": 1796331632745,
    "cleared": null
   },
   {
@@ -27,63 +83,7 @@
    "start": 1796327417261,
    "cause": null,
    "last_seen": 1796331017657,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9696,-83.3671",
-   "utility": "Georgia Power",
-   "lat": 33.96956,
-   "lon": -83.3671,
-   "county": "Clarke",
-   "location": "Strickland Avenue near Athens (30601)",
-   "first_seen": 1796323818709,
-   "customers": 6,
-   "start": 1796323818709,
-   "cause": null,
-   "last_seen": 1796331017657,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9798,-83.4295",
-   "utility": "Georgia Power",
-   "lat": 33.9798,
-   "lon": -83.42953,
-   "county": "Clarke",
-   "location": "Lakeshore Drive near Athens (30606)",
-   "first_seen": 1796323818709,
-   "customers": 4,
-   "start": 1796323818709,
-   "cause": null,
-   "last_seen": 1796331017657,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9846,-83.4009",
-   "utility": "Georgia Power",
-   "lat": 33.98462,
-   "lon": -83.40087,
-   "county": "Clarke",
-   "location": "Town Square Court near Athens (30607)",
-   "first_seen": 1796318417541,
-   "customers": 101,
-   "start": 1796318417541,
-   "cause": null,
-   "last_seen": 1796331017657,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9513,-83.5114",
-   "utility": "Georgia Power",
-   "lat": 33.95134,
-   "lon": -83.51138,
-   "county": "Clarke",
-   "location": "Huff Lake Road near Athens (30622)",
-   "first_seen": 1796305216737,
-   "customers": 4,
-   "start": 1796305216737,
-   "cause": null,
-   "last_seen": 1796331017657,
-   "cleared": null
+   "cleared": 1796331632745
   },
   {
    "key": "jackson:607893",
@@ -679,28 +679,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796331017657,
+   "last_ok": 1796331632745,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796331017657
+   "last_ok": 1796331632745
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796331017657,
+   "last_ok": 1796331632745,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796331017657
+   "last_ok": 1796331632745
   }
  },
  "skipped": {
