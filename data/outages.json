@@ -1,5 +1,5 @@
 {
- "checked": 1796327417261,
+ "checked": 1796328026187,
  "outages": [
   {
    "key": "gapower:33.9262,-83.3431",
@@ -12,7 +12,21 @@
    "customers": 4,
    "start": 1796327417261,
    "cause": null,
-   "last_seen": 1796327417261,
+   "last_seen": 1796328026187,
+   "cleared": null
+  },
+  {
+   "key": "jackson:607893",
+   "utility": "Jackson EMC",
+   "lat": 34.10790313790747,
+   "lon": -83.20774677716241,
+   "county": "Madison",
+   "location": "Colbert-Danielsville Road near Danielsville (30628)",
+   "first_seen": 1796328026187,
+   "customers": 105,
+   "start": 1796326955000,
+   "cause": null,
+   "last_seen": 1796328026187,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796326222518,
    "cause": null,
-   "last_seen": 1796327417261,
+   "last_seen": 1796328026187,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 6,
    "start": 1796323818709,
    "cause": null,
-   "last_seen": 1796327417261,
+   "last_seen": 1796328026187,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1796323818709,
    "cause": null,
-   "last_seen": 1796327417261,
+   "last_seen": 1796328026187,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 101,
    "start": 1796318417541,
    "cause": null,
-   "last_seen": 1796327417261,
+   "last_seen": 1796328026187,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 4,
    "start": 1796305216737,
    "cause": null,
-   "last_seen": 1796327417261,
+   "last_seen": 1796328026187,
    "cleared": null
   },
   {
@@ -604,20 +618,6 @@
    "cleared": 1796244616614
   },
   {
-   "key": "gapower:33.9231,-83.2120",
-   "utility": "Georgia Power",
-   "lat": 33.92311,
-   "lon": -83.21201,
-   "county": "Oglethorpe",
-   "location": "Meyer Farm Road near Arnoldsville (30683)",
-   "first_seen": 1796238617972,
-   "customers": 4,
-   "start": 1796238617972,
-   "cause": null,
-   "last_seen": 1796240417887,
-   "cleared": 1796241017515
-  },
-  {
    "key": "walton:C1209192",
    "utility": "Walton EMC",
    "lat": 33.806410247943404,
@@ -678,21 +678,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796327417261,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796328026187,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796327417261
+   "last_ok": 1796328026187
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796327417261,
+   "last_ok": 1796328026187,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -700,11 +700,10 @@
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796327417261
+   "last_ok": 1796328026187
   }
  },
  "skipped": {
-  "gapower:33.5790,-83.4804": 1796241625417,
   "gapower:34.0078,-83.8987": 1796246419069,
   "walton:C1209202": 1796248826988,
   "gapower:34.3194,-83.8194": 1796253016456,
