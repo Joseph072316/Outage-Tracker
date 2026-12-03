@@ -1,6 +1,20 @@
 {
- "checked": 1796329828706,
+ "checked": 1796330418380,
  "outages": [
+  {
+   "key": "walton:C1209228",
+   "utility": "Walton EMC",
+   "lat": 33.78823843092596,
+   "lon": -83.67610494753099,
+   "county": "Walton",
+   "location": "Crystal Brook Way (30655)",
+   "first_seen": 1796330418380,
+   "customers": 1,
+   "start": 1796330418380,
+   "cause": null,
+   "last_seen": 1796330418380,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9262,-83.3431",
    "utility": "Georgia Power",
@@ -12,21 +26,7 @@
    "customers": 4,
    "start": 1796327417261,
    "cause": null,
-   "last_seen": 1796329828706,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9385,-83.3027",
-   "utility": "Georgia Power",
-   "lat": 33.93853,
-   "lon": -83.30272,
-   "county": "Clarke",
-   "location": "Honeysuckle Court near Athens (30683)",
-   "first_seen": 1796326222518,
-   "customers": 4,
-   "start": 1796326222518,
-   "cause": null,
-   "last_seen": 1796329828706,
+   "last_seen": 1796330418380,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 6,
    "start": 1796323818709,
    "cause": null,
-   "last_seen": 1796329828706,
+   "last_seen": 1796330418380,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796323818709,
    "cause": null,
-   "last_seen": 1796329828706,
+   "last_seen": 1796330418380,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 101,
    "start": 1796318417541,
    "cause": null,
-   "last_seen": 1796329828706,
+   "last_seen": 1796330418380,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1796305216737,
    "cause": null,
-   "last_seen": 1796329828706,
+   "last_seen": 1796330418380,
    "cleared": null
   },
   {
@@ -98,6 +98,20 @@
    "cause": null,
    "last_seen": 1796328026187,
    "cleared": 1796328618895
+  },
+  {
+   "key": "gapower:33.9385,-83.3027",
+   "utility": "Georgia Power",
+   "lat": 33.93853,
+   "lon": -83.30272,
+   "county": "Clarke",
+   "location": "Honeysuckle Court near Athens (30683)",
+   "first_seen": 1796326222518,
+   "customers": 4,
+   "start": 1796326222518,
+   "cause": null,
+   "last_seen": 1796329828706,
+   "cleared": 1796330418380
   },
   {
    "key": "gapower:34.0998,-83.7694",
@@ -679,28 +693,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796329828706,
+   "last_ok": 1796330418380,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796329828706
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796330418380
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796329828706,
+   "last_ok": 1796330418380,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796329828706
+   "last_ok": 1796330418380
   }
  },
  "skipped": {
