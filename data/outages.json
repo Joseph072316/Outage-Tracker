@@ -1,5 +1,5 @@
 {
- "checked": 1796262016303,
+ "checked": 1796262617887,
  "outages": [
   {
    "key": "walton:C1209203",
@@ -12,21 +12,7 @@
    "customers": 1,
    "start": 1796249418328,
    "cause": null,
-   "last_seen": 1796262016303,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1209201",
-   "utility": "Walton EMC",
-   "lat": 33.94686442923498,
-   "lon": -83.47378802582864,
-   "county": "Clarke",
-   "location": "Callaway Drive near Athens (30622)",
-   "first_seen": 1796248217448,
-   "customers": 1,
-   "start": 1796248217448,
-   "cause": null,
-   "last_seen": 1796262016303,
+   "last_seen": 1796262617887,
    "cleared": null
   },
   {
@@ -56,6 +42,20 @@
    "cause": null,
    "last_seen": 1796253016456,
    "cleared": 1796253616642
+  },
+  {
+   "key": "walton:C1209201",
+   "utility": "Walton EMC",
+   "lat": 33.94686442923498,
+   "lon": -83.47378802582864,
+   "county": "Clarke",
+   "location": "Callaway Drive near Athens (30622)",
+   "first_seen": 1796248217448,
+   "customers": 1,
+   "start": 1796248217448,
+   "cause": null,
+   "last_seen": 1796262016303,
+   "cleared": 1796262617887
   },
   {
    "key": "jackson:607850",
@@ -497,27 +497,27 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796262016303,
+   "last_ok": 1796262617887,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796262016303
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796262617887
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796262016303
+   "last_ok": 1796262617887
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796262016303
+   "last_ok": 1796262617887
   }
  },
  "skipped": {
