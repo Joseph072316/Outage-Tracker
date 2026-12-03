@@ -1,5 +1,5 @@
 {
- "checked": 1796340016153,
+ "checked": 1796340620579,
  "outages": [
   {
    "key": "walton:C1209228",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796330418380,
    "cause": null,
-   "last_seen": 1796340016153,
+   "last_seen": 1796340620579,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 101,
    "start": 1796318417541,
    "cause": null,
-   "last_seen": 1796340016153,
+   "last_seen": 1796340620579,
    "cleared": null
   },
   {
@@ -562,20 +562,6 @@
    "cleared": 1796259016311
   },
   {
-   "key": "walton:C1209204",
-   "utility": "Walton EMC",
-   "lat": 33.828750203568596,
-   "lon": -83.69615253876064,
-   "county": "Walton",
-   "location": "Gratis Road (30656)",
-   "first_seen": 1796251817537,
-   "customers": 1,
-   "start": 1796251817537,
-   "cause": null,
-   "last_seen": 1796253016456,
-   "cleared": 1796253616642
-  },
-  {
    "key": "walton:C1209203",
    "utility": "Walton EMC",
    "lat": 33.783483637966604,
@@ -602,20 +588,6 @@
    "cause": null,
    "last_seen": 1796262016303,
    "cleared": 1796262617887
-  },
-  {
-   "key": "jackson:607850",
-   "utility": "Jackson EMC",
-   "lat": 34.08784074952565,
-   "lon": -83.24132580248747,
-   "county": "Madison",
-   "location": "Christmas Circle",
-   "first_seen": 1796248826988,
-   "customers": 2,
-   "start": 1796247930000,
-   "cause": "Planned",
-   "last_seen": 1796253616642,
-   "cleared": 1796254220014
   }
  ],
  "sources": {
@@ -623,20 +595,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796340016153,
+   "last_ok": 1796340620579,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796340016153
+   "last_ok": 1796340620579
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796340016153,
+   "last_ok": 1796340620579,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -644,7 +616,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796340016153
+   "last_ok": 1796340620579
   }
  },
  "skipped": {
