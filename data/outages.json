@@ -1,5 +1,5 @@
 {
- "checked": 1796320828579,
+ "checked": 1796321417170,
  "outages": [
   {
    "key": "gapower:34.0995,-83.7697",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796320218424,
    "cause": null,
-   "last_seen": 1796320828579,
+   "last_seen": 1796321417170,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796320218424,
    "cause": null,
-   "last_seen": 1796320828579,
+   "last_seen": 1796321417170,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 101,
    "start": 1796318417541,
    "cause": null,
-   "last_seen": 1796320828579,
+   "last_seen": 1796321417170,
    "cleared": null
   },
   {
@@ -54,21 +54,7 @@
    "customers": 1,
    "start": 1796318092000,
    "cause": "Planned",
-   "last_seen": 1796320828579,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1209218",
-   "utility": "Walton EMC",
-   "lat": 33.77561853619611,
-   "lon": -83.89867543559852,
-   "county": "Walton",
-   "location": "Rabbit Farm Road (30052)",
-   "first_seen": 1796316018948,
-   "customers": 1,
-   "start": 1796316018948,
-   "cause": null,
-   "last_seen": 1796320828579,
+   "last_seen": 1796321417170,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 6,
    "start": 1796316018948,
    "cause": null,
-   "last_seen": 1796320828579,
+   "last_seen": 1796321417170,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 1,
    "start": 1796311609000,
    "cause": "Planned",
-   "last_seen": 1796320828579,
+   "last_seen": 1796321417170,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 4,
    "start": 1796310032685,
    "cause": null,
-   "last_seen": 1796320828579,
+   "last_seen": 1796321417170,
    "cleared": null
   },
   {
@@ -124,7 +110,7 @@
    "customers": 6,
    "start": 1796309379763,
    "cause": null,
-   "last_seen": 1796320828579,
+   "last_seen": 1796321417170,
    "cleared": null
   },
   {
@@ -138,7 +124,7 @@
    "customers": 4,
    "start": 1796305216737,
    "cause": null,
-   "last_seen": 1796320828579,
+   "last_seen": 1796321417170,
    "cleared": null
   },
   {
@@ -168,6 +154,20 @@
    "cause": null,
    "last_seen": 1796317817427,
    "cleared": 1796318417541
+  },
+  {
+   "key": "walton:C1209218",
+   "utility": "Walton EMC",
+   "lat": 33.77561853619611,
+   "lon": -83.89867543559852,
+   "county": "Walton",
+   "location": "Rabbit Farm Road (30052)",
+   "first_seen": 1796316018948,
+   "customers": 1,
+   "start": 1796316018948,
+   "cause": null,
+   "last_seen": 1796320828579,
+   "cleared": 1796321417170
   },
   {
    "key": "walton:C1209216",
@@ -721,20 +721,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796320828579,
+   "last_ok": 1796321417170,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796320828579
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796321417170
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796320828579,
+   "last_ok": 1796321417170,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -742,7 +742,7 @@
    "state": "ok",
    "message": "7 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796320828579
+   "last_ok": 1796321417170
   }
  },
  "skipped": {
