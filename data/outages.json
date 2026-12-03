@@ -1,5 +1,5 @@
 {
- "checked": 1796326222518,
+ "checked": 1796326816391,
  "outages": [
   {
    "key": "gapower:33.9385,-83.3027",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796326222518,
    "cause": null,
-   "last_seen": 1796326222518,
+   "last_seen": 1796326816391,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 6,
    "start": 1796323818709,
    "cause": null,
-   "last_seen": 1796326222518,
+   "last_seen": 1796326816391,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1796323818709,
    "cause": null,
-   "last_seen": 1796326222518,
+   "last_seen": 1796326816391,
    "cleared": null
   },
   {
@@ -54,21 +54,7 @@
    "customers": 101,
    "start": 1796318417541,
    "cause": null,
-   "last_seen": 1796326222518,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9212,-83.3183",
-   "utility": "Georgia Power",
-   "lat": 33.9212,
-   "lon": -83.31829,
-   "county": "Clarke",
-   "location": "Sandstone Drive near Athens (30605)",
-   "first_seen": 1796316018948,
-   "customers": 6,
-   "start": 1796316018948,
-   "cause": null,
-   "last_seen": 1796326222518,
+   "last_seen": 1796326816391,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 4,
    "start": 1796305216737,
    "cause": null,
-   "last_seen": 1796326222518,
+   "last_seen": 1796326816391,
    "cleared": null
   },
   {
@@ -168,6 +154,20 @@
    "cause": null,
    "last_seen": 1796317817427,
    "cleared": 1796318417541
+  },
+  {
+   "key": "gapower:33.9212,-83.3183",
+   "utility": "Georgia Power",
+   "lat": 33.9212,
+   "lon": -83.31829,
+   "county": "Clarke",
+   "location": "Sandstone Drive near Athens (30605)",
+   "first_seen": 1796316018948,
+   "customers": 6,
+   "start": 1796316018948,
+   "cause": null,
+   "last_seen": 1796326222518,
+   "cleared": 1796326816391
   },
   {
    "key": "walton:C1209218",
@@ -646,20 +646,6 @@
    "cleared": 1796247021756
   },
   {
-   "key": "jackson:607814",
-   "utility": "Jackson EMC",
-   "lat": 34.1124029463915,
-   "lon": -83.29282621773322,
-   "county": "Madison",
-   "location": "Moons Grove Church Road (30647)",
-   "first_seen": 1796228419481,
-   "customers": 1,
-   "start": 1796227402000,
-   "cause": "Planned",
-   "last_seen": 1796239218228,
-   "cleared": 1796239823066
-  },
-  {
    "key": "gapower:33.9128,-83.3429",
    "utility": "Georgia Power",
    "lat": 33.91276,
@@ -679,28 +665,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796326222518,
+   "last_ok": 1796326816391,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796326222518
+   "last_ok": 1796326816391
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796326222518,
+   "last_ok": 1796326816391,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796326222518
+   "last_ok": 1796326816391
   }
  },
  "skipped": {
