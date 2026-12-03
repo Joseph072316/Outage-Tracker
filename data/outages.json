@@ -1,5 +1,5 @@
 {
- "checked": 1796332217909,
+ "checked": 1796332824320,
  "outages": [
   {
    "key": "jackson:607900",
@@ -12,7 +12,7 @@
    "customers": 27,
    "start": 1796331331000,
    "cause": null,
-   "last_seen": 1796332217909,
+   "last_seen": 1796332824320,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796330418380,
    "cause": null,
-   "last_seen": 1796332217909,
+   "last_seen": 1796332824320,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 6,
    "start": 1796323818709,
    "cause": null,
-   "last_seen": 1796332217909,
+   "last_seen": 1796332824320,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 101,
    "start": 1796318417541,
    "cause": null,
-   "last_seen": 1796332217909,
+   "last_seen": 1796332824320,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1796305216737,
    "cause": null,
-   "last_seen": 1796332217909,
+   "last_seen": 1796332824320,
    "cleared": null
   },
   {
@@ -604,20 +604,6 @@
    "cleared": 1796248217448
   },
   {
-   "key": "jackson:607838",
-   "utility": "Jackson EMC",
-   "lat": 34.14964918922211,
-   "lon": -83.5388298583236,
-   "county": "Jackson",
-   "location": "Akers Road near Thyatira (30549)",
-   "first_seen": 1796243423920,
-   "customers": 1,
-   "start": 1796243015365,
-   "cause": null,
-   "last_seen": 1796245817206,
-   "cleared": 1796246419069
-  },
-  {
    "key": "walton:C1209192",
    "utility": "Walton EMC",
    "lat": 33.806410247943404,
@@ -665,20 +651,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796332217909,
+   "last_ok": 1796332824320,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796332217909
+   "last_ok": 1796332824320
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796332217909,
+   "last_ok": 1796332824320,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -686,11 +672,10 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796332217909
+   "last_ok": 1796332824320
   }
  },
  "skipped": {
-  "gapower:34.0078,-83.8987": 1796246419069,
   "walton:C1209202": 1796248826988,
   "gapower:34.3194,-83.8194": 1796253016456,
   "gapower:34.3209,-83.8212": 1796253016456,
