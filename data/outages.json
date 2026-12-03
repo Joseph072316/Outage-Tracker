@@ -1,6 +1,20 @@
 {
- "checked": 1796325617157,
+ "checked": 1796326222518,
  "outages": [
+  {
+   "key": "gapower:33.9385,-83.3027",
+   "utility": "Georgia Power",
+   "lat": 33.93853,
+   "lon": -83.30272,
+   "county": "Clarke",
+   "location": "Honeysuckle Court near Athens (30683)",
+   "first_seen": 1796326222518,
+   "customers": 4,
+   "start": 1796326222518,
+   "cause": null,
+   "last_seen": 1796326222518,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9696,-83.3671",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 6,
    "start": 1796323818709,
    "cause": null,
-   "last_seen": 1796325617157,
+   "last_seen": 1796326222518,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796323818709,
    "cause": null,
-   "last_seen": 1796325617157,
+   "last_seen": 1796326222518,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 101,
    "start": 1796318417541,
    "cause": null,
-   "last_seen": 1796325617157,
+   "last_seen": 1796326222518,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 6,
    "start": 1796316018948,
    "cause": null,
-   "last_seen": 1796325617157,
+   "last_seen": 1796326222518,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 4,
    "start": 1796305216737,
    "cause": null,
-   "last_seen": 1796325617157,
+   "last_seen": 1796326222518,
    "cleared": null
   },
   {
@@ -632,34 +646,6 @@
    "cleared": 1796247021756
   },
   {
-   "key": "jackson:607827",
-   "utility": "Jackson EMC",
-   "lat": 34.10773950399785,
-   "lon": -83.43482291471375,
-   "county": "Jackson",
-   "location": "Main Street near Nicholson (30565)",
-   "first_seen": 1796234437448,
-   "customers": 1,
-   "start": 1796234262457,
-   "cause": "Planned",
-   "last_seen": 1796238617972,
-   "cleared": 1796239218228
-  },
-  {
-   "key": "gapower:33.9130,-83.3779",
-   "utility": "Georgia Power",
-   "lat": 33.91297,
-   "lon": -83.37789,
-   "county": "Clarke",
-   "location": "South Milledge Avenue near Athens (30605)",
-   "first_seen": 1796230833547,
-   "customers": 4,
-   "start": 1796230833547,
-   "cause": null,
-   "last_seen": 1796238617972,
-   "cleared": 1796239218228
-  },
-  {
    "key": "jackson:607814",
    "utility": "Jackson EMC",
    "lat": 34.1124029463915,
@@ -672,20 +658,6 @@
    "cause": "Planned",
    "last_seen": 1796239218228,
    "cleared": 1796239823066
-  },
-  {
-   "key": "rayle:2026-12-02-0009",
-   "utility": "Rayle EMC",
-   "lat": 33.62359855715182,
-   "lon": -83.25841972547859,
-   "county": "Greene",
-   "location": "Cold Springs Road (30650)",
-   "first_seen": 1796227818202,
-   "customers": 72,
-   "start": 1796225587000,
-   "cause": null,
-   "last_seen": 1796238617972,
-   "cleared": 1796239218228
   },
   {
    "key": "gapower:33.9128,-83.3429",
@@ -707,28 +679,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796325617157,
+   "last_ok": 1796326222518,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796325617157
+   "last_ok": 1796326222518
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796325617157,
+   "last_ok": 1796326222518,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796325617157
+   "last_ok": 1796326222518
   }
  },
  "skipped": {
