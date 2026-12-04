@@ -1,18 +1,18 @@
 {
- "checked": 1796406015698,
+ "checked": 1796406616361,
  "outages": [
   {
-   "key": "jackson:607958",
-   "utility": "Jackson EMC",
-   "lat": 34.24274122441663,
-   "lon": -83.51429686791087,
-   "county": "Jackson",
-   "location": "Yarbrough Ridgeway Road near Grove Level (30558)",
-   "first_seen": 1796406015698,
+   "key": "walton:C1209272",
+   "utility": "Walton EMC",
+   "lat": 33.81842838426871,
+   "lon": -83.86056242433258,
+   "county": "Walton",
+   "location": "Mary Lane (30052)",
+   "first_seen": 1796406616361,
    "customers": 1,
-   "start": 1796405674000,
+   "start": 1796406616361,
    "cause": null,
-   "last_seen": 1796406015698,
+   "last_seen": 1796406616361,
    "cleared": null
   },
   {
@@ -26,8 +26,22 @@
    "customers": 24,
    "start": 1796405423717,
    "cause": null,
-   "last_seen": 1796406015698,
+   "last_seen": 1796406616361,
    "cleared": null
+  },
+  {
+   "key": "jackson:607958",
+   "utility": "Jackson EMC",
+   "lat": 34.24274122441663,
+   "lon": -83.51429686791087,
+   "county": "Jackson",
+   "location": "Yarbrough Ridgeway Road near Grove Level (30558)",
+   "first_seen": 1796406015698,
+   "customers": 1,
+   "start": 1796405674000,
+   "cause": null,
+   "last_seen": 1796406015698,
+   "cleared": 1796406616361
   },
   {
    "key": "walton:C1209262",
@@ -380,20 +394,6 @@
    "cleared": 1796321417170
   },
   {
-   "key": "jackson:607876",
-   "utility": "Jackson EMC",
-   "lat": 34.13380536895467,
-   "lon": -83.42836402782004,
-   "county": "Jackson",
-   "location": "Smith Overhead Bridge Road near Nicholson (30565)",
-   "first_seen": 1796313624895,
-   "customers": 1,
-   "start": 1796313233387,
-   "cause": null,
-   "last_seen": 1796319023920,
-   "cleared": 1796319617981
-  },
-  {
    "key": "gapower:33.9372,-83.3776",
    "utility": "Georgia Power",
    "lat": 33.93724,
@@ -468,21 +468,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796406015698,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796406616361,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796406015698
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796406616361
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796406015698,
+   "last_ok": 1796406616361,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -490,7 +490,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796406015698
+   "last_ok": 1796406616361
   }
  },
  "skipped": {
