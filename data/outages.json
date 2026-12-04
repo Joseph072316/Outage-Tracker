@@ -1,6 +1,20 @@
 {
- "checked": 1796410215874,
+ "checked": 1796410826120,
  "outages": [
+  {
+   "key": "walton:C1209502",
+   "utility": "Walton EMC",
+   "lat": 33.74900933812024,
+   "lon": -83.62172701585709,
+   "county": "Walton",
+   "location": "Double Bridges Road (30641)",
+   "first_seen": 1796410826120,
+   "customers": 1,
+   "start": 1796410826120,
+   "cause": null,
+   "last_seen": 1796410826120,
+   "cleared": null
+  },
   {
    "key": "walton:C1209311",
    "utility": "Walton EMC",
@@ -352,20 +366,6 @@
    "cleared": 1796324426672
   },
   {
-   "key": "gapower:33.6601,-83.7104",
-   "utility": "Georgia Power",
-   "lat": 33.6601,
-   "lon": -83.71042,
-   "county": "Walton",
-   "location": "A P Henderson Drive near Social Circle (30025)",
-   "first_seen": 1796310032685,
-   "customers": 4,
-   "start": 1796310032685,
-   "cause": null,
-   "last_seen": 1796323327774,
-   "cleared": 1796323818709
-  },
-  {
    "key": "gapower:33.9162,-83.3777",
    "utility": "Georgia Power",
    "lat": 33.91624,
@@ -399,20 +399,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796410215874,
+   "last_ok": 1796410826120,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796410215874
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796410826120
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796410215874,
+   "last_ok": 1796410826120,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -420,11 +420,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796410215874
+   "last_ok": 1796410826120
   }
  },
  "skipped": {
-  "gapower:34.3256,-83.8428": 1796323818709,
   "gapower:34.3123,-83.8234": 1796325617157,
   "gapower:34.3269,-83.8064": 1796379615324,
   "walton:C1209234": 1796391024007,
