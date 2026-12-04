@@ -1,6 +1,34 @@
 {
- "checked": 1796410826120,
+ "checked": 1796411419490,
  "outages": [
+  {
+   "key": "walton:D1209522",
+   "utility": "Walton EMC",
+   "lat": 33.745980470727424,
+   "lon": -83.6235770572541,
+   "county": "Walton",
+   "location": "Double Bridges Road (30641)",
+   "first_seen": 1796411419490,
+   "customers": 5,
+   "start": 1796411419490,
+   "cause": null,
+   "last_seen": 1796411419490,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.2323,-83.5023",
+   "utility": "Georgia Power",
+   "lat": 34.23225,
+   "lon": -83.50229,
+   "county": "Jackson",
+   "location": "Maysville Road near Commerce (30599)",
+   "first_seen": 1796411419490,
+   "customers": 4,
+   "start": 1796411419490,
+   "cause": null,
+   "last_seen": 1796411419490,
+   "cleared": null
+  },
   {
    "key": "walton:C1209502",
    "utility": "Walton EMC",
@@ -13,7 +41,7 @@
    "start": 1796410826120,
    "cause": null,
    "last_seen": 1796410826120,
-   "cleared": null
+   "cleared": 1796411419490
   },
   {
    "key": "walton:C1209311",
@@ -324,20 +352,6 @@
    "cleared": 1796341816139
   },
   {
-   "key": "jackson:607881",
-   "utility": "Jackson EMC",
-   "lat": 34.1458799527573,
-   "lon": -83.33343905173392,
-   "county": "Madison",
-   "location": "Adams Clarke Road near Rogers (30530)",
-   "first_seen": 1796318417541,
-   "customers": 1,
-   "start": 1796318092000,
-   "cause": "Planned",
-   "last_seen": 1796323818709,
-   "cleared": 1796324426672
-  },
-  {
    "key": "gapower:33.9212,-83.3183",
    "utility": "Georgia Power",
    "lat": 33.9212,
@@ -350,20 +364,6 @@
    "cause": null,
    "last_seen": 1796326222518,
    "cleared": 1796326816391
-  },
-  {
-   "key": "jackson:607870",
-   "utility": "Jackson EMC",
-   "lat": 34.11461929299535,
-   "lon": -83.29038280016007,
-   "county": "Madison",
-   "location": "Wedgewood Drive (30647)",
-   "first_seen": 1796312417403,
-   "customers": 1,
-   "start": 1796311609000,
-   "cause": "Planned",
-   "last_seen": 1796323818709,
-   "cleared": 1796324426672
   },
   {
    "key": "gapower:33.9162,-83.3777",
@@ -399,28 +399,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796410826120,
+   "last_ok": 1796411419490,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796410826120
+   "last_ok": 1796411419490
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796410826120,
+   "last_ok": 1796411419490,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796410826120
+   "last_ok": 1796411419490
   }
  },
  "skipped": {
@@ -430,6 +430,7 @@
   "walton:D1209236": 1796392217580,
   "gapower:34.3026,-83.8614": 1796396428306,
   "gapower:34.3028,-83.8608": 1796397659215,
-  "gapower:34.2900,-83.8580": 1796407229102
+  "gapower:34.2900,-83.8580": 1796407229102,
+  "gapower:34.2940,-83.6041": 1796411419490
  }
 }
