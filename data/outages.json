@@ -1,6 +1,20 @@
 {
- "checked": 1796385625772,
+ "checked": 1796386217554,
  "outages": [
+  {
+   "key": "walton:D1209233",
+   "utility": "Walton EMC",
+   "lat": 33.78232222066563,
+   "lon": -83.74195120580129,
+   "county": "Walton",
+   "location": "Michael Etchison Road near Monroe (30655)",
+   "first_seen": 1796386217554,
+   "customers": 5,
+   "start": 1796386217554,
+   "cause": null,
+   "last_seen": 1796386217554,
+   "cleared": null
+  },
   {
    "key": "walton:C1209232",
    "utility": "Walton EMC",
@@ -13,7 +27,7 @@
    "start": 1796384415508,
    "cause": null,
    "last_seen": 1796385625772,
-   "cleared": null
+   "cleared": 1796386217554
   },
   {
    "key": "walton:C1209230",
@@ -539,20 +553,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796385625772,
+   "last_ok": 1796386217554,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796385625772
+   "last_ok": 1796386217554
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796385625772,
+   "last_ok": 1796386217554,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -560,7 +574,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796385625772
+   "last_ok": 1796386217554
   }
  },
  "skipped": {
