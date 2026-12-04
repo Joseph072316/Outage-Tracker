@@ -1,6 +1,20 @@
 {
- "checked": 1796415016513,
+ "checked": 1796415615482,
  "outages": [
+  {
+   "key": "rayle:2026-12-04-0018",
+   "utility": "Rayle EMC",
+   "lat": 33.544472152141225,
+   "lon": -83.12610354079376,
+   "county": "Greene",
+   "location": "Parker Lane (30665)",
+   "first_seen": 1796415615482,
+   "customers": 1,
+   "start": 1796415340000,
+   "cause": null,
+   "last_seen": 1796415615482,
+   "cleared": null
+  },
   {
    "key": "walton:C1209553",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796415016513,
    "cause": null,
-   "last_seen": 1796415016513,
+   "last_seen": 1796415615482,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 139,
    "start": 1796415016513,
    "cause": null,
-   "last_seen": 1796415016513,
+   "last_seen": 1796415615482,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1796415016513,
    "cause": null,
-   "last_seen": 1796415016513,
+   "last_seen": 1796415615482,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1796414483000,
    "cause": null,
-   "last_seen": 1796415016513,
+   "last_seen": 1796415615482,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 4,
    "start": 1796413814998,
    "cause": null,
-   "last_seen": 1796415016513,
+   "last_seen": 1796415615482,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 3,
    "start": 1796413138000,
    "cause": null,
-   "last_seen": 1796415016513,
+   "last_seen": 1796415615482,
    "cleared": null
   },
   {
@@ -96,21 +110,7 @@
    "customers": 36,
    "start": 1796413089000,
    "cause": null,
-   "last_seen": 1796415016513,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.7914,-83.1615",
-   "utility": "Georgia Power",
-   "lat": 33.79135,
-   "lon": -83.16145,
-   "county": "Oglethorpe",
-   "location": "Union Point Road near Lexington (30630)",
-   "first_seen": 1796412628621,
-   "customers": 4,
-   "start": 1796412628621,
-   "cause": null,
-   "last_seen": 1796415016513,
+   "last_seen": 1796415615482,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 10,
    "start": 1796412094000,
    "cause": null,
-   "last_seen": 1796415016513,
+   "last_seen": 1796415615482,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 5,
    "start": 1796411419490,
    "cause": null,
-   "last_seen": 1796415016513,
+   "last_seen": 1796415615482,
    "cleared": null
   },
   {
@@ -154,6 +154,20 @@
    "cause": null,
    "last_seen": 1796414425417,
    "cleared": 1796415016513
+  },
+  {
+   "key": "gapower:33.7914,-83.1615",
+   "utility": "Georgia Power",
+   "lat": 33.79135,
+   "lon": -83.16145,
+   "county": "Oglethorpe",
+   "location": "Union Point Road near Lexington (30630)",
+   "first_seen": 1796412628621,
+   "customers": 4,
+   "start": 1796412628621,
+   "cause": null,
+   "last_seen": 1796415016513,
+   "cleared": 1796415615482
   },
   {
    "key": "walton:C1209546",
@@ -464,20 +478,6 @@
    "cleared": 1796331632745
   },
   {
-   "key": "jackson:607893",
-   "utility": "Jackson EMC",
-   "lat": 34.10790313790747,
-   "lon": -83.20774677716241,
-   "county": "Madison",
-   "location": "Colbert-Danielsville Road near Danielsville (30628)",
-   "first_seen": 1796328026187,
-   "customers": 105,
-   "start": 1796326955000,
-   "cause": null,
-   "last_seen": 1796328026187,
-   "cleared": 1796328618895
-  },
-  {
    "key": "gapower:33.9385,-83.3027",
    "utility": "Georgia Power",
    "lat": 33.93853,
@@ -553,28 +553,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796415016513,
+   "last_ok": 1796415615482,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796415016513
+   "last_ok": 1796415615482
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796415016513,
+   "message": "4 outage(s) in your counties",
+   "last_ok": 1796415615482,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796415016513
+   "last_ok": 1796415615482
   }
  },
  "skipped": {
@@ -588,6 +588,7 @@
   "gapower:33.9780,-83.6041": 1796412020937,
   "gapower:34.2569,-83.5470": 1796412020937,
   "gapower:34.1821,-83.9210": 1796413814998,
-  "walton:C1209554": 1796415016513
+  "walton:C1209554": 1796415016513,
+  "gapower:33.6295,-83.6121": 1796415615482
  }
 }
