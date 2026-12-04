@@ -1,6 +1,20 @@
 {
- "checked": 1796423419632,
+ "checked": 1796424016823,
  "outages": [
+  {
+   "key": "gapower:33.9231,-83.2889",
+   "utility": "Georgia Power",
+   "lat": 33.92312,
+   "lon": -83.28887,
+   "county": "Clarke",
+   "location": "Big Oak Circle near Athens (30605)",
+   "first_seen": 1796424016823,
+   "customers": 4,
+   "start": 1796424016823,
+   "cause": null,
+   "last_seen": 1796424016823,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-04-0023",
    "utility": "Rayle EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796422740000,
    "cause": null,
-   "last_seen": 1796423419632,
+   "last_seen": 1796424016823,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1796422260000,
    "cause": null,
-   "last_seen": 1796423419632,
+   "last_seen": 1796424016823,
    "cleared": null
   },
   {
@@ -40,7 +54,77 @@
    "customers": 4,
    "start": 1796421623880,
    "cause": null,
-   "last_seen": 1796423419632,
+   "last_seen": 1796424016823,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-04-0021",
+   "utility": "Rayle EMC",
+   "lat": 33.923774531660875,
+   "lon": -83.03974859267957,
+   "county": "Oglethorpe",
+   "location": "Noell Cemetery Rd (30648)",
+   "first_seen": 1796421015384,
+   "customers": 1,
+   "start": 1796420363000,
+   "cause": null,
+   "last_seen": 1796424016823,
+   "cleared": null
+  },
+  {
+   "key": "walton:D1209559",
+   "utility": "Walton EMC",
+   "lat": 33.7864869367785,
+   "lon": -83.76266768943206,
+   "county": "Walton",
+   "location": "Vinies Drive (30655)",
+   "first_seen": 1796416220412,
+   "customers": 10,
+   "start": 1796416220412,
+   "cause": null,
+   "last_seen": 1796424016823,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1209553",
+   "utility": "Walton EMC",
+   "lat": 33.93595564237452,
+   "lon": -83.5008619301753,
+   "county": "Clarke",
+   "location": "Morning Drive near Athens (30622)",
+   "first_seen": 1796415016513,
+   "customers": 1,
+   "start": 1796415016513,
+   "cause": null,
+   "last_seen": 1796424016823,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.5763,-83.2049",
+   "utility": "Georgia Power",
+   "lat": 33.57633,
+   "lon": -83.20494,
+   "county": "Greene",
+   "location": "Jefferson Davis Memorial Highway near Greensboro (30650)",
+   "first_seen": 1796413814998,
+   "customers": 4,
+   "start": 1796413814998,
+   "cause": null,
+   "last_seen": 1796424016823,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.7914,-83.1615",
+   "utility": "Georgia Power",
+   "lat": 33.79135,
+   "lon": -83.16145,
+   "county": "Oglethorpe",
+   "location": "Union Point Road near Lexington (30630)",
+   "first_seen": 1796412628621,
+   "customers": 4,
+   "start": 1796412628621,
+   "cause": null,
+   "last_seen": 1796424016823,
    "cleared": null
   },
   {
@@ -55,77 +139,7 @@
    "start": 1796421304422,
    "cause": null,
    "last_seen": 1796423419632,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-04-0021",
-   "utility": "Rayle EMC",
-   "lat": 33.923774531660875,
-   "lon": -83.03974859267957,
-   "county": "Oglethorpe",
-   "location": "Noell Cemetery Rd (30648)",
-   "first_seen": 1796421015384,
-   "customers": 1,
-   "start": 1796420363000,
-   "cause": null,
-   "last_seen": 1796423419632,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1209559",
-   "utility": "Walton EMC",
-   "lat": 33.7864869367785,
-   "lon": -83.76266768943206,
-   "county": "Walton",
-   "location": "Vinies Drive (30655)",
-   "first_seen": 1796416220412,
-   "customers": 10,
-   "start": 1796416220412,
-   "cause": null,
-   "last_seen": 1796423419632,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1209553",
-   "utility": "Walton EMC",
-   "lat": 33.93595564237452,
-   "lon": -83.5008619301753,
-   "county": "Clarke",
-   "location": "Morning Drive near Athens (30622)",
-   "first_seen": 1796415016513,
-   "customers": 1,
-   "start": 1796415016513,
-   "cause": null,
-   "last_seen": 1796423419632,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.5763,-83.2049",
-   "utility": "Georgia Power",
-   "lat": 33.57633,
-   "lon": -83.20494,
-   "county": "Greene",
-   "location": "Jefferson Davis Memorial Highway near Greensboro (30650)",
-   "first_seen": 1796413814998,
-   "customers": 4,
-   "start": 1796413814998,
-   "cause": null,
-   "last_seen": 1796423419632,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.7914,-83.1615",
-   "utility": "Georgia Power",
-   "lat": 33.79135,
-   "lon": -83.16145,
-   "county": "Oglethorpe",
-   "location": "Union Point Road near Lexington (30630)",
-   "first_seen": 1796412628621,
-   "customers": 4,
-   "start": 1796412628621,
-   "cause": null,
-   "last_seen": 1796423419632,
-   "cleared": null
+   "cleared": 1796424016823
   },
   {
    "key": "gapower:33.9639,-83.4179",
@@ -650,29 +664,29 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796423419632,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796424016823,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796423419632
+   "last_ok": 1796424016823
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796423419632,
+   "last_ok": 1796424016823,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796423419632
+   "last_ok": 1796424016823
   }
  },
  "skipped": {
