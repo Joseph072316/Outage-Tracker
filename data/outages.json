@@ -1,6 +1,20 @@
 {
- "checked": 1796405423717,
+ "checked": 1796406015698,
  "outages": [
+  {
+   "key": "jackson:607958",
+   "utility": "Jackson EMC",
+   "lat": 34.24274122441663,
+   "lon": -83.51429686791087,
+   "county": "Jackson",
+   "location": "Yarbrough Ridgeway Road near Grove Level (30558)",
+   "first_seen": 1796406015698,
+   "customers": 1,
+   "start": 1796405674000,
+   "cause": null,
+   "last_seen": 1796406015698,
+   "cleared": null
+  },
   {
    "key": "walton:D1209271",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 24,
    "start": 1796405423717,
    "cause": null,
-   "last_seen": 1796405423717,
+   "last_seen": 1796406015698,
    "cleared": null
   },
   {
@@ -454,21 +468,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796405423717,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796406015698,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796405423717
+   "last_ok": 1796406015698
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796405423717,
+   "last_ok": 1796406015698,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -476,7 +490,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796405423717
+   "last_ok": 1796406015698
   }
  },
  "skipped": {
