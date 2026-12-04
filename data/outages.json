@@ -1,18 +1,60 @@
 {
- "checked": 1796414425417,
+ "checked": 1796415016513,
  "outages": [
   {
-   "key": "gapower:33.5486,-83.0996",
-   "utility": "Georgia Power",
-   "lat": 33.5486,
-   "lon": -83.09963,
-   "county": "Greene",
-   "location": "Jernigan Lane (30665)",
-   "first_seen": 1796414425417,
-   "customers": 4,
-   "start": 1796414425417,
+   "key": "walton:C1209553",
+   "utility": "Walton EMC",
+   "lat": 33.93595564237452,
+   "lon": -83.5008619301753,
+   "county": "Clarke",
+   "location": "Morning Drive near Athens (30622)",
+   "first_seen": 1796415016513,
+   "customers": 1,
+   "start": 1796415016513,
    "cause": null,
-   "last_seen": 1796414425417,
+   "last_seen": 1796415016513,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.2433,-83.5573",
+   "utility": "Georgia Power",
+   "lat": 34.24329,
+   "lon": -83.55729,
+   "county": "Jackson",
+   "location": "GA 82 Connector near Maysville (30558)",
+   "first_seen": 1796415016513,
+   "customers": 139,
+   "start": 1796415016513,
+   "cause": null,
+   "last_seen": 1796415016513,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.5486,-83.1029",
+   "utility": "Georgia Power",
+   "lat": 33.54864,
+   "lon": -83.10289,
+   "county": "Greene",
+   "location": "Carl Sanders Highway near Greensboro (30642)",
+   "first_seen": 1796415016513,
+   "customers": 4,
+   "start": 1796415016513,
+   "cause": null,
+   "last_seen": 1796415016513,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-04-0016",
+   "utility": "Rayle EMC",
+   "lat": 33.572175046813534,
+   "lon": -83.04493487864057,
+   "county": "Greene",
+   "location": "Bethany Church Road (30669)",
+   "first_seen": 1796415016513,
+   "customers": 1,
+   "start": 1796414483000,
+   "cause": null,
+   "last_seen": 1796415016513,
    "cleared": null
   },
   {
@@ -26,7 +68,7 @@
    "customers": 4,
    "start": 1796413814998,
    "cause": null,
-   "last_seen": 1796414425417,
+   "last_seen": 1796415016513,
    "cleared": null
   },
   {
@@ -40,7 +82,7 @@
    "customers": 3,
    "start": 1796413138000,
    "cause": null,
-   "last_seen": 1796414425417,
+   "last_seen": 1796415016513,
    "cleared": null
   },
   {
@@ -54,7 +96,7 @@
    "customers": 36,
    "start": 1796413089000,
    "cause": null,
-   "last_seen": 1796414425417,
+   "last_seen": 1796415016513,
    "cleared": null
   },
   {
@@ -68,7 +110,7 @@
    "customers": 4,
    "start": 1796412628621,
    "cause": null,
-   "last_seen": 1796414425417,
+   "last_seen": 1796415016513,
    "cleared": null
   },
   {
@@ -82,21 +124,7 @@
    "customers": 10,
    "start": 1796412094000,
    "cause": null,
-   "last_seen": 1796414425417,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608035",
-   "utility": "Jackson EMC",
-   "lat": 34.09578593481478,
-   "lon": -83.61925602572201,
-   "county": "Jackson",
-   "location": "Deerfield Way (30549)",
-   "first_seen": 1796412020937,
-   "customers": 2,
-   "start": 1796411454000,
-   "cause": null,
-   "last_seen": 1796414425417,
+   "last_seen": 1796415016513,
    "cleared": null
   },
   {
@@ -110,8 +138,22 @@
    "customers": 5,
    "start": 1796411419490,
    "cause": null,
-   "last_seen": 1796414425417,
+   "last_seen": 1796415016513,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.5486,-83.0996",
+   "utility": "Georgia Power",
+   "lat": 33.5486,
+   "lon": -83.09963,
+   "county": "Greene",
+   "location": "Jernigan Lane (30665)",
+   "first_seen": 1796414425417,
+   "customers": 4,
+   "start": 1796414425417,
+   "cause": null,
+   "last_seen": 1796414425417,
+   "cleared": 1796415016513
   },
   {
    "key": "walton:C1209546",
@@ -140,6 +182,20 @@
    "cause": null,
    "last_seen": 1796413814998,
    "cleared": 1796414425417
+  },
+  {
+   "key": "jackson:608035",
+   "utility": "Jackson EMC",
+   "lat": 34.09578593481478,
+   "lon": -83.61925602572201,
+   "county": "Jackson",
+   "location": "Deerfield Way (30549)",
+   "first_seen": 1796412020937,
+   "customers": 2,
+   "start": 1796411454000,
+   "cause": null,
+   "last_seen": 1796414425417,
+   "cleared": 1796415016513
   },
   {
    "key": "gapower:34.2323,-83.5023",
@@ -496,29 +552,29 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796414425417,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796415016513,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796414425417
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796415016513
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796414425417,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1796415016513,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796414425417
+   "last_ok": 1796415016513
   }
  },
  "skipped": {
@@ -531,6 +587,7 @@
   "gapower:34.2940,-83.6041": 1796411419490,
   "gapower:33.9780,-83.6041": 1796412020937,
   "gapower:34.2569,-83.5470": 1796412020937,
-  "gapower:34.1821,-83.9210": 1796413814998
+  "gapower:34.1821,-83.9210": 1796413814998,
+  "walton:C1209554": 1796415016513
  }
 }
