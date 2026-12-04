@@ -1,6 +1,20 @@
 {
- "checked": 1796420416938,
+ "checked": 1796421015384,
  "outages": [
+  {
+   "key": "rayle:2026-12-04-0021",
+   "utility": "Rayle EMC",
+   "lat": 33.923774531660875,
+   "lon": -83.03974859267957,
+   "county": "Oglethorpe",
+   "location": "Noell Cemetery Rd (30648)",
+   "first_seen": 1796421015384,
+   "customers": 1,
+   "start": 1796420363000,
+   "cause": null,
+   "last_seen": 1796421015384,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9639,-83.4179",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 8,
    "start": 1796418623735,
    "cause": null,
-   "last_seen": 1796420416938,
+   "last_seen": 1796421015384,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 74,
    "start": 1796416823997,
    "cause": null,
-   "last_seen": 1796420416938,
+   "last_seen": 1796421015384,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 10,
    "start": 1796416220412,
    "cause": null,
-   "last_seen": 1796420416938,
+   "last_seen": 1796421015384,
    "cleared": null
   },
   {
@@ -54,21 +68,7 @@
    "customers": 3,
    "start": 1796415963376,
    "cause": null,
-   "last_seen": 1796420416938,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-04-0018",
-   "utility": "Rayle EMC",
-   "lat": 33.544472152141225,
-   "lon": -83.12610354079376,
-   "county": "Greene",
-   "location": "Parker Lane (30665)",
-   "first_seen": 1796415615482,
-   "customers": 1,
-   "start": 1796415340000,
-   "cause": null,
-   "last_seen": 1796420416938,
+   "last_seen": 1796421015384,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 1,
    "start": 1796415016513,
    "cause": null,
-   "last_seen": 1796420416938,
+   "last_seen": 1796421015384,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1796413814998,
    "cause": null,
-   "last_seen": 1796420416938,
+   "last_seen": 1796421015384,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 36,
    "start": 1796413089000,
    "cause": null,
-   "last_seen": 1796420416938,
+   "last_seen": 1796421015384,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 10,
    "start": 1796412094000,
    "cause": null,
-   "last_seen": 1796420416938,
+   "last_seen": 1796421015384,
    "cleared": null
   },
   {
@@ -196,6 +196,20 @@
    "cause": null,
    "last_seen": 1796415963376,
    "cleared": 1796416220412
+  },
+  {
+   "key": "rayle:2026-12-04-0018",
+   "utility": "Rayle EMC",
+   "lat": 33.544472152141225,
+   "lon": -83.12610354079376,
+   "county": "Greene",
+   "location": "Parker Lane (30665)",
+   "first_seen": 1796415615482,
+   "customers": 1,
+   "start": 1796415340000,
+   "cause": null,
+   "last_seen": 1796420416938,
+   "cleared": 1796421015384
   },
   {
    "key": "gapower:34.2433,-83.5573",
@@ -637,20 +651,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796420416938,
+   "last_ok": 1796421015384,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "4 outage(s) in your counties",
-   "last_ok": 1796420416938
+   "last_ok": 1796421015384
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796420416938,
+   "last_ok": 1796421015384,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -658,7 +672,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796420416938
+   "last_ok": 1796421015384
   }
  },
  "skipped": {
