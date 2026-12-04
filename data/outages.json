@@ -1,5 +1,5 @@
 {
- "checked": 1796400023946,
+ "checked": 1796400617004,
  "outages": [
   {
    "key": "gapower:34.1336,-83.5885",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796396428306,
    "cause": null,
-   "last_seen": 1796400023946,
+   "last_seen": 1796400617004,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796394016222,
    "cause": null,
-   "last_seen": 1796400023946,
+   "last_seen": 1796400617004,
    "cleared": null
   },
   {
@@ -464,20 +464,6 @@
    "cleared": 1796324426672
   },
   {
-   "key": "walton:C1209211",
-   "utility": "Walton EMC",
-   "lat": 33.81988046296794,
-   "lon": -83.30903075558298,
-   "county": "Oconee",
-   "location": "Flat Rock Loop near Pioneer Woods (30677)",
-   "first_seen": 1796310616822,
-   "customers": 1,
-   "start": 1796310616822,
-   "cause": null,
-   "last_seen": 1796313017337,
-   "cleared": 1796313624895
-  },
-  {
    "key": "gapower:33.6601,-83.7104",
    "utility": "Georgia Power",
    "lat": 33.6601,
@@ -492,20 +478,6 @@
    "cleared": 1796323818709
   },
   {
-   "key": "gapower:34.2410,-83.5331",
-   "utility": "Georgia Power",
-   "lat": 34.24097,
-   "lon": -83.53305,
-   "county": "Jackson",
-   "location": "Maysville Road near Maysville (30558)",
-   "first_seen": 1796310032685,
-   "customers": 4,
-   "start": 1796310032685,
-   "cause": null,
-   "last_seen": 1796313624895,
-   "cleared": 1796314216812
-  },
-  {
    "key": "gapower:33.9162,-83.3777",
    "utility": "Georgia Power",
    "lat": 33.91624,
@@ -518,20 +490,6 @@
    "cause": null,
    "last_seen": 1796325017500,
    "cleared": 1796325617157
-  },
-  {
-   "key": "gapower:33.6085,-83.0757",
-   "utility": "Georgia Power",
-   "lat": 33.60852,
-   "lon": -83.07575,
-   "county": "Greene",
-   "location": "Hillcrest Drive near Union Point (30669)",
-   "first_seen": 1796309379763,
-   "customers": 7,
-   "start": 1796309379763,
-   "cause": null,
-   "last_seen": 1796313017337,
-   "cleared": 1796313624895
   },
   {
    "key": "gapower:33.9513,-83.5114",
@@ -553,20 +511,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796400023946,
+   "last_ok": 1796400617004,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796400023946
+   "last_ok": 1796400617004
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796400023946,
+   "last_ok": 1796400617004,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -574,7 +532,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796400023946
+   "last_ok": 1796400617004
   }
  },
  "skipped": {
