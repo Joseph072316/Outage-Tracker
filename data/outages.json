@@ -1,5 +1,5 @@
 {
- "checked": 1796416823997,
+ "checked": 1796417414994,
  "outages": [
   {
    "key": "walton:D1209565",
@@ -12,7 +12,7 @@
    "customers": 74,
    "start": 1796416823997,
    "cause": null,
-   "last_seen": 1796416823997,
+   "last_seen": 1796417414994,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 10,
    "start": 1796416220412,
    "cause": null,
-   "last_seen": 1796416823997,
+   "last_seen": 1796417414994,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796415999000,
    "cause": null,
-   "last_seen": 1796416823997,
+   "last_seen": 1796417414994,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 3,
    "start": 1796415963376,
    "cause": null,
-   "last_seen": 1796416823997,
+   "last_seen": 1796417414994,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1796415340000,
    "cause": null,
-   "last_seen": 1796416823997,
+   "last_seen": 1796417414994,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 1,
    "start": 1796415016513,
    "cause": null,
-   "last_seen": 1796416823997,
+   "last_seen": 1796417414994,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 139,
    "start": 1796415016513,
    "cause": null,
-   "last_seen": 1796416823997,
+   "last_seen": 1796417414994,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1796415016513,
    "cause": null,
-   "last_seen": 1796416823997,
+   "last_seen": 1796417414994,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 3,
    "start": 1796414483000,
    "cause": null,
-   "last_seen": 1796416823997,
+   "last_seen": 1796417414994,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 4,
    "start": 1796413814998,
    "cause": null,
-   "last_seen": 1796416823997,
+   "last_seen": 1796417414994,
    "cleared": null
   },
   {
@@ -152,7 +152,7 @@
    "customers": 3,
    "start": 1796413138000,
    "cause": null,
-   "last_seen": 1796416823997,
+   "last_seen": 1796417414994,
    "cleared": null
   },
   {
@@ -166,7 +166,7 @@
    "customers": 36,
    "start": 1796413089000,
    "cause": null,
-   "last_seen": 1796416823997,
+   "last_seen": 1796417414994,
    "cleared": null
   },
   {
@@ -180,7 +180,7 @@
    "customers": 10,
    "start": 1796412094000,
    "cause": null,
-   "last_seen": 1796416823997,
+   "last_seen": 1796417414994,
    "cleared": null
   },
   {
@@ -623,20 +623,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796416823997,
+   "last_ok": 1796417414994,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "4 outage(s) in your counties",
-   "last_ok": 1796416823997
+   "last_ok": 1796417414994
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "4 outage(s) in your counties",
-   "last_ok": 1796416823997,
+   "last_ok": 1796417414994,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -644,7 +644,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796416823997
+   "last_ok": 1796417414994
   }
  },
  "skipped": {
