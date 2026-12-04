@@ -1,6 +1,20 @@
 {
- "checked": 1796413814998,
+ "checked": 1796414425417,
  "outages": [
+  {
+   "key": "gapower:33.5486,-83.0996",
+   "utility": "Georgia Power",
+   "lat": 33.5486,
+   "lon": -83.09963,
+   "county": "Greene",
+   "location": "Jernigan Lane (30665)",
+   "first_seen": 1796414425417,
+   "customers": 4,
+   "start": 1796414425417,
+   "cause": null,
+   "last_seen": 1796414425417,
+   "cleared": null
+  },
   {
    "key": "gapower:33.5763,-83.2049",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796413814998,
    "cause": null,
-   "last_seen": 1796413814998,
+   "last_seen": 1796414425417,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 3,
    "start": 1796413138000,
    "cause": null,
-   "last_seen": 1796413814998,
+   "last_seen": 1796414425417,
    "cleared": null
   },
   {
@@ -40,7 +54,63 @@
    "customers": 36,
    "start": 1796413089000,
    "cause": null,
-   "last_seen": 1796413814998,
+   "last_seen": 1796414425417,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.7914,-83.1615",
+   "utility": "Georgia Power",
+   "lat": 33.79135,
+   "lon": -83.16145,
+   "county": "Oglethorpe",
+   "location": "Union Point Road near Lexington (30630)",
+   "first_seen": 1796412628621,
+   "customers": 4,
+   "start": 1796412628621,
+   "cause": null,
+   "last_seen": 1796414425417,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608043",
+   "utility": "Jackson EMC",
+   "lat": 34.23792902428612,
+   "lon": -83.26727813104931,
+   "county": "Madison",
+   "location": "Shiloh Fort Lamar Road near Fort Lamar (30633)",
+   "first_seen": 1796413047223,
+   "customers": 10,
+   "start": 1796412094000,
+   "cause": null,
+   "last_seen": 1796414425417,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608035",
+   "utility": "Jackson EMC",
+   "lat": 34.09578593481478,
+   "lon": -83.61925602572201,
+   "county": "Jackson",
+   "location": "Deerfield Way (30549)",
+   "first_seen": 1796412020937,
+   "customers": 2,
+   "start": 1796411454000,
+   "cause": null,
+   "last_seen": 1796414425417,
+   "cleared": null
+  },
+  {
+   "key": "walton:D1209522",
+   "utility": "Walton EMC",
+   "lat": 33.745980470727424,
+   "lon": -83.6235770572541,
+   "county": "Walton",
+   "location": "Double Bridges Road (30641)",
+   "first_seen": 1796411419490,
+   "customers": 5,
+   "start": 1796411419490,
+   "cause": null,
+   "last_seen": 1796414425417,
    "cleared": null
   },
   {
@@ -55,35 +125,7 @@
    "start": 1796412628621,
    "cause": null,
    "last_seen": 1796413814998,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.7914,-83.1615",
-   "utility": "Georgia Power",
-   "lat": 33.79135,
-   "lon": -83.16145,
-   "county": "Oglethorpe",
-   "location": "Union Point Road near Lexington (30630)",
-   "first_seen": 1796412628621,
-   "customers": 4,
-   "start": 1796412628621,
-   "cause": null,
-   "last_seen": 1796413814998,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608043",
-   "utility": "Jackson EMC",
-   "lat": 34.23792902428612,
-   "lon": -83.26727813104931,
-   "county": "Madison",
-   "location": "Shiloh Fort Lamar Road near Fort Lamar (30633)",
-   "first_seen": 1796413047223,
-   "customers": 10,
-   "start": 1796412094000,
-   "cause": null,
-   "last_seen": 1796413814998,
-   "cleared": null
+   "cleared": 1796414425417
   },
   {
    "key": "rayle:2026-12-04-0012",
@@ -97,35 +139,7 @@
    "start": 1796411494000,
    "cause": null,
    "last_seen": 1796413814998,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608035",
-   "utility": "Jackson EMC",
-   "lat": 34.09578593481478,
-   "lon": -83.61925602572201,
-   "county": "Jackson",
-   "location": "Deerfield Way (30549)",
-   "first_seen": 1796412020937,
-   "customers": 2,
-   "start": 1796411454000,
-   "cause": null,
-   "last_seen": 1796413814998,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1209522",
-   "utility": "Walton EMC",
-   "lat": 33.745980470727424,
-   "lon": -83.6235770572541,
-   "county": "Walton",
-   "location": "Double Bridges Road (30641)",
-   "first_seen": 1796411419490,
-   "customers": 5,
-   "start": 1796411419490,
-   "cause": null,
-   "last_seen": 1796413814998,
-   "cleared": null
+   "cleared": 1796414425417
   },
   {
    "key": "gapower:34.2323,-83.5023",
@@ -483,28 +497,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796413814998,
+   "last_ok": 1796414425417,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796413814998
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796414425417
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796413814998,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796414425417,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796413814998
+   "last_ok": 1796414425417
   }
  },
  "skipped": {
