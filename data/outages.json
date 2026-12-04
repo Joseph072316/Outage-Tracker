@@ -1,6 +1,20 @@
 {
- "checked": 1796408413206,
+ "checked": 1796409019499,
  "outages": [
+  {
+   "key": "walton:C1209311",
+   "utility": "Walton EMC",
+   "lat": 33.81066062222722,
+   "lon": -83.9150479552155,
+   "county": "Walton",
+   "location": "Oakland Trail (30052)",
+   "first_seen": 1796409019499,
+   "customers": 1,
+   "start": 1796409019499,
+   "cause": null,
+   "last_seen": 1796409019499,
+   "cleared": null
+  },
   {
    "key": "walton:C1209272",
    "utility": "Walton EMC",
@@ -296,34 +310,6 @@
    "cleared": 1796323215176
   },
   {
-   "key": "gapower:34.0995,-83.7697",
-   "utility": "Georgia Power",
-   "lat": 34.09952,
-   "lon": -83.76971,
-   "county": "Jackson",
-   "location": "Jefferson Avenue near Hoschton (30517)",
-   "first_seen": 1796320218424,
-   "customers": 4,
-   "start": 1796320218424,
-   "cause": null,
-   "last_seen": 1796321417170,
-   "cleared": 1796322021969
-  },
-  {
-   "key": "gapower:34.1001,-83.7691",
-   "utility": "Georgia Power",
-   "lat": 34.10005,
-   "lon": -83.76914,
-   "county": "Jackson",
-   "location": "Jefferson Avenue near Hoschton (30517)",
-   "first_seen": 1796320218424,
-   "customers": 4,
-   "start": 1796320218424,
-   "cause": null,
-   "last_seen": 1796321417170,
-   "cleared": 1796322021969
-  },
-  {
    "key": "gapower:33.9846,-83.4009",
    "utility": "Georgia Power",
    "lat": 33.98462,
@@ -427,20 +413,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796408413206,
+   "last_ok": 1796409019499,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796408413206
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796409019499
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796408413206,
+   "last_ok": 1796409019499,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -448,7 +434,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796408413206
+   "last_ok": 1796409019499
   }
  },
  "skipped": {
