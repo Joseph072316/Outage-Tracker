@@ -1,6 +1,20 @@
 {
- "checked": 1796416220412,
+ "checked": 1796416823997,
  "outages": [
+  {
+   "key": "walton:D1209565",
+   "utility": "Walton EMC",
+   "lat": 33.75004944554725,
+   "lon": -83.4342704831759,
+   "county": "Oconee",
+   "location": "Macon Highway (30638)",
+   "first_seen": 1796416823997,
+   "customers": 74,
+   "start": 1796416823997,
+   "cause": null,
+   "last_seen": 1796416823997,
+   "cleared": null
+  },
   {
    "key": "walton:D1209559",
    "utility": "Walton EMC",
@@ -12,7 +26,21 @@
    "customers": 10,
    "start": 1796416220412,
    "cause": null,
-   "last_seen": 1796416220412,
+   "last_seen": 1796416823997,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608065",
+   "utility": "Jackson EMC",
+   "lat": 33.97130023800612,
+   "lon": -83.44857612171553,
+   "county": "Clarke",
+   "location": "Tallassee Road near Athens (30606)",
+   "first_seen": 1796416823997,
+   "customers": 1,
+   "start": 1796415999000,
+   "cause": null,
+   "last_seen": 1796416823997,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 3,
    "start": 1796415963376,
    "cause": null,
-   "last_seen": 1796416220412,
+   "last_seen": 1796416823997,
    "cleared": null
   },
   {
@@ -40,7 +68,7 @@
    "customers": 1,
    "start": 1796415340000,
    "cause": null,
-   "last_seen": 1796416220412,
+   "last_seen": 1796416823997,
    "cleared": null
   },
   {
@@ -54,7 +82,7 @@
    "customers": 1,
    "start": 1796415016513,
    "cause": null,
-   "last_seen": 1796416220412,
+   "last_seen": 1796416823997,
    "cleared": null
   },
   {
@@ -68,7 +96,7 @@
    "customers": 139,
    "start": 1796415016513,
    "cause": null,
-   "last_seen": 1796416220412,
+   "last_seen": 1796416823997,
    "cleared": null
   },
   {
@@ -82,7 +110,7 @@
    "customers": 4,
    "start": 1796415016513,
    "cause": null,
-   "last_seen": 1796416220412,
+   "last_seen": 1796416823997,
    "cleared": null
   },
   {
@@ -96,7 +124,7 @@
    "customers": 3,
    "start": 1796414483000,
    "cause": null,
-   "last_seen": 1796416220412,
+   "last_seen": 1796416823997,
    "cleared": null
   },
   {
@@ -110,7 +138,7 @@
    "customers": 4,
    "start": 1796413814998,
    "cause": null,
-   "last_seen": 1796416220412,
+   "last_seen": 1796416823997,
    "cleared": null
   },
   {
@@ -124,7 +152,7 @@
    "customers": 3,
    "start": 1796413138000,
    "cause": null,
-   "last_seen": 1796416220412,
+   "last_seen": 1796416823997,
    "cleared": null
   },
   {
@@ -138,7 +166,7 @@
    "customers": 36,
    "start": 1796413089000,
    "cause": null,
-   "last_seen": 1796416220412,
+   "last_seen": 1796416823997,
    "cleared": null
   },
   {
@@ -152,7 +180,7 @@
    "customers": 10,
    "start": 1796412094000,
    "cause": null,
-   "last_seen": 1796416220412,
+   "last_seen": 1796416823997,
    "cleared": null
   },
   {
@@ -534,20 +562,6 @@
    "cleared": 1796331632745
   },
   {
-   "key": "gapower:33.9385,-83.3027",
-   "utility": "Georgia Power",
-   "lat": 33.93853,
-   "lon": -83.30272,
-   "county": "Clarke",
-   "location": "Honeysuckle Court near Athens (30683)",
-   "first_seen": 1796326222518,
-   "customers": 4,
-   "start": 1796326222518,
-   "cause": null,
-   "last_seen": 1796329828706,
-   "cleared": 1796330418380
-  },
-  {
    "key": "gapower:33.9696,-83.3671",
    "utility": "Georgia Power",
    "lat": 33.96956,
@@ -608,21 +622,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796416220412,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796416823997,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796416220412
+   "message": "4 outage(s) in your counties",
+   "last_ok": 1796416823997
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "4 outage(s) in your counties",
-   "last_ok": 1796416220412,
+   "last_ok": 1796416823997,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -630,7 +644,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796416220412
+   "last_ok": 1796416823997
   }
  },
  "skipped": {
