@@ -1,6 +1,20 @@
 {
- "checked": 1796422217461,
+ "checked": 1796422814760,
  "outages": [
+  {
+   "key": "rayle:2026-12-04-0022",
+   "utility": "Rayle EMC",
+   "lat": 33.78237421188095,
+   "lon": -83.10255018603357,
+   "county": "Oglethorpe",
+   "location": null,
+   "first_seen": 1796422814760,
+   "customers": 1,
+   "start": 1796422260000,
+   "cause": null,
+   "last_seen": 1796422814760,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9838,-83.5364",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796421623880,
    "cause": null,
-   "last_seen": 1796422217461,
+   "last_seen": 1796422814760,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1796421304422,
    "cause": null,
-   "last_seen": 1796422217461,
+   "last_seen": 1796422814760,
    "cleared": null
   },
   {
@@ -40,7 +54,91 @@
    "customers": 1,
    "start": 1796420363000,
    "cause": null,
-   "last_seen": 1796422217461,
+   "last_seen": 1796422814760,
+   "cleared": null
+  },
+  {
+   "key": "walton:D1209565",
+   "utility": "Walton EMC",
+   "lat": 33.75004944554725,
+   "lon": -83.4342704831759,
+   "county": "Oconee",
+   "location": "Macon Highway (30638)",
+   "first_seen": 1796416823997,
+   "customers": 74,
+   "start": 1796416823997,
+   "cause": null,
+   "last_seen": 1796422814760,
+   "cleared": null
+  },
+  {
+   "key": "walton:D1209559",
+   "utility": "Walton EMC",
+   "lat": 33.7864869367785,
+   "lon": -83.76266768943206,
+   "county": "Walton",
+   "location": "Vinies Drive (30655)",
+   "first_seen": 1796416220412,
+   "customers": 10,
+   "start": 1796416220412,
+   "cause": null,
+   "last_seen": 1796422814760,
+   "cleared": null
+  },
+  {
+   "key": "walton:D1209555",
+   "utility": "Walton EMC",
+   "lat": 33.74836193754618,
+   "lon": -83.6207619755447,
+   "county": "Walton",
+   "location": "Double Bridges Road (30641)",
+   "first_seen": 1796415963376,
+   "customers": 3,
+   "start": 1796415963376,
+   "cause": null,
+   "last_seen": 1796422814760,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1209553",
+   "utility": "Walton EMC",
+   "lat": 33.93595564237452,
+   "lon": -83.5008619301753,
+   "county": "Clarke",
+   "location": "Morning Drive near Athens (30622)",
+   "first_seen": 1796415016513,
+   "customers": 1,
+   "start": 1796415016513,
+   "cause": null,
+   "last_seen": 1796422814760,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.5763,-83.2049",
+   "utility": "Georgia Power",
+   "lat": 33.57633,
+   "lon": -83.20494,
+   "county": "Greene",
+   "location": "Jefferson Davis Memorial Highway near Greensboro (30650)",
+   "first_seen": 1796413814998,
+   "customers": 4,
+   "start": 1796413814998,
+   "cause": null,
+   "last_seen": 1796422814760,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.7914,-83.1615",
+   "utility": "Georgia Power",
+   "lat": 33.79135,
+   "lon": -83.16145,
+   "county": "Oglethorpe",
+   "location": "Union Point Road near Lexington (30630)",
+   "first_seen": 1796412628621,
+   "customers": 4,
+   "start": 1796412628621,
+   "cause": null,
+   "last_seen": 1796422814760,
    "cleared": null
   },
   {
@@ -55,91 +153,7 @@
    "start": 1796418623735,
    "cause": null,
    "last_seen": 1796422217461,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1209565",
-   "utility": "Walton EMC",
-   "lat": 33.75004944554725,
-   "lon": -83.4342704831759,
-   "county": "Oconee",
-   "location": "Macon Highway (30638)",
-   "first_seen": 1796416823997,
-   "customers": 74,
-   "start": 1796416823997,
-   "cause": null,
-   "last_seen": 1796422217461,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1209559",
-   "utility": "Walton EMC",
-   "lat": 33.7864869367785,
-   "lon": -83.76266768943206,
-   "county": "Walton",
-   "location": "Vinies Drive (30655)",
-   "first_seen": 1796416220412,
-   "customers": 10,
-   "start": 1796416220412,
-   "cause": null,
-   "last_seen": 1796422217461,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1209555",
-   "utility": "Walton EMC",
-   "lat": 33.74836193754618,
-   "lon": -83.6207619755447,
-   "county": "Walton",
-   "location": "Double Bridges Road (30641)",
-   "first_seen": 1796415963376,
-   "customers": 3,
-   "start": 1796415963376,
-   "cause": null,
-   "last_seen": 1796422217461,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1209553",
-   "utility": "Walton EMC",
-   "lat": 33.93595564237452,
-   "lon": -83.5008619301753,
-   "county": "Clarke",
-   "location": "Morning Drive near Athens (30622)",
-   "first_seen": 1796415016513,
-   "customers": 1,
-   "start": 1796415016513,
-   "cause": null,
-   "last_seen": 1796422217461,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.5763,-83.2049",
-   "utility": "Georgia Power",
-   "lat": 33.57633,
-   "lon": -83.20494,
-   "county": "Greene",
-   "location": "Jefferson Davis Memorial Highway near Greensboro (30650)",
-   "first_seen": 1796413814998,
-   "customers": 4,
-   "start": 1796413814998,
-   "cause": null,
-   "last_seen": 1796422217461,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.7914,-83.1615",
-   "utility": "Georgia Power",
-   "lat": 33.79135,
-   "lon": -83.16145,
-   "county": "Oglethorpe",
-   "location": "Union Point Road near Lexington (30630)",
-   "first_seen": 1796412628621,
-   "customers": 4,
-   "start": 1796412628621,
-   "cause": null,
-   "last_seen": 1796422217461,
-   "cleared": null
+   "cleared": 1796422814760
   },
   {
    "key": "gapower:33.9567,-83.3253",
@@ -637,28 +651,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796422217461,
+   "last_ok": 1796422814760,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "4 outage(s) in your counties",
-   "last_ok": 1796422217461
+   "last_ok": 1796422814760
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796422217461,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796422814760,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796422217461
+   "last_ok": 1796422814760
   }
  },
  "skipped": {
