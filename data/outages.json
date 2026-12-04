@@ -1,5 +1,5 @@
 {
- "checked": 1796409019499,
+ "checked": 1796409616798,
  "outages": [
   {
    "key": "walton:C1209311",
@@ -13,7 +13,7 @@
    "start": 1796409019499,
    "cause": null,
    "last_seen": 1796409019499,
-   "cleared": null
+   "cleared": 1796409616798
   },
   {
    "key": "walton:C1209272",
@@ -296,20 +296,6 @@
    "cleared": 1796332217909
   },
   {
-   "key": "gapower:34.0998,-83.7694",
-   "utility": "Georgia Power",
-   "lat": 34.09979,
-   "lon": -83.76943,
-   "county": "Jackson",
-   "location": "Jefferson Avenue near Hoschton (30517)",
-   "first_seen": 1796322021969,
-   "customers": 4,
-   "start": 1796322021969,
-   "cause": null,
-   "last_seen": 1796322624364,
-   "cleared": 1796323215176
-  },
-  {
    "key": "gapower:33.9846,-83.4009",
    "utility": "Georgia Power",
    "lat": 33.98462,
@@ -413,20 +399,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796409019499,
+   "last_ok": 1796409616798,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796409019499
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796409616798
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796409019499,
+   "last_ok": 1796409616798,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -434,7 +420,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796409019499
+   "last_ok": 1796409616798
   }
  },
  "skipped": {
