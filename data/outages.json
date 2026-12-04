@@ -1,18 +1,18 @@
 {
- "checked": 1796341816139,
+ "checked": 1796342423761,
  "outages": [
   {
-   "key": "walton:C1209228",
+   "key": "walton:C1209230",
    "utility": "Walton EMC",
-   "lat": 33.78823843092596,
-   "lon": -83.67610494753099,
+   "lat": 33.87298780494532,
+   "lon": -83.76133361976349,
    "county": "Walton",
-   "location": "Crystal Brook Way (30655)",
-   "first_seen": 1796330418380,
+   "location": "Bold Springs Road near Nicholasville (30656)",
+   "first_seen": 1796342423761,
    "customers": 1,
-   "start": 1796330418380,
+   "start": 1796342423761,
    "cause": null,
-   "last_seen": 1796341816139,
+   "last_seen": 1796342423761,
    "cleared": null
   },
   {
@@ -56,6 +56,20 @@
    "cause": null,
    "last_seen": 1796334616433,
    "cleared": 1796335225962
+  },
+  {
+   "key": "walton:C1209228",
+   "utility": "Walton EMC",
+   "lat": 33.78823843092596,
+   "lon": -83.67610494753099,
+   "county": "Walton",
+   "location": "Crystal Brook Way (30655)",
+   "first_seen": 1796330418380,
+   "customers": 1,
+   "start": 1796330418380,
+   "cause": null,
+   "last_seen": 1796341816139,
+   "cleared": 1796342423761
   },
   {
    "key": "gapower:33.9262,-83.3431",
@@ -595,20 +609,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796341816139,
+   "last_ok": 1796342423761,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796341816139
+   "last_ok": 1796342423761
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796341816139,
+   "last_ok": 1796342423761,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -616,7 +630,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796341816139
+   "last_ok": 1796342423761
   }
  },
  "skipped": {
