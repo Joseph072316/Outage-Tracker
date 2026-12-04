@@ -1,20 +1,6 @@
 {
- "checked": 1796402419125,
+ "checked": 1796403020506,
  "outages": [
-  {
-   "key": "gapower:33.6596,-83.7104",
-   "utility": "Georgia Power",
-   "lat": 33.65955,
-   "lon": -83.71041,
-   "county": "Walton",
-   "location": "A P Henderson Drive near Social Circle (30025)",
-   "first_seen": 1796394016222,
-   "customers": 4,
-   "start": 1796394016222,
-   "cause": null,
-   "last_seen": 1796402419125,
-   "cleared": null
-  },
   {
    "key": "gapower:34.1336,-83.5885",
    "utility": "Georgia Power",
@@ -42,6 +28,20 @@
    "cause": null,
    "last_seen": 1796397659215,
    "cleared": 1796398228849
+  },
+  {
+   "key": "gapower:33.6596,-83.7104",
+   "utility": "Georgia Power",
+   "lat": 33.65955,
+   "lon": -83.71041,
+   "county": "Walton",
+   "location": "A P Henderson Drive near Social Circle (30025)",
+   "first_seen": 1796394016222,
+   "customers": 4,
+   "start": 1796394016222,
+   "cause": null,
+   "last_seen": 1796402419125,
+   "cleared": 1796403020506
   },
   {
    "key": "walton:C1209239",
@@ -352,20 +352,6 @@
    "cleared": 1796321417170
   },
   {
-   "key": "walton:C1209216",
-   "utility": "Walton EMC",
-   "lat": 33.677993211226166,
-   "lon": -83.68063772775571,
-   "county": "Walton",
-   "location": "Social Circle Fairplay Road near Social Circle (30025)",
-   "first_seen": 1796314818552,
-   "customers": 1,
-   "start": 1796314818552,
-   "cause": null,
-   "last_seen": 1796316018948,
-   "cleared": 1796316559173
-  },
-  {
    "key": "jackson:607876",
    "utility": "Jackson EMC",
    "lat": 34.13380536895467,
@@ -469,32 +455,31 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796402419125,
+   "last_ok": 1796403020506,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796402419125
+   "last_ok": 1796403020506
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796402419125,
+   "last_ok": 1796403020506,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796402419125
+   "last_ok": 1796403020506
   }
  },
  "skipped": {
-  "walton:C1209219": 1796316559173,
   "gapower:34.1871,-83.9304": 1796317230597,
   "gapower:34.3000,-83.8211": 1796320218424,
   "gapower:34.3256,-83.8428": 1796323818709,
