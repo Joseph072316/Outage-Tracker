@@ -1,5 +1,5 @@
 {
- "checked": 1796428215690,
+ "checked": 1796428825368,
  "outages": [
   {
    "key": "rayle:2026-12-04-0023",
@@ -12,21 +12,7 @@
    "customers": 1,
    "start": 1796422740000,
    "cause": null,
-   "last_seen": 1796428215690,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1209559",
-   "utility": "Walton EMC",
-   "lat": 33.7864869367785,
-   "lon": -83.76266768943206,
-   "county": "Walton",
-   "location": "Vinies Drive (30655)",
-   "first_seen": 1796416220412,
-   "customers": 10,
-   "start": 1796416220412,
-   "cause": null,
-   "last_seen": 1796428215690,
+   "last_seen": 1796428825368,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 1,
    "start": 1796415016513,
    "cause": null,
-   "last_seen": 1796428215690,
+   "last_seen": 1796428825368,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 4,
    "start": 1796413814998,
    "cause": null,
-   "last_seen": 1796428215690,
+   "last_seen": 1796428825368,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 4,
    "start": 1796412628621,
    "cause": null,
-   "last_seen": 1796428215690,
+   "last_seen": 1796428825368,
    "cleared": null
   },
   {
@@ -210,6 +196,20 @@
    "cause": null,
    "last_seen": 1796422814760,
    "cleared": 1796423419632
+  },
+  {
+   "key": "walton:D1209559",
+   "utility": "Walton EMC",
+   "lat": 33.7864869367785,
+   "lon": -83.76266768943206,
+   "county": "Walton",
+   "location": "Vinies Drive (30655)",
+   "first_seen": 1796416220412,
+   "customers": 10,
+   "start": 1796416220412,
+   "cause": null,
+   "last_seen": 1796428215690,
+   "cleared": 1796428825368
   },
   {
    "key": "jackson:608065",
@@ -630,34 +630,6 @@
    "cause": null,
    "last_seen": 1796347818921,
    "cleared": 1796348415262
-  },
-  {
-   "key": "walton:C1209228",
-   "utility": "Walton EMC",
-   "lat": 33.78823843092596,
-   "lon": -83.67610494753099,
-   "county": "Walton",
-   "location": "Crystal Brook Way (30655)",
-   "first_seen": 1796330418380,
-   "customers": 1,
-   "start": 1796330418380,
-   "cause": null,
-   "last_seen": 1796341816139,
-   "cleared": 1796342423761
-  },
-  {
-   "key": "gapower:33.9846,-83.4009",
-   "utility": "Georgia Power",
-   "lat": 33.98462,
-   "lon": -83.40087,
-   "county": "Clarke",
-   "location": "Town Square Court near Athens (30607)",
-   "first_seen": 1796318417541,
-   "customers": 101,
-   "start": 1796318417541,
-   "cause": null,
-   "last_seen": 1796341216822,
-   "cleared": 1796341816139
   }
  ],
  "sources": {
@@ -665,20 +637,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796428215690,
+   "last_ok": 1796428825368,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796428215690
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796428825368
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796428215690,
+   "last_ok": 1796428825368,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -686,7 +658,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796428215690
+   "last_ok": 1796428825368
   }
  },
  "skipped": {
