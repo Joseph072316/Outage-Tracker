@@ -1,5 +1,5 @@
 {
- "checked": 1796509817729,
+ "checked": 1796510414245,
  "outages": [
   {
    "key": "rayle:2026-12-05-0032",
@@ -12,7 +12,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796509817729,
+   "last_seen": 1796510414245,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 51,
    "start": 1796498010000,
    "cause": null,
-   "last_seen": 1796509817729,
+   "last_seen": 1796510414245,
    "cleared": null
   },
   {
@@ -548,20 +548,6 @@
    "cleared": 1796508615702
   },
   {
-   "key": "walton:D1209565",
-   "utility": "Walton EMC",
-   "lat": 33.75004944554725,
-   "lon": -83.4342704831759,
-   "county": "Oconee",
-   "location": "Macon Highway (30638)",
-   "first_seen": 1796416823997,
-   "customers": 74,
-   "start": 1796416823997,
-   "cause": null,
-   "last_seen": 1796422814760,
-   "cleared": 1796423419632
-  },
-  {
    "key": "walton:D1209559",
    "utility": "Walton EMC",
    "lat": 33.7864869367785,
@@ -574,20 +560,6 @@
    "cause": null,
    "last_seen": 1796428215690,
    "cleared": 1796428825368
-  },
-  {
-   "key": "walton:D1209555",
-   "utility": "Walton EMC",
-   "lat": 33.74836193754618,
-   "lon": -83.6207619755447,
-   "county": "Walton",
-   "location": "Double Bridges Road (30641)",
-   "first_seen": 1796415963376,
-   "customers": 3,
-   "start": 1796415963376,
-   "cause": null,
-   "last_seen": 1796422814760,
-   "cleared": 1796423419632
   },
   {
    "key": "walton:C1209553",
@@ -637,20 +609,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796509817729,
+   "last_ok": 1796510414245,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796509817729
+   "last_ok": 1796510414245
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796509817729,
+   "last_ok": 1796510414245,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -658,7 +630,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796509817729
+   "last_ok": 1796510414245
   }
  },
  "skipped": {
