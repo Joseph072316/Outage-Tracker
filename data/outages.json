@@ -1,5 +1,5 @@
 {
- "checked": 1796484620258,
+ "checked": 1796485216964,
  "outages": [
   {
    "key": "jackson:608103",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796482096364,
    "cause": null,
-   "last_seen": 1796484620258,
+   "last_seen": 1796485216964,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796478014646,
    "cause": null,
-   "last_seen": 1796484620258,
+   "last_seen": 1796485216964,
    "cleared": null
   },
   {
@@ -660,20 +660,6 @@
    "cleared": 1796401821015
   },
   {
-   "key": "walton:C1209240",
-   "utility": "Walton EMC",
-   "lat": 33.74160714849136,
-   "lon": -83.87087474634976,
-   "county": "Walton",
-   "location": "Guthrie Cemetery Road near Walnut Grove (30052)",
-   "first_seen": 1796396428306,
-   "customers": 1,
-   "start": 1796396428306,
-   "cause": null,
-   "last_seen": 1796397659215,
-   "cleared": 1796398228849
-  },
-  {
    "key": "gapower:33.6596,-83.7104",
    "utility": "Georgia Power",
    "lat": 33.65955,
@@ -693,20 +679,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796484620258,
+   "last_ok": 1796485216964,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796484620258
+   "last_ok": 1796485216964
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796484620258,
+   "last_ok": 1796485216964,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -714,7 +700,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796484620258
+   "last_ok": 1796485216964
   }
  },
  "skipped": {
