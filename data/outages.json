@@ -1,5 +1,5 @@
 {
- "checked": 1796502618358,
+ "checked": 1796502887996,
  "outages": [
   {
    "key": "rayle:2026-12-05-0029",
@@ -12,7 +12,7 @@
    "customers": 51,
    "start": 1796498010000,
    "cause": null,
-   "last_seen": 1796502618358,
+   "last_seen": 1796502887996,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796418623735,
    "cause": null,
-   "last_seen": 1796502618358,
+   "last_seen": 1796502887996,
    "cleared": null
   },
   {
@@ -590,34 +590,6 @@
    "cleared": 1796423419632
   },
   {
-   "key": "walton:C1209558",
-   "utility": "Walton EMC",
-   "lat": 33.78562006894271,
-   "lon": -83.76436818465176,
-   "county": "Walton",
-   "location": "Vinies Drive (30655)",
-   "first_seen": 1796415963376,
-   "customers": 1,
-   "start": 1796415963376,
-   "cause": null,
-   "last_seen": 1796415963376,
-   "cleared": 1796416220412
-  },
-  {
-   "key": "walton:C1209557",
-   "utility": "Walton EMC",
-   "lat": 33.78525061302826,
-   "lon": -83.76463682807481,
-   "county": "Walton",
-   "location": "Vinies Drive (30655)",
-   "first_seen": 1796415963376,
-   "customers": 1,
-   "start": 1796415963376,
-   "cause": null,
-   "last_seen": 1796415963376,
-   "cleared": 1796416220412
-  },
-  {
    "key": "rayle:2026-12-04-0018",
    "utility": "Rayle EMC",
    "lat": 33.544472152141225,
@@ -763,20 +735,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796502618358,
+   "last_ok": 1796502887996,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796502618358
+   "last_ok": 1796502887996
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796502618358,
+   "last_ok": 1796502887996,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -784,11 +756,10 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796502618358
+   "last_ok": 1796502887996
   }
  },
  "skipped": {
-  "gapower:34.2668,-83.1007": 1796416220412,
   "gapower:34.0009,-83.8457": 1796420416938,
   "walton:C1210071": 1796427019544,
   "gapower:33.9927,-83.7391": 1796427620103,
