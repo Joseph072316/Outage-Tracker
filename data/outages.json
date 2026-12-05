@@ -1,6 +1,20 @@
 {
- "checked": 1796496016159,
+ "checked": 1796496619049,
  "outages": [
+  {
+   "key": "jackson:608112",
+   "utility": "Jackson EMC",
+   "lat": 34.02992551641786,
+   "lon": -83.3281030589455,
+   "county": "Madison",
+   "location": "Creekwood Drive (30646)",
+   "first_seen": 1796496619049,
+   "customers": 1,
+   "start": 1796496045660,
+   "cause": null,
+   "last_seen": 1796496619049,
+   "cleared": null
+  },
   {
    "key": "walton:C1210495",
    "utility": "Walton EMC",
@@ -12,7 +26,21 @@
    "customers": 1,
    "start": 1796491214545,
    "cause": null,
-   "last_seen": 1796496016159,
+   "last_seen": 1796496619049,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608110",
+   "utility": "Jackson EMC",
+   "lat": 34.19653869380145,
+   "lon": -83.47974766207882,
+   "county": "Jackson",
+   "location": "Hickory Drive (30599)",
+   "first_seen": 1796491612820,
+   "customers": 1,
+   "start": 1796490420000,
+   "cause": null,
+   "last_seen": 1796496619049,
    "cleared": null
   },
   {
@@ -27,35 +55,7 @@
    "start": 1796490964277,
    "cause": null,
    "last_seen": 1796496016159,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608110",
-   "utility": "Jackson EMC",
-   "lat": 34.19653869380145,
-   "lon": -83.47974766207882,
-   "county": "Jackson",
-   "location": "Hickory Drive (30599)",
-   "first_seen": 1796491612820,
-   "customers": 1,
-   "start": 1796490420000,
-   "cause": null,
-   "last_seen": 1796496016159,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608103",
-   "utility": "Jackson EMC",
-   "lat": 33.97130023800612,
-   "lon": -83.44857612171553,
-   "county": "Clarke",
-   "location": "Tallassee Road near Athens (30606)",
-   "first_seen": 1796482821376,
-   "customers": 1,
-   "start": 1796482096364,
-   "cause": null,
-   "last_seen": 1796496016159,
-   "cleared": null
+   "cleared": 1796496619049
   },
   {
    "key": "jackson:608109",
@@ -126,6 +126,20 @@
    "cause": null,
    "last_seen": 1796487617019,
    "cleared": 1796488217946
+  },
+  {
+   "key": "jackson:608103",
+   "utility": "Jackson EMC",
+   "lat": 33.97130023800612,
+   "lon": -83.44857612171553,
+   "county": "Clarke",
+   "location": "Tallassee Road near Athens (30606)",
+   "first_seen": 1796482821376,
+   "customers": 1,
+   "start": 1796482096364,
+   "cause": null,
+   "last_seen": 1796496016159,
+   "cleared": 1796496619049
   },
   {
    "key": "gapower:33.5727,-83.1917",
@@ -686,41 +700,27 @@
    "cause": null,
    "last_seen": 1796410826120,
    "cleared": 1796411419490
-  },
-  {
-   "key": "walton:C1209311",
-   "utility": "Walton EMC",
-   "lat": 33.81066062222722,
-   "lon": -83.9150479552155,
-   "county": "Walton",
-   "location": "Oakland Trail (30052)",
-   "first_seen": 1796409019499,
-   "customers": 1,
-   "start": 1796409019499,
-   "cause": null,
-   "last_seen": 1796409019499,
-   "cleared": 1796409616798
   }
  ],
  "sources": {
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796496016159,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796496619049,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796496016159
+   "last_ok": 1796496619049
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796496016159,
+   "last_ok": 1796496619049,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -728,7 +728,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796496016159
+   "last_ok": 1796496619049
   }
  },
  "skipped": {
