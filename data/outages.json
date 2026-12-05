@@ -1,5 +1,5 @@
 {
- "checked": 1796506219032,
+ "checked": 1796506815768,
  "outages": [
   {
    "key": "gapower:33.5766,-83.1769",
@@ -12,7 +12,7 @@
    "customers": 7,
    "start": 1796506219032,
    "cause": null,
-   "last_seen": 1796506219032,
+   "last_seen": 1796506815768,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 51,
    "start": 1796498010000,
    "cause": null,
-   "last_seen": 1796506219032,
+   "last_seen": 1796506815768,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1796418623735,
    "cause": null,
-   "last_seen": 1796506219032,
+   "last_seen": 1796506815768,
    "cleared": null
   },
   {
@@ -618,20 +618,6 @@
    "cleared": 1796431215659
   },
   {
-   "key": "rayle:2026-12-04-0016",
-   "utility": "Rayle EMC",
-   "lat": 33.572175046813534,
-   "lon": -83.04493487864057,
-   "county": "Greene",
-   "location": "Bethany Church Road (30669)",
-   "first_seen": 1796415016513,
-   "customers": 3,
-   "start": 1796414483000,
-   "cause": null,
-   "last_seen": 1796419215593,
-   "cleared": 1796419820239
-  },
-  {
    "key": "gapower:33.5763,-83.2049",
    "utility": "Georgia Power",
    "lat": 33.57633,
@@ -693,20 +679,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796506219032,
+   "last_ok": 1796506815768,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796506219032
+   "last_ok": 1796506815768
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796506219032,
+   "last_ok": 1796506815768,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -714,7 +700,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796506219032
+   "last_ok": 1796506815768
   }
  },
  "skipped": {
