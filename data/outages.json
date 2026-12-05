@@ -1,5 +1,5 @@
 {
- "checked": 1796488217946,
+ "checked": 1796488670849,
  "outages": [
   {
    "key": "jackson:608109",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796487300000,
    "cause": null,
-   "last_seen": 1796488217946,
+   "last_seen": 1796488670849,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796486640000,
    "cause": null,
-   "last_seen": 1796488217946,
+   "last_seen": 1796488670849,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796486426082,
    "cause": null,
-   "last_seen": 1796488217946,
+   "last_seen": 1796488670849,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1796485920000,
    "cause": null,
-   "last_seen": 1796488217946,
+   "last_seen": 1796488670849,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1796482096364,
    "cause": null,
-   "last_seen": 1796488217946,
+   "last_seen": 1796488670849,
    "cleared": null
   },
   {
@@ -716,20 +716,6 @@
    "cleared": 1796405423717
   },
   {
-   "key": "gapower:34.1336,-83.5885",
-   "utility": "Georgia Power",
-   "lat": 34.13357,
-   "lon": -83.58852,
-   "county": "Jackson",
-   "location": "Jett Roberts Road near Jefferson (30549)",
-   "first_seen": 1796396428306,
-   "customers": 4,
-   "start": 1796396428306,
-   "cause": null,
-   "last_seen": 1796401215944,
-   "cleared": 1796401821015
-  },
-  {
    "key": "gapower:33.6596,-83.7104",
    "utility": "Georgia Power",
    "lat": 33.65955,
@@ -749,20 +735,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796488217946,
+   "last_ok": 1796488670849,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796488217946
+   "last_ok": 1796488670849
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796488217946,
+   "last_ok": 1796488670849,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -770,7 +756,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796488217946
+   "last_ok": 1796488670849
   }
  },
  "skipped": {
