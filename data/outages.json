@@ -1,5 +1,5 @@
 {
- "checked": 1796472616410,
+ "checked": 1796473052903,
  "outages": [
   {
    "key": "jackson:608083",
@@ -644,20 +644,6 @@
    "cause": null,
    "last_seen": 1796387420009,
    "cleared": 1796388021853
-  },
-  {
-   "key": "walton:C1209232",
-   "utility": "Walton EMC",
-   "lat": 33.78313889947198,
-   "lon": -83.74168372300655,
-   "county": "Walton",
-   "location": "Mc Daniel Street near Monroe (30655)",
-   "first_seen": 1796384415508,
-   "customers": 1,
-   "start": 1796384415508,
-   "cause": null,
-   "last_seen": 1796385625772,
-   "cleared": 1796386217554
   }
  ],
  "sources": {
@@ -665,20 +651,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796472616410,
+   "last_ok": 1796473052903,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796472616410
+   "last_ok": 1796473052903
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796472616410,
+   "last_ok": 1796473052903,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -686,7 +672,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796472616410
+   "last_ok": 1796473052903
   }
  },
  "skipped": {
