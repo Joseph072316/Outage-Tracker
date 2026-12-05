@@ -1,5 +1,5 @@
 {
- "checked": 1796491214545,
+ "checked": 1796491612820,
  "outages": [
   {
    "key": "walton:C1210495",
@@ -12,21 +12,35 @@
    "customers": 1,
    "start": 1796491214545,
    "cause": null,
-   "last_seen": 1796491214545,
+   "last_seen": 1796491612820,
    "cleared": null
   },
   {
-   "key": "jackson:608107",
+   "key": "jackson:608111",
    "utility": "Jackson EMC",
-   "lat": 34.14912879182807,
-   "lon": -83.53792255988651,
+   "lat": 34.14929977989691,
+   "lon": -83.53770696421829,
    "county": "Jackson",
    "location": "Akers Road near Thyatira (30549)",
-   "first_seen": 1796487617019,
+   "first_seen": 1796491612820,
    "customers": 1,
-   "start": 1796486640000,
+   "start": 1796490964277,
    "cause": null,
-   "last_seen": 1796491214545,
+   "last_seen": 1796491612820,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608110",
+   "utility": "Jackson EMC",
+   "lat": 34.19653869380145,
+   "lon": -83.47974766207882,
+   "county": "Jackson",
+   "location": "Hickory Drive (30599)",
+   "first_seen": 1796491612820,
+   "customers": 1,
+   "start": 1796490420000,
+   "cause": null,
+   "last_seen": 1796491612820,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1796486426082,
    "cause": null,
-   "last_seen": 1796491214545,
+   "last_seen": 1796491612820,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1796482096364,
    "cause": null,
-   "last_seen": 1796491214545,
+   "last_seen": 1796491612820,
    "cleared": null
   },
   {
@@ -70,6 +84,20 @@
    "cause": null,
    "last_seen": 1796490021930,
    "cleared": 1796490616766
+  },
+  {
+   "key": "jackson:608107",
+   "utility": "Jackson EMC",
+   "lat": 34.14912879182807,
+   "lon": -83.53792255988651,
+   "county": "Jackson",
+   "location": "Akers Road near Thyatira (30549)",
+   "first_seen": 1796487617019,
+   "customers": 1,
+   "start": 1796486640000,
+   "cause": null,
+   "last_seen": 1796491214545,
+   "cleared": 1796491612820
   },
   {
    "key": "rayle:2026-12-05-0027",
@@ -734,21 +762,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796491214545,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1796491612820,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796491214545
+   "last_ok": 1796491612820
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796491214545,
+   "last_ok": 1796491612820,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -756,7 +784,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796491214545
+   "last_ok": 1796491612820
   }
  },
  "skipped": {
