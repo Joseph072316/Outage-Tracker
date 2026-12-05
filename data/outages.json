@@ -1,6 +1,20 @@
 {
- "checked": 1796487617019,
+ "checked": 1796488217946,
  "outages": [
+  {
+   "key": "jackson:608109",
+   "utility": "Jackson EMC",
+   "lat": 34.05215261719661,
+   "lon": -83.54207277649971,
+   "county": "Jackson",
+   "location": "Holiday Cemetery Road near Arcade (30549)",
+   "first_seen": 1796488217946,
+   "customers": 1,
+   "start": 1796487300000,
+   "cause": null,
+   "last_seen": 1796488217946,
+   "cleared": null
+  },
   {
    "key": "jackson:608107",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796486640000,
    "cause": null,
-   "last_seen": 1796487617019,
+   "last_seen": 1796488217946,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1796486426082,
    "cause": null,
-   "last_seen": 1796487617019,
+   "last_seen": 1796488217946,
    "cleared": null
   },
   {
@@ -40,7 +54,21 @@
    "customers": 1,
    "start": 1796485920000,
    "cause": null,
-   "last_seen": 1796487617019,
+   "last_seen": 1796488217946,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608103",
+   "utility": "Jackson EMC",
+   "lat": 33.97130023800612,
+   "lon": -83.44857612171553,
+   "county": "Clarke",
+   "location": "Tallassee Road near Athens (30606)",
+   "first_seen": 1796482821376,
+   "customers": 1,
+   "start": 1796482096364,
+   "cause": null,
+   "last_seen": 1796488217946,
    "cleared": null
   },
   {
@@ -55,21 +83,7 @@
    "start": 1796484944000,
    "cause": null,
    "last_seen": 1796487617019,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608103",
-   "utility": "Jackson EMC",
-   "lat": 33.97130023800612,
-   "lon": -83.44857612171553,
-   "county": "Clarke",
-   "location": "Tallassee Road near Athens (30606)",
-   "first_seen": 1796482821376,
-   "customers": 1,
-   "start": 1796482096364,
-   "cause": null,
-   "last_seen": 1796487617019,
-   "cleared": null
+   "cleared": 1796488217946
   },
   {
    "key": "gapower:33.5727,-83.1917",
@@ -735,20 +749,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796487617019,
+   "last_ok": 1796488217946,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796487617019
+   "last_ok": 1796488217946
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796487617019,
+   "last_ok": 1796488217946,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -756,7 +770,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796487617019
+   "last_ok": 1796488217946
   }
  },
  "skipped": {
