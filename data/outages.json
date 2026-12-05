@@ -1,46 +1,18 @@
 {
- "checked": 1796487015840,
+ "checked": 1796487617019,
  "outages": [
   {
-   "key": "rayle:2026-12-05-0027",
-   "utility": "Rayle EMC",
-   "lat": 33.606344597219135,
-   "lon": -83.28921528108245,
-   "county": "Greene",
-   "location": "Indian Woods Drive (30650)",
-   "first_seen": 1796486426082,
-   "customers": 1,
-   "start": 1796485920000,
-   "cause": null,
-   "last_seen": 1796487015840,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608105",
+   "key": "jackson:608107",
    "utility": "Jackson EMC",
-   "lat": 34.071590970499464,
-   "lon": -83.35525912998821,
-   "county": "Madison",
-   "location": "Nowhere Road near Sanford (30646)",
-   "first_seen": 1796485815294,
+   "lat": 34.14912879182807,
+   "lon": -83.53792255988651,
+   "county": "Jackson",
+   "location": "Akers Road near Thyatira (30549)",
+   "first_seen": 1796487617019,
    "customers": 1,
-   "start": 1796484944000,
+   "start": 1796486640000,
    "cause": null,
-   "last_seen": 1796487015840,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608103",
-   "utility": "Jackson EMC",
-   "lat": 33.97130023800612,
-   "lon": -83.44857612171553,
-   "county": "Clarke",
-   "location": "Tallassee Road near Athens (30606)",
-   "first_seen": 1796482821376,
-   "customers": 1,
-   "start": 1796482096364,
-   "cause": null,
-   "last_seen": 1796487015840,
+   "last_seen": 1796487617019,
    "cleared": null
   },
   {
@@ -54,8 +26,50 @@
    "customers": 1,
    "start": 1796486426082,
    "cause": null,
-   "last_seen": 1796486426082,
-   "cleared": 1796487015840
+   "last_seen": 1796487617019,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-05-0027",
+   "utility": "Rayle EMC",
+   "lat": 33.606344597219135,
+   "lon": -83.28921528108245,
+   "county": "Greene",
+   "location": "Indian Woods Drive (30650)",
+   "first_seen": 1796486426082,
+   "customers": 1,
+   "start": 1796485920000,
+   "cause": null,
+   "last_seen": 1796487617019,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608105",
+   "utility": "Jackson EMC",
+   "lat": 34.071590970499464,
+   "lon": -83.35525912998821,
+   "county": "Madison",
+   "location": "Nowhere Road near Sanford (30646)",
+   "first_seen": 1796485815294,
+   "customers": 1,
+   "start": 1796484944000,
+   "cause": null,
+   "last_seen": 1796487617019,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608103",
+   "utility": "Jackson EMC",
+   "lat": 33.97130023800612,
+   "lon": -83.44857612171553,
+   "county": "Clarke",
+   "location": "Tallassee Road near Athens (30606)",
+   "first_seen": 1796482821376,
+   "customers": 1,
+   "start": 1796482096364,
+   "cause": null,
+   "last_seen": 1796487617019,
+   "cleared": null
   },
   {
    "key": "gapower:33.5727,-83.1917",
@@ -720,21 +734,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796487015840,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1796487617019,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796487015840
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796487617019
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796487015840,
+   "last_ok": 1796487617019,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -742,7 +756,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796487015840
+   "last_ok": 1796487617019
   }
  },
  "skipped": {
