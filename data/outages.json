@@ -1,6 +1,20 @@
 {
- "checked": 1796477419404,
+ "checked": 1796478014646,
  "outages": [
+  {
+   "key": "gapower:33.6608,-83.7099",
+   "utility": "Georgia Power",
+   "lat": 33.6608,
+   "lon": -83.70987,
+   "county": "Walton",
+   "location": "Annie P. Henderson Drive near Social Circle (30025)",
+   "first_seen": 1796478014646,
+   "customers": 4,
+   "start": 1796478014646,
+   "cause": null,
+   "last_seen": 1796478014646,
+   "cleared": null
+  },
   {
    "key": "jackson:608088",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796473702000,
    "cause": null,
-   "last_seen": 1796477419404,
+   "last_seen": 1796478014646,
    "cleared": null
   },
   {
@@ -651,32 +665,31 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796477419404,
+   "last_ok": 1796478014646,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796477419404
+   "last_ok": 1796478014646
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796477419404,
+   "last_ok": 1796478014646,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796477419404
+   "last_ok": 1796478014646
   }
  },
  "skipped": {
-  "walton:C1209234": 1796391024007,
   "walton:D1209236": 1796392217580,
   "gapower:34.3026,-83.8614": 1796396428306,
   "gapower:34.3028,-83.8608": 1796397659215,
@@ -698,6 +711,7 @@
   "gapower:33.8735,-83.9188": 1796435414564,
   "gapower:34.3051,-83.8424": 1796441418376,
   "rayle:2026-12-04-0025": 1796445615730,
-  "gapower:34.3269,-83.8064": 1796466015879
+  "gapower:34.3269,-83.8064": 1796466015879,
+  "gapower:33.9768,-83.8782": 1796478014646
  }
 }
