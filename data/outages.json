@@ -1,5 +1,5 @@
 {
- "checked": 1796497220972,
+ "checked": 1796497820112,
  "outages": [
   {
    "key": "jackson:608112",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796496045660,
    "cause": null,
-   "last_seen": 1796497220972,
+   "last_seen": 1796497820112,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 1,
    "start": 1796491214545,
    "cause": null,
-   "last_seen": 1796497220972,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608110",
-   "utility": "Jackson EMC",
-   "lat": 34.19653869380145,
-   "lon": -83.47974766207882,
-   "county": "Jackson",
-   "location": "Hickory Drive (30599)",
-   "first_seen": 1796491612820,
-   "customers": 1,
-   "start": 1796490420000,
-   "cause": null,
-   "last_seen": 1796497220972,
+   "last_seen": 1796497820112,
    "cleared": null
   },
   {
@@ -56,6 +42,20 @@
    "cause": null,
    "last_seen": 1796496016159,
    "cleared": 1796496619049
+  },
+  {
+   "key": "jackson:608110",
+   "utility": "Jackson EMC",
+   "lat": 34.19653869380145,
+   "lon": -83.47974766207882,
+   "county": "Jackson",
+   "location": "Hickory Drive (30599)",
+   "first_seen": 1796491612820,
+   "customers": 1,
+   "start": 1796490420000,
+   "cause": null,
+   "last_seen": 1796497220972,
+   "cleared": 1796497820112
   },
   {
    "key": "jackson:608109",
@@ -686,41 +686,27 @@
    "cause": null,
    "last_seen": 1796412020937,
    "cleared": 1796412628621
-  },
-  {
-   "key": "walton:C1209502",
-   "utility": "Walton EMC",
-   "lat": 33.74900933812024,
-   "lon": -83.62172701585709,
-   "county": "Walton",
-   "location": "Double Bridges Road (30641)",
-   "first_seen": 1796410826120,
-   "customers": 1,
-   "start": 1796410826120,
-   "cause": null,
-   "last_seen": 1796410826120,
-   "cleared": 1796411419490
   }
  ],
  "sources": {
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796497220972,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796497820112,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796497220972
+   "last_ok": 1796497820112
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796497220972,
+   "last_ok": 1796497820112,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -728,11 +714,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796497220972
+   "last_ok": 1796497820112
   }
  },
  "skipped": {
-  "gapower:34.2940,-83.6041": 1796411419490,
   "gapower:33.9780,-83.6041": 1796412020937,
   "gapower:34.2569,-83.5470": 1796412020937,
   "gapower:34.1821,-83.9210": 1796413814998,
