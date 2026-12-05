@@ -1,20 +1,6 @@
 {
- "checked": 1796512815022,
+ "checked": 1796513419155,
  "outages": [
-  {
-   "key": "gapower:33.8308,-83.8973",
-   "utility": "Georgia Power",
-   "lat": 33.83078,
-   "lon": -83.89732,
-   "county": "Walton",
-   "location": "near Loganville (30052)",
-   "first_seen": 1796512815022,
-   "customers": 4,
-   "start": 1796512815022,
-   "cause": null,
-   "last_seen": 1796512815022,
-   "cleared": null
-  },
   {
    "key": "rayle:2026-12-05-0032",
    "utility": "Rayle EMC",
@@ -26,7 +12,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796512815022,
+   "last_seen": 1796513419155,
    "cleared": null
   },
   {
@@ -40,8 +26,22 @@
    "customers": 51,
    "start": 1796498010000,
    "cause": null,
-   "last_seen": 1796512815022,
+   "last_seen": 1796513419155,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.8308,-83.8973",
+   "utility": "Georgia Power",
+   "lat": 33.83078,
+   "lon": -83.89732,
+   "county": "Walton",
+   "location": "near Loganville (30052)",
+   "first_seen": 1796512815022,
+   "customers": 4,
+   "start": 1796512815022,
+   "cause": null,
+   "last_seen": 1796512815022,
+   "cleared": 1796513419155
   },
   {
    "key": "gapower:33.5767,-83.1773",
@@ -581,28 +581,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796512815022,
+   "last_ok": 1796513419155,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796512815022
+   "last_ok": 1796513419155
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796512815022,
+   "last_ok": 1796513419155,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796512815022
+   "last_ok": 1796513419155
   }
  },
  "skipped": {
@@ -620,6 +620,7 @@
   "gapower:34.2660,-83.8611": 1796478615098,
   "gapower:34.3376,-82.9649": 1796481023426,
   "rayle:2026-12-05-0028": 1796495418461,
-  "walton:C1210511": 1796505613876
+  "walton:C1210511": 1796505613876,
+  "walton:C1210530": 1796513419155
  }
 }
