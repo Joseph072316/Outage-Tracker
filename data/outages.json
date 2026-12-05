@@ -1,6 +1,20 @@
 {
- "checked": 1796485216964,
+ "checked": 1796485815294,
  "outages": [
+  {
+   "key": "jackson:608105",
+   "utility": "Jackson EMC",
+   "lat": 34.071590970499464,
+   "lon": -83.35525912998821,
+   "county": "Madison",
+   "location": "Nowhere Road near Sanford (30646)",
+   "first_seen": 1796485815294,
+   "customers": 1,
+   "start": 1796484944000,
+   "cause": null,
+   "last_seen": 1796485815294,
+   "cleared": null
+  },
   {
    "key": "jackson:608103",
    "utility": "Jackson EMC",
@@ -12,21 +26,7 @@
    "customers": 1,
    "start": 1796482096364,
    "cause": null,
-   "last_seen": 1796485216964,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6608,-83.7099",
-   "utility": "Georgia Power",
-   "lat": 33.6608,
-   "lon": -83.70987,
-   "county": "Walton",
-   "location": "Annie P. Henderson Drive near Social Circle (30025)",
-   "first_seen": 1796478014646,
-   "customers": 4,
-   "start": 1796478014646,
-   "cause": null,
-   "last_seen": 1796485216964,
+   "last_seen": 1796485815294,
    "cleared": null
   },
   {
@@ -42,6 +42,20 @@
    "cause": null,
    "last_seen": 1796483414908,
    "cleared": 1796484016728
+  },
+  {
+   "key": "gapower:33.6608,-83.7099",
+   "utility": "Georgia Power",
+   "lat": 33.6608,
+   "lon": -83.70987,
+   "county": "Walton",
+   "location": "Annie P. Henderson Drive near Social Circle (30025)",
+   "first_seen": 1796478014646,
+   "customers": 4,
+   "start": 1796478014646,
+   "cause": null,
+   "last_seen": 1796485216964,
+   "cleared": 1796485815294
   },
   {
    "key": "jackson:608096",
@@ -678,29 +692,29 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796485216964,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796485815294,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796485216964
+   "last_ok": 1796485815294
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796485216964,
+   "last_ok": 1796485815294,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796485216964
+   "last_ok": 1796485815294
   }
  },
  "skipped": {
