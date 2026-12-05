@@ -1,6 +1,20 @@
 {
- "checked": 1796429416464,
+ "checked": 1796430015456,
  "outages": [
+  {
+   "key": "jackson:608074",
+   "utility": "Jackson EMC",
+   "lat": 34.03619376144444,
+   "lon": -83.44657287863167,
+   "county": "Jackson",
+   "location": "Jefferson River Road (30607)",
+   "first_seen": 1796430015456,
+   "customers": 2,
+   "start": 1796429554000,
+   "cause": null,
+   "last_seen": 1796430015456,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-04-0023",
    "utility": "Rayle EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796422740000,
    "cause": null,
-   "last_seen": 1796429416464,
+   "last_seen": 1796430015456,
    "cleared": null
   },
   {
@@ -26,35 +40,7 @@
    "customers": 1,
    "start": 1796415016513,
    "cause": null,
-   "last_seen": 1796429416464,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.5763,-83.2049",
-   "utility": "Georgia Power",
-   "lat": 33.57633,
-   "lon": -83.20494,
-   "county": "Greene",
-   "location": "Jefferson Davis Memorial Highway near Greensboro (30650)",
-   "first_seen": 1796413814998,
-   "customers": 4,
-   "start": 1796413814998,
-   "cause": null,
-   "last_seen": 1796429416464,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.7914,-83.1615",
-   "utility": "Georgia Power",
-   "lat": 33.79135,
-   "lon": -83.16145,
-   "county": "Oglethorpe",
-   "location": "Union Point Road near Lexington (30630)",
-   "first_seen": 1796412628621,
-   "customers": 4,
-   "start": 1796412628621,
-   "cause": null,
-   "last_seen": 1796429416464,
+   "last_seen": 1796430015456,
    "cleared": null
   },
   {
@@ -338,6 +324,20 @@
    "cleared": 1796415016513
   },
   {
+   "key": "gapower:33.5763,-83.2049",
+   "utility": "Georgia Power",
+   "lat": 33.57633,
+   "lon": -83.20494,
+   "county": "Greene",
+   "location": "Jefferson Davis Memorial Highway near Greensboro (30650)",
+   "first_seen": 1796413814998,
+   "customers": 4,
+   "start": 1796413814998,
+   "cause": null,
+   "last_seen": 1796429416464,
+   "cleared": 1796430015456
+  },
+  {
    "key": "rayle:2026-12-04-0014",
    "utility": "Rayle EMC",
    "lat": 33.784590164125085,
@@ -364,6 +364,20 @@
    "cause": null,
    "last_seen": 1796421015384,
    "cleared": 1796421623880
+  },
+  {
+   "key": "gapower:33.7914,-83.1615",
+   "utility": "Georgia Power",
+   "lat": 33.79135,
+   "lon": -83.16145,
+   "county": "Oglethorpe",
+   "location": "Union Point Road near Lexington (30630)",
+   "first_seen": 1796412628621,
+   "customers": 4,
+   "start": 1796412628621,
+   "cause": null,
+   "last_seen": 1796429416464,
+   "cleared": 1796430015456
   },
   {
    "key": "walton:C1209546",
@@ -636,29 +650,29 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796429416464,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796430015456,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796429416464
+   "last_ok": 1796430015456
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796429416464,
+   "last_ok": 1796430015456,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796429416464
+   "last_ok": 1796430015456
   }
  },
  "skipped": {
