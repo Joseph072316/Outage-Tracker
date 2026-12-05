@@ -1,5 +1,5 @@
 {
- "checked": 1796493621983,
+ "checked": 1796494191791,
  "outages": [
   {
    "key": "walton:C1210495",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796491214545,
    "cause": null,
-   "last_seen": 1796493621983,
+   "last_seen": 1796494191791,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796490964277,
    "cause": null,
-   "last_seen": 1796493621983,
+   "last_seen": 1796494191791,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796490420000,
    "cause": null,
-   "last_seen": 1796493621983,
+   "last_seen": 1796494191791,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1796486426082,
    "cause": null,
-   "last_seen": 1796493621983,
+   "last_seen": 1796494191791,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1796482096364,
    "cause": null,
-   "last_seen": 1796493621983,
+   "last_seen": 1796494191791,
    "cleared": null
   },
   {
@@ -700,34 +700,6 @@
    "cause": null,
    "last_seen": 1796409019499,
    "cleared": 1796409616798
-  },
-  {
-   "key": "walton:C1209272",
-   "utility": "Walton EMC",
-   "lat": 33.81842838426871,
-   "lon": -83.86056242433258,
-   "county": "Walton",
-   "location": "Mary Lane (30052)",
-   "first_seen": 1796406616361,
-   "customers": 1,
-   "start": 1796406616361,
-   "cause": null,
-   "last_seen": 1796406616361,
-   "cleared": 1796407229102
-  },
-  {
-   "key": "walton:D1209271",
-   "utility": "Walton EMC",
-   "lat": 33.96264379481074,
-   "lon": -83.48523411299759,
-   "county": "Clarke",
-   "location": "Deerfield Road near Athens (30622)",
-   "first_seen": 1796405423717,
-   "customers": 24,
-   "start": 1796405423717,
-   "cause": null,
-   "last_seen": 1796406616361,
-   "cleared": 1796407229102
   }
  ],
  "sources": {
@@ -735,20 +707,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796493621983,
+   "last_ok": 1796494191791,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796493621983
+   "last_ok": 1796494191791
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796493621983,
+   "last_ok": 1796494191791,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -756,11 +728,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796493621983
+   "last_ok": 1796494191791
   }
  },
  "skipped": {
-  "gapower:34.2900,-83.8580": 1796407229102,
   "gapower:34.2940,-83.6041": 1796411419490,
   "gapower:33.9780,-83.6041": 1796412020937,
   "gapower:34.2569,-83.5470": 1796412020937,
