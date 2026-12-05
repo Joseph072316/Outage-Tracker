@@ -1,34 +1,6 @@
 {
- "checked": 1796499019456,
+ "checked": 1796499615258,
  "outages": [
-  {
-   "key": "rayle:2026-12-05-0031",
-   "utility": "Rayle EMC",
-   "lat": 33.59125480934512,
-   "lon": -83.11725768886724,
-   "county": "Greene",
-   "location": "Bowden Pond Road (30642)",
-   "first_seen": 1796499019456,
-   "customers": 1,
-   "start": 1796498280000,
-   "cause": null,
-   "last_seen": 1796499019456,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-05-0030",
-   "utility": "Rayle EMC",
-   "lat": 33.589357178412605,
-   "lon": -83.11877968248709,
-   "county": "Greene",
-   "location": "Bowden Pond Road (30642)",
-   "first_seen": 1796498414735,
-   "customers": 3,
-   "start": 1796498076000,
-   "cause": null,
-   "last_seen": 1796499019456,
-   "cleared": null
-  },
   {
    "key": "rayle:2026-12-05-0029",
    "utility": "Rayle EMC",
@@ -37,10 +9,10 @@
    "county": "Greene",
    "location": "Sibley School Road (30669)",
    "first_seen": 1796498414735,
-   "customers": 14,
+   "customers": 51,
    "start": 1796498010000,
    "cause": null,
-   "last_seen": 1796499019456,
+   "last_seen": 1796499615258,
    "cleared": null
   },
   {
@@ -54,7 +26,7 @@
    "customers": 1,
    "start": 1796496045660,
    "cause": null,
-   "last_seen": 1796499019456,
+   "last_seen": 1796499615258,
    "cleared": null
   },
   {
@@ -68,8 +40,36 @@
    "customers": 1,
    "start": 1796491214545,
    "cause": null,
-   "last_seen": 1796499019456,
+   "last_seen": 1796499615258,
    "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-05-0031",
+   "utility": "Rayle EMC",
+   "lat": 33.59125480934512,
+   "lon": -83.11725768886724,
+   "county": "Greene",
+   "location": "Bowden Pond Road (30642)",
+   "first_seen": 1796499019456,
+   "customers": 1,
+   "start": 1796498280000,
+   "cause": null,
+   "last_seen": 1796499019456,
+   "cleared": 1796499615258
+  },
+  {
+   "key": "rayle:2026-12-05-0030",
+   "utility": "Rayle EMC",
+   "lat": 33.589357178412605,
+   "lon": -83.11877968248709,
+   "county": "Greene",
+   "location": "Bowden Pond Road (30642)",
+   "first_seen": 1796498414735,
+   "customers": 3,
+   "start": 1796498076000,
+   "cause": null,
+   "last_seen": 1796499019456,
+   "cleared": 1796499615258
   },
   {
    "key": "jackson:608111",
@@ -714,20 +714,6 @@
    "cause": null,
    "last_seen": 1796415615482,
    "cleared": 1796415963376
-  },
-  {
-   "key": "gapower:34.2323,-83.5023",
-   "utility": "Georgia Power",
-   "lat": 34.23225,
-   "lon": -83.50229,
-   "county": "Jackson",
-   "location": "Maysville Road near Commerce (30599)",
-   "first_seen": 1796411419490,
-   "customers": 4,
-   "start": 1796411419490,
-   "cause": null,
-   "last_seen": 1796412020937,
-   "cleared": 1796412628621
   }
  ],
  "sources": {
@@ -735,20 +721,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796499019456,
+   "last_ok": 1796499615258,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796499019456
+   "last_ok": 1796499615258
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796499019456,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796499615258,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -756,7 +742,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796499019456
+   "last_ok": 1796499615258
   }
  },
  "skipped": {
