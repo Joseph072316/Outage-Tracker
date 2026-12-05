@@ -1,5 +1,5 @@
 {
- "checked": 1796507414956,
+ "checked": 1796508026783,
  "outages": [
   {
    "key": "gapower:33.5767,-83.1773",
@@ -12,7 +12,7 @@
    "customers": 11,
    "start": 1796507414956,
    "cause": null,
-   "last_seen": 1796507414956,
+   "last_seen": 1796508026783,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 51,
    "start": 1796498010000,
    "cause": null,
-   "last_seen": 1796507414956,
+   "last_seen": 1796508026783,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1796418623735,
    "cause": null,
-   "last_seen": 1796507414956,
+   "last_seen": 1796508026783,
    "cleared": null
   },
   {
@@ -590,20 +590,6 @@
    "cleared": 1796423419632
   },
   {
-   "key": "rayle:2026-12-04-0018",
-   "utility": "Rayle EMC",
-   "lat": 33.544472152141225,
-   "lon": -83.12610354079376,
-   "county": "Greene",
-   "location": "Parker Lane (30665)",
-   "first_seen": 1796415615482,
-   "customers": 1,
-   "start": 1796415340000,
-   "cause": null,
-   "last_seen": 1796420416938,
-   "cleared": 1796421015384
-  },
-  {
    "key": "walton:C1209553",
    "utility": "Walton EMC",
    "lat": 33.93595564237452,
@@ -632,20 +618,6 @@
    "cleared": 1796430015456
   },
   {
-   "key": "rayle:2026-12-04-0013",
-   "utility": "Rayle EMC",
-   "lat": 34.0048715326797,
-   "lon": -82.98204617220198,
-   "county": "Oglethorpe",
-   "location": "Gene Smith Road (30627)",
-   "first_seen": 1796413814998,
-   "customers": 36,
-   "start": 1796413089000,
-   "cause": null,
-   "last_seen": 1796421015384,
-   "cleared": 1796421623880
-  },
-  {
    "key": "gapower:33.7914,-83.1615",
    "utility": "Georgia Power",
    "lat": 33.79135,
@@ -658,20 +630,6 @@
    "cause": null,
    "last_seen": 1796429416464,
    "cleared": 1796430015456
-  },
-  {
-   "key": "jackson:608043",
-   "utility": "Jackson EMC",
-   "lat": 34.23792902428612,
-   "lon": -83.26727813104931,
-   "county": "Madison",
-   "location": "Shiloh Fort Lamar Road near Fort Lamar (30633)",
-   "first_seen": 1796413047223,
-   "customers": 10,
-   "start": 1796412094000,
-   "cause": null,
-   "last_seen": 1796421015384,
-   "cleared": 1796421623880
   }
  ],
  "sources": {
@@ -679,20 +637,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796507414956,
+   "last_ok": 1796508026783,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796507414956
+   "last_ok": 1796508026783
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796507414956,
+   "last_ok": 1796508026783,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -700,7 +658,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796507414956
+   "last_ok": 1796508026783
   }
  },
  "skipped": {
