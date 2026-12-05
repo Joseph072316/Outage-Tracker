@@ -1,5 +1,5 @@
 {
- "checked": 1796434814689,
+ "checked": 1796435414564,
  "outages": [
   {
    "key": "jackson:608075",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796429880000,
    "cause": null,
-   "last_seen": 1796434814689,
+   "last_seen": 1796435414564,
    "cleared": null
   },
   {
@@ -644,20 +644,6 @@
    "cause": null,
    "last_seen": 1796385625772,
    "cleared": 1796386217554
-  },
-  {
-   "key": "walton:C1209230",
-   "utility": "Walton EMC",
-   "lat": 33.87298780494532,
-   "lon": -83.76133361976349,
-   "county": "Walton",
-   "location": "Bold Springs Road near Nicholasville (30656)",
-   "first_seen": 1796342423761,
-   "customers": 1,
-   "start": 1796342423761,
-   "cause": null,
-   "last_seen": 1796347818921,
-   "cleared": 1796348415262
   }
  ],
  "sources": {
@@ -665,20 +651,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796434814689,
+   "last_ok": 1796435414564,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796434814689
+   "last_ok": 1796435414564
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796434814689,
+   "last_ok": 1796435414564,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -686,7 +672,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796434814689
+   "last_ok": 1796435414564
   }
  },
  "skipped": {
@@ -709,6 +695,7 @@
   "gapower:33.9927,-83.7394": 1796427620103,
   "gapower:33.9926,-83.7389": 1796428215690,
   "gapower:34.2797,-83.8594": 1796428215690,
-  "gapower:34.2802,-83.8590": 1796431815435
+  "gapower:34.2802,-83.8590": 1796431815435,
+  "gapower:33.8735,-83.9188": 1796435414564
  }
 }
