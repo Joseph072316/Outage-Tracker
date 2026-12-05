@@ -1,18 +1,18 @@
 {
- "checked": 1796500824221,
+ "checked": 1796501414869,
  "outages": [
   {
-   "key": "walton:D1210503",
+   "key": "walton:C1210504",
    "utility": "Walton EMC",
-   "lat": 33.705742950449164,
-   "lon": -83.70432883155509,
+   "lat": 33.69862797172574,
+   "lon": -83.70330894009913,
    "county": "Walton",
    "location": "Mahlon Smith Road near Herndonville (30025)",
-   "first_seen": 1796500824221,
-   "customers": 55,
-   "start": 1796500824221,
-   "cause": "line down reported on lemonds rd",
-   "last_seen": 1796500824221,
+   "first_seen": 1796501414869,
+   "customers": 1,
+   "start": 1796501414869,
+   "cause": null,
+   "last_seen": 1796501414869,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 51,
    "start": 1796498010000,
    "cause": null,
-   "last_seen": 1796500824221,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608112",
-   "utility": "Jackson EMC",
-   "lat": 34.02992551641786,
-   "lon": -83.3281030589455,
-   "county": "Madison",
-   "location": "Creekwood Drive (30646)",
-   "first_seen": 1796496619049,
-   "customers": 1,
-   "start": 1796496045660,
-   "cause": null,
-   "last_seen": 1796500824221,
+   "last_seen": 1796501414869,
    "cleared": null
   },
   {
@@ -54,8 +40,22 @@
    "customers": 4,
    "start": 1796418623735,
    "cause": null,
-   "last_seen": 1796500824221,
+   "last_seen": 1796501414869,
    "cleared": null
+  },
+  {
+   "key": "walton:D1210503",
+   "utility": "Walton EMC",
+   "lat": 33.705742950449164,
+   "lon": -83.70432883155509,
+   "county": "Walton",
+   "location": "Mahlon Smith Road near Herndonville (30025)",
+   "first_seen": 1796500824221,
+   "customers": 55,
+   "start": 1796500824221,
+   "cause": "line down reported on lemonds rd",
+   "last_seen": 1796500824221,
+   "cleared": 1796501414869
   },
   {
    "key": "walton:C1210502",
@@ -168,6 +168,20 @@
    "cause": null,
    "last_seen": 1796499019456,
    "cleared": 1796499615258
+  },
+  {
+   "key": "jackson:608112",
+   "utility": "Jackson EMC",
+   "lat": 34.02992551641786,
+   "lon": -83.3281030589455,
+   "county": "Madison",
+   "location": "Creekwood Drive (30646)",
+   "first_seen": 1796496619049,
+   "customers": 1,
+   "start": 1796496045660,
+   "cause": null,
+   "last_seen": 1796500824221,
+   "cleared": 1796501414869
   },
   {
    "key": "walton:C1210495",
@@ -744,20 +758,6 @@
    "cleared": 1796430015456
   },
   {
-   "key": "walton:C1209546",
-   "utility": "Walton EMC",
-   "lat": 33.83361012571745,
-   "lon": -83.33546672785627,
-   "county": "Oconee",
-   "location": "Flat Rock Road near Pine Hills (30677)",
-   "first_seen": 1796412628621,
-   "customers": 1,
-   "start": 1796412628621,
-   "cause": null,
-   "last_seen": 1796413814998,
-   "cleared": 1796414425417
-  },
-  {
    "key": "jackson:608043",
    "utility": "Jackson EMC",
    "lat": 34.23792902428612,
@@ -770,20 +770,6 @@
    "cause": null,
    "last_seen": 1796421015384,
    "cleared": 1796421623880
-  },
-  {
-   "key": "rayle:2026-12-04-0012",
-   "utility": "Rayle EMC",
-   "lat": 33.94461881958636,
-   "lon": -83.1706257752302,
-   "county": "Oglethorpe",
-   "location": "Welcome Avenue (30630)",
-   "first_seen": 1796412020937,
-   "customers": 1,
-   "start": 1796411494000,
-   "cause": null,
-   "last_seen": 1796413814998,
-   "cleared": 1796414425417
   },
   {
    "key": "jackson:608035",
@@ -818,21 +804,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796500824221,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796501414869,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796500824221
+   "last_ok": 1796501414869
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796500824221,
+   "last_ok": 1796501414869,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -840,7 +826,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796500824221
+   "last_ok": 1796501414869
   }
  },
  "skipped": {
