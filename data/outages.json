@@ -1,5 +1,5 @@
 {
- "checked": 1796491821134,
+ "checked": 1796492415668,
  "outages": [
   {
    "key": "walton:C1210495",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796491214545,
    "cause": null,
-   "last_seen": 1796491821134,
+   "last_seen": 1796492415668,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796490964277,
    "cause": null,
-   "last_seen": 1796491821134,
+   "last_seen": 1796492415668,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796490420000,
    "cause": null,
-   "last_seen": 1796491821134,
+   "last_seen": 1796492415668,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1796486426082,
    "cause": null,
-   "last_seen": 1796491821134,
+   "last_seen": 1796492415668,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1796482096364,
    "cause": null,
-   "last_seen": 1796491821134,
+   "last_seen": 1796492415668,
    "cleared": null
   },
   {
@@ -742,20 +742,6 @@
    "cause": null,
    "last_seen": 1796406616361,
    "cleared": 1796407229102
-  },
-  {
-   "key": "walton:C1209262",
-   "utility": "Walton EMC",
-   "lat": 33.964450870280395,
-   "lon": -83.48454638633636,
-   "county": "Clarke",
-   "location": "Deerfield Road near Athens (30622)",
-   "first_seen": 1796404217115,
-   "customers": 1,
-   "start": 1796404217115,
-   "cause": null,
-   "last_seen": 1796404811541,
-   "cleared": 1796405423717
   }
  ],
  "sources": {
@@ -763,20 +749,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796491821134,
+   "last_ok": 1796492415668,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796491821134
+   "last_ok": 1796492415668
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796491821134,
+   "last_ok": 1796492415668,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -784,7 +770,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796491821134
+   "last_ok": 1796492415668
   }
  },
  "skipped": {
