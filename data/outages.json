@@ -1,20 +1,6 @@
 {
- "checked": 1796502020358,
+ "checked": 1796502618358,
  "outages": [
-  {
-   "key": "walton:C1210504",
-   "utility": "Walton EMC",
-   "lat": 33.69862797172574,
-   "lon": -83.70330894009913,
-   "county": "Walton",
-   "location": "Mahlon Smith Road near Herndonville (30025)",
-   "first_seen": 1796501414869,
-   "customers": 1,
-   "start": 1796501414869,
-   "cause": null,
-   "last_seen": 1796502020358,
-   "cleared": null
-  },
   {
    "key": "rayle:2026-12-05-0029",
    "utility": "Rayle EMC",
@@ -26,7 +12,7 @@
    "customers": 51,
    "start": 1796498010000,
    "cause": null,
-   "last_seen": 1796502020358,
+   "last_seen": 1796502618358,
    "cleared": null
   },
   {
@@ -40,8 +26,22 @@
    "customers": 4,
    "start": 1796418623735,
    "cause": null,
-   "last_seen": 1796502020358,
+   "last_seen": 1796502618358,
    "cleared": null
+  },
+  {
+   "key": "walton:C1210504",
+   "utility": "Walton EMC",
+   "lat": 33.69862797172574,
+   "lon": -83.70330894009913,
+   "county": "Walton",
+   "location": "Mahlon Smith Road near Herndonville (30025)",
+   "first_seen": 1796501414869,
+   "customers": 1,
+   "start": 1796501414869,
+   "cause": null,
+   "last_seen": 1796502020358,
+   "cleared": 1796502618358
   },
   {
    "key": "walton:D1210503",
@@ -756,20 +756,6 @@
    "cause": null,
    "last_seen": 1796421015384,
    "cleared": 1796421623880
-  },
-  {
-   "key": "walton:D1209522",
-   "utility": "Walton EMC",
-   "lat": 33.745980470727424,
-   "lon": -83.6235770572541,
-   "county": "Walton",
-   "location": "Double Bridges Road (30641)",
-   "first_seen": 1796411419490,
-   "customers": 5,
-   "start": 1796411419490,
-   "cause": null,
-   "last_seen": 1796415615482,
-   "cleared": 1796415963376
   }
  ],
  "sources": {
@@ -777,20 +763,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796502020358,
+   "last_ok": 1796502618358,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796502020358
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796502618358
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796502020358,
+   "last_ok": 1796502618358,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -798,7 +784,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796502020358
+   "last_ok": 1796502618358
   }
  },
  "skipped": {
