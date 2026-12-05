@@ -1,88 +1,18 @@
 {
- "checked": 1796500215764,
+ "checked": 1796500824221,
  "outages": [
   {
-   "key": "walton:C1210502",
+   "key": "walton:D1210503",
    "utility": "Walton EMC",
-   "lat": 33.69749006080951,
-   "lon": -83.70676969845871,
+   "lat": 33.705742950449164,
+   "lon": -83.70432883155509,
    "county": "Walton",
    "location": "Mahlon Smith Road near Herndonville (30025)",
-   "first_seen": 1796500124938,
-   "customers": 1,
-   "start": 1796500124938,
-   "cause": null,
-   "last_seen": 1796500215764,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1210501",
-   "utility": "Walton EMC",
-   "lat": 33.702565493735726,
-   "lon": -83.72613898999963,
-   "county": "Walton",
-   "location": "Arnold Dairy Farm Road near Herndonville (30025)",
-   "first_seen": 1796500124938,
-   "customers": 1,
-   "start": 1796500124938,
-   "cause": null,
-   "last_seen": 1796500215764,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1210499",
-   "utility": "Walton EMC",
-   "lat": 33.69723621756564,
-   "lon": -83.70279009033244,
-   "county": "Walton",
-   "location": "Mahlon Smith Road near Herndonville (30025)",
-   "first_seen": 1796500124938,
-   "customers": 1,
-   "start": 1796500124938,
-   "cause": null,
-   "last_seen": 1796500215764,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1210498",
-   "utility": "Walton EMC",
-   "lat": 33.704243510477575,
-   "lon": -83.7353450366264,
-   "county": "Walton",
-   "location": "Arnold Dairy Farm Road near Herndonville (30655)",
-   "first_seen": 1796500124938,
-   "customers": 1,
-   "start": 1796500124938,
-   "cause": null,
-   "last_seen": 1796500215764,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1210497",
-   "utility": "Walton EMC",
-   "lat": 33.71441133832416,
-   "lon": -83.72102708415234,
-   "county": "Walton",
-   "location": "Lemonds Road near Herndonville (30655)",
-   "first_seen": 1796500124938,
-   "customers": 1,
-   "start": 1796500124938,
-   "cause": null,
-   "last_seen": 1796500215764,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1210500",
-   "utility": "Walton EMC",
-   "lat": 33.703312319111426,
-   "lon": -83.70333314397398,
-   "county": "Walton",
-   "location": "Mahlon Smith Road near Herndonville (30025)",
-   "first_seen": 1796500124938,
-   "customers": 1,
-   "start": 1796500124938,
-   "cause": null,
-   "last_seen": 1796500215764,
+   "first_seen": 1796500824221,
+   "customers": 55,
+   "start": 1796500824221,
+   "cause": "line down reported on lemonds rd",
+   "last_seen": 1796500824221,
    "cleared": null
   },
   {
@@ -96,7 +26,7 @@
    "customers": 51,
    "start": 1796498010000,
    "cause": null,
-   "last_seen": 1796500215764,
+   "last_seen": 1796500824221,
    "cleared": null
   },
   {
@@ -110,21 +40,7 @@
    "customers": 1,
    "start": 1796496045660,
    "cause": null,
-   "last_seen": 1796500215764,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1210495",
-   "utility": "Walton EMC",
-   "lat": 33.70825356668202,
-   "lon": -83.7092199393235,
-   "county": "Walton",
-   "location": "Lemonds Road near Herndonville (30655)",
-   "first_seen": 1796491214545,
-   "customers": 1,
-   "start": 1796491214545,
-   "cause": null,
-   "last_seen": 1796500215764,
+   "last_seen": 1796500824221,
    "cleared": null
   },
   {
@@ -138,8 +54,92 @@
    "customers": 4,
    "start": 1796418623735,
    "cause": null,
-   "last_seen": 1796500215764,
+   "last_seen": 1796500824221,
    "cleared": null
+  },
+  {
+   "key": "walton:C1210502",
+   "utility": "Walton EMC",
+   "lat": 33.69749006080951,
+   "lon": -83.70676969845871,
+   "county": "Walton",
+   "location": "Mahlon Smith Road near Herndonville (30025)",
+   "first_seen": 1796500124938,
+   "customers": 1,
+   "start": 1796500124938,
+   "cause": null,
+   "last_seen": 1796500215764,
+   "cleared": 1796500824221
+  },
+  {
+   "key": "walton:C1210501",
+   "utility": "Walton EMC",
+   "lat": 33.702565493735726,
+   "lon": -83.72613898999963,
+   "county": "Walton",
+   "location": "Arnold Dairy Farm Road near Herndonville (30025)",
+   "first_seen": 1796500124938,
+   "customers": 1,
+   "start": 1796500124938,
+   "cause": null,
+   "last_seen": 1796500215764,
+   "cleared": 1796500824221
+  },
+  {
+   "key": "walton:C1210499",
+   "utility": "Walton EMC",
+   "lat": 33.69723621756564,
+   "lon": -83.70279009033244,
+   "county": "Walton",
+   "location": "Mahlon Smith Road near Herndonville (30025)",
+   "first_seen": 1796500124938,
+   "customers": 1,
+   "start": 1796500124938,
+   "cause": null,
+   "last_seen": 1796500215764,
+   "cleared": 1796500824221
+  },
+  {
+   "key": "walton:C1210498",
+   "utility": "Walton EMC",
+   "lat": 33.704243510477575,
+   "lon": -83.7353450366264,
+   "county": "Walton",
+   "location": "Arnold Dairy Farm Road near Herndonville (30655)",
+   "first_seen": 1796500124938,
+   "customers": 1,
+   "start": 1796500124938,
+   "cause": null,
+   "last_seen": 1796500215764,
+   "cleared": 1796500824221
+  },
+  {
+   "key": "walton:C1210497",
+   "utility": "Walton EMC",
+   "lat": 33.71441133832416,
+   "lon": -83.72102708415234,
+   "county": "Walton",
+   "location": "Lemonds Road near Herndonville (30655)",
+   "first_seen": 1796500124938,
+   "customers": 1,
+   "start": 1796500124938,
+   "cause": null,
+   "last_seen": 1796500215764,
+   "cleared": 1796500824221
+  },
+  {
+   "key": "walton:C1210500",
+   "utility": "Walton EMC",
+   "lat": 33.703312319111426,
+   "lon": -83.70333314397398,
+   "county": "Walton",
+   "location": "Mahlon Smith Road near Herndonville (30025)",
+   "first_seen": 1796500124938,
+   "customers": 1,
+   "start": 1796500124938,
+   "cause": null,
+   "last_seen": 1796500215764,
+   "cleared": 1796500824221
   },
   {
    "key": "rayle:2026-12-05-0031",
@@ -168,6 +168,20 @@
    "cause": null,
    "last_seen": 1796499019456,
    "cleared": 1796499615258
+  },
+  {
+   "key": "walton:C1210495",
+   "utility": "Walton EMC",
+   "lat": 33.70825356668202,
+   "lon": -83.7092199393235,
+   "county": "Walton",
+   "location": "Lemonds Road near Herndonville (30655)",
+   "first_seen": 1796491214545,
+   "customers": 1,
+   "start": 1796491214545,
+   "cause": null,
+   "last_seen": 1796500215764,
+   "cleared": 1796500824221
   },
   {
    "key": "jackson:608111",
@@ -805,20 +819,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796500215764,
+   "last_ok": 1796500824221,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
-   "last_ok": 1796500215764
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796500824221
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796500215764,
+   "last_ok": 1796500824221,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -826,7 +840,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796500215764
+   "last_ok": 1796500824221
   }
  },
  "skipped": {
