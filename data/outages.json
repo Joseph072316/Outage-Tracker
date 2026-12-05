@@ -1,6 +1,34 @@
 {
- "checked": 1796497820112,
+ "checked": 1796498414735,
  "outages": [
+  {
+   "key": "rayle:2026-12-05-0030",
+   "utility": "Rayle EMC",
+   "lat": 33.589357178412605,
+   "lon": -83.11877968248709,
+   "county": "Greene",
+   "location": "Bowden Pond Road (30642)",
+   "first_seen": 1796498414735,
+   "customers": 3,
+   "start": 1796498076000,
+   "cause": null,
+   "last_seen": 1796498414735,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-05-0029",
+   "utility": "Rayle EMC",
+   "lat": 33.589376145087016,
+   "lon": -83.11333219824186,
+   "county": "Greene",
+   "location": "Sibley School Road (30669)",
+   "first_seen": 1796498414735,
+   "customers": 14,
+   "start": 1796498010000,
+   "cause": null,
+   "last_seen": 1796498414735,
+   "cleared": null
+  },
   {
    "key": "jackson:608112",
    "utility": "Jackson EMC",
@@ -12,7 +40,7 @@
    "customers": 1,
    "start": 1796496045660,
    "cause": null,
-   "last_seen": 1796497820112,
+   "last_seen": 1796498414735,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 1,
    "start": 1796491214545,
    "cause": null,
-   "last_seen": 1796497820112,
+   "last_seen": 1796498414735,
    "cleared": null
   },
   {
@@ -693,20 +721,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796497820112,
+   "last_ok": 1796498414735,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796497820112
+   "last_ok": 1796498414735
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796497820112,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796498414735,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -714,7 +742,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796497820112
+   "last_ok": 1796498414735
   }
  },
  "skipped": {
