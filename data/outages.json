@@ -1,5 +1,5 @@
 {
- "checked": 1796585215155,
+ "checked": 1796585423306,
  "outages": [
   {
    "key": "rayle:2026-12-06-0034",
@@ -12,7 +12,35 @@
    "customers": 3,
    "start": 1796584080000,
    "cause": null,
-   "last_seen": 1796585215155,
+   "last_seen": 1796585423306,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-06-0033",
+   "utility": "Rayle EMC",
+   "lat": 33.87868646538017,
+   "lon": -83.25354555080425,
+   "county": "Oglethorpe",
+   "location": "Double Bridges Road (30619)",
+   "first_seen": 1796582416410,
+   "customers": 1,
+   "start": 1796581440000,
+   "cause": null,
+   "last_seen": 1796585423306,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-05-0032",
+   "utility": "Rayle EMC",
+   "lat": 33.49711643175436,
+   "lon": -83.26750627759577,
+   "county": "Greene",
+   "location": "Askew Road (30642)",
+   "first_seen": 1796508615702,
+   "customers": 3,
+   "start": 1796507820000,
+   "cause": null,
+   "last_seen": 1796585423306,
    "cleared": null
   },
   {
@@ -27,35 +55,7 @@
    "start": 1796582670000,
    "cause": null,
    "last_seen": 1796585215155,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-06-0033",
-   "utility": "Rayle EMC",
-   "lat": 33.87868646538017,
-   "lon": -83.25354555080425,
-   "county": "Oglethorpe",
-   "location": "Double Bridges Road (30619)",
-   "first_seen": 1796582416410,
-   "customers": 1,
-   "start": 1796581440000,
-   "cause": null,
-   "last_seen": 1796585215155,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-05-0032",
-   "utility": "Rayle EMC",
-   "lat": 33.49711643175436,
-   "lon": -83.26750627759577,
-   "county": "Greene",
-   "location": "Askew Road (30642)",
-   "first_seen": 1796508615702,
-   "customers": 3,
-   "start": 1796507820000,
-   "cause": null,
-   "last_seen": 1796585215155,
-   "cleared": null
+   "cleared": 1796585423306
   },
   {
    "key": "jackson:608126",
@@ -510,21 +510,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796585215155,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796585423306,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796585215155
+   "last_ok": 1796585423306
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796585215155,
+   "last_ok": 1796585423306,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -532,7 +532,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796585215155
+   "last_ok": 1796585423306
   }
  },
  "skipped": {
