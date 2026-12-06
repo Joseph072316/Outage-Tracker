@@ -1,6 +1,20 @@
 {
- "checked": 1796575815293,
+ "checked": 1796576422920,
  "outages": [
+  {
+   "key": "gapower:34.0581,-83.0330",
+   "utility": "Georgia Power",
+   "lat": 34.0581,
+   "lon": -83.03301,
+   "county": "Madison",
+   "location": "Noble Road near Carlton (30627)",
+   "first_seen": 1796576422920,
+   "customers": 13,
+   "start": 1796576422920,
+   "cause": null,
+   "last_seen": 1796576422920,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9380,-83.3137",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796575815293,
    "cause": null,
-   "last_seen": 1796575815293,
+   "last_seen": 1796576422920,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796573416020,
    "cause": null,
-   "last_seen": 1796575815293,
+   "last_seen": 1796576422920,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796575815293,
+   "last_seen": 1796576422920,
    "cleared": null
   },
   {
@@ -492,20 +506,6 @@
    "cleared": 1796495418461
   },
   {
-   "key": "rayle:2026-12-05-0027",
-   "utility": "Rayle EMC",
-   "lat": 33.606344597219135,
-   "lon": -83.28921528108245,
-   "county": "Greene",
-   "location": "Indian Woods Drive (30650)",
-   "first_seen": 1796486426082,
-   "customers": 1,
-   "start": 1796485920000,
-   "cause": null,
-   "last_seen": 1796489416143,
-   "cleared": 1796490021930
-  },
-  {
    "key": "jackson:608103",
    "utility": "Jackson EMC",
    "lat": 33.97130023800612,
@@ -539,28 +539,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796575815293,
+   "last_ok": 1796576422920,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796575815293
+   "last_ok": 1796576422920
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796575815293,
+   "last_ok": 1796576422920,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796575815293
+   "last_ok": 1796576422920
   }
  },
  "skipped": {
