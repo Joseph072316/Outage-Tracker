@@ -1,6 +1,20 @@
 {
- "checked": 1796593216225,
+ "checked": 1796593816927,
  "outages": [
+  {
+   "key": "rayle:2026-12-05-0032",
+   "utility": "Rayle EMC",
+   "lat": 33.49711643175436,
+   "lon": -83.26750627759577,
+   "county": "Greene",
+   "location": "Askew Road (30642)",
+   "first_seen": 1796508615702,
+   "customers": 3,
+   "start": 1796507820000,
+   "cause": null,
+   "last_seen": 1796593816927,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9510,-83.4405",
    "utility": "Georgia Power",
@@ -13,35 +27,7 @@
    "start": 1796590822593,
    "cause": null,
    "last_seen": 1796593216225,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9280,-83.4260",
-   "utility": "Georgia Power",
-   "lat": 33.92804,
-   "lon": -83.42602,
-   "county": "Clarke",
-   "location": "Mal Bay Road near Athens (30606)",
-   "first_seen": 1796587222170,
-   "customers": 4,
-   "start": 1796587222170,
-   "cause": null,
-   "last_seen": 1796593216225,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-05-0032",
-   "utility": "Rayle EMC",
-   "lat": 33.49711643175436,
-   "lon": -83.26750627759577,
-   "county": "Greene",
-   "location": "Askew Road (30642)",
-   "first_seen": 1796508615702,
-   "customers": 3,
-   "start": 1796507820000,
-   "cause": null,
-   "last_seen": 1796593216225,
-   "cleared": null
+   "cleared": 1796593816927
   },
   {
    "key": "gapower:33.9231,-83.2120",
@@ -56,6 +42,20 @@
    "cause": null,
    "last_seen": 1796590214916,
    "cleared": 1796590822593
+  },
+  {
+   "key": "gapower:33.9280,-83.4260",
+   "utility": "Georgia Power",
+   "lat": 33.92804,
+   "lon": -83.42602,
+   "county": "Clarke",
+   "location": "Mal Bay Road near Athens (30606)",
+   "first_seen": 1796587222170,
+   "customers": 4,
+   "start": 1796587222170,
+   "cause": null,
+   "last_seen": 1796593216225,
+   "cleared": 1796593816927
   },
   {
    "key": "gapower:33.9507,-83.2931",
@@ -352,20 +352,6 @@
    "cleared": 1796509215201
   },
   {
-   "key": "gapower:33.5766,-83.1769",
-   "utility": "Georgia Power",
-   "lat": 33.57661,
-   "lon": -83.17693,
-   "county": "Greene",
-   "location": "East Greene Street near Greensboro",
-   "first_seen": 1796506219032,
-   "customers": 7,
-   "start": 1796506219032,
-   "cause": null,
-   "last_seen": 1796506815768,
-   "cleared": 1796507414956
-  },
-  {
    "key": "rayle:2026-12-05-0029",
    "utility": "Rayle EMC",
    "lat": 33.589376145087016,
@@ -399,28 +385,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796593216225,
+   "last_ok": 1796593816927,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796593216225
+   "last_ok": 1796593816927
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796593216225,
+   "last_ok": 1796593816927,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796593216225
+   "last_ok": 1796593816927
   }
  },
  "skipped": {
