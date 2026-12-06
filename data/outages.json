@@ -1,5 +1,5 @@
 {
- "checked": 1796588416107,
+ "checked": 1796589020230,
  "outages": [
   {
    "key": "gapower:33.9280,-83.4260",
@@ -12,7 +12,35 @@
    "customers": 4,
    "start": 1796587222170,
    "cause": null,
-   "last_seen": 1796588416107,
+   "last_seen": 1796589020230,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-06-0034",
+   "utility": "Rayle EMC",
+   "lat": 34.014774100739984,
+   "lon": -83.11092279175503,
+   "county": "Oglethorpe",
+   "location": "Watson Mill Road (30629)",
+   "first_seen": 1796584816501,
+   "customers": 3,
+   "start": 1796584080000,
+   "cause": null,
+   "last_seen": 1796589020230,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-05-0032",
+   "utility": "Rayle EMC",
+   "lat": 33.49711643175436,
+   "lon": -83.26750627759577,
+   "county": "Greene",
+   "location": "Askew Road (30642)",
+   "first_seen": 1796508615702,
+   "customers": 3,
+   "start": 1796507820000,
+   "cause": null,
+   "last_seen": 1796589020230,
    "cleared": null
   },
   {
@@ -27,35 +55,7 @@
    "start": 1796586015705,
    "cause": null,
    "last_seen": 1796588416107,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-06-0034",
-   "utility": "Rayle EMC",
-   "lat": 34.014774100739984,
-   "lon": -83.11092279175503,
-   "county": "Oglethorpe",
-   "location": "Watson Mill Road (30629)",
-   "first_seen": 1796584816501,
-   "customers": 3,
-   "start": 1796584080000,
-   "cause": null,
-   "last_seen": 1796588416107,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-05-0032",
-   "utility": "Rayle EMC",
-   "lat": 33.49711643175436,
-   "lon": -83.26750627759577,
-   "county": "Greene",
-   "location": "Askew Road (30642)",
-   "first_seen": 1796508615702,
-   "customers": 3,
-   "start": 1796507820000,
-   "cause": null,
-   "last_seen": 1796588416107,
-   "cleared": null
+   "cleared": 1796589020230
   },
   {
    "key": "jackson:608127",
@@ -338,20 +338,6 @@
    "cleared": 1796507414956
   },
   {
-   "key": "walton:C1210504",
-   "utility": "Walton EMC",
-   "lat": 33.69862797172574,
-   "lon": -83.70330894009913,
-   "county": "Walton",
-   "location": "Mahlon Smith Road near Herndonville (30025)",
-   "first_seen": 1796501414869,
-   "customers": 1,
-   "start": 1796501414869,
-   "cause": null,
-   "last_seen": 1796502020358,
-   "cleared": 1796502618358
-  },
-  {
    "key": "rayle:2026-12-05-0029",
    "utility": "Rayle EMC",
    "lat": 33.589376145087016,
@@ -385,28 +371,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796588416107,
+   "last_ok": 1796589020230,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796588416107
+   "last_ok": 1796589020230
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796588416107,
+   "last_ok": 1796589020230,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796588416107
+   "last_ok": 1796589020230
   }
  },
  "skipped": {
