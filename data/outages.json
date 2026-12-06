@@ -1,5 +1,5 @@
 {
- "checked": 1796577016137,
+ "checked": 1796577617202,
  "outages": [
   {
    "key": "gapower:34.0581,-83.0330",
@@ -12,7 +12,7 @@
    "customers": 13,
    "start": 1796576422920,
    "cause": null,
-   "last_seen": 1796577016137,
+   "last_seen": 1796577617202,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796575815293,
    "cause": null,
-   "last_seen": 1796577016137,
+   "last_seen": 1796577617202,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1796573416020,
    "cause": null,
-   "last_seen": 1796577016137,
+   "last_seen": 1796577617202,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796577016137,
+   "last_seen": 1796577617202,
    "cleared": null
   },
   {
@@ -464,20 +464,6 @@
    "cleared": 1796497820112
   },
   {
-   "key": "jackson:608109",
-   "utility": "Jackson EMC",
-   "lat": 34.05215261719661,
-   "lon": -83.54207277649971,
-   "county": "Jackson",
-   "location": "Holiday Cemetery Road near Arcade (30549)",
-   "first_seen": 1796488217946,
-   "customers": 1,
-   "start": 1796487300000,
-   "cause": null,
-   "last_seen": 1796490021930,
-   "cleared": 1796490616766
-  },
-  {
    "key": "jackson:608107",
    "utility": "Jackson EMC",
    "lat": 34.14912879182807,
@@ -539,20 +525,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796577016137,
+   "last_ok": 1796577617202,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796577016137
+   "last_ok": 1796577617202
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796577016137,
+   "last_ok": 1796577617202,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -560,7 +546,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796577016137
+   "last_ok": 1796577617202
   }
  },
  "skipped": {
