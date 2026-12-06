@@ -1,6 +1,48 @@
 {
- "checked": 1796600415781,
+ "checked": 1796601015180,
  "outages": [
+  {
+   "key": "walton:C1210698",
+   "utility": "Walton EMC",
+   "lat": 33.74071217742485,
+   "lon": -83.88100913114043,
+   "county": "Walton",
+   "location": "Cannon Farm Road Southwest (30053)",
+   "first_seen": 1796601015180,
+   "customers": 1,
+   "start": 1796601015180,
+   "cause": null,
+   "last_seen": 1796601015180,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608153",
+   "utility": "Jackson EMC",
+   "lat": 34.08762499907653,
+   "lon": -83.22076336563111,
+   "county": "Madison",
+   "location": "Pine Tree Road (30633)",
+   "first_seen": 1796601015180,
+   "customers": 6,
+   "start": 1796600570000,
+   "cause": null,
+   "last_seen": 1796601015180,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608150",
+   "utility": "Jackson EMC",
+   "lat": 34.16627048184202,
+   "lon": -83.4597421806987,
+   "county": "Jackson",
+   "location": "Old Hoods Mill Road (30549)",
+   "first_seen": 1796601015180,
+   "customers": 1,
+   "start": 1796600444000,
+   "cause": null,
+   "last_seen": 1796601015180,
+   "cleared": null
+  },
   {
    "key": "jackson:608149",
    "utility": "Jackson EMC",
@@ -12,7 +54,7 @@
    "customers": 5,
    "start": 1796599636000,
    "cause": null,
-   "last_seen": 1796600415781,
+   "last_seen": 1796601015180,
    "cleared": null
   },
   {
@@ -26,7 +68,7 @@
    "customers": 4,
    "start": 1796598027766,
    "cause": null,
-   "last_seen": 1796600415781,
+   "last_seen": 1796601015180,
    "cleared": null
   },
   {
@@ -40,7 +82,7 @@
    "customers": 81,
    "start": 1796590822593,
    "cause": null,
-   "last_seen": 1796600415781,
+   "last_seen": 1796601015180,
    "cleared": null
   },
   {
@@ -54,7 +96,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796600415781,
+   "last_seen": 1796601015180,
    "cleared": null
   },
   {
@@ -370,21 +412,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796600415781,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1796601015180,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796600415781
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796601015180
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796600415781,
+   "last_ok": 1796601015180,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -392,7 +434,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796600415781
+   "last_ok": 1796601015180
   }
  },
  "skipped": {
