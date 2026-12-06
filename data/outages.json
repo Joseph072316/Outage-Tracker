@@ -1,6 +1,20 @@
 {
- "checked": 1796530215034,
+ "checked": 1796530815831,
  "outages": [
+  {
+   "key": "rayle:2026-12-05-0032",
+   "utility": "Rayle EMC",
+   "lat": 33.49711643175436,
+   "lon": -83.26750627759577,
+   "county": "Greene",
+   "location": "Askew Road (30642)",
+   "first_seen": 1796508615702,
+   "customers": 3,
+   "start": 1796507820000,
+   "cause": null,
+   "last_seen": 1796530815831,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9479,-83.3904",
    "utility": "Georgia Power",
@@ -13,21 +27,7 @@
    "start": 1796530215034,
    "cause": null,
    "last_seen": 1796530215034,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-05-0032",
-   "utility": "Rayle EMC",
-   "lat": 33.49711643175436,
-   "lon": -83.26750627759577,
-   "county": "Greene",
-   "location": "Askew Road (30642)",
-   "first_seen": 1796508615702,
-   "customers": 3,
-   "start": 1796507820000,
-   "cause": null,
-   "last_seen": 1796530215034,
-   "cleared": null
+   "cleared": 1796530815831
   },
   {
    "key": "walton:C1210532",
@@ -497,28 +497,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796530215034,
+   "last_ok": 1796530815831,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796530215034
+   "last_ok": 1796530815831
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796530215034,
+   "last_ok": 1796530815831,
    "last_error": 1796266800822
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796530215034
+   "last_ok": 1796530815831
   }
  },
  "skipped": {
