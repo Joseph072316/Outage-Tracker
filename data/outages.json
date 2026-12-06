@@ -1,6 +1,20 @@
 {
- "checked": 1796566816621,
+ "checked": 1796567419754,
  "outages": [
+  {
+   "key": "walton:C1210540",
+   "utility": "Walton EMC",
+   "lat": 33.62369175338653,
+   "lon": -83.68481533598138,
+   "county": "Walton",
+   "location": "US 278;GA 12 near Social Circle (30025)",
+   "first_seen": 1796567419754,
+   "customers": 1,
+   "start": 1796567419754,
+   "cause": null,
+   "last_seen": 1796567419754,
+   "cleared": null
+  },
   {
    "key": "walton:C1210538",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796566216575,
    "cause": null,
-   "last_seen": 1796566816621,
+   "last_seen": 1796567419754,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1796565240452,
    "cause": null,
-   "last_seen": 1796566816621,
+   "last_seen": 1796567419754,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796566816621,
+   "last_seen": 1796567419754,
    "cleared": null
   },
   {
@@ -506,20 +520,6 @@
    "cleared": 1796485815294
   },
   {
-   "key": "jackson:608096",
-   "utility": "Jackson EMC",
-   "lat": 34.1062890986908,
-   "lon": -83.67626311366017,
-   "county": "Jackson",
-   "location": "Skelton Road (30548)",
-   "first_seen": 1796478615098,
-   "customers": 2,
-   "start": 1796473702000,
-   "cause": null,
-   "last_seen": 1796480415428,
-   "cleared": 1796480699835
-  },
-  {
    "key": "gapower:33.9567,-83.3253",
    "utility": "Georgia Power",
    "lat": 33.95675,
@@ -539,20 +539,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796566816621,
+   "last_ok": 1796567419754,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796566816621
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1796567419754
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796566816621,
+   "last_ok": 1796567419754,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -560,7 +560,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796566816621
+   "last_ok": 1796567419754
   }
  },
  "skipped": {
