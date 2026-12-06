@@ -1,18 +1,18 @@
 {
- "checked": 1796590214916,
+ "checked": 1796590822593,
  "outages": [
   {
-   "key": "gapower:33.9231,-83.2120",
+   "key": "gapower:33.9510,-83.4405",
    "utility": "Georgia Power",
-   "lat": 33.92311,
-   "lon": -83.21201,
-   "county": "Oglethorpe",
-   "location": "Meyer Farm Road near Arnoldsville (30683)",
-   "first_seen": 1796590214916,
-   "customers": 4,
-   "start": 1796590214916,
+   "lat": 33.95104,
+   "lon": -83.44048,
+   "county": "Clarke",
+   "location": "Inner Loop 10 near Athens (30606)",
+   "first_seen": 1796590822593,
+   "customers": 81,
+   "start": 1796590822593,
    "cause": null,
-   "last_seen": 1796590214916,
+   "last_seen": 1796590822593,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796587222170,
    "cause": null,
-   "last_seen": 1796590214916,
+   "last_seen": 1796590822593,
    "cleared": null
   },
   {
@@ -40,8 +40,22 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796590214916,
+   "last_seen": 1796590822593,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.9231,-83.2120",
+   "utility": "Georgia Power",
+   "lat": 33.92311,
+   "lon": -83.21201,
+   "county": "Oglethorpe",
+   "location": "Meyer Farm Road near Arnoldsville (30683)",
+   "first_seen": 1796590214916,
+   "customers": 4,
+   "start": 1796590214916,
+   "cause": null,
+   "last_seen": 1796590214916,
+   "cleared": 1796590822593
   },
   {
    "key": "gapower:33.9507,-83.2931",
@@ -385,20 +399,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796590214916,
+   "last_ok": 1796590822593,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796590214916
+   "last_ok": 1796590822593
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796590214916,
+   "last_ok": 1796590822593,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -406,7 +420,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796590214916
+   "last_ok": 1796590822593
   }
  },
  "skipped": {
