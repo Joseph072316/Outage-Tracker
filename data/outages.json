@@ -1,5 +1,5 @@
 {
- "checked": 1796515815873,
+ "checked": 1796516416294,
  "outages": [
   {
    "key": "rayle:2026-12-05-0032",
@@ -12,7 +12,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796515815873,
+   "last_seen": 1796516416294,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 51,
    "start": 1796498010000,
    "cause": null,
-   "last_seen": 1796515815873,
+   "last_seen": 1796516416294,
    "cleared": null
   },
   {
@@ -504,34 +504,6 @@
    "cause": null,
    "last_seen": 1796430619328,
    "cleared": 1796431215659
-  },
-  {
-   "key": "gapower:33.5763,-83.2049",
-   "utility": "Georgia Power",
-   "lat": 33.57633,
-   "lon": -83.20494,
-   "county": "Greene",
-   "location": "Jefferson Davis Memorial Highway near Greensboro (30650)",
-   "first_seen": 1796413814998,
-   "customers": 4,
-   "start": 1796413814998,
-   "cause": null,
-   "last_seen": 1796429416464,
-   "cleared": 1796430015456
-  },
-  {
-   "key": "gapower:33.7914,-83.1615",
-   "utility": "Georgia Power",
-   "lat": 33.79135,
-   "lon": -83.16145,
-   "county": "Oglethorpe",
-   "location": "Union Point Road near Lexington (30630)",
-   "first_seen": 1796412628621,
-   "customers": 4,
-   "start": 1796412628621,
-   "cause": null,
-   "last_seen": 1796429416464,
-   "cleared": 1796430015456
   }
  ],
  "sources": {
@@ -539,20 +511,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796515815873,
+   "last_ok": 1796516416294,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796515815873
+   "last_ok": 1796516416294
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796515815873,
+   "last_ok": 1796516416294,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -560,7 +532,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796515815873
+   "last_ok": 1796516416294
   }
  },
  "skipped": {
