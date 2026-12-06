@@ -1,5 +1,5 @@
 {
- "checked": 1796548815899,
+ "checked": 1796549316298,
  "outages": [
   {
    "key": "gapower:33.9227,-83.2946",
@@ -12,7 +12,7 @@
    "customers": 125,
    "start": 1796547014331,
    "cause": null,
-   "last_seen": 1796548815899,
+   "last_seen": 1796549316298,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796546075151,
    "cause": null,
-   "last_seen": 1796548815899,
+   "last_seen": 1796549316298,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796548815899,
+   "last_seen": 1796549316298,
    "cleared": null
   },
   {
@@ -478,20 +478,6 @@
    "cleared": 1796478615098
   },
   {
-   "key": "jackson:608083",
-   "utility": "Jackson EMC",
-   "lat": 34.10367086820924,
-   "lon": -83.68370116421372,
-   "county": "Jackson",
-   "location": "Skelton Road (30548)",
-   "first_seen": 1796460620161,
-   "customers": 1,
-   "start": 1796458461709,
-   "cause": null,
-   "last_seen": 1796461817410,
-   "cleared": 1796462418902
-  },
-  {
    "key": "gapower:33.9567,-83.3253",
    "utility": "Georgia Power",
    "lat": 33.95675,
@@ -511,20 +497,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796548815899,
+   "last_ok": 1796549316298,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796548815899
+   "last_ok": 1796549316298
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796548815899,
+   "last_ok": 1796549316298,
    "last_error": 1796266800822
   },
   "gapower": {
@@ -532,7 +518,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796548815899
+   "last_ok": 1796549316298
   }
  },
  "skipped": {
