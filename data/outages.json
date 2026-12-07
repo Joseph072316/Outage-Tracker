@@ -1,6 +1,20 @@
 {
- "checked": 1796673016879,
+ "checked": 1796673625330,
  "outages": [
+  {
+   "key": "walton:C1210755",
+   "utility": "Walton EMC",
+   "lat": 33.82595482911956,
+   "lon": -83.7979166242776,
+   "county": "Walton",
+   "location": "Brickhill Bluff near Between",
+   "first_seen": 1796673625330,
+   "customers": 1,
+   "start": 1796673625330,
+   "cause": null,
+   "last_seen": 1796673625330,
+   "cleared": null
+  },
   {
    "key": "gapower:34.0612,-83.1280",
    "utility": "Georgia Power",
@@ -12,7 +26,63 @@
    "customers": 4,
    "start": 1796672416244,
    "cause": null,
-   "last_seen": 1796673016879,
+   "last_seen": 1796673625330,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9171,-83.3777",
+   "utility": "Georgia Power",
+   "lat": 33.91711,
+   "lon": -83.37766,
+   "county": "Clarke",
+   "location": "South Milledge Avenue near Athens (30605)",
+   "first_seen": 1796670026169,
+   "customers": 4,
+   "start": 1796670026169,
+   "cause": null,
+   "last_seen": 1796673625330,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608352",
+   "utility": "Jackson EMC",
+   "lat": 34.06700713580237,
+   "lon": -83.35371402769931,
+   "county": "Madison",
+   "location": "Nowhere Road near Sanford (30646)",
+   "first_seen": 1796672029102,
+   "customers": 1,
+   "start": 1796669975000,
+   "cause": "Planned",
+   "last_seen": 1796673625330,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608321",
+   "utility": "Jackson EMC",
+   "lat": 34.143932076286404,
+   "lon": -83.20756711410557,
+   "county": "Madison",
+   "location": "Irvin Kirk Road (30633)",
+   "first_seen": 1796668815194,
+   "customers": 6,
+   "start": 1796667819000,
+   "cause": "Planned",
+   "last_seen": 1796673625330,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-07-0055",
+   "utility": "Rayle EMC",
+   "lat": 33.40123585332072,
+   "lon": -83.15426431720866,
+   "county": "Greene",
+   "location": "White Oak Drive",
+   "first_seen": 1796669415988,
+   "customers": 32,
+   "start": 1796664006000,
+   "cause": null,
+   "last_seen": 1796673625330,
    "cleared": null
   },
   {
@@ -27,7 +97,7 @@
    "start": 1796672029102,
    "cause": null,
    "last_seen": 1796673016879,
-   "cleared": null
+   "cleared": 1796673625330
   },
   {
    "key": "gapower:33.6618,-83.7049",
@@ -41,7 +111,7 @@
    "start": 1796672029102,
    "cause": null,
    "last_seen": 1796673016879,
-   "cleared": null
+   "cleared": 1796673625330
   },
   {
    "key": "walton:D1210752",
@@ -55,7 +125,7 @@
    "start": 1796670615909,
    "cause": null,
    "last_seen": 1796673016879,
-   "cleared": null
+   "cleared": 1796673625330
   },
   {
    "key": "walton:C1210753",
@@ -69,63 +139,7 @@
    "start": 1796670615909,
    "cause": null,
    "last_seen": 1796673016879,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9171,-83.3777",
-   "utility": "Georgia Power",
-   "lat": 33.91711,
-   "lon": -83.37766,
-   "county": "Clarke",
-   "location": "South Milledge Avenue near Athens (30605)",
-   "first_seen": 1796670026169,
-   "customers": 4,
-   "start": 1796670026169,
-   "cause": null,
-   "last_seen": 1796673016879,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608352",
-   "utility": "Jackson EMC",
-   "lat": 34.06700713580237,
-   "lon": -83.35371402769931,
-   "county": "Madison",
-   "location": "Nowhere Road near Sanford (30646)",
-   "first_seen": 1796672029102,
-   "customers": 1,
-   "start": 1796669975000,
-   "cause": "Planned",
-   "last_seen": 1796673016879,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608321",
-   "utility": "Jackson EMC",
-   "lat": 34.143932076286404,
-   "lon": -83.20756711410557,
-   "county": "Madison",
-   "location": "Irvin Kirk Road (30633)",
-   "first_seen": 1796668815194,
-   "customers": 6,
-   "start": 1796667819000,
-   "cause": "Planned",
-   "last_seen": 1796673016879,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-07-0055",
-   "utility": "Rayle EMC",
-   "lat": 33.40123585332072,
-   "lon": -83.15426431720866,
-   "county": "Greene",
-   "location": "White Oak Drive",
-   "first_seen": 1796669415988,
-   "customers": 32,
-   "start": 1796664006000,
-   "cause": null,
-   "last_seen": 1796673016879,
-   "cleared": null
+   "cleared": 1796673625330
   },
   {
    "key": "gapower:33.9378,-83.4717",
@@ -1444,20 +1458,6 @@
    "cleared": 1796589616917
   },
   {
-   "key": "rayle:2026-12-06-0033",
-   "utility": "Rayle EMC",
-   "lat": 33.87868646538017,
-   "lon": -83.25354555080425,
-   "county": "Oglethorpe",
-   "location": "Double Bridges Road (30619)",
-   "first_seen": 1796582416410,
-   "customers": 1,
-   "start": 1796581440000,
-   "cause": null,
-   "last_seen": 1796586615666,
-   "cleared": 1796587222170
-  },
-  {
    "key": "rayle:2026-12-05-0032",
    "utility": "Rayle EMC",
    "lat": 33.49711643175436,
@@ -1477,28 +1477,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796673016879,
+   "last_ok": 1796673625330,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796673016879
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796673625330
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796673016879,
+   "last_ok": 1796673625330,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796673016879
+   "last_ok": 1796673625330
   }
  },
  "skipped": {
