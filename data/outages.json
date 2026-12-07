@@ -1,6 +1,20 @@
 {
- "checked": 1796617220929,
+ "checked": 1796617819740,
  "outages": [
+  {
+   "key": "jackson:608235",
+   "utility": "Jackson EMC",
+   "lat": 34.086843829058296,
+   "lon": -83.08934882269898,
+   "county": "Madison",
+   "location": "Paoli Road near Paoli (30629)",
+   "first_seen": 1796617819740,
+   "customers": 1,
+   "start": 1796617236000,
+   "cause": null,
+   "last_seen": 1796617819740,
+   "cleared": null
+  },
   {
    "key": "gapower:33.8505,-83.3204",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796617220929,
    "cause": null,
-   "last_seen": 1796617220929,
+   "last_seen": 1796617819740,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 6,
    "start": 1796616615425,
    "cause": null,
-   "last_seen": 1796617220929,
+   "last_seen": 1796617819740,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 7,
    "start": 1796615415473,
    "cause": null,
-   "last_seen": 1796617220929,
+   "last_seen": 1796617819740,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 11,
    "start": 1796614946000,
    "cause": null,
-   "last_seen": 1796617220929,
+   "last_seen": 1796617819740,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 58,
    "start": 1796614814945,
    "cause": null,
-   "last_seen": 1796617220929,
+   "last_seen": 1796617819740,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 2,
    "start": 1796614219711,
    "cause": "line down at 3215 ike stone from tree",
-   "last_seen": 1796617220929,
+   "last_seen": 1796617819740,
    "cleared": null
   },
   {
@@ -96,21 +110,7 @@
    "customers": 4,
    "start": 1796610017229,
    "cause": null,
-   "last_seen": 1796617220929,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608203",
-   "utility": "Jackson EMC",
-   "lat": 34.25589910765793,
-   "lon": -83.301162583571,
-   "county": "Madison",
-   "location": "Accarey Road (30633)",
-   "first_seen": 1796607018568,
-   "customers": 7,
-   "start": 1796606306000,
-   "cause": null,
-   "last_seen": 1796617220929,
+   "last_seen": 1796617819740,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796617220929,
+   "last_seen": 1796617819740,
    "cleared": null
   },
   {
@@ -350,6 +350,20 @@
    "cause": null,
    "last_seen": 1796611820938,
    "cleared": 1796612421457
+  },
+  {
+   "key": "jackson:608203",
+   "utility": "Jackson EMC",
+   "lat": 34.25589910765793,
+   "lon": -83.301162583571,
+   "county": "Madison",
+   "location": "Accarey Road (30633)",
+   "first_seen": 1796607018568,
+   "customers": 7,
+   "start": 1796606306000,
+   "cause": null,
+   "last_seen": 1796617220929,
+   "cleared": 1796617819740
   },
   {
    "key": "rayle:2026-12-06-0037",
@@ -847,20 +861,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796617220929,
+   "last_ok": 1796617819740,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796617220929
+   "last_ok": 1796617819740
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796617220929,
+   "last_ok": 1796617819740,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -868,7 +882,7 @@
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796617220929
+   "last_ok": 1796617819740
   }
  },
  "skipped": {
