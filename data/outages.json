@@ -1,6 +1,20 @@
 {
- "checked": 1796634025452,
+ "checked": 1796634620053,
  "outages": [
+  {
+   "key": "gapower:33.6671,-83.7273",
+   "utility": "Georgia Power",
+   "lat": 33.66708,
+   "lon": -83.7273,
+   "county": "Walton",
+   "location": "Windsong Drive near Social Circle (30025)",
+   "first_seen": 1796634620053,
+   "customers": 4,
+   "start": 1796634620053,
+   "cause": null,
+   "last_seen": 1796634620053,
+   "cleared": null
+  },
   {
    "key": "gapower:33.7671,-83.7122",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796633415574,
    "cause": null,
-   "last_seen": 1796634025452,
+   "last_seen": 1796634620053,
    "cleared": null
   },
   {
@@ -26,7 +40,49 @@
    "customers": 4,
    "start": 1796632817460,
    "cause": null,
-   "last_seen": 1796634025452,
+   "last_seen": 1796634620053,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1210723",
+   "utility": "Walton EMC",
+   "lat": 33.76020311211048,
+   "lon": -83.72323701625804,
+   "county": "Walton",
+   "location": "Criswell Road Southeast near Monroe (30655)",
+   "first_seen": 1796631616257,
+   "customers": 1,
+   "start": 1796631616257,
+   "cause": null,
+   "last_seen": 1796634620053,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608250",
+   "utility": "Jackson EMC",
+   "lat": 34.16203370096533,
+   "lon": -83.71411811973823,
+   "county": "Jackson",
+   "location": "Brooks Road (30567)",
+   "first_seen": 1796630427338,
+   "customers": 2,
+   "start": 1796630063000,
+   "cause": null,
+   "last_seen": 1796634620053,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-05-0032",
+   "utility": "Rayle EMC",
+   "lat": 33.49711643175436,
+   "lon": -83.26750627759577,
+   "county": "Greene",
+   "location": "Askew Road (30642)",
+   "first_seen": 1796508615702,
+   "customers": 3,
+   "start": 1796507820000,
+   "cause": null,
+   "last_seen": 1796634620053,
    "cleared": null
   },
   {
@@ -41,49 +97,7 @@
    "start": 1796631616257,
    "cause": null,
    "last_seen": 1796634025452,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1210723",
-   "utility": "Walton EMC",
-   "lat": 33.76020311211048,
-   "lon": -83.72323701625804,
-   "county": "Walton",
-   "location": "Criswell Road Southeast near Monroe (30655)",
-   "first_seen": 1796631616257,
-   "customers": 1,
-   "start": 1796631616257,
-   "cause": null,
-   "last_seen": 1796634025452,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608250",
-   "utility": "Jackson EMC",
-   "lat": 34.16203370096533,
-   "lon": -83.71411811973823,
-   "county": "Jackson",
-   "location": "Brooks Road (30567)",
-   "first_seen": 1796630427338,
-   "customers": 2,
-   "start": 1796630063000,
-   "cause": null,
-   "last_seen": 1796634025452,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-05-0032",
-   "utility": "Rayle EMC",
-   "lat": 33.49711643175436,
-   "lon": -83.26750627759577,
-   "county": "Greene",
-   "location": "Askew Road (30642)",
-   "first_seen": 1796508615702,
-   "customers": 3,
-   "start": 1796507820000,
-   "cause": null,
-   "last_seen": 1796634025452,
-   "cleared": null
+   "cleared": 1796634620053
   },
   {
    "key": "walton:C1210719",
@@ -973,32 +987,31 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796634025452,
+   "last_ok": 1796634620053,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796634025452
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796634620053
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796634025452,
+   "last_ok": 1796634620053,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796634025452
+   "last_ok": 1796634620053
   }
  },
  "skipped": {
-  "gapower:33.8731,-83.9339": 1796548215584,
   "gapower:34.3269,-83.8064": 1796552416320,
   "gapower:33.9885,-83.7091": 1796578815227,
   "gapower:33.9768,-83.8751": 1796581216359,
