@@ -1,6 +1,34 @@
 {
- "checked": 1796646010547,
+ "checked": 1796646622291,
  "outages": [
+  {
+   "key": "walton:C1210731",
+   "utility": "Walton EMC",
+   "lat": 33.87511307281038,
+   "lon": -83.69626660023113,
+   "county": "Walton",
+   "location": "Clarence Odum Road Northwest (30656)",
+   "first_seen": 1796646622291,
+   "customers": 1,
+   "start": 1796646622291,
+   "cause": null,
+   "last_seen": 1796646622291,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1210730",
+   "utility": "Walton EMC",
+   "lat": 33.81500884008825,
+   "lon": -83.65229597405747,
+   "county": "Walton",
+   "location": "Bethany Church Road near Mount Vernon (30656)",
+   "first_seen": 1796646622291,
+   "customers": 1,
+   "start": 1796646622291,
+   "cause": null,
+   "last_seen": 1796646622291,
+   "cleared": null
+  },
   {
    "key": "jackson:608264",
    "utility": "Jackson EMC",
@@ -12,7 +40,7 @@
    "customers": 1,
    "start": 1796645664302,
    "cause": null,
-   "last_seen": 1796646010547,
+   "last_seen": 1796646622291,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 4,
    "start": 1796633415574,
    "cause": null,
-   "last_seen": 1796646010547,
+   "last_seen": 1796646622291,
    "cleared": null
   },
   {
@@ -40,7 +68,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796646010547,
+   "last_seen": 1796646622291,
    "cleared": null
   },
   {
@@ -1043,20 +1071,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796646010547,
+   "last_ok": 1796646622291,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796646010547
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796646622291
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796646010547,
+   "last_ok": 1796646622291,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1064,7 +1092,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796646010547
+   "last_ok": 1796646622291
   }
  },
  "skipped": {
