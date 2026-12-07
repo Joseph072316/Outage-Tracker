@@ -1,6 +1,48 @@
 {
- "checked": 1796606415887,
+ "checked": 1796607018568,
  "outages": [
+  {
+   "key": "rayle:2026-12-06-0039",
+   "utility": "Rayle EMC",
+   "lat": 33.79178268382486,
+   "lon": -83.229353472262,
+   "county": "Oglethorpe",
+   "location": "Oconee Forest Road (30630)",
+   "first_seen": 1796607018568,
+   "customers": 4,
+   "start": 1796606640000,
+   "cause": null,
+   "last_seen": 1796607018568,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-06-0038",
+   "utility": "Rayle EMC",
+   "lat": 33.76966098987283,
+   "lon": -83.22224917131373,
+   "county": "Oglethorpe",
+   "location": "Lower Wirebridge Road (30671)",
+   "first_seen": 1796607018568,
+   "customers": 14,
+   "start": 1796606460000,
+   "cause": null,
+   "last_seen": 1796607018568,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608203",
+   "utility": "Jackson EMC",
+   "lat": 34.25589910765793,
+   "lon": -83.301162583571,
+   "county": "Madison",
+   "location": "Accarey Road (30633)",
+   "first_seen": 1796607018568,
+   "customers": 7,
+   "start": 1796606306000,
+   "cause": null,
+   "last_seen": 1796607018568,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-06-0037",
    "utility": "Rayle EMC",
@@ -9,10 +51,24 @@
    "county": "Oglethorpe",
    "location": "Wirebridge Cutoff Road (30671)",
    "first_seen": 1796606415887,
-   "customers": 1,
+   "customers": 22,
    "start": 1796606160000,
    "cause": null,
-   "last_seen": 1796606415887,
+   "last_seen": 1796607018568,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608176",
+   "utility": "Jackson EMC",
+   "lat": 34.113466502512864,
+   "lon": -83.61896856483105,
+   "county": "Jackson",
+   "location": "Fields Road near Jefferson (30575)",
+   "first_seen": 1796607018568,
+   "customers": 1,
+   "start": 1796606156717,
+   "cause": null,
+   "last_seen": 1796607018568,
    "cleared": null
   },
   {
@@ -26,7 +82,7 @@
    "customers": 9,
    "start": 1796605816773,
    "cause": null,
-   "last_seen": 1796606415887,
+   "last_seen": 1796607018568,
    "cleared": null
   },
   {
@@ -40,7 +96,7 @@
    "customers": 17,
    "start": 1796605816773,
    "cause": null,
-   "last_seen": 1796606415887,
+   "last_seen": 1796607018568,
    "cleared": null
   },
   {
@@ -54,7 +110,7 @@
    "customers": 9,
    "start": 1796604615670,
    "cause": null,
-   "last_seen": 1796606415887,
+   "last_seen": 1796607018568,
    "cleared": null
   },
   {
@@ -68,7 +124,7 @@
    "customers": 327,
    "start": 1796604017000,
    "cause": null,
-   "last_seen": 1796606415887,
+   "last_seen": 1796607018568,
    "cleared": null
   },
   {
@@ -82,7 +138,7 @@
    "customers": 1,
    "start": 1796602644981,
    "cause": null,
-   "last_seen": 1796606415887,
+   "last_seen": 1796607018568,
    "cleared": null
   },
   {
@@ -96,21 +152,7 @@
    "customers": 1,
    "start": 1796601132000,
    "cause": null,
-   "last_seen": 1796606415887,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608153",
-   "utility": "Jackson EMC",
-   "lat": 34.08762499907653,
-   "lon": -83.22076336563111,
-   "county": "Madison",
-   "location": "Pine Tree Road (30633)",
-   "first_seen": 1796601015180,
-   "customers": 6,
-   "start": 1796600570000,
-   "cause": null,
-   "last_seen": 1796606415887,
+   "last_seen": 1796607018568,
    "cleared": null
   },
   {
@@ -124,7 +166,7 @@
    "customers": 1,
    "start": 1796600444000,
    "cause": null,
-   "last_seen": 1796606415887,
+   "last_seen": 1796607018568,
    "cleared": null
   },
   {
@@ -138,7 +180,7 @@
    "customers": 5,
    "start": 1796599636000,
    "cause": null,
-   "last_seen": 1796606415887,
+   "last_seen": 1796607018568,
    "cleared": null
   },
   {
@@ -152,21 +194,7 @@
    "customers": 4,
    "start": 1796598027766,
    "cause": null,
-   "last_seen": 1796606415887,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9510,-83.4405",
-   "utility": "Georgia Power",
-   "lat": 33.95104,
-   "lon": -83.44048,
-   "county": "Clarke",
-   "location": "Inner Loop 10 near Athens (30606)",
-   "first_seen": 1796590822593,
-   "customers": 81,
-   "start": 1796590822593,
-   "cause": null,
-   "last_seen": 1796606415887,
+   "last_seen": 1796607018568,
    "cleared": null
   },
   {
@@ -180,7 +208,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796606415887,
+   "last_seen": 1796607018568,
    "cleared": null
   },
   {
@@ -224,6 +252,34 @@
    "cause": null,
    "last_seen": 1796604615670,
    "cleared": 1796605222039
+  },
+  {
+   "key": "jackson:608153",
+   "utility": "Jackson EMC",
+   "lat": 34.08762499907653,
+   "lon": -83.22076336563111,
+   "county": "Madison",
+   "location": "Pine Tree Road (30633)",
+   "first_seen": 1796601015180,
+   "customers": 6,
+   "start": 1796600570000,
+   "cause": null,
+   "last_seen": 1796606415887,
+   "cleared": 1796607018568
+  },
+  {
+   "key": "gapower:33.9510,-83.4405",
+   "utility": "Georgia Power",
+   "lat": 33.95104,
+   "lon": -83.44048,
+   "county": "Clarke",
+   "location": "Inner Loop 10 near Athens (30606)",
+   "first_seen": 1796590822593,
+   "customers": 81,
+   "start": 1796590822593,
+   "cause": null,
+   "last_seen": 1796606415887,
+   "cleared": 1796607018568
   },
   {
    "key": "gapower:33.9231,-83.2120",
@@ -510,29 +566,29 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
-   "last_ok": 1796606415887,
+   "message": "7 outage(s) in your counties",
+   "last_ok": 1796607018568,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796606415887
+   "last_ok": 1796607018568
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796606415887,
+   "message": "4 outage(s) in your counties",
+   "last_ok": 1796607018568,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796606415887
+   "last_ok": 1796607018568
   }
  },
  "skipped": {
@@ -569,6 +625,7 @@
   "gapower:33.9871,-83.7106": 1796603419857,
   "gapower:33.8942,-83.9480": 1796604615670,
   "gapower:33.9726,-83.8924": 1796604615670,
-  "gapower:33.9969,-83.9034": 1796606415887
+  "gapower:33.9969,-83.9034": 1796606415887,
+  "gapower:34.0068,-83.7396": 1796607018568
  }
 }
