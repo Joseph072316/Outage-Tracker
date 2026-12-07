@@ -1,5 +1,5 @@
 {
- "checked": 1796640616238,
+ "checked": 1796641228330,
  "outages": [
   {
    "key": "walton:D1210728",
@@ -12,7 +12,35 @@
    "customers": 16,
    "start": 1796639420280,
    "cause": null,
-   "last_seen": 1796640616238,
+   "last_seen": 1796641228330,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.7671,-83.7122",
+   "utility": "Georgia Power",
+   "lat": 33.76713,
+   "lon": -83.71222,
+   "county": "Walton",
+   "location": "Vine Street near Monroe (30655)",
+   "first_seen": 1796633415574,
+   "customers": 4,
+   "start": 1796633415574,
+   "cause": null,
+   "last_seen": 1796641228330,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-05-0032",
+   "utility": "Rayle EMC",
+   "lat": 33.49711643175436,
+   "lon": -83.26750627759577,
+   "county": "Greene",
+   "location": "Askew Road (30642)",
+   "first_seen": 1796508615702,
+   "customers": 3,
+   "start": 1796507820000,
+   "cause": null,
+   "last_seen": 1796641228330,
    "cleared": null
   },
   {
@@ -27,63 +55,7 @@
    "start": 1796637627130,
    "cause": null,
    "last_seen": 1796640616238,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9252,-83.3192",
-   "utility": "Georgia Power",
-   "lat": 33.92516,
-   "lon": -83.31922,
-   "county": "Clarke",
-   "location": "Horseshoe Circle near Athens (30605)",
-   "first_seen": 1796635215624,
-   "customers": 13,
-   "start": 1796635215624,
-   "cause": null,
-   "last_seen": 1796640616238,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.7671,-83.7122",
-   "utility": "Georgia Power",
-   "lat": 33.76713,
-   "lon": -83.71222,
-   "county": "Walton",
-   "location": "Vine Street near Monroe (30655)",
-   "first_seen": 1796633415574,
-   "customers": 4,
-   "start": 1796633415574,
-   "cause": null,
-   "last_seen": 1796640616238,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1210723",
-   "utility": "Walton EMC",
-   "lat": 33.76020311211048,
-   "lon": -83.72323701625804,
-   "county": "Walton",
-   "location": "Criswell Road Southeast near Monroe (30655)",
-   "first_seen": 1796631616257,
-   "customers": 1,
-   "start": 1796631616257,
-   "cause": null,
-   "last_seen": 1796640616238,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-05-0032",
-   "utility": "Rayle EMC",
-   "lat": 33.49711643175436,
-   "lon": -83.26750627759577,
-   "county": "Greene",
-   "location": "Askew Road (30642)",
-   "first_seen": 1796508615702,
-   "customers": 3,
-   "start": 1796507820000,
-   "cause": null,
-   "last_seen": 1796640616238,
-   "cleared": null
+   "cleared": 1796641228330
   },
   {
    "key": "walton:C1210726",
@@ -98,6 +70,20 @@
    "cause": null,
    "last_seen": 1796638815764,
    "cleared": 1796639420280
+  },
+  {
+   "key": "gapower:33.9252,-83.3192",
+   "utility": "Georgia Power",
+   "lat": 33.92516,
+   "lon": -83.31922,
+   "county": "Clarke",
+   "location": "Horseshoe Circle near Athens (30605)",
+   "first_seen": 1796635215624,
+   "customers": 13,
+   "start": 1796635215624,
+   "cause": null,
+   "last_seen": 1796640616238,
+   "cleared": 1796641228330
   },
   {
    "key": "gapower:33.6671,-83.7273",
@@ -126,6 +112,20 @@
    "cause": null,
    "last_seen": 1796636414914,
    "cleared": 1796637015038
+  },
+  {
+   "key": "walton:C1210723",
+   "utility": "Walton EMC",
+   "lat": 33.76020311211048,
+   "lon": -83.72323701625804,
+   "county": "Walton",
+   "location": "Criswell Road Southeast near Monroe (30655)",
+   "first_seen": 1796631616257,
+   "customers": 1,
+   "start": 1796631616257,
+   "cause": null,
+   "last_seen": 1796640616238,
+   "cleared": 1796641228330
   },
   {
    "key": "walton:D1210722",
@@ -1015,28 +1015,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796640616238,
+   "last_ok": 1796641228330,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796640616238
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796641228330
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796640616238,
+   "last_ok": 1796641228330,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796640616238
+   "last_ok": 1796641228330
   }
  },
  "skipped": {
