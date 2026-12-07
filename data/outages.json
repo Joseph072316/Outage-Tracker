@@ -1,5 +1,5 @@
 {
- "checked": 1796620815945,
+ "checked": 1796621419187,
  "outages": [
   {
    "key": "jackson:608235",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796617236000,
    "cause": null,
-   "last_seen": 1796620815945,
+   "last_seen": 1796621419187,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796617220929,
    "cause": null,
-   "last_seen": 1796620815945,
+   "last_seen": 1796621419187,
    "cleared": null
   },
   {
@@ -40,21 +40,7 @@
    "customers": 6,
    "start": 1796616615425,
    "cause": null,
-   "last_seen": 1796620815945,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608230",
-   "utility": "Jackson EMC",
-   "lat": 34.22347591803885,
-   "lon": -83.33219039348882,
-   "county": "Madison",
-   "location": "Bonds Lake Road (30633)",
-   "first_seen": 1796616030747,
-   "customers": 11,
-   "start": 1796614946000,
-   "cause": null,
-   "last_seen": 1796620815945,
+   "last_seen": 1796621419187,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 58,
    "start": 1796614814945,
    "cause": null,
-   "last_seen": 1796620815945,
+   "last_seen": 1796621419187,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 2,
    "start": 1796614219711,
    "cause": "line down at 3215 ike stone from tree",
-   "last_seen": 1796620815945,
+   "last_seen": 1796621419187,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 4,
    "start": 1796610017229,
    "cause": null,
-   "last_seen": 1796620815945,
+   "last_seen": 1796621419187,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796620815945,
+   "last_seen": 1796621419187,
    "cleared": null
   },
   {
@@ -140,6 +126,20 @@
    "cause": null,
    "last_seen": 1796615415473,
    "cleared": 1796616030747
+  },
+  {
+   "key": "jackson:608230",
+   "utility": "Jackson EMC",
+   "lat": 34.22347591803885,
+   "lon": -83.33219039348882,
+   "county": "Madison",
+   "location": "Bonds Lake Road (30633)",
+   "first_seen": 1796616030747,
+   "customers": 11,
+   "start": 1796614946000,
+   "cause": null,
+   "last_seen": 1796620815945,
+   "cleared": 1796621419187
   },
   {
    "key": "gapower:33.9753,-83.3730",
@@ -860,21 +860,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796620815945,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796621419187,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796620815945
+   "last_ok": 1796621419187
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796620815945,
+   "last_ok": 1796621419187,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -882,7 +882,7 @@
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796620815945
+   "last_ok": 1796621419187
   }
  },
  "skipped": {
