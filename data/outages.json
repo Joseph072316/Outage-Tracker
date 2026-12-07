@@ -1,6 +1,34 @@
 {
- "checked": 1796670615909,
+ "checked": 1796672029102,
  "outages": [
+  {
+   "key": "gapower:33.6639,-83.7016",
+   "utility": "Georgia Power",
+   "lat": 33.66392,
+   "lon": -83.70162,
+   "county": "Walton",
+   "location": "Fairplay Drive near Social Circle (30025)",
+   "first_seen": 1796672029102,
+   "customers": 4,
+   "start": 1796672029102,
+   "cause": null,
+   "last_seen": 1796672029102,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6618,-83.7049",
+   "utility": "Georgia Power",
+   "lat": 33.66178,
+   "lon": -83.70486,
+   "county": "Walton",
+   "location": "Fairplay Drive near Social Circle (30025)",
+   "first_seen": 1796672029102,
+   "customers": 4,
+   "start": 1796672029102,
+   "cause": null,
+   "last_seen": 1796672029102,
+   "cleared": null
+  },
   {
    "key": "walton:D1210752",
    "utility": "Walton EMC",
@@ -12,7 +40,7 @@
    "customers": 3,
    "start": 1796670615909,
    "cause": null,
-   "last_seen": 1796670615909,
+   "last_seen": 1796672029102,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 1,
    "start": 1796670615909,
    "cause": null,
-   "last_seen": 1796670615909,
+   "last_seen": 1796672029102,
    "cleared": null
   },
   {
@@ -40,7 +68,7 @@
    "customers": 4,
    "start": 1796670026169,
    "cause": null,
-   "last_seen": 1796670615909,
+   "last_seen": 1796672029102,
    "cleared": null
   },
   {
@@ -54,7 +82,21 @@
    "customers": 4,
    "start": 1796670026169,
    "cause": null,
-   "last_seen": 1796670615909,
+   "last_seen": 1796672029102,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608352",
+   "utility": "Jackson EMC",
+   "lat": 34.06700713580237,
+   "lon": -83.35371402769931,
+   "county": "Madison",
+   "location": "Nowhere Road near Sanford (30646)",
+   "first_seen": 1796672029102,
+   "customers": 1,
+   "start": 1796669975000,
+   "cause": "Planned",
+   "last_seen": 1796672029102,
    "cleared": null
   },
   {
@@ -68,7 +110,7 @@
    "customers": 4,
    "start": 1796669415988,
    "cause": null,
-   "last_seen": 1796670615909,
+   "last_seen": 1796672029102,
    "cleared": null
   },
   {
@@ -81,22 +123,8 @@
    "first_seen": 1796668815194,
    "customers": 6,
    "start": 1796667819000,
-   "cause": null,
-   "last_seen": 1796670615909,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8680,-83.8708",
-   "utility": "Georgia Power",
-   "lat": 33.86797,
-   "lon": -83.87075,
-   "county": "Walton",
-   "location": "Highland Court (30655)",
-   "first_seen": 1796664018934,
-   "customers": 4,
-   "start": 1796664018934,
-   "cause": null,
-   "last_seen": 1796670615909,
+   "cause": "Planned",
+   "last_seen": 1796672029102,
    "cleared": null
   },
   {
@@ -110,21 +138,7 @@
    "customers": 32,
    "start": 1796664006000,
    "cause": null,
-   "last_seen": 1796670615909,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608311",
-   "utility": "Jackson EMC",
-   "lat": 34.14980530781513,
-   "lon": -83.49791159712625,
-   "county": "Jackson",
-   "location": "South Apple Valley Road near Apple Valley (30529)",
-   "first_seen": 1796661021462,
-   "customers": 1,
-   "start": 1796660630000,
-   "cause": "Planned",
-   "last_seen": 1796670615909,
+   "last_seen": 1796672029102,
    "cleared": null
   },
   {
@@ -138,7 +152,7 @@
    "customers": 4,
    "start": 1796658616796,
    "cause": null,
-   "last_seen": 1796670615909,
+   "last_seen": 1796672029102,
    "cleared": null
   },
   {
@@ -152,21 +166,7 @@
    "customers": 15,
    "start": 1796658616796,
    "cause": null,
-   "last_seen": 1796670615909,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608301",
-   "utility": "Jackson EMC",
-   "lat": 34.021095587640275,
-   "lon": -83.38732000248291,
-   "county": "Clarke",
-   "location": "Rocky Drive near Athens (30607)",
-   "first_seen": 1796656224775,
-   "customers": 4,
-   "start": 1796655540000,
-   "cause": "Planned",
-   "last_seen": 1796670615909,
+   "last_seen": 1796672029102,
    "cleared": null
   },
   {
@@ -196,6 +196,20 @@
    "cause": null,
    "last_seen": 1796668815194,
    "cleared": 1796669415988
+  },
+  {
+   "key": "gapower:33.8680,-83.8708",
+   "utility": "Georgia Power",
+   "lat": 33.86797,
+   "lon": -83.87075,
+   "county": "Walton",
+   "location": "Highland Court (30655)",
+   "first_seen": 1796664018934,
+   "customers": 4,
+   "start": 1796664018934,
+   "cause": null,
+   "last_seen": 1796670615909,
+   "cleared": 1796672029102
   },
   {
    "key": "gapower:34.1479,-83.2508",
@@ -252,6 +266,20 @@
    "cause": null,
    "last_seen": 1796664620893,
    "cleared": 1796665215218
+  },
+  {
+   "key": "jackson:608311",
+   "utility": "Jackson EMC",
+   "lat": 34.14980530781513,
+   "lon": -83.49791159712625,
+   "county": "Jackson",
+   "location": "South Apple Valley Road near Apple Valley (30529)",
+   "first_seen": 1796661021462,
+   "customers": 1,
+   "start": 1796660630000,
+   "cause": "Planned",
+   "last_seen": 1796670615909,
+   "cleared": 1796672029102
   },
   {
    "key": "gapower:34.1412,-83.5848",
@@ -350,6 +378,20 @@
    "cause": null,
    "last_seen": 1796660416411,
    "cleared": 1796661021462
+  },
+  {
+   "key": "jackson:608301",
+   "utility": "Jackson EMC",
+   "lat": 34.021095587640275,
+   "lon": -83.38732000248291,
+   "county": "Clarke",
+   "location": "Rocky Drive near Athens (30607)",
+   "first_seen": 1796656224775,
+   "customers": 4,
+   "start": 1796655540000,
+   "cause": "Planned",
+   "last_seen": 1796670615909,
+   "cleared": 1796672029102
   },
   {
    "key": "walton:C1210738",
@@ -1388,20 +1430,6 @@
    "cleared": 1796589616917
   },
   {
-   "key": "jackson:608127",
-   "utility": "Jackson EMC",
-   "lat": 34.04172461912832,
-   "lon": -83.22353915985944,
-   "county": "Madison",
-   "location": "Diamond Hill Colbert Road near Colbert (30628)",
-   "first_seen": 1796583017266,
-   "customers": 1,
-   "start": 1796582670000,
-   "cause": null,
-   "last_seen": 1796585215155,
-   "cleared": 1796585423306
-  },
-  {
    "key": "rayle:2026-12-06-0033",
    "utility": "Rayle EMC",
    "lat": 33.87868646538017,
@@ -1434,29 +1462,29 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796670615909,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796672029102,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796670615909
+   "last_ok": 1796672029102
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796670615909,
+   "last_ok": 1796672029102,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
+   "message": "7 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796670615909
+   "last_ok": 1796672029102
   }
  },
  "skipped": {
