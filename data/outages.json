@@ -1,6 +1,20 @@
 {
- "checked": 1796614814945,
+ "checked": 1796615160624,
  "outages": [
+  {
+   "key": "jackson:608226",
+   "utility": "Jackson EMC",
+   "lat": 34.21966541060593,
+   "lon": -83.33570280625021,
+   "county": "Madison",
+   "location": "Bonds Lake Road (30530)",
+   "first_seen": 1796615160624,
+   "customers": 1,
+   "start": 1796614948000,
+   "cause": null,
+   "last_seen": 1796615160624,
+   "cleared": null
+  },
   {
    "key": "gapower:33.6225,-83.0662",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 58,
    "start": 1796614814945,
    "cause": null,
-   "last_seen": 1796614814945,
+   "last_seen": 1796615160624,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 2,
    "start": 1796614219711,
    "cause": "line down at 3215 ike stone from tree",
-   "last_seen": 1796614814945,
+   "last_seen": 1796615160624,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 21,
    "start": 1796613620640,
    "cause": null,
-   "last_seen": 1796614814945,
+   "last_seen": 1796615160624,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1796611214584,
    "cause": null,
-   "last_seen": 1796614814945,
+   "last_seen": 1796615160624,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 10,
    "start": 1796610622386,
    "cause": null,
-   "last_seen": 1796614814945,
+   "last_seen": 1796615160624,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 4,
    "start": 1796610017229,
    "cause": null,
-   "last_seen": 1796614814945,
+   "last_seen": 1796615160624,
    "cleared": null
   },
   {
@@ -96,21 +110,7 @@
    "customers": 4,
    "start": 1796610017229,
    "cause": null,
-   "last_seen": 1796614814945,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608215",
-   "utility": "Jackson EMC",
-   "lat": 34.01630798249438,
-   "lon": -83.34349119976461,
-   "county": "Clarke",
-   "location": "Danielsville Road near Athens (30601)",
-   "first_seen": 1796610017229,
-   "customers": 51,
-   "start": 1796609236000,
-   "cause": null,
-   "last_seen": 1796614814945,
+   "last_seen": 1796615160624,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 7,
    "start": 1796606306000,
    "cause": null,
-   "last_seen": 1796614814945,
+   "last_seen": 1796615160624,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 1,
    "start": 1796606156717,
    "cause": null,
-   "last_seen": 1796614814945,
+   "last_seen": 1796615160624,
    "cleared": null
   },
   {
@@ -152,7 +152,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796614814945,
+   "last_seen": 1796615160624,
    "cleared": null
   },
   {
@@ -210,6 +210,20 @@
    "cause": null,
    "last_seen": 1796609416368,
    "cleared": 1796610017229
+  },
+  {
+   "key": "jackson:608215",
+   "utility": "Jackson EMC",
+   "lat": 34.01630798249438,
+   "lon": -83.34349119976461,
+   "county": "Clarke",
+   "location": "Danielsville Road near Athens (30601)",
+   "first_seen": 1796610017229,
+   "customers": 51,
+   "start": 1796609236000,
+   "cause": null,
+   "last_seen": 1796614814945,
+   "cleared": 1796615160624
   },
   {
    "key": "rayle:2026-12-06-0043",
@@ -791,20 +805,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796614814945,
+   "last_ok": 1796615160624,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796614814945
+   "last_ok": 1796615160624
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796614814945,
+   "last_ok": 1796615160624,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -812,7 +826,7 @@
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796614814945
+   "last_ok": 1796615160624
   }
  },
  "skipped": {
