@@ -1,5 +1,5 @@
 {
- "checked": 1796615415473,
+ "checked": 1796616030747,
  "outages": [
   {
    "key": "gapower:33.9742,-83.3436",
@@ -12,7 +12,91 @@
    "customers": 7,
    "start": 1796615415473,
    "cause": null,
-   "last_seen": 1796615415473,
+   "last_seen": 1796616030747,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608230",
+   "utility": "Jackson EMC",
+   "lat": 34.22347591803885,
+   "lon": -83.33219039348882,
+   "county": "Madison",
+   "location": "Bonds Lake Road (30633)",
+   "first_seen": 1796616030747,
+   "customers": 11,
+   "start": 1796614946000,
+   "cause": null,
+   "last_seen": 1796616030747,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6225,-83.0662",
+   "utility": "Georgia Power",
+   "lat": 33.62255,
+   "lon": -83.06622,
+   "county": "Greene",
+   "location": "North Rhodes Street near Union Point (30669)",
+   "first_seen": 1796614814945,
+   "customers": 58,
+   "start": 1796614814945,
+   "cause": null,
+   "last_seen": 1796616030747,
+   "cleared": null
+  },
+  {
+   "key": "walton:D1210718",
+   "utility": "Walton EMC",
+   "lat": 33.867084527997505,
+   "lon": -83.64321717993789,
+   "county": "Walton",
+   "location": "Ike Stone Road near Bradley (30656)",
+   "first_seen": 1796614219711,
+   "customers": 2,
+   "start": 1796614219711,
+   "cause": "line down at 3215 ike stone from tree",
+   "last_seen": 1796616030747,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1300,-83.5962",
+   "utility": "Georgia Power",
+   "lat": 34.13005,
+   "lon": -83.59617,
+   "county": "Jackson",
+   "location": "Holders Siding Road near Jefferson (30549)",
+   "first_seen": 1796610017229,
+   "customers": 4,
+   "start": 1796610017229,
+   "cause": null,
+   "last_seen": 1796616030747,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608203",
+   "utility": "Jackson EMC",
+   "lat": 34.25589910765793,
+   "lon": -83.301162583571,
+   "county": "Madison",
+   "location": "Accarey Road (30633)",
+   "first_seen": 1796607018568,
+   "customers": 7,
+   "start": 1796606306000,
+   "cause": null,
+   "last_seen": 1796616030747,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-05-0032",
+   "utility": "Rayle EMC",
+   "lat": 33.49711643175436,
+   "lon": -83.26750627759577,
+   "county": "Greene",
+   "location": "Askew Road (30642)",
+   "first_seen": 1796508615702,
+   "customers": 3,
+   "start": 1796507820000,
+   "cause": null,
+   "last_seen": 1796616030747,
    "cleared": null
   },
   {
@@ -27,91 +111,7 @@
    "start": 1796614948000,
    "cause": null,
    "last_seen": 1796615415473,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6225,-83.0662",
-   "utility": "Georgia Power",
-   "lat": 33.62255,
-   "lon": -83.06622,
-   "county": "Greene",
-   "location": "North Rhodes Street near Union Point (30669)",
-   "first_seen": 1796614814945,
-   "customers": 58,
-   "start": 1796614814945,
-   "cause": null,
-   "last_seen": 1796615415473,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1210718",
-   "utility": "Walton EMC",
-   "lat": 33.867084527997505,
-   "lon": -83.64321717993789,
-   "county": "Walton",
-   "location": "Ike Stone Road near Bradley (30656)",
-   "first_seen": 1796614219711,
-   "customers": 2,
-   "start": 1796614219711,
-   "cause": "line down at 3215 ike stone from tree",
-   "last_seen": 1796615415473,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1300,-83.5962",
-   "utility": "Georgia Power",
-   "lat": 34.13005,
-   "lon": -83.59617,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1796610017229,
-   "customers": 4,
-   "start": 1796610017229,
-   "cause": null,
-   "last_seen": 1796615415473,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608203",
-   "utility": "Jackson EMC",
-   "lat": 34.25589910765793,
-   "lon": -83.301162583571,
-   "county": "Madison",
-   "location": "Accarey Road (30633)",
-   "first_seen": 1796607018568,
-   "customers": 7,
-   "start": 1796606306000,
-   "cause": null,
-   "last_seen": 1796615415473,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608176",
-   "utility": "Jackson EMC",
-   "lat": 34.113466502512864,
-   "lon": -83.61896856483105,
-   "county": "Jackson",
-   "location": "Fields Road near Jefferson (30575)",
-   "first_seen": 1796607018568,
-   "customers": 1,
-   "start": 1796606156717,
-   "cause": null,
-   "last_seen": 1796615415473,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-05-0032",
-   "utility": "Rayle EMC",
-   "lat": 33.49711643175436,
-   "lon": -83.26750627759577,
-   "county": "Greene",
-   "location": "Askew Road (30642)",
-   "first_seen": 1796508615702,
-   "customers": 3,
-   "start": 1796507820000,
-   "cause": null,
-   "last_seen": 1796615415473,
-   "cleared": null
+   "cleared": 1796616030747
   },
   {
    "key": "gapower:33.9753,-83.3730",
@@ -336,6 +336,20 @@
    "cause": null,
    "last_seen": 1796613016406,
    "cleared": 1796613620640
+  },
+  {
+   "key": "jackson:608176",
+   "utility": "Jackson EMC",
+   "lat": 34.113466502512864,
+   "lon": -83.61896856483105,
+   "county": "Jackson",
+   "location": "Fields Road near Jefferson (30575)",
+   "first_seen": 1796607018568,
+   "customers": 1,
+   "start": 1796606156717,
+   "cause": null,
+   "last_seen": 1796615415473,
+   "cleared": 1796616030747
   },
   {
    "key": "walton:D1210708",
@@ -818,21 +832,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796615415473,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796616030747,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796615415473
+   "last_ok": 1796616030747
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796615415473,
+   "last_ok": 1796616030747,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -840,7 +854,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796615415473
+   "last_ok": 1796616030747
   }
  },
  "skipped": {
