@@ -1,6 +1,34 @@
 {
- "checked": 1796670026169,
+ "checked": 1796670615909,
  "outages": [
+  {
+   "key": "walton:D1210752",
+   "utility": "Walton EMC",
+   "lat": 33.91725451655364,
+   "lon": -83.59989183578631,
+   "county": "Oconee",
+   "location": "Barber Creek Road (30666)",
+   "first_seen": 1796670615909,
+   "customers": 3,
+   "start": 1796670615909,
+   "cause": null,
+   "last_seen": 1796670615909,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1210753",
+   "utility": "Walton EMC",
+   "lat": 33.74848984746416,
+   "lon": -83.88827964115316,
+   "county": "Walton",
+   "location": "Gum Creek Court (30052)",
+   "first_seen": 1796670615909,
+   "customers": 1,
+   "start": 1796670615909,
+   "cause": null,
+   "last_seen": 1796670615909,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9378,-83.4717",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 4,
    "start": 1796670026169,
    "cause": null,
-   "last_seen": 1796670026169,
+   "last_seen": 1796670615909,
    "cleared": null
   },
   {
@@ -26,7 +54,119 @@
    "customers": 4,
    "start": 1796670026169,
    "cause": null,
-   "last_seen": 1796670026169,
+   "last_seen": 1796670615909,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9378,-83.3891",
+   "utility": "Georgia Power",
+   "lat": 33.93778,
+   "lon": -83.38908,
+   "county": "Clarke",
+   "location": "Milledge Circle near Athens (30606)",
+   "first_seen": 1796669415988,
+   "customers": 4,
+   "start": 1796669415988,
+   "cause": null,
+   "last_seen": 1796670615909,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608321",
+   "utility": "Jackson EMC",
+   "lat": 34.143932076286404,
+   "lon": -83.20756711410557,
+   "county": "Madison",
+   "location": "Irvin Kirk Road (30633)",
+   "first_seen": 1796668815194,
+   "customers": 6,
+   "start": 1796667819000,
+   "cause": null,
+   "last_seen": 1796670615909,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8680,-83.8708",
+   "utility": "Georgia Power",
+   "lat": 33.86797,
+   "lon": -83.87075,
+   "county": "Walton",
+   "location": "Highland Court (30655)",
+   "first_seen": 1796664018934,
+   "customers": 4,
+   "start": 1796664018934,
+   "cause": null,
+   "last_seen": 1796670615909,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-07-0055",
+   "utility": "Rayle EMC",
+   "lat": 33.40123585332072,
+   "lon": -83.15426431720866,
+   "county": "Greene",
+   "location": "White Oak Drive",
+   "first_seen": 1796669415988,
+   "customers": 32,
+   "start": 1796664006000,
+   "cause": null,
+   "last_seen": 1796670615909,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608311",
+   "utility": "Jackson EMC",
+   "lat": 34.14980530781513,
+   "lon": -83.49791159712625,
+   "county": "Jackson",
+   "location": "South Apple Valley Road near Apple Valley (30529)",
+   "first_seen": 1796661021462,
+   "customers": 1,
+   "start": 1796660630000,
+   "cause": "Planned",
+   "last_seen": 1796670615909,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6608,-83.7099",
+   "utility": "Georgia Power",
+   "lat": 33.6608,
+   "lon": -83.70987,
+   "county": "Walton",
+   "location": "Annie P. Henderson Drive near Social Circle (30025)",
+   "first_seen": 1796658616796,
+   "customers": 4,
+   "start": 1796658616796,
+   "cause": null,
+   "last_seen": 1796670615909,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1221,-83.5706",
+   "utility": "Georgia Power",
+   "lat": 34.12212,
+   "lon": -83.57056,
+   "county": "Jackson",
+   "location": "Clay Drive near Jefferson (30549)",
+   "first_seen": 1796658616796,
+   "customers": 15,
+   "start": 1796658616796,
+   "cause": null,
+   "last_seen": 1796670615909,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608301",
+   "utility": "Jackson EMC",
+   "lat": 34.021095587640275,
+   "lon": -83.38732000248291,
+   "county": "Clarke",
+   "location": "Rocky Drive near Athens (30607)",
+   "first_seen": 1796656224775,
+   "customers": 4,
+   "start": 1796655540000,
+   "cause": "Planned",
+   "last_seen": 1796670615909,
    "cleared": null
   },
   {
@@ -41,119 +181,7 @@
    "start": 1796669415988,
    "cause": null,
    "last_seen": 1796670026169,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9378,-83.3891",
-   "utility": "Georgia Power",
-   "lat": 33.93778,
-   "lon": -83.38908,
-   "county": "Clarke",
-   "location": "Milledge Circle near Athens (30606)",
-   "first_seen": 1796669415988,
-   "customers": 4,
-   "start": 1796669415988,
-   "cause": null,
-   "last_seen": 1796670026169,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608321",
-   "utility": "Jackson EMC",
-   "lat": 34.143932076286404,
-   "lon": -83.20756711410557,
-   "county": "Madison",
-   "location": "Irvin Kirk Road (30633)",
-   "first_seen": 1796668815194,
-   "customers": 6,
-   "start": 1796667819000,
-   "cause": null,
-   "last_seen": 1796670026169,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8680,-83.8708",
-   "utility": "Georgia Power",
-   "lat": 33.86797,
-   "lon": -83.87075,
-   "county": "Walton",
-   "location": "Highland Court (30655)",
-   "first_seen": 1796664018934,
-   "customers": 4,
-   "start": 1796664018934,
-   "cause": null,
-   "last_seen": 1796670026169,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-07-0055",
-   "utility": "Rayle EMC",
-   "lat": 33.40123585332072,
-   "lon": -83.15426431720866,
-   "county": "Greene",
-   "location": "White Oak Drive",
-   "first_seen": 1796669415988,
-   "customers": 32,
-   "start": 1796664006000,
-   "cause": null,
-   "last_seen": 1796670026169,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608311",
-   "utility": "Jackson EMC",
-   "lat": 34.14980530781513,
-   "lon": -83.49791159712625,
-   "county": "Jackson",
-   "location": "South Apple Valley Road near Apple Valley (30529)",
-   "first_seen": 1796661021462,
-   "customers": 1,
-   "start": 1796660630000,
-   "cause": "Planned",
-   "last_seen": 1796670026169,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6608,-83.7099",
-   "utility": "Georgia Power",
-   "lat": 33.6608,
-   "lon": -83.70987,
-   "county": "Walton",
-   "location": "Annie P. Henderson Drive near Social Circle (30025)",
-   "first_seen": 1796658616796,
-   "customers": 4,
-   "start": 1796658616796,
-   "cause": null,
-   "last_seen": 1796670026169,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1221,-83.5706",
-   "utility": "Georgia Power",
-   "lat": 34.12212,
-   "lon": -83.57056,
-   "county": "Jackson",
-   "location": "Clay Drive near Jefferson (30549)",
-   "first_seen": 1796658616796,
-   "customers": 15,
-   "start": 1796658616796,
-   "cause": null,
-   "last_seen": 1796670026169,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608301",
-   "utility": "Jackson EMC",
-   "lat": 34.021095587640275,
-   "lon": -83.38732000248291,
-   "county": "Clarke",
-   "location": "Rocky Drive near Athens (30607)",
-   "first_seen": 1796656224775,
-   "customers": 4,
-   "start": 1796655540000,
-   "cause": "Planned",
-   "last_seen": 1796670026169,
-   "cleared": null
+   "cleared": 1796670615909
   },
   {
    "key": "rayle:2026-12-07-0053",
@@ -1407,20 +1435,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796670026169,
+   "last_ok": 1796670615909,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796670026169
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796670615909
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796670026169,
+   "last_ok": 1796670615909,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1428,7 +1456,7 @@
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796670026169
+   "last_ok": 1796670615909
   }
  },
  "skipped": {
@@ -1481,6 +1509,7 @@
   "gapower:33.5924,-83.4178": 1796661021462,
   "gapower:33.9772,-83.7049": 1796664018934,
   "gapower:33.5940,-83.8969": 1796665815128,
-  "gapower:34.3392,-83.6257": 1796667617880
+  "gapower:34.3392,-83.6257": 1796667617880,
+  "gapower:34.2742,-83.8259": 1796670615909
  }
 }
