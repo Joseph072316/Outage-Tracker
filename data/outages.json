@@ -1,5 +1,5 @@
 {
- "checked": 1796653824723,
+ "checked": 1796654416321,
  "outages": [
   {
    "key": "gapower:34.0557,-83.1170",
@@ -12,7 +12,63 @@
    "customers": 6,
    "start": 1796653217169,
    "cause": null,
-   "last_seen": 1796653824723,
+   "last_seen": 1796654416321,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.0935,-83.7578",
+   "utility": "Georgia Power",
+   "lat": 34.09352,
+   "lon": -83.75776,
+   "county": "Jackson",
+   "location": "Towne Center Parkway near Hoschton (30517)",
+   "first_seen": 1796652617611,
+   "customers": 4,
+   "start": 1796652617611,
+   "cause": null,
+   "last_seen": 1796654416321,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608288",
+   "utility": "Jackson EMC",
+   "lat": 34.11452260794561,
+   "lon": -83.28854125382738,
+   "county": "Madison",
+   "location": "Wedgewood Drive (30647)",
+   "first_seen": 1796653217169,
+   "customers": 1,
+   "start": 1796652210000,
+   "cause": "Planned",
+   "last_seen": 1796654416321,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608285",
+   "utility": "Jackson EMC",
+   "lat": 34.11618111310111,
+   "lon": -83.28865803481432,
+   "county": "Madison",
+   "location": "Wedgewood Drive (30647)",
+   "first_seen": 1796653217169,
+   "customers": 1,
+   "start": 1796651770000,
+   "cause": "Planned",
+   "last_seen": 1796654416321,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608283",
+   "utility": "Jackson EMC",
+   "lat": 34.221403558183155,
+   "lon": -83.22510222845402,
+   "county": "Madison",
+   "location": "Evangelical Church Road near Shiloh (30633)",
+   "first_seen": 1796653217169,
+   "customers": 2,
+   "start": 1796651690000,
+   "cause": "Planned",
+   "last_seen": 1796654416321,
    "cleared": null
   },
   {
@@ -27,63 +83,7 @@
    "start": 1796652617611,
    "cause": null,
    "last_seen": 1796653824723,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0935,-83.7578",
-   "utility": "Georgia Power",
-   "lat": 34.09352,
-   "lon": -83.75776,
-   "county": "Jackson",
-   "location": "Towne Center Parkway near Hoschton (30517)",
-   "first_seen": 1796652617611,
-   "customers": 4,
-   "start": 1796652617611,
-   "cause": null,
-   "last_seen": 1796653824723,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608288",
-   "utility": "Jackson EMC",
-   "lat": 34.11452260794561,
-   "lon": -83.28854125382738,
-   "county": "Madison",
-   "location": "Wedgewood Drive (30647)",
-   "first_seen": 1796653217169,
-   "customers": 1,
-   "start": 1796652210000,
-   "cause": "Planned",
-   "last_seen": 1796653824723,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608285",
-   "utility": "Jackson EMC",
-   "lat": 34.11618111310111,
-   "lon": -83.28865803481432,
-   "county": "Madison",
-   "location": "Wedgewood Drive (30647)",
-   "first_seen": 1796653217169,
-   "customers": 1,
-   "start": 1796651770000,
-   "cause": "Planned",
-   "last_seen": 1796653824723,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608283",
-   "utility": "Jackson EMC",
-   "lat": 34.221403558183155,
-   "lon": -83.22510222845402,
-   "county": "Madison",
-   "location": "Evangelical Church Road near Shiloh (30633)",
-   "first_seen": 1796653217169,
-   "customers": 2,
-   "start": 1796651690000,
-   "cause": "Planned",
-   "last_seen": 1796653824723,
-   "cleared": null
+   "cleared": 1796654416321
   },
   {
    "key": "jackson:608273",
@@ -1183,20 +1183,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796653824723,
+   "last_ok": 1796654416321,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796653824723
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796654416321
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796653824723,
+   "last_ok": 1796654416321,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1204,7 +1204,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796653824723
+   "last_ok": 1796654416321
   }
  },
  "skipped": {
@@ -1250,6 +1250,7 @@
   "gapower:34.2726,-83.8454": 1796650817030,
   "gapower:34.2722,-83.8452": 1796650817030,
   "gapower:34.2853,-83.8396": 1796653217169,
-  "gapower:33.5463,-83.4730": 1796653824723
+  "gapower:33.5463,-83.4730": 1796653824723,
+  "gapower:34.3207,-83.8269": 1796654416321
  }
 }
