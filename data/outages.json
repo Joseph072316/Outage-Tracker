@@ -1,18 +1,18 @@
 {
- "checked": 1796622018538,
+ "checked": 1796622615097,
  "outages": [
   {
-   "key": "jackson:608235",
+   "key": "jackson:608245",
    "utility": "Jackson EMC",
-   "lat": 34.086843829058296,
-   "lon": -83.08934882269898,
+   "lat": 34.08674711226893,
+   "lon": -83.08995967709227,
    "county": "Madison",
    "location": "Paoli Road near Paoli (30629)",
-   "first_seen": 1796617819740,
-   "customers": 1,
+   "first_seen": 1796622615097,
+   "customers": 3,
    "start": 1796617236000,
    "cause": null,
-   "last_seen": 1796622018538,
+   "last_seen": 1796622615097,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796617220929,
    "cause": null,
-   "last_seen": 1796622018538,
+   "last_seen": 1796622615097,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 6,
    "start": 1796616615425,
    "cause": null,
-   "last_seen": 1796622018538,
+   "last_seen": 1796622615097,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 58,
    "start": 1796614814945,
    "cause": null,
-   "last_seen": 1796622018538,
+   "last_seen": 1796622615097,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 2,
    "start": 1796614219711,
    "cause": "line down at 3215 ike stone from tree",
-   "last_seen": 1796622018538,
+   "last_seen": 1796622615097,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1796610017229,
    "cause": null,
-   "last_seen": 1796622018538,
+   "last_seen": 1796622615097,
    "cleared": null
   },
   {
@@ -96,8 +96,22 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796622018538,
+   "last_seen": 1796622615097,
    "cleared": null
+  },
+  {
+   "key": "jackson:608235",
+   "utility": "Jackson EMC",
+   "lat": 34.086843829058296,
+   "lon": -83.08934882269898,
+   "county": "Madison",
+   "location": "Paoli Road near Paoli (30629)",
+   "first_seen": 1796617819740,
+   "customers": 1,
+   "start": 1796617236000,
+   "cause": null,
+   "last_seen": 1796622018538,
+   "cleared": 1796622615097
   },
   {
    "key": "gapower:33.9742,-83.3436",
@@ -861,20 +875,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796622018538,
+   "last_ok": 1796622615097,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796622018538
+   "last_ok": 1796622615097
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796622018538,
+   "last_ok": 1796622615097,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -882,7 +896,7 @@
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796622018538
+   "last_ok": 1796622615097
   }
  },
  "skipped": {
