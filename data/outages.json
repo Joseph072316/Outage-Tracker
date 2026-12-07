@@ -1,32 +1,46 @@
 {
- "checked": 1796656815872,
+ "checked": 1796657423170,
  "outages": [
   {
-   "key": "walton:C1210740",
+   "key": "walton:D1210741",
    "utility": "Walton EMC",
-   "lat": 33.86089242173695,
-   "lon": -83.84621454713695,
+   "lat": 33.86161227412467,
+   "lon": -83.84377410236308,
    "county": "Walton",
    "location": "Everett Court (30052)",
-   "first_seen": 1796656815872,
-   "customers": 1,
-   "start": 1796656815872,
+   "first_seen": 1796657423170,
+   "customers": 11,
+   "start": 1796657423170,
    "cause": null,
-   "last_seen": 1796656815872,
+   "last_seen": 1796657423170,
    "cleared": null
   },
   {
-   "key": "walton:C1210739",
-   "utility": "Walton EMC",
-   "lat": 33.86077157324435,
-   "lon": -83.84672358994823,
+   "key": "gapower:33.8147,-83.5084",
+   "utility": "Georgia Power",
+   "lat": 33.81468,
+   "lon": -83.50845,
    "county": "Walton",
-   "location": "Everett Court (30052)",
-   "first_seen": 1796656815872,
-   "customers": 1,
-   "start": 1796656815872,
+   "location": "GA 186 (30621)",
+   "first_seen": 1796657423170,
+   "customers": 4,
+   "start": 1796657423170,
    "cause": null,
-   "last_seen": 1796656815872,
+   "last_seen": 1796657423170,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.0762,-83.5767",
+   "utility": "Georgia Power",
+   "lat": 34.07616,
+   "lon": -83.57668,
+   "county": "Jackson",
+   "location": "Arcade Park Street near Arcade (30549)",
+   "first_seen": 1796657423170,
+   "customers": 4,
+   "start": 1796657423170,
+   "cause": null,
+   "last_seen": 1796657423170,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1796656224775,
    "cause": null,
-   "last_seen": 1796656815872,
+   "last_seen": 1796657423170,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1796655540000,
    "cause": "Planned",
-   "last_seen": 1796656815872,
+   "last_seen": 1796657423170,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 1,
    "start": 1796655187922,
    "cause": null,
-   "last_seen": 1796656815872,
+   "last_seen": 1796657423170,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 6,
    "start": 1796653217169,
    "cause": null,
-   "last_seen": 1796656815872,
+   "last_seen": 1796657423170,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 4,
    "start": 1796652617611,
    "cause": null,
-   "last_seen": 1796656815872,
+   "last_seen": 1796657423170,
    "cleared": null
   },
   {
@@ -110,7 +124,7 @@
    "customers": 1,
    "start": 1796652210000,
    "cause": "Planned",
-   "last_seen": 1796656815872,
+   "last_seen": 1796657423170,
    "cleared": null
   },
   {
@@ -124,7 +138,7 @@
    "customers": 1,
    "start": 1796651770000,
    "cause": "Planned",
-   "last_seen": 1796656815872,
+   "last_seen": 1796657423170,
    "cleared": null
   },
   {
@@ -138,8 +152,36 @@
    "customers": 2,
    "start": 1796651690000,
    "cause": "Planned",
-   "last_seen": 1796656815872,
+   "last_seen": 1796657423170,
    "cleared": null
+  },
+  {
+   "key": "walton:C1210740",
+   "utility": "Walton EMC",
+   "lat": 33.86089242173695,
+   "lon": -83.84621454713695,
+   "county": "Walton",
+   "location": "Everett Court (30052)",
+   "first_seen": 1796656815872,
+   "customers": 1,
+   "start": 1796656815872,
+   "cause": null,
+   "last_seen": 1796656815872,
+   "cleared": 1796657423170
+  },
+  {
+   "key": "walton:C1210739",
+   "utility": "Walton EMC",
+   "lat": 33.86077157324435,
+   "lon": -83.84672358994823,
+   "county": "Walton",
+   "location": "Everett Court (30052)",
+   "first_seen": 1796656815872,
+   "customers": 1,
+   "start": 1796656815872,
+   "cause": null,
+   "last_seen": 1796656815872,
+   "cleared": 1796657423170
   },
   {
    "key": "walton:C1210735",
@@ -1206,20 +1248,6 @@
    "cleared": 1796575815293
   },
   {
-   "key": "walton:C1210538",
-   "utility": "Walton EMC",
-   "lat": 33.9067478070771,
-   "lon": -83.46863031926952,
-   "county": "Oconee",
-   "location": "Mars Hill Road near Den Court (30622)",
-   "first_seen": 1796566216575,
-   "customers": 1,
-   "start": 1796566216575,
-   "cause": null,
-   "last_seen": 1796569817737,
-   "cleared": 1796570423528
-  },
-  {
    "key": "rayle:2026-12-05-0032",
    "utility": "Rayle EMC",
    "lat": 33.49711643175436,
@@ -1239,28 +1267,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "4 outage(s) in your counties",
-   "last_ok": 1796656815872,
+   "last_ok": 1796657423170,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796656815872
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796657423170
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796656815872,
+   "last_ok": 1796657423170,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796656815872
+   "last_ok": 1796657423170
   }
  },
  "skipped": {
