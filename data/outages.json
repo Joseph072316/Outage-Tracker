@@ -1,6 +1,20 @@
 {
- "checked": 1796666435206,
+ "checked": 1796667015727,
  "outages": [
+  {
+   "key": "rayle:2026-12-07-0053",
+   "utility": "Rayle EMC",
+   "lat": 33.401085142987995,
+   "lon": -83.15522529302675,
+   "county": "Greene",
+   "location": "White Oak Drive",
+   "first_seen": 1796667015727,
+   "customers": 1,
+   "start": 1796666441000,
+   "cause": null,
+   "last_seen": 1796667015727,
+   "cleared": null
+  },
   {
    "key": "gapower:34.1479,-83.2508",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 70,
    "start": 1796664018934,
    "cause": null,
-   "last_seen": 1796666435206,
+   "last_seen": 1796667015727,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796664018934,
    "cause": null,
-   "last_seen": 1796666435206,
+   "last_seen": 1796667015727,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 27,
    "start": 1796664006000,
    "cause": null,
-   "last_seen": 1796666435206,
+   "last_seen": 1796667015727,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1796660630000,
    "cause": "Planned",
-   "last_seen": 1796666435206,
+   "last_seen": 1796667015727,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 4,
    "start": 1796659227543,
    "cause": null,
-   "last_seen": 1796666435206,
+   "last_seen": 1796667015727,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 4,
    "start": 1796658616796,
    "cause": null,
-   "last_seen": 1796666435206,
+   "last_seen": 1796667015727,
    "cleared": null
   },
   {
@@ -96,21 +110,7 @@
    "customers": 15,
    "start": 1796658616796,
    "cause": null,
-   "last_seen": 1796666435206,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0762,-83.5767",
-   "utility": "Georgia Power",
-   "lat": 34.07616,
-   "lon": -83.57668,
-   "county": "Jackson",
-   "location": "Arcade Park Street near Arcade (30549)",
-   "first_seen": 1796657423170,
-   "customers": 4,
-   "start": 1796657423170,
-   "cause": null,
-   "last_seen": 1796666435206,
+   "last_seen": 1796667015727,
    "cleared": null
   },
   {
@@ -124,21 +124,7 @@
    "customers": 4,
    "start": 1796655540000,
    "cause": "Planned",
-   "last_seen": 1796666435206,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0557,-83.1170",
-   "utility": "Georgia Power",
-   "lat": 34.05574,
-   "lon": -83.11704,
-   "county": "Madison",
-   "location": "Clairmont Avenue near Comer (30629)",
-   "first_seen": 1796653217169,
-   "customers": 6,
-   "start": 1796653217169,
-   "cause": null,
-   "last_seen": 1796666435206,
+   "last_seen": 1796667015727,
    "cleared": null
   },
   {
@@ -152,7 +138,7 @@
    "customers": 4,
    "start": 1796652617611,
    "cause": null,
-   "last_seen": 1796666435206,
+   "last_seen": 1796667015727,
    "cleared": null
   },
   {
@@ -166,7 +152,7 @@
    "customers": 1,
    "start": 1796652210000,
    "cause": "Planned",
-   "last_seen": 1796666435206,
+   "last_seen": 1796667015727,
    "cleared": null
   },
   {
@@ -180,7 +166,7 @@
    "customers": 2,
    "start": 1796651690000,
    "cause": "Planned",
-   "last_seen": 1796666435206,
+   "last_seen": 1796667015727,
    "cleared": null
   },
   {
@@ -194,7 +180,7 @@
    "customers": 1,
    "start": 1796646622291,
    "cause": null,
-   "last_seen": 1796666435206,
+   "last_seen": 1796667015727,
    "cleared": null
   },
   {
@@ -224,6 +210,20 @@
    "cause": null,
    "last_seen": 1796664620893,
    "cleared": 1796665215218
+  },
+  {
+   "key": "gapower:34.0762,-83.5767",
+   "utility": "Georgia Power",
+   "lat": 34.07616,
+   "lon": -83.57668,
+   "county": "Jackson",
+   "location": "Arcade Park Street near Arcade (30549)",
+   "first_seen": 1796657423170,
+   "customers": 4,
+   "start": 1796657423170,
+   "cause": null,
+   "last_seen": 1796666435206,
+   "cleared": 1796667015727
   },
   {
    "key": "gapower:33.8147,-83.5084",
@@ -308,6 +308,20 @@
    "cause": null,
    "last_seen": 1796657423170,
    "cleared": 1796658018801
+  },
+  {
+   "key": "gapower:34.0557,-83.1170",
+   "utility": "Georgia Power",
+   "lat": 34.05574,
+   "lon": -83.11704,
+   "county": "Madison",
+   "location": "Clairmont Avenue near Comer (30629)",
+   "first_seen": 1796653217169,
+   "customers": 6,
+   "start": 1796653217169,
+   "cause": null,
+   "last_seen": 1796666435206,
+   "cleared": 1796667015727
   },
   {
    "key": "walton:C1210735",
@@ -1304,20 +1318,6 @@
    "cleared": 1796583623223
   },
   {
-   "key": "gapower:34.0581,-83.0330",
-   "utility": "Georgia Power",
-   "lat": 34.0581,
-   "lon": -83.03301,
-   "county": "Madison",
-   "location": "Noble Road near Carlton (30627)",
-   "first_seen": 1796576422920,
-   "customers": 13,
-   "start": 1796576422920,
-   "cause": null,
-   "last_seen": 1796580022411,
-   "cleared": 1796580615494
-  },
-  {
    "key": "gapower:33.6187,-83.0845",
    "utility": "Georgia Power",
    "lat": 33.61874,
@@ -1351,28 +1351,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "4 outage(s) in your counties",
-   "last_ok": 1796666435206,
+   "last_ok": 1796667015727,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796666435206
+   "last_ok": 1796667015727
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796666435206,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796667015727,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "8 outage(s) in your counties",
+   "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796666435206
+   "last_ok": 1796667015727
   }
  },
  "skipped": {
