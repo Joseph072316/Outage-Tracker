@@ -1,18 +1,18 @@
 {
- "checked": 1796681417580,
+ "checked": 1796682023129,
  "outages": [
   {
-   "key": "walton:C1210759",
-   "utility": "Walton EMC",
-   "lat": 33.917583817448936,
-   "lon": -83.60154738661137,
-   "county": "Oconee",
-   "location": "Barber Creek Road (30666)",
-   "first_seen": 1796681417580,
+   "key": "rayle:2026-12-07-0059",
+   "utility": "Rayle EMC",
+   "lat": 34.01249796073295,
+   "lon": -83.01603198470687,
+   "county": "Oglethorpe",
+   "location": "ZIP 30627",
+   "first_seen": 1796682023129,
    "customers": 1,
-   "start": 1796681417580,
+   "start": 1796681580000,
    "cause": null,
-   "last_seen": 1796681417580,
+   "last_seen": 1796682023129,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796681417580,
    "cause": null,
-   "last_seen": 1796681417580,
+   "last_seen": 1796682023129,
    "cleared": null
   },
   {
@@ -40,8 +40,22 @@
    "customers": 12,
    "start": 1796677815485,
    "cause": null,
-   "last_seen": 1796681417580,
+   "last_seen": 1796682023129,
    "cleared": null
+  },
+  {
+   "key": "walton:C1210759",
+   "utility": "Walton EMC",
+   "lat": 33.917583817448936,
+   "lon": -83.60154738661137,
+   "county": "Oconee",
+   "location": "Barber Creek Road (30666)",
+   "first_seen": 1796681417580,
+   "customers": 1,
+   "start": 1796681417580,
+   "cause": null,
+   "last_seen": 1796681417580,
+   "cleared": 1796682023129
   },
   {
    "key": "gapower:34.1221,-83.5705",
@@ -1491,20 +1505,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796681417580,
+   "last_ok": 1796682023129,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796681417580
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796682023129
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796681417580,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796682023129,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1512,15 +1526,10 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796681417580
+   "last_ok": 1796682023129
   }
  },
  "skipped": {
-  "gapower:33.9430,-83.8846": 1796595616425,
-  "gapower:33.5924,-83.4860": 1796595616425,
-  "gapower:33.5955,-83.4867": 1796595616425,
-  "gapower:33.5974,-83.4929": 1796595616425,
-  "gapower:33.5971,-83.4889": 1796595616425,
   "gapower:33.5955,-83.4888": 1796596816283,
   "gapower:33.9031,-83.9342": 1796598621183,
   "gapower:33.9871,-83.7106": 1796603419857,
