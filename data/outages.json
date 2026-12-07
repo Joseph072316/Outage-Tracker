@@ -1,5 +1,5 @@
 {
- "checked": 1796676015271,
+ "checked": 1796676619735,
  "outages": [
   {
    "key": "gapower:34.1221,-83.5705",
@@ -12,7 +12,49 @@
    "customers": 4,
    "start": 1796675420389,
    "cause": null,
-   "last_seen": 1796676015271,
+   "last_seen": 1796676619735,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9171,-83.3777",
+   "utility": "Georgia Power",
+   "lat": 33.91711,
+   "lon": -83.37766,
+   "county": "Clarke",
+   "location": "South Milledge Avenue near Athens (30605)",
+   "first_seen": 1796670026169,
+   "customers": 5,
+   "start": 1796670026169,
+   "cause": null,
+   "last_seen": 1796676619735,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608352",
+   "utility": "Jackson EMC",
+   "lat": 34.06700713580237,
+   "lon": -83.35371402769931,
+   "county": "Madison",
+   "location": "Nowhere Road near Sanford (30646)",
+   "first_seen": 1796672029102,
+   "customers": 1,
+   "start": 1796669975000,
+   "cause": "Planned",
+   "last_seen": 1796676619735,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608321",
+   "utility": "Jackson EMC",
+   "lat": 34.143932076286404,
+   "lon": -83.20756711410557,
+   "county": "Madison",
+   "location": "Irvin Kirk Road (30633)",
+   "first_seen": 1796668815194,
+   "customers": 6,
+   "start": 1796667819000,
+   "cause": "Planned",
+   "last_seen": 1796676619735,
    "cleared": null
   },
   {
@@ -27,63 +69,7 @@
    "start": 1796674420000,
    "cause": null,
    "last_seen": 1796676015271,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0612,-83.1280",
-   "utility": "Georgia Power",
-   "lat": 34.06124,
-   "lon": -83.12798,
-   "county": "Madison",
-   "location": "Sims Street near Comer (30629)",
-   "first_seen": 1796672416244,
-   "customers": 4,
-   "start": 1796672416244,
-   "cause": null,
-   "last_seen": 1796676015271,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9171,-83.3777",
-   "utility": "Georgia Power",
-   "lat": 33.91711,
-   "lon": -83.37766,
-   "county": "Clarke",
-   "location": "South Milledge Avenue near Athens (30605)",
-   "first_seen": 1796670026169,
-   "customers": 5,
-   "start": 1796670026169,
-   "cause": null,
-   "last_seen": 1796676015271,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608352",
-   "utility": "Jackson EMC",
-   "lat": 34.06700713580237,
-   "lon": -83.35371402769931,
-   "county": "Madison",
-   "location": "Nowhere Road near Sanford (30646)",
-   "first_seen": 1796672029102,
-   "customers": 1,
-   "start": 1796669975000,
-   "cause": "Planned",
-   "last_seen": 1796676015271,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608321",
-   "utility": "Jackson EMC",
-   "lat": 34.143932076286404,
-   "lon": -83.20756711410557,
-   "county": "Madison",
-   "location": "Irvin Kirk Road (30633)",
-   "first_seen": 1796668815194,
-   "customers": 6,
-   "start": 1796667819000,
-   "cause": "Planned",
-   "last_seen": 1796676015271,
-   "cleared": null
+   "cleared": 1796676619735
   },
   {
    "key": "walton:C1210755",
@@ -98,6 +84,20 @@
    "cause": null,
    "last_seen": 1796675036193,
    "cleared": 1796675420389
+  },
+  {
+   "key": "gapower:34.0612,-83.1280",
+   "utility": "Georgia Power",
+   "lat": 34.06124,
+   "lon": -83.12798,
+   "county": "Madison",
+   "location": "Sims Street near Comer (30629)",
+   "first_seen": 1796672416244,
+   "customers": 4,
+   "start": 1796672416244,
+   "cause": null,
+   "last_seen": 1796676015271,
+   "cleared": 1796676619735
   },
   {
    "key": "gapower:33.6639,-83.7016",
@@ -1458,20 +1458,6 @@
    "cleared": 1796593816927
   },
   {
-   "key": "rayle:2026-12-06-0034",
-   "utility": "Rayle EMC",
-   "lat": 34.014774100739984,
-   "lon": -83.11092279175503,
-   "county": "Oglethorpe",
-   "location": "Watson Mill Road (30629)",
-   "first_seen": 1796584816501,
-   "customers": 3,
-   "start": 1796584080000,
-   "cause": null,
-   "last_seen": 1796589020230,
-   "cleared": 1796589616917
-  },
-  {
    "key": "rayle:2026-12-05-0032",
    "utility": "Rayle EMC",
    "lat": 33.49711643175436,
@@ -1490,48 +1476,32 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796676015271,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796676619735,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796676015271
+   "last_ok": 1796676619735
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796676015271,
+   "last_ok": 1796676619735,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796676015271
+   "last_ok": 1796676619735
   }
  },
  "skipped": {
-  "walton:C1210559": 1796589616917,
-  "walton:C1210558": 1796589616917,
-  "walton:C1210557": 1796589616917,
-  "walton:C1210555": 1796589616917,
-  "walton:C1210554": 1796589616917,
-  "walton:C1210556": 1796589616917,
-  "walton:C1210553": 1796589616917,
-  "walton:C1210552": 1796589616917,
-  "walton:C1210551": 1796589616917,
-  "walton:C1210550": 1796589616917,
-  "walton:C1210548": 1796589616917,
-  "walton:C1210547": 1796589616917,
-  "walton:C1210549": 1796589616917,
-  "walton:C1210546": 1796589616917,
-  "walton:C1210545": 1796589616917,
-  "walton:D1210563": 1796590214916,
   "gapower:34.2900,-83.8580": 1796591415840,
   "gapower:34.2804,-83.8362": 1796593216225,
   "gapower:33.9430,-83.8846": 1796595616425,
