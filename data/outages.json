@@ -1,6 +1,20 @@
 {
- "checked": 1796616615425,
+ "checked": 1796617220929,
  "outages": [
+  {
+   "key": "gapower:33.8505,-83.3204",
+   "utility": "Georgia Power",
+   "lat": 33.85054,
+   "lon": -83.32043,
+   "county": "Oconee",
+   "location": "Golf Course Lane near Old Mill Chase (30605)",
+   "first_seen": 1796617220929,
+   "customers": 4,
+   "start": 1796617220929,
+   "cause": null,
+   "last_seen": 1796617220929,
+   "cleared": null
+  },
   {
    "key": "gapower:33.4030,-83.1869",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 6,
    "start": 1796616615425,
    "cause": null,
-   "last_seen": 1796616615425,
+   "last_seen": 1796617220929,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 7,
    "start": 1796615415473,
    "cause": null,
-   "last_seen": 1796616615425,
+   "last_seen": 1796617220929,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 11,
    "start": 1796614946000,
    "cause": null,
-   "last_seen": 1796616615425,
+   "last_seen": 1796617220929,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 58,
    "start": 1796614814945,
    "cause": null,
-   "last_seen": 1796616615425,
+   "last_seen": 1796617220929,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 2,
    "start": 1796614219711,
    "cause": "line down at 3215 ike stone from tree",
-   "last_seen": 1796616615425,
+   "last_seen": 1796617220929,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 4,
    "start": 1796610017229,
    "cause": null,
-   "last_seen": 1796616615425,
+   "last_seen": 1796617220929,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 7,
    "start": 1796606306000,
    "cause": null,
-   "last_seen": 1796616615425,
+   "last_seen": 1796617220929,
    "cleared": null
   },
   {
@@ -110,7 +124,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796616615425,
+   "last_seen": 1796617220929,
    "cleared": null
   },
   {
@@ -826,20 +840,6 @@
    "cause": null,
    "last_seen": 1796551815796,
    "cleared": 1796552416320
-  },
-  {
-   "key": "gapower:33.9479,-83.3904",
-   "utility": "Georgia Power",
-   "lat": 33.94791,
-   "lon": -83.39038,
-   "county": "Clarke",
-   "location": "Myrna Court near Athens (30606)",
-   "first_seen": 1796530215034,
-   "customers": 4,
-   "start": 1796530215034,
-   "cause": null,
-   "last_seen": 1796530215034,
-   "cleared": 1796530815831
   }
  ],
  "sources": {
@@ -847,28 +847,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796616615425,
+   "last_ok": 1796617220929,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796616615425
+   "last_ok": 1796617220929
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796616615425,
+   "last_ok": 1796617220929,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796616615425
+   "last_ok": 1796617220929
   }
  },
  "skipped": {
