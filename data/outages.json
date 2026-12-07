@@ -1,5 +1,5 @@
 {
- "checked": 1796611214584,
+ "checked": 1796611820938,
  "outages": [
   {
    "key": "gapower:33.9816,-83.3901",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796611214584,
    "cause": null,
-   "last_seen": 1796611214584,
+   "last_seen": 1796611820938,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 10,
    "start": 1796610622386,
    "cause": null,
-   "last_seen": 1796611214584,
+   "last_seen": 1796611820938,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 7,
    "start": 1796610017229,
    "cause": null,
-   "last_seen": 1796611214584,
+   "last_seen": 1796611820938,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796610017229,
    "cause": null,
-   "last_seen": 1796611214584,
+   "last_seen": 1796611820938,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1796610017229,
    "cause": null,
-   "last_seen": 1796611214584,
+   "last_seen": 1796611820938,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 51,
    "start": 1796609236000,
    "cause": null,
-   "last_seen": 1796611214584,
+   "last_seen": 1796611820938,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 1,
    "start": 1796608920000,
    "cause": null,
-   "last_seen": 1796611214584,
+   "last_seen": 1796611820938,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 2,
    "start": 1796607099000,
    "cause": null,
-   "last_seen": 1796611214584,
+   "last_seen": 1796611820938,
    "cleared": null
   },
   {
@@ -124,21 +124,7 @@
    "customers": 4,
    "start": 1796606640000,
    "cause": null,
-   "last_seen": 1796611214584,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608205",
-   "utility": "Jackson EMC",
-   "lat": 34.12439878658206,
-   "lon": -83.32061110947491,
-   "county": "Madison",
-   "location": "Buford Carey Road (30647)",
-   "first_seen": 1796608216267,
-   "customers": 2,
-   "start": 1796606544000,
-   "cause": null,
-   "last_seen": 1796611214584,
+   "last_seen": 1796611820938,
    "cleared": null
   },
   {
@@ -152,7 +138,7 @@
    "customers": 14,
    "start": 1796606460000,
    "cause": null,
-   "last_seen": 1796611214584,
+   "last_seen": 1796611820938,
    "cleared": null
   },
   {
@@ -166,7 +152,7 @@
    "customers": 1,
    "start": 1796606460000,
    "cause": null,
-   "last_seen": 1796611214584,
+   "last_seen": 1796611820938,
    "cleared": null
   },
   {
@@ -180,7 +166,7 @@
    "customers": 7,
    "start": 1796606306000,
    "cause": null,
-   "last_seen": 1796611214584,
+   "last_seen": 1796611820938,
    "cleared": null
   },
   {
@@ -194,7 +180,7 @@
    "customers": 22,
    "start": 1796606160000,
    "cause": null,
-   "last_seen": 1796611214584,
+   "last_seen": 1796611820938,
    "cleared": null
   },
   {
@@ -208,35 +194,7 @@
    "customers": 1,
    "start": 1796606156717,
    "cause": null,
-   "last_seen": 1796611214584,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1210708",
-   "utility": "Walton EMC",
-   "lat": 33.892646020652464,
-   "lon": -83.45779723093978,
-   "county": "Oconee",
-   "location": "Tarpley Lane near Den Court (30677)",
-   "first_seen": 1796605816773,
-   "customers": 9,
-   "start": 1796605816773,
-   "cause": null,
-   "last_seen": 1796611214584,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.5351,-83.2098",
-   "utility": "Georgia Power",
-   "lat": 33.5351,
-   "lon": -83.20977,
-   "county": "Greene",
-   "location": "Lake Oconee Parkway near Greensboro (30642)",
-   "first_seen": 1796605816773,
-   "customers": 17,
-   "start": 1796605816773,
-   "cause": null,
-   "last_seen": 1796611214584,
+   "last_seen": 1796611820938,
    "cleared": null
   },
   {
@@ -250,7 +208,7 @@
    "customers": 327,
    "start": 1796604017000,
    "cause": null,
-   "last_seen": 1796611214584,
+   "last_seen": 1796611820938,
    "cleared": null
   },
   {
@@ -264,7 +222,7 @@
    "customers": 1,
    "start": 1796601132000,
    "cause": null,
-   "last_seen": 1796611214584,
+   "last_seen": 1796611820938,
    "cleared": null
   },
   {
@@ -278,7 +236,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796611214584,
+   "last_seen": 1796611820938,
    "cleared": null
   },
   {
@@ -308,6 +266,48 @@
    "cause": null,
    "last_seen": 1796609416368,
    "cleared": 1796610017229
+  },
+  {
+   "key": "jackson:608205",
+   "utility": "Jackson EMC",
+   "lat": 34.12439878658206,
+   "lon": -83.32061110947491,
+   "county": "Madison",
+   "location": "Buford Carey Road (30647)",
+   "first_seen": 1796608216267,
+   "customers": 2,
+   "start": 1796606544000,
+   "cause": null,
+   "last_seen": 1796611214584,
+   "cleared": 1796611820938
+  },
+  {
+   "key": "walton:D1210708",
+   "utility": "Walton EMC",
+   "lat": 33.892646020652464,
+   "lon": -83.45779723093978,
+   "county": "Oconee",
+   "location": "Tarpley Lane near Den Court (30677)",
+   "first_seen": 1796605816773,
+   "customers": 9,
+   "start": 1796605816773,
+   "cause": null,
+   "last_seen": 1796611214584,
+   "cleared": 1796611820938
+  },
+  {
+   "key": "gapower:33.5351,-83.2098",
+   "utility": "Georgia Power",
+   "lat": 33.5351,
+   "lon": -83.20977,
+   "county": "Greene",
+   "location": "Lake Oconee Parkway near Greensboro (30642)",
+   "first_seen": 1796605816773,
+   "customers": 17,
+   "start": 1796605816773,
+   "cause": null,
+   "last_seen": 1796611214584,
+   "cleared": 1796611820938
   },
   {
    "key": "walton:D1210703",
@@ -734,29 +734,29 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
-   "last_ok": 1796611214584,
+   "message": "6 outage(s) in your counties",
+   "last_ok": 1796611820938,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796611214584
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796611820938
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "6 outage(s) in your counties",
-   "last_ok": 1796611214584,
+   "last_ok": 1796611820938,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796611214584
+   "last_ok": 1796611820938
   }
  },
  "skipped": {
