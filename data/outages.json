@@ -1,32 +1,32 @@
 {
- "checked": 1796604014602,
+ "checked": 1796604615670,
  "outages": [
   {
-   "key": "walton:C1210700",
+   "key": "walton:D1210703",
    "utility": "Walton EMC",
-   "lat": 33.859323474399076,
-   "lon": -83.55913001789568,
+   "lat": 33.86302893313513,
+   "lon": -83.56142974552724,
    "county": "Oconee",
    "location": "Ridgeway Road (30622)",
-   "first_seen": 1796604014602,
-   "customers": 1,
-   "start": 1796604014602,
+   "first_seen": 1796604615670,
+   "customers": 9,
+   "start": 1796604615670,
    "cause": null,
-   "last_seen": 1796604014602,
+   "last_seen": 1796604615670,
    "cleared": null
   },
   {
-   "key": "walton:C1210699",
-   "utility": "Walton EMC",
-   "lat": 33.86079482633939,
-   "lon": -83.55981057827256,
-   "county": "Oconee",
-   "location": "Ridgeway Road (30622)",
-   "first_seen": 1796604014602,
-   "customers": 1,
-   "start": 1796604014602,
+   "key": "jackson:608166",
+   "utility": "Jackson EMC",
+   "lat": 34.03828555487207,
+   "lon": -83.36853622988934,
+   "county": "Jackson",
+   "location": "Nowhere Road near Athens (30601)",
+   "first_seen": 1796604615670,
+   "customers": 327,
+   "start": 1796604017000,
    "cause": null,
-   "last_seen": 1796604014602,
+   "last_seen": 1796604615670,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796602644981,
    "cause": null,
-   "last_seen": 1796604014602,
+   "last_seen": 1796604615670,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1796601132000,
    "cause": null,
-   "last_seen": 1796604014602,
+   "last_seen": 1796604615670,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1796601015180,
    "cause": null,
-   "last_seen": 1796604014602,
+   "last_seen": 1796604615670,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 6,
    "start": 1796600570000,
    "cause": null,
-   "last_seen": 1796604014602,
+   "last_seen": 1796604615670,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 1,
    "start": 1796600444000,
    "cause": null,
-   "last_seen": 1796604014602,
+   "last_seen": 1796604615670,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 5,
    "start": 1796599636000,
    "cause": null,
-   "last_seen": 1796604014602,
+   "last_seen": 1796604615670,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 4,
    "start": 1796598027766,
    "cause": null,
-   "last_seen": 1796604014602,
+   "last_seen": 1796604615670,
    "cleared": null
   },
   {
@@ -138,8 +138,36 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796604014602,
+   "last_seen": 1796604615670,
    "cleared": null
+  },
+  {
+   "key": "walton:C1210700",
+   "utility": "Walton EMC",
+   "lat": 33.859323474399076,
+   "lon": -83.55913001789568,
+   "county": "Oconee",
+   "location": "Ridgeway Road (30622)",
+   "first_seen": 1796604014602,
+   "customers": 1,
+   "start": 1796604014602,
+   "cause": null,
+   "last_seen": 1796604014602,
+   "cleared": 1796604615670
+  },
+  {
+   "key": "walton:C1210699",
+   "utility": "Walton EMC",
+   "lat": 33.86079482633939,
+   "lon": -83.55981057827256,
+   "county": "Oconee",
+   "location": "Ridgeway Road (30622)",
+   "first_seen": 1796604014602,
+   "customers": 1,
+   "start": 1796604014602,
+   "cause": null,
+   "last_seen": 1796604014602,
+   "cleared": 1796604615670
   },
   {
    "key": "gapower:33.9510,-83.4405",
@@ -440,21 +468,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
-   "last_ok": 1796604014602,
+   "message": "6 outage(s) in your counties",
+   "last_ok": 1796604615670,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796604014602
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796604615670
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796604014602,
+   "last_ok": 1796604615670,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -462,7 +490,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796604014602
+   "last_ok": 1796604615670
   }
  },
  "skipped": {
@@ -496,6 +524,8 @@
   "gapower:33.5971,-83.4889": 1796595616425,
   "gapower:33.5955,-83.4888": 1796596816283,
   "gapower:33.9031,-83.9342": 1796598621183,
-  "gapower:33.9871,-83.7106": 1796603419857
+  "gapower:33.9871,-83.7106": 1796603419857,
+  "gapower:33.8942,-83.9480": 1796604615670,
+  "gapower:33.9726,-83.8924": 1796604615670
  }
 }
