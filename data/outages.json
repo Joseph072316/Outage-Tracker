@@ -1,5 +1,5 @@
 {
- "checked": 1796623047519,
+ "checked": 1796623224427,
  "outages": [
   {
    "key": "jackson:608245",
@@ -12,7 +12,7 @@
    "customers": 3,
    "start": 1796617236000,
    "cause": null,
-   "last_seen": 1796623047519,
+   "last_seen": 1796623224427,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796617220929,
    "cause": null,
-   "last_seen": 1796623047519,
+   "last_seen": 1796623224427,
    "cleared": null
   },
   {
@@ -40,21 +40,7 @@
    "customers": 6,
    "start": 1796616615425,
    "cause": null,
-   "last_seen": 1796623047519,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6225,-83.0662",
-   "utility": "Georgia Power",
-   "lat": 33.62255,
-   "lon": -83.06622,
-   "county": "Greene",
-   "location": "North Rhodes Street near Union Point (30669)",
-   "first_seen": 1796614814945,
-   "customers": 58,
-   "start": 1796614814945,
-   "cause": null,
-   "last_seen": 1796623047519,
+   "last_seen": 1796623224427,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 2,
    "start": 1796614219711,
    "cause": "line down at 3215 ike stone from tree",
-   "last_seen": 1796623047519,
+   "last_seen": 1796623224427,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 4,
    "start": 1796610017229,
    "cause": null,
-   "last_seen": 1796623047519,
+   "last_seen": 1796623224427,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796623047519,
+   "last_seen": 1796623224427,
    "cleared": null
   },
   {
@@ -154,6 +140,20 @@
    "cause": null,
    "last_seen": 1796620815945,
    "cleared": 1796621419187
+  },
+  {
+   "key": "gapower:33.6225,-83.0662",
+   "utility": "Georgia Power",
+   "lat": 33.62255,
+   "lon": -83.06622,
+   "county": "Greene",
+   "location": "North Rhodes Street near Union Point (30669)",
+   "first_seen": 1796614814945,
+   "customers": 58,
+   "start": 1796614814945,
+   "cause": null,
+   "last_seen": 1796623047519,
+   "cleared": 1796623224427
   },
   {
    "key": "gapower:33.9753,-83.3730",
@@ -875,28 +875,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796623047519,
+   "last_ok": 1796623224427,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796623047519
+   "last_ok": 1796623224427
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796623047519,
+   "last_ok": 1796623224427,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796623047519
+   "last_ok": 1796623224427
   }
  },
  "skipped": {
