@@ -1,6 +1,20 @@
 {
- "checked": 1796632817460,
+ "checked": 1796633415574,
  "outages": [
+  {
+   "key": "gapower:33.7671,-83.7122",
+   "utility": "Georgia Power",
+   "lat": 33.76713,
+   "lon": -83.71222,
+   "county": "Walton",
+   "location": "Vine Street near Monroe (30655)",
+   "first_seen": 1796633415574,
+   "customers": 4,
+   "start": 1796633415574,
+   "cause": null,
+   "last_seen": 1796633415574,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9538,-83.4166",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796632817460,
    "cause": null,
-   "last_seen": 1796632817460,
+   "last_seen": 1796633415574,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 17,
    "start": 1796631616257,
    "cause": null,
-   "last_seen": 1796632817460,
+   "last_seen": 1796633415574,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1796631616257,
    "cause": null,
-   "last_seen": 1796632817460,
+   "last_seen": 1796633415574,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 2,
    "start": 1796630063000,
    "cause": null,
-   "last_seen": 1796632817460,
+   "last_seen": 1796633415574,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796632817460,
+   "last_seen": 1796633415574,
    "cleared": null
   },
   {
@@ -959,28 +973,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796632817460,
+   "last_ok": 1796633415574,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796632817460
+   "last_ok": 1796633415574
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796632817460,
+   "last_ok": 1796633415574,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796632817460
+   "last_ok": 1796633415574
   }
  },
  "skipped": {
