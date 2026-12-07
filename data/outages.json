@@ -1,5 +1,5 @@
 {
- "checked": 1796649616617,
+ "checked": 1796650225116,
  "outages": [
   {
    "key": "gapower:34.1100,-83.5696",
@@ -12,7 +12,21 @@
    "customers": 7,
    "start": 1796649616617,
    "cause": null,
-   "last_seen": 1796649616617,
+   "last_seen": 1796650225116,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608268",
+   "utility": "Jackson EMC",
+   "lat": 34.08088438057306,
+   "lon": -83.44123688584327,
+   "county": "Jackson",
+   "location": "Old Kings Bridge Road near Nicholson (30565)",
+   "first_seen": 1796650225116,
+   "customers": 1,
+   "start": 1796649523000,
+   "cause": null,
+   "last_seen": 1796650225116,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1796649395504,
    "cause": null,
-   "last_seen": 1796649616617,
+   "last_seen": 1796650225116,
    "cleared": null
   },
   {
@@ -40,7 +54,49 @@
    "customers": 1,
    "start": 1796646622291,
    "cause": null,
-   "last_seen": 1796649616617,
+   "last_seen": 1796650225116,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.7671,-83.7122",
+   "utility": "Georgia Power",
+   "lat": 33.76713,
+   "lon": -83.71222,
+   "county": "Walton",
+   "location": "Vine Street near Monroe (30655)",
+   "first_seen": 1796633415574,
+   "customers": 4,
+   "start": 1796633415574,
+   "cause": null,
+   "last_seen": 1796650225116,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.4030,-83.1869",
+   "utility": "Georgia Power",
+   "lat": 33.40299,
+   "lon": -83.18692,
+   "county": "Greene",
+   "location": "Longview Commons",
+   "first_seen": 1796616615425,
+   "customers": 4,
+   "start": 1796616615425,
+   "cause": null,
+   "last_seen": 1796650225116,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-05-0032",
+   "utility": "Rayle EMC",
+   "lat": 33.49711643175436,
+   "lon": -83.26750627759577,
+   "county": "Greene",
+   "location": "Askew Road (30642)",
+   "first_seen": 1796508615702,
+   "customers": 3,
+   "start": 1796507820000,
+   "cause": null,
+   "last_seen": 1796650225116,
    "cleared": null
   },
   {
@@ -55,35 +111,7 @@
    "start": 1796646622291,
    "cause": null,
    "last_seen": 1796649616617,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.7671,-83.7122",
-   "utility": "Georgia Power",
-   "lat": 33.76713,
-   "lon": -83.71222,
-   "county": "Walton",
-   "location": "Vine Street near Monroe (30655)",
-   "first_seen": 1796633415574,
-   "customers": 4,
-   "start": 1796633415574,
-   "cause": null,
-   "last_seen": 1796649616617,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-05-0032",
-   "utility": "Rayle EMC",
-   "lat": 33.49711643175436,
-   "lon": -83.26750627759577,
-   "county": "Greene",
-   "location": "Askew Road (30642)",
-   "first_seen": 1796508615702,
-   "customers": 3,
-   "start": 1796507820000,
-   "cause": null,
-   "last_seen": 1796649616617,
-   "cleared": null
+   "cleared": 1796650225116
   },
   {
    "key": "jackson:608264",
@@ -308,20 +336,6 @@
    "cause": null,
    "last_seen": 1796626828806,
    "cleared": 1796627419889
-  },
-  {
-   "key": "gapower:33.4030,-83.1869",
-   "utility": "Georgia Power",
-   "lat": 33.40299,
-   "lon": -83.18692,
-   "county": "Greene",
-   "location": "Longview Commons",
-   "first_seen": 1796616615425,
-   "customers": 6,
-   "start": 1796616615425,
-   "cause": null,
-   "last_seen": 1796628015016,
-   "cleared": 1796628620335
   },
   {
    "key": "gapower:33.9742,-83.3436",
@@ -1084,29 +1098,29 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796649616617,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796650225116,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796649616617
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796650225116
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796649616617,
+   "last_ok": 1796650225116,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796649616617
+   "last_ok": 1796650225116
   }
  },
  "skipped": {
