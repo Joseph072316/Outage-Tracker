@@ -1,18 +1,32 @@
 {
- "checked": 1796658018801,
+ "checked": 1796658616796,
  "outages": [
   {
-   "key": "gapower:33.8147,-83.5084",
+   "key": "gapower:33.6608,-83.7099",
    "utility": "Georgia Power",
-   "lat": 33.81468,
-   "lon": -83.50845,
+   "lat": 33.6608,
+   "lon": -83.70987,
    "county": "Walton",
-   "location": "GA 186 (30621)",
-   "first_seen": 1796657423170,
+   "location": "Annie P. Henderson Drive near Social Circle (30025)",
+   "first_seen": 1796658616796,
    "customers": 4,
-   "start": 1796657423170,
+   "start": 1796658616796,
    "cause": null,
-   "last_seen": 1796658018801,
+   "last_seen": 1796658616796,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1221,-83.5706",
+   "utility": "Georgia Power",
+   "lat": 34.12212,
+   "lon": -83.57056,
+   "county": "Jackson",
+   "location": "Clay Drive near Jefferson (30549)",
+   "first_seen": 1796658616796,
+   "customers": 15,
+   "start": 1796658616796,
+   "cause": null,
+   "last_seen": 1796658616796,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796657423170,
    "cause": null,
-   "last_seen": 1796658018801,
+   "last_seen": 1796658616796,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1796656224775,
    "cause": null,
-   "last_seen": 1796658018801,
+   "last_seen": 1796658616796,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1796655540000,
    "cause": "Planned",
-   "last_seen": 1796658018801,
+   "last_seen": 1796658616796,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 6,
    "start": 1796653217169,
    "cause": null,
-   "last_seen": 1796658018801,
+   "last_seen": 1796658616796,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 4,
    "start": 1796652617611,
    "cause": null,
-   "last_seen": 1796658018801,
+   "last_seen": 1796658616796,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 1,
    "start": 1796652210000,
    "cause": "Planned",
-   "last_seen": 1796658018801,
+   "last_seen": 1796658616796,
    "cleared": null
   },
   {
@@ -110,7 +124,7 @@
    "customers": 1,
    "start": 1796651770000,
    "cause": "Planned",
-   "last_seen": 1796658018801,
+   "last_seen": 1796658616796,
    "cleared": null
   },
   {
@@ -124,8 +138,22 @@
    "customers": 2,
    "start": 1796651690000,
    "cause": "Planned",
-   "last_seen": 1796658018801,
+   "last_seen": 1796658616796,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.8147,-83.5084",
+   "utility": "Georgia Power",
+   "lat": 33.81468,
+   "lon": -83.50845,
+   "county": "Walton",
+   "location": "GA 186 (30621)",
+   "first_seen": 1796657423170,
+   "customers": 4,
+   "start": 1796657423170,
+   "cause": null,
+   "last_seen": 1796658018801,
+   "cleared": 1796658616796
   },
   {
    "key": "walton:D1210741",
@@ -1267,28 +1295,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "4 outage(s) in your counties",
-   "last_ok": 1796658018801,
+   "last_ok": 1796658616796,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796658018801
+   "last_ok": 1796658616796
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796658018801,
+   "last_ok": 1796658616796,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796658018801
+   "last_ok": 1796658616796
   }
  },
  "skipped": {
@@ -1337,6 +1365,7 @@
   "gapower:33.5463,-83.4730": 1796653824723,
   "gapower:34.3207,-83.8269": 1796654416321,
   "gapower:34.3259,-83.1545": 1796655629510,
-  "gapower:34.3347,-83.8052": 1796656224775
+  "gapower:34.3347,-83.8052": 1796656224775,
+  "gapower:33.5551,-82.9040": 1796658616796
  }
 }
