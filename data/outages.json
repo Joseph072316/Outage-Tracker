@@ -1,6 +1,48 @@
 {
- "checked": 1796608827175,
+ "checked": 1796609416368,
  "outages": [
+  {
+   "key": "walton:C1210714",
+   "utility": "Walton EMC",
+   "lat": 33.87213758560166,
+   "lon": -83.64753721505275,
+   "county": "Walton",
+   "location": "Carl Moon Road Northwest near Bradley (30666)",
+   "first_seen": 1796609416368,
+   "customers": 1,
+   "start": 1796609416368,
+   "cause": null,
+   "last_seen": 1796609416368,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1210712",
+   "utility": "Walton EMC",
+   "lat": 33.874181498391934,
+   "lon": -83.64655782470786,
+   "county": "Walton",
+   "location": "Carl Moon Road Northwest near Bradley (30666)",
+   "first_seen": 1796609416368,
+   "customers": 1,
+   "start": 1796609416368,
+   "cause": null,
+   "last_seen": 1796609416368,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-06-0043",
+   "utility": "Rayle EMC",
+   "lat": 33.80780122528112,
+   "lon": -83.18957137826405,
+   "county": "Oglethorpe",
+   "location": "Bull Bray Road (30630)",
+   "first_seen": 1796609416368,
+   "customers": 1,
+   "start": 1796608920000,
+   "cause": null,
+   "last_seen": 1796609416368,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-06-0040",
    "utility": "Rayle EMC",
@@ -12,7 +54,7 @@
    "customers": 2,
    "start": 1796607099000,
    "cause": null,
-   "last_seen": 1796608827175,
+   "last_seen": 1796609416368,
    "cleared": null
   },
   {
@@ -26,7 +68,7 @@
    "customers": 4,
    "start": 1796606640000,
    "cause": null,
-   "last_seen": 1796608827175,
+   "last_seen": 1796609416368,
    "cleared": null
   },
   {
@@ -40,7 +82,7 @@
    "customers": 2,
    "start": 1796606544000,
    "cause": null,
-   "last_seen": 1796608827175,
+   "last_seen": 1796609416368,
    "cleared": null
   },
   {
@@ -54,7 +96,7 @@
    "customers": 14,
    "start": 1796606460000,
    "cause": null,
-   "last_seen": 1796608827175,
+   "last_seen": 1796609416368,
    "cleared": null
   },
   {
@@ -68,7 +110,7 @@
    "customers": 1,
    "start": 1796606460000,
    "cause": null,
-   "last_seen": 1796608827175,
+   "last_seen": 1796609416368,
    "cleared": null
   },
   {
@@ -82,7 +124,7 @@
    "customers": 7,
    "start": 1796606306000,
    "cause": null,
-   "last_seen": 1796608827175,
+   "last_seen": 1796609416368,
    "cleared": null
   },
   {
@@ -96,7 +138,7 @@
    "customers": 22,
    "start": 1796606160000,
    "cause": null,
-   "last_seen": 1796608827175,
+   "last_seen": 1796609416368,
    "cleared": null
   },
   {
@@ -110,7 +152,7 @@
    "customers": 1,
    "start": 1796606156717,
    "cause": null,
-   "last_seen": 1796608827175,
+   "last_seen": 1796609416368,
    "cleared": null
   },
   {
@@ -124,7 +166,7 @@
    "customers": 9,
    "start": 1796605816773,
    "cause": null,
-   "last_seen": 1796608827175,
+   "last_seen": 1796609416368,
    "cleared": null
   },
   {
@@ -138,7 +180,7 @@
    "customers": 17,
    "start": 1796605816773,
    "cause": null,
-   "last_seen": 1796608827175,
+   "last_seen": 1796609416368,
    "cleared": null
   },
   {
@@ -152,21 +194,21 @@
    "customers": 327,
    "start": 1796604017000,
    "cause": null,
-   "last_seen": 1796608827175,
+   "last_seen": 1796609416368,
    "cleared": null
   },
   {
-   "key": "jackson:608160",
+   "key": "jackson:608208",
    "utility": "Jackson EMC",
-   "lat": 34.147091776907104,
-   "lon": -83.58229933492818,
+   "lat": 34.146058381944314,
+   "lon": -83.58540750581167,
    "county": "Jackson",
    "location": "silver Bell Road near Jefferson (30549)",
-   "first_seen": 1796602816716,
-   "customers": 1,
+   "first_seen": 1796609416368,
+   "customers": 2,
    "start": 1796602644981,
    "cause": null,
-   "last_seen": 1796608827175,
+   "last_seen": 1796609416368,
    "cleared": null
   },
   {
@@ -180,21 +222,7 @@
    "customers": 1,
    "start": 1796601132000,
    "cause": null,
-   "last_seen": 1796608827175,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9454,-83.5357",
-   "utility": "Georgia Power",
-   "lat": 33.94539,
-   "lon": -83.53567,
-   "county": "Oconee",
-   "location": "West Thompson Street near Bogart (30622)",
-   "first_seen": 1796598027766,
-   "customers": 4,
-   "start": 1796598027766,
-   "cause": null,
-   "last_seen": 1796608827175,
+   "last_seen": 1796609416368,
    "cleared": null
   },
   {
@@ -208,7 +236,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796608827175,
+   "last_seen": 1796609416368,
    "cleared": null
   },
   {
@@ -252,6 +280,20 @@
    "cause": null,
    "last_seen": 1796604014602,
    "cleared": 1796604615670
+  },
+  {
+   "key": "jackson:608160",
+   "utility": "Jackson EMC",
+   "lat": 34.147091776907104,
+   "lon": -83.58229933492818,
+   "county": "Jackson",
+   "location": "silver Bell Road near Jefferson (30549)",
+   "first_seen": 1796602816716,
+   "customers": 1,
+   "start": 1796602644981,
+   "cause": null,
+   "last_seen": 1796608827175,
+   "cleared": 1796609416368
   },
   {
    "key": "walton:C1210698",
@@ -308,6 +350,20 @@
    "cause": null,
    "last_seen": 1796608216267,
    "cleared": 1796608827175
+  },
+  {
+   "key": "gapower:33.9454,-83.5357",
+   "utility": "Georgia Power",
+   "lat": 33.94539,
+   "lon": -83.53567,
+   "county": "Oconee",
+   "location": "West Thompson Street near Bogart (30622)",
+   "first_seen": 1796598027766,
+   "customers": 4,
+   "start": 1796598027766,
+   "cause": null,
+   "last_seen": 1796608827175,
+   "cleared": 1796609416368
   },
   {
    "key": "gapower:33.9510,-83.4405",
@@ -595,28 +651,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "7 outage(s) in your counties",
-   "last_ok": 1796608827175,
+   "last_ok": 1796609416368,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796608827175
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1796609416368
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
-   "last_ok": 1796608827175,
+   "message": "6 outage(s) in your counties",
+   "last_ok": 1796609416368,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796608827175
+   "last_ok": 1796609416368
   }
  },
  "skipped": {
