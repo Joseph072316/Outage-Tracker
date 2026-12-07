@@ -1,5 +1,5 @@
 {
- "checked": 1796650225116,
+ "checked": 1796650817030,
  "outages": [
   {
    "key": "gapower:34.1100,-83.5696",
@@ -12,7 +12,7 @@
    "customers": 7,
    "start": 1796649616617,
    "cause": null,
-   "last_seen": 1796650225116,
+   "last_seen": 1796650817030,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796649523000,
    "cause": null,
-   "last_seen": 1796650225116,
+   "last_seen": 1796650817030,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796649395504,
    "cause": null,
-   "last_seen": 1796650225116,
+   "last_seen": 1796650817030,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1796646622291,
    "cause": null,
-   "last_seen": 1796650225116,
+   "last_seen": 1796650817030,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1796633415574,
    "cause": null,
-   "last_seen": 1796650225116,
+   "last_seen": 1796650817030,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1796616615425,
    "cause": null,
-   "last_seen": 1796650225116,
+   "last_seen": 1796650817030,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796650225116,
+   "last_seen": 1796650817030,
    "cleared": null
   },
   {
@@ -1099,20 +1099,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796650225116,
+   "last_ok": 1796650817030,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796650225116
+   "last_ok": 1796650817030
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796650225116,
+   "last_ok": 1796650817030,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1120,7 +1120,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796650225116
+   "last_ok": 1796650817030
   }
  },
  "skipped": {
@@ -1162,6 +1162,8 @@
   "gapower:34.3257,-83.1555": 1796613016406,
   "gapower:34.2551,-83.8427": 1796613620640,
   "gapower:34.3269,-83.8064": 1796639420280,
-  "gapower:33.6249,-83.6060": 1796648428184
+  "gapower:33.6249,-83.6060": 1796648428184,
+  "gapower:34.2726,-83.8454": 1796650817030,
+  "gapower:34.2722,-83.8452": 1796650817030
  }
 }
