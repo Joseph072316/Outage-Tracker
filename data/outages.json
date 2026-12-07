@@ -1,5 +1,5 @@
 {
- "checked": 1796607614967,
+ "checked": 1796608216267,
  "outages": [
   {
    "key": "rayle:2026-12-06-0040",
@@ -12,7 +12,7 @@
    "customers": 2,
    "start": 1796607099000,
    "cause": null,
-   "last_seen": 1796607614967,
+   "last_seen": 1796608216267,
    "cleared": null
   },
   {
@@ -26,7 +26,21 @@
    "customers": 4,
    "start": 1796606640000,
    "cause": null,
-   "last_seen": 1796607614967,
+   "last_seen": 1796608216267,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608205",
+   "utility": "Jackson EMC",
+   "lat": 34.12439878658206,
+   "lon": -83.32061110947491,
+   "county": "Madison",
+   "location": "Buford Carey Road (30647)",
+   "first_seen": 1796608216267,
+   "customers": 2,
+   "start": 1796606544000,
+   "cause": null,
+   "last_seen": 1796608216267,
    "cleared": null
   },
   {
@@ -40,7 +54,21 @@
    "customers": 14,
    "start": 1796606460000,
    "cause": null,
-   "last_seen": 1796607614967,
+   "last_seen": 1796608216267,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608206",
+   "utility": "Jackson EMC",
+   "lat": 34.05745172213969,
+   "lon": -83.57900251783501,
+   "county": "Jackson",
+   "location": "Hunter Road near Arcade (30549)",
+   "first_seen": 1796608216267,
+   "customers": 1,
+   "start": 1796606460000,
+   "cause": null,
+   "last_seen": 1796608216267,
    "cleared": null
   },
   {
@@ -54,7 +82,7 @@
    "customers": 7,
    "start": 1796606306000,
    "cause": null,
-   "last_seen": 1796607614967,
+   "last_seen": 1796608216267,
    "cleared": null
   },
   {
@@ -68,7 +96,7 @@
    "customers": 22,
    "start": 1796606160000,
    "cause": null,
-   "last_seen": 1796607614967,
+   "last_seen": 1796608216267,
    "cleared": null
   },
   {
@@ -82,7 +110,7 @@
    "customers": 1,
    "start": 1796606156717,
    "cause": null,
-   "last_seen": 1796607614967,
+   "last_seen": 1796608216267,
    "cleared": null
   },
   {
@@ -96,7 +124,7 @@
    "customers": 9,
    "start": 1796605816773,
    "cause": null,
-   "last_seen": 1796607614967,
+   "last_seen": 1796608216267,
    "cleared": null
   },
   {
@@ -110,7 +138,7 @@
    "customers": 17,
    "start": 1796605816773,
    "cause": null,
-   "last_seen": 1796607614967,
+   "last_seen": 1796608216267,
    "cleared": null
   },
   {
@@ -124,7 +152,7 @@
    "customers": 327,
    "start": 1796604017000,
    "cause": null,
-   "last_seen": 1796607614967,
+   "last_seen": 1796608216267,
    "cleared": null
   },
   {
@@ -138,7 +166,7 @@
    "customers": 1,
    "start": 1796602644981,
    "cause": null,
-   "last_seen": 1796607614967,
+   "last_seen": 1796608216267,
    "cleared": null
   },
   {
@@ -152,21 +180,7 @@
    "customers": 1,
    "start": 1796601132000,
    "cause": null,
-   "last_seen": 1796607614967,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608150",
-   "utility": "Jackson EMC",
-   "lat": 34.16627048184202,
-   "lon": -83.4597421806987,
-   "county": "Jackson",
-   "location": "Old Hoods Mill Road (30549)",
-   "first_seen": 1796601015180,
-   "customers": 1,
-   "start": 1796600444000,
-   "cause": null,
-   "last_seen": 1796607614967,
+   "last_seen": 1796608216267,
    "cleared": null
   },
   {
@@ -180,7 +194,7 @@
    "customers": 5,
    "start": 1796599636000,
    "cause": null,
-   "last_seen": 1796607614967,
+   "last_seen": 1796608216267,
    "cleared": null
   },
   {
@@ -194,7 +208,7 @@
    "customers": 4,
    "start": 1796598027766,
    "cause": null,
-   "last_seen": 1796607614967,
+   "last_seen": 1796608216267,
    "cleared": null
   },
   {
@@ -208,7 +222,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796607614967,
+   "last_seen": 1796608216267,
    "cleared": null
   },
   {
@@ -280,6 +294,20 @@
    "cause": null,
    "last_seen": 1796606415887,
    "cleared": 1796607018568
+  },
+  {
+   "key": "jackson:608150",
+   "utility": "Jackson EMC",
+   "lat": 34.16627048184202,
+   "lon": -83.4597421806987,
+   "county": "Jackson",
+   "location": "Old Hoods Mill Road (30549)",
+   "first_seen": 1796601015180,
+   "customers": 1,
+   "start": 1796600444000,
+   "cause": null,
+   "last_seen": 1796607614967,
+   "cleared": 1796608216267
   },
   {
    "key": "gapower:33.9510,-83.4405",
@@ -560,41 +588,27 @@
    "cause": null,
    "last_seen": 1796530215034,
    "cleared": 1796530815831
-  },
-  {
-   "key": "walton:C1210532",
-   "utility": "Walton EMC",
-   "lat": 33.820000693558065,
-   "lon": -83.76032548159262,
-   "county": "Walton",
-   "location": "Double Springs Church Road (30656)",
-   "first_seen": 1796517614433,
-   "customers": 1,
-   "start": 1796517614433,
-   "cause": null,
-   "last_seen": 1796521215106,
-   "cleared": 1796521463419
   }
  ],
  "sources": {
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
-   "last_ok": 1796607614967,
+   "message": "8 outage(s) in your counties",
+   "last_ok": 1796608216267,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796607614967
+   "last_ok": 1796608216267
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "5 outage(s) in your counties",
-   "last_ok": 1796607614967,
+   "last_ok": 1796608216267,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -602,7 +616,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796607614967
+   "last_ok": 1796608216267
   }
  },
  "skipped": {
