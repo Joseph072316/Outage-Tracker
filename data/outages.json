@@ -1,6 +1,20 @@
 {
- "checked": 1796632219420,
+ "checked": 1796632817460,
  "outages": [
+  {
+   "key": "gapower:33.9538,-83.4166",
+   "utility": "Georgia Power",
+   "lat": 33.95377,
+   "lon": -83.41661,
+   "county": "Clarke",
+   "location": "Peach Street near Athens (30606)",
+   "first_seen": 1796632817460,
+   "customers": 4,
+   "start": 1796632817460,
+   "cause": null,
+   "last_seen": 1796632817460,
+   "cleared": null
+  },
   {
    "key": "walton:D1210722",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 17,
    "start": 1796631616257,
    "cause": null,
-   "last_seen": 1796632219420,
+   "last_seen": 1796632817460,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1796631616257,
    "cause": null,
-   "last_seen": 1796632219420,
+   "last_seen": 1796632817460,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 2,
    "start": 1796630063000,
    "cause": null,
-   "last_seen": 1796632219420,
+   "last_seen": 1796632817460,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796632219420,
+   "last_seen": 1796632817460,
    "cleared": null
   },
   {
@@ -945,28 +959,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796632219420,
+   "last_ok": 1796632817460,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796632219420
+   "last_ok": 1796632817460
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796632219420,
+   "last_ok": 1796632817460,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796632219420
+   "last_ok": 1796632817460
   }
  },
  "skipped": {
