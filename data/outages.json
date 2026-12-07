@@ -1,20 +1,6 @@
 {
- "checked": 1796642416009,
+ "checked": 1796643021923,
  "outages": [
-  {
-   "key": "walton:D1210728",
-   "utility": "Walton EMC",
-   "lat": 33.79489203599224,
-   "lon": -83.85960930809041,
-   "county": "Walton",
-   "location": "Atkinson Road near Youth (30052)",
-   "first_seen": 1796639420280,
-   "customers": 16,
-   "start": 1796639420280,
-   "cause": null,
-   "last_seen": 1796642416009,
-   "cleared": null
-  },
   {
    "key": "gapower:33.7671,-83.7122",
    "utility": "Georgia Power",
@@ -26,7 +12,7 @@
    "customers": 4,
    "start": 1796633415574,
    "cause": null,
-   "last_seen": 1796642416009,
+   "last_seen": 1796643021923,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796642416009,
+   "last_seen": 1796643021923,
    "cleared": null
   },
   {
@@ -56,6 +42,20 @@
    "cause": null,
    "last_seen": 1796641817660,
    "cleared": 1796642161919
+  },
+  {
+   "key": "walton:D1210728",
+   "utility": "Walton EMC",
+   "lat": 33.79489203599224,
+   "lon": -83.85960930809041,
+   "county": "Walton",
+   "location": "Atkinson Road near Youth (30052)",
+   "first_seen": 1796639420280,
+   "customers": 16,
+   "start": 1796639420280,
+   "cause": null,
+   "last_seen": 1796642416009,
+   "cleared": 1796643021923
   },
   {
    "key": "walton:D1210727",
@@ -1029,20 +1029,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796642416009,
+   "last_ok": 1796643021923,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796642416009
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796643021923
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796642416009,
+   "last_ok": 1796643021923,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1050,7 +1050,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796642416009
+   "last_ok": 1796643021923
   }
  },
  "skipped": {
