@@ -1,6 +1,20 @@
 {
- "checked": 1796607018568,
+ "checked": 1796607225468,
  "outages": [
+  {
+   "key": "rayle:2026-12-06-0040",
+   "utility": "Rayle EMC",
+   "lat": 33.80699123876319,
+   "lon": -83.18284761315118,
+   "county": "Oglethorpe",
+   "location": "Bull Bray Road (30630)",
+   "first_seen": 1796607225468,
+   "customers": 2,
+   "start": 1796607099000,
+   "cause": null,
+   "last_seen": 1796607225468,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-06-0039",
    "utility": "Rayle EMC",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796606640000,
    "cause": null,
-   "last_seen": 1796607018568,
+   "last_seen": 1796607225468,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 14,
    "start": 1796606460000,
    "cause": null,
-   "last_seen": 1796607018568,
+   "last_seen": 1796607225468,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 7,
    "start": 1796606306000,
    "cause": null,
-   "last_seen": 1796607018568,
+   "last_seen": 1796607225468,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 22,
    "start": 1796606160000,
    "cause": null,
-   "last_seen": 1796607018568,
+   "last_seen": 1796607225468,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 1,
    "start": 1796606156717,
    "cause": null,
-   "last_seen": 1796607018568,
+   "last_seen": 1796607225468,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 9,
    "start": 1796605816773,
    "cause": null,
-   "last_seen": 1796607018568,
+   "last_seen": 1796607225468,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 17,
    "start": 1796605816773,
    "cause": null,
-   "last_seen": 1796607018568,
+   "last_seen": 1796607225468,
    "cleared": null
   },
   {
@@ -110,7 +124,7 @@
    "customers": 9,
    "start": 1796604615670,
    "cause": null,
-   "last_seen": 1796607018568,
+   "last_seen": 1796607225468,
    "cleared": null
   },
   {
@@ -124,7 +138,7 @@
    "customers": 327,
    "start": 1796604017000,
    "cause": null,
-   "last_seen": 1796607018568,
+   "last_seen": 1796607225468,
    "cleared": null
   },
   {
@@ -138,7 +152,7 @@
    "customers": 1,
    "start": 1796602644981,
    "cause": null,
-   "last_seen": 1796607018568,
+   "last_seen": 1796607225468,
    "cleared": null
   },
   {
@@ -152,7 +166,7 @@
    "customers": 1,
    "start": 1796601132000,
    "cause": null,
-   "last_seen": 1796607018568,
+   "last_seen": 1796607225468,
    "cleared": null
   },
   {
@@ -166,7 +180,7 @@
    "customers": 1,
    "start": 1796600444000,
    "cause": null,
-   "last_seen": 1796607018568,
+   "last_seen": 1796607225468,
    "cleared": null
   },
   {
@@ -180,7 +194,7 @@
    "customers": 5,
    "start": 1796599636000,
    "cause": null,
-   "last_seen": 1796607018568,
+   "last_seen": 1796607225468,
    "cleared": null
   },
   {
@@ -194,7 +208,7 @@
    "customers": 4,
    "start": 1796598027766,
    "cause": null,
-   "last_seen": 1796607018568,
+   "last_seen": 1796607225468,
    "cleared": null
   },
   {
@@ -208,7 +222,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796607018568,
+   "last_seen": 1796607225468,
    "cleared": null
   },
   {
@@ -567,20 +581,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "7 outage(s) in your counties",
-   "last_ok": 1796607018568,
+   "last_ok": 1796607225468,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796607018568
+   "last_ok": 1796607225468
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
-   "last_ok": 1796607018568,
+   "message": "5 outage(s) in your counties",
+   "last_ok": 1796607225468,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -588,7 +602,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796607018568
+   "last_ok": 1796607225468
   }
  },
  "skipped": {
@@ -626,6 +640,7 @@
   "gapower:33.8942,-83.9480": 1796604615670,
   "gapower:33.9726,-83.8924": 1796604615670,
   "gapower:33.9969,-83.9034": 1796606415887,
-  "gapower:34.0068,-83.7396": 1796607018568
+  "gapower:34.0068,-83.7396": 1796607018568,
+  "rayle:2026-12-06-0041": 1796607225468
  }
 }
