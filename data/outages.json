@@ -1,6 +1,20 @@
 {
- "checked": 1796641228330,
+ "checked": 1796641817660,
  "outages": [
+  {
+   "key": "walton:C1210729",
+   "utility": "Walton EMC",
+   "lat": 33.79492582283479,
+   "lon": -83.85657328226722,
+   "county": "Walton",
+   "location": "Spring Valley Drive near Youth (30052)",
+   "first_seen": 1796641817660,
+   "customers": 1,
+   "start": 1796641817660,
+   "cause": null,
+   "last_seen": 1796641817660,
+   "cleared": null
+  },
   {
    "key": "walton:D1210728",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 16,
    "start": 1796639420280,
    "cause": null,
-   "last_seen": 1796641228330,
+   "last_seen": 1796641817660,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796633415574,
    "cause": null,
-   "last_seen": 1796641228330,
+   "last_seen": 1796641817660,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796641228330,
+   "last_seen": 1796641817660,
    "cleared": null
   },
   {
@@ -1015,20 +1029,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796641228330,
+   "last_ok": 1796641817660,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796641228330
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796641817660
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796641228330,
+   "last_ok": 1796641817660,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1036,7 +1050,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796641228330
+   "last_ok": 1796641817660
   }
  },
  "skipped": {
