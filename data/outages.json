@@ -1,6 +1,20 @@
 {
- "checked": 1796615160624,
+ "checked": 1796615415473,
  "outages": [
+  {
+   "key": "gapower:33.9742,-83.3436",
+   "utility": "Georgia Power",
+   "lat": 33.97416,
+   "lon": -83.34357,
+   "county": "Clarke",
+   "location": "Athena Drive near Athens (30601)",
+   "first_seen": 1796615415473,
+   "customers": 7,
+   "start": 1796615415473,
+   "cause": null,
+   "last_seen": 1796615415473,
+   "cleared": null
+  },
   {
    "key": "jackson:608226",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796614948000,
    "cause": null,
-   "last_seen": 1796615160624,
+   "last_seen": 1796615415473,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 58,
    "start": 1796614814945,
    "cause": null,
-   "last_seen": 1796615160624,
+   "last_seen": 1796615415473,
    "cleared": null
   },
   {
@@ -40,7 +54,63 @@
    "customers": 2,
    "start": 1796614219711,
    "cause": "line down at 3215 ike stone from tree",
-   "last_seen": 1796615160624,
+   "last_seen": 1796615415473,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1300,-83.5962",
+   "utility": "Georgia Power",
+   "lat": 34.13005,
+   "lon": -83.59617,
+   "county": "Jackson",
+   "location": "Holders Siding Road near Jefferson (30549)",
+   "first_seen": 1796610017229,
+   "customers": 4,
+   "start": 1796610017229,
+   "cause": null,
+   "last_seen": 1796615415473,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608203",
+   "utility": "Jackson EMC",
+   "lat": 34.25589910765793,
+   "lon": -83.301162583571,
+   "county": "Madison",
+   "location": "Accarey Road (30633)",
+   "first_seen": 1796607018568,
+   "customers": 7,
+   "start": 1796606306000,
+   "cause": null,
+   "last_seen": 1796615415473,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608176",
+   "utility": "Jackson EMC",
+   "lat": 34.113466502512864,
+   "lon": -83.61896856483105,
+   "county": "Jackson",
+   "location": "Fields Road near Jefferson (30575)",
+   "first_seen": 1796607018568,
+   "customers": 1,
+   "start": 1796606156717,
+   "cause": null,
+   "last_seen": 1796615415473,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-05-0032",
+   "utility": "Rayle EMC",
+   "lat": 33.49711643175436,
+   "lon": -83.26750627759577,
+   "county": "Greene",
+   "location": "Askew Road (30642)",
+   "first_seen": 1796508615702,
+   "customers": 3,
+   "start": 1796507820000,
+   "cause": null,
+   "last_seen": 1796615415473,
    "cleared": null
   },
   {
@@ -55,105 +125,7 @@
    "start": 1796613620640,
    "cause": null,
    "last_seen": 1796615160624,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9816,-83.3901",
-   "utility": "Georgia Power",
-   "lat": 33.9816,
-   "lon": -83.39011,
-   "county": "Clarke",
-   "location": "Dairy Pak Drive near Athens (30607)",
-   "first_seen": 1796611214584,
-   "customers": 4,
-   "start": 1796611214584,
-   "cause": null,
-   "last_seen": 1796615160624,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9750,-83.3718",
-   "utility": "Georgia Power",
-   "lat": 33.97502,
-   "lon": -83.37184,
-   "county": "Clarke",
-   "location": "Lake Street near Athens (30601)",
-   "first_seen": 1796610622386,
-   "customers": 10,
-   "start": 1796610622386,
-   "cause": null,
-   "last_seen": 1796615160624,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9686,-83.3087",
-   "utility": "Georgia Power",
-   "lat": 33.96858,
-   "lon": -83.30868,
-   "county": "Clarke",
-   "location": "Moss Road near Athens (30645)",
-   "first_seen": 1796610017229,
-   "customers": 4,
-   "start": 1796610017229,
-   "cause": null,
-   "last_seen": 1796615160624,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1300,-83.5962",
-   "utility": "Georgia Power",
-   "lat": 34.13005,
-   "lon": -83.59617,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1796610017229,
-   "customers": 4,
-   "start": 1796610017229,
-   "cause": null,
-   "last_seen": 1796615160624,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608203",
-   "utility": "Jackson EMC",
-   "lat": 34.25589910765793,
-   "lon": -83.301162583571,
-   "county": "Madison",
-   "location": "Accarey Road (30633)",
-   "first_seen": 1796607018568,
-   "customers": 7,
-   "start": 1796606306000,
-   "cause": null,
-   "last_seen": 1796615160624,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608176",
-   "utility": "Jackson EMC",
-   "lat": 34.113466502512864,
-   "lon": -83.61896856483105,
-   "county": "Jackson",
-   "location": "Fields Road near Jefferson (30575)",
-   "first_seen": 1796607018568,
-   "customers": 1,
-   "start": 1796606156717,
-   "cause": null,
-   "last_seen": 1796615160624,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-05-0032",
-   "utility": "Rayle EMC",
-   "lat": 33.49711643175436,
-   "lon": -83.26750627759577,
-   "county": "Greene",
-   "location": "Askew Road (30642)",
-   "first_seen": 1796508615702,
-   "customers": 3,
-   "start": 1796507820000,
-   "cause": null,
-   "last_seen": 1796615160624,
-   "cleared": null
+   "cleared": 1796615415473
   },
   {
    "key": "walton:C1210717",
@@ -168,6 +140,48 @@
    "cause": null,
    "last_seen": 1796613620640,
    "cleared": 1796614219711
+  },
+  {
+   "key": "gapower:33.9816,-83.3901",
+   "utility": "Georgia Power",
+   "lat": 33.9816,
+   "lon": -83.39011,
+   "county": "Clarke",
+   "location": "Dairy Pak Drive near Athens (30607)",
+   "first_seen": 1796611214584,
+   "customers": 4,
+   "start": 1796611214584,
+   "cause": null,
+   "last_seen": 1796615160624,
+   "cleared": 1796615415473
+  },
+  {
+   "key": "gapower:33.9750,-83.3718",
+   "utility": "Georgia Power",
+   "lat": 33.97502,
+   "lon": -83.37184,
+   "county": "Clarke",
+   "location": "Lake Street near Athens (30601)",
+   "first_seen": 1796610622386,
+   "customers": 10,
+   "start": 1796610622386,
+   "cause": null,
+   "last_seen": 1796615160624,
+   "cleared": 1796615415473
+  },
+  {
+   "key": "gapower:33.9686,-83.3087",
+   "utility": "Georgia Power",
+   "lat": 33.96858,
+   "lon": -83.30868,
+   "county": "Clarke",
+   "location": "Moss Road near Athens (30645)",
+   "first_seen": 1796610017229,
+   "customers": 4,
+   "start": 1796610017229,
+   "cause": null,
+   "last_seen": 1796615160624,
+   "cleared": 1796615415473
   },
   {
    "key": "walton:D1210715",
@@ -805,28 +819,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796615160624,
+   "last_ok": 1796615415473,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796615160624
+   "last_ok": 1796615415473
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796615160624,
+   "last_ok": 1796615415473,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796615160624
+   "last_ok": 1796615415473
   }
  },
  "skipped": {
