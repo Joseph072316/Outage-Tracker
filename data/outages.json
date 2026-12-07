@@ -1,6 +1,20 @@
 {
- "checked": 1796638815764,
+ "checked": 1796639420280,
  "outages": [
+  {
+   "key": "walton:D1210728",
+   "utility": "Walton EMC",
+   "lat": 33.79489203599224,
+   "lon": -83.85960930809041,
+   "county": "Walton",
+   "location": "Atkinson Road near Youth (30052)",
+   "first_seen": 1796639420280,
+   "customers": 16,
+   "start": 1796639420280,
+   "cause": null,
+   "last_seen": 1796639420280,
+   "cleared": null
+  },
   {
    "key": "walton:D1210727",
    "utility": "Walton EMC",
@@ -12,7 +26,63 @@
    "customers": 13,
    "start": 1796637627130,
    "cause": null,
-   "last_seen": 1796638815764,
+   "last_seen": 1796639420280,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9252,-83.3192",
+   "utility": "Georgia Power",
+   "lat": 33.92516,
+   "lon": -83.31922,
+   "county": "Clarke",
+   "location": "Horseshoe Circle near Athens (30605)",
+   "first_seen": 1796635215624,
+   "customers": 13,
+   "start": 1796635215624,
+   "cause": null,
+   "last_seen": 1796639420280,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.7671,-83.7122",
+   "utility": "Georgia Power",
+   "lat": 33.76713,
+   "lon": -83.71222,
+   "county": "Walton",
+   "location": "Vine Street near Monroe (30655)",
+   "first_seen": 1796633415574,
+   "customers": 4,
+   "start": 1796633415574,
+   "cause": null,
+   "last_seen": 1796639420280,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1210723",
+   "utility": "Walton EMC",
+   "lat": 33.76020311211048,
+   "lon": -83.72323701625804,
+   "county": "Walton",
+   "location": "Criswell Road Southeast near Monroe (30655)",
+   "first_seen": 1796631616257,
+   "customers": 1,
+   "start": 1796631616257,
+   "cause": null,
+   "last_seen": 1796639420280,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-05-0032",
+   "utility": "Rayle EMC",
+   "lat": 33.49711643175436,
+   "lon": -83.26750627759577,
+   "county": "Greene",
+   "location": "Askew Road (30642)",
+   "first_seen": 1796508615702,
+   "customers": 3,
+   "start": 1796507820000,
+   "cause": null,
+   "last_seen": 1796639420280,
    "cleared": null
   },
   {
@@ -27,63 +97,7 @@
    "start": 1796635819501,
    "cause": null,
    "last_seen": 1796638815764,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9252,-83.3192",
-   "utility": "Georgia Power",
-   "lat": 33.92516,
-   "lon": -83.31922,
-   "county": "Clarke",
-   "location": "Horseshoe Circle near Athens (30605)",
-   "first_seen": 1796635215624,
-   "customers": 13,
-   "start": 1796635215624,
-   "cause": null,
-   "last_seen": 1796638815764,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.7671,-83.7122",
-   "utility": "Georgia Power",
-   "lat": 33.76713,
-   "lon": -83.71222,
-   "county": "Walton",
-   "location": "Vine Street near Monroe (30655)",
-   "first_seen": 1796633415574,
-   "customers": 4,
-   "start": 1796633415574,
-   "cause": null,
-   "last_seen": 1796638815764,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1210723",
-   "utility": "Walton EMC",
-   "lat": 33.76020311211048,
-   "lon": -83.72323701625804,
-   "county": "Walton",
-   "location": "Criswell Road Southeast near Monroe (30655)",
-   "first_seen": 1796631616257,
-   "customers": 1,
-   "start": 1796631616257,
-   "cause": null,
-   "last_seen": 1796638815764,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-05-0032",
-   "utility": "Rayle EMC",
-   "lat": 33.49711643175436,
-   "lon": -83.26750627759577,
-   "county": "Greene",
-   "location": "Askew Road (30642)",
-   "first_seen": 1796508615702,
-   "customers": 3,
-   "start": 1796507820000,
-   "cause": null,
-   "last_seen": 1796638815764,
-   "cleared": null
+   "cleared": 1796639420280
   },
   {
    "key": "gapower:33.6671,-83.7273",
@@ -994,20 +1008,6 @@
    "cause": null,
    "last_seen": 1796561511645,
    "cleared": 1796562023955
-  },
-  {
-   "key": "jackson:608123",
-   "utility": "Jackson EMC",
-   "lat": 34.02047016155536,
-   "lon": -83.22758157863854,
-   "county": "Madison",
-   "location": "Hardman Morris Road near Patterson (30628)",
-   "first_seen": 1796547014331,
-   "customers": 1,
-   "start": 1796546075151,
-   "cause": null,
-   "last_seen": 1796551815796,
-   "cleared": 1796552416320
   }
  ],
  "sources": {
@@ -1015,20 +1015,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796638815764,
+   "last_ok": 1796639420280,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796638815764
+   "last_ok": 1796639420280
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796638815764,
+   "last_ok": 1796639420280,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1036,11 +1036,10 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796638815764
+   "last_ok": 1796639420280
   }
  },
  "skipped": {
-  "gapower:34.3269,-83.8064": 1796552416320,
   "gapower:33.9885,-83.7091": 1796578815227,
   "gapower:33.9768,-83.8751": 1796581216359,
   "walton:C1210559": 1796589616917,
@@ -1077,6 +1076,7 @@
   "gapower:34.0320,-83.9100": 1796608827175,
   "gapower:34.2920,-83.8571": 1796608827175,
   "gapower:34.3257,-83.1555": 1796613016406,
-  "gapower:34.2551,-83.8427": 1796613620640
+  "gapower:34.2551,-83.8427": 1796613620640,
+  "gapower:34.3269,-83.8064": 1796639420280
  }
 }
