@@ -1,5 +1,5 @@
 {
- "checked": 1796667015727,
+ "checked": 1796667617880,
  "outages": [
   {
    "key": "rayle:2026-12-07-0053",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796666441000,
    "cause": null,
-   "last_seen": 1796667015727,
+   "last_seen": 1796667617880,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 70,
    "start": 1796664018934,
    "cause": null,
-   "last_seen": 1796667015727,
+   "last_seen": 1796667617880,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1796664018934,
    "cause": null,
-   "last_seen": 1796667015727,
+   "last_seen": 1796667617880,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 27,
    "start": 1796664006000,
    "cause": null,
-   "last_seen": 1796667015727,
+   "last_seen": 1796667617880,
    "cleared": null
   },
   {
@@ -68,21 +68,7 @@
    "customers": 1,
    "start": 1796660630000,
    "cause": "Planned",
-   "last_seen": 1796667015727,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1412,-83.5848",
-   "utility": "Georgia Power",
-   "lat": 34.14125,
-   "lon": -83.58479,
-   "county": "Jackson",
-   "location": "Hickory Hills Drive near Jefferson (30549)",
-   "first_seen": 1796659227543,
-   "customers": 4,
-   "start": 1796659227543,
-   "cause": null,
-   "last_seen": 1796667015727,
+   "last_seen": 1796667617880,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 4,
    "start": 1796658616796,
    "cause": null,
-   "last_seen": 1796667015727,
+   "last_seen": 1796667617880,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 15,
    "start": 1796658616796,
    "cause": null,
-   "last_seen": 1796667015727,
+   "last_seen": 1796667617880,
    "cleared": null
   },
   {
@@ -124,21 +110,7 @@
    "customers": 4,
    "start": 1796655540000,
    "cause": "Planned",
-   "last_seen": 1796667015727,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0935,-83.7578",
-   "utility": "Georgia Power",
-   "lat": 34.09352,
-   "lon": -83.75776,
-   "county": "Jackson",
-   "location": "Towne Center Parkway near Hoschton (30517)",
-   "first_seen": 1796652617611,
-   "customers": 4,
-   "start": 1796652617611,
-   "cause": null,
-   "last_seen": 1796667015727,
+   "last_seen": 1796667617880,
    "cleared": null
   },
   {
@@ -152,7 +124,7 @@
    "customers": 1,
    "start": 1796652210000,
    "cause": "Planned",
-   "last_seen": 1796667015727,
+   "last_seen": 1796667617880,
    "cleared": null
   },
   {
@@ -166,7 +138,7 @@
    "customers": 2,
    "start": 1796651690000,
    "cause": "Planned",
-   "last_seen": 1796667015727,
+   "last_seen": 1796667617880,
    "cleared": null
   },
   {
@@ -180,7 +152,7 @@
    "customers": 1,
    "start": 1796646622291,
    "cause": null,
-   "last_seen": 1796667015727,
+   "last_seen": 1796667617880,
    "cleared": null
   },
   {
@@ -210,6 +182,20 @@
    "cause": null,
    "last_seen": 1796664620893,
    "cleared": 1796665215218
+  },
+  {
+   "key": "gapower:34.1412,-83.5848",
+   "utility": "Georgia Power",
+   "lat": 34.14125,
+   "lon": -83.58479,
+   "county": "Jackson",
+   "location": "Hickory Hills Drive near Jefferson (30549)",
+   "first_seen": 1796659227543,
+   "customers": 4,
+   "start": 1796659227543,
+   "cause": null,
+   "last_seen": 1796667015727,
+   "cleared": 1796667617880
   },
   {
    "key": "gapower:34.0762,-83.5767",
@@ -322,6 +308,20 @@
    "cause": null,
    "last_seen": 1796666435206,
    "cleared": 1796667015727
+  },
+  {
+   "key": "gapower:34.0935,-83.7578",
+   "utility": "Georgia Power",
+   "lat": 34.09352,
+   "lon": -83.75776,
+   "county": "Jackson",
+   "location": "Towne Center Parkway near Hoschton (30517)",
+   "first_seen": 1796652617611,
+   "customers": 4,
+   "start": 1796652617611,
+   "cause": null,
+   "last_seen": 1796667015727,
+   "cleared": 1796667617880
   },
   {
    "key": "walton:C1210735",
@@ -1318,20 +1318,6 @@
    "cleared": 1796583623223
   },
   {
-   "key": "gapower:33.6187,-83.0845",
-   "utility": "Georgia Power",
-   "lat": 33.61874,
-   "lon": -83.0845,
-   "county": "Greene",
-   "location": "Parkham Drive near Union Point (30669)",
-   "first_seen": 1796573416020,
-   "customers": 4,
-   "start": 1796573416020,
-   "cause": null,
-   "last_seen": 1796580615494,
-   "cleared": 1796581216359
-  },
-  {
    "key": "rayle:2026-12-05-0032",
    "utility": "Rayle EMC",
    "lat": 33.49711643175436,
@@ -1351,32 +1337,31 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "4 outage(s) in your counties",
-   "last_ok": 1796667015727,
+   "last_ok": 1796667617880,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796667015727
+   "last_ok": 1796667617880
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796667015727,
+   "last_ok": 1796667617880,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
+   "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796667015727
+   "last_ok": 1796667617880
   }
  },
  "skipped": {
-  "gapower:33.9768,-83.8751": 1796581216359,
   "walton:C1210559": 1796589616917,
   "walton:C1210558": 1796589616917,
   "walton:C1210557": 1796589616917,
@@ -1425,6 +1410,7 @@
   "gapower:34.3157,-83.8467": 1796659227543,
   "gapower:33.5924,-83.4178": 1796661021462,
   "gapower:33.9772,-83.7049": 1796664018934,
-  "gapower:33.5940,-83.8969": 1796665815128
+  "gapower:33.5940,-83.8969": 1796665815128,
+  "gapower:34.3392,-83.6257": 1796667617880
  }
 }
