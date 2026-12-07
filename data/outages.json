@@ -1,6 +1,20 @@
 {
- "checked": 1796643616370,
+ "checked": 1796644215468,
  "outages": [
+  {
+   "key": "gapower:33.7671,-83.7122",
+   "utility": "Georgia Power",
+   "lat": 33.76713,
+   "lon": -83.71222,
+   "county": "Walton",
+   "location": "Vine Street near Monroe (30655)",
+   "first_seen": 1796633415574,
+   "customers": 4,
+   "start": 1796633415574,
+   "cause": null,
+   "last_seen": 1796644215468,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-05-0032",
    "utility": "Rayle EMC",
@@ -12,7 +26,7 @@
    "customers": 3,
    "start": 1796507820000,
    "cause": null,
-   "last_seen": 1796643616370,
+   "last_seen": 1796644215468,
    "cleared": null
   },
   {
@@ -98,20 +112,6 @@
    "cause": null,
    "last_seen": 1796634620053,
    "cleared": 1796635215624
-  },
-  {
-   "key": "gapower:33.7671,-83.7122",
-   "utility": "Georgia Power",
-   "lat": 33.76713,
-   "lon": -83.71222,
-   "county": "Walton",
-   "location": "Vine Street near Monroe (30655)",
-   "first_seen": 1796633415574,
-   "customers": 4,
-   "start": 1796633415574,
-   "cause": null,
-   "last_seen": 1796643021923,
-   "cleared": 1796643616370
   },
   {
    "key": "gapower:33.9538,-83.4166",
@@ -1029,28 +1029,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796643616370,
+   "last_ok": 1796644215468,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796643616370
+   "last_ok": 1796644215468
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796643616370,
+   "last_ok": 1796644215468,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796643616370
+   "last_ok": 1796644215468
   }
  },
  "skipped": {
