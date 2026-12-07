@@ -1,6 +1,20 @@
 {
- "checked": 1796652617611,
+ "checked": 1796653217169,
  "outages": [
+  {
+   "key": "gapower:34.0557,-83.1170",
+   "utility": "Georgia Power",
+   "lat": 34.05574,
+   "lon": -83.11704,
+   "county": "Madison",
+   "location": "Clairmont Avenue near Comer (30629)",
+   "first_seen": 1796653217169,
+   "customers": 6,
+   "start": 1796653217169,
+   "cause": null,
+   "last_seen": 1796653217169,
+   "cleared": null
+  },
   {
    "key": "walton:C1210735",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796652617611,
    "cause": null,
-   "last_seen": 1796652617611,
+   "last_seen": 1796653217169,
    "cleared": null
   },
   {
@@ -26,7 +40,77 @@
    "customers": 4,
    "start": 1796652617611,
    "cause": null,
-   "last_seen": 1796652617611,
+   "last_seen": 1796653217169,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608288",
+   "utility": "Jackson EMC",
+   "lat": 34.11452260794561,
+   "lon": -83.28854125382738,
+   "county": "Madison",
+   "location": "Wedgewood Drive (30647)",
+   "first_seen": 1796653217169,
+   "customers": 1,
+   "start": 1796652210000,
+   "cause": "Planned",
+   "last_seen": 1796653217169,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608285",
+   "utility": "Jackson EMC",
+   "lat": 34.11618111310111,
+   "lon": -83.28865803481432,
+   "county": "Madison",
+   "location": "Wedgewood Drive (30647)",
+   "first_seen": 1796653217169,
+   "customers": 1,
+   "start": 1796651770000,
+   "cause": "Planned",
+   "last_seen": 1796653217169,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608283",
+   "utility": "Jackson EMC",
+   "lat": 34.221403558183155,
+   "lon": -83.22510222845402,
+   "county": "Madison",
+   "location": "Evangelical Church Road near Shiloh (30633)",
+   "first_seen": 1796653217169,
+   "customers": 2,
+   "start": 1796651690000,
+   "cause": "Planned",
+   "last_seen": 1796653217169,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1100,-83.5696",
+   "utility": "Georgia Power",
+   "lat": 34.11001,
+   "lon": -83.56957,
+   "county": "Jackson",
+   "location": "Gordon Street near Jefferson (30549)",
+   "first_seen": 1796649616617,
+   "customers": 7,
+   "start": 1796649616617,
+   "cause": null,
+   "last_seen": 1796653217169,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.4030,-83.1869",
+   "utility": "Georgia Power",
+   "lat": 33.40299,
+   "lon": -83.18692,
+   "county": "Greene",
+   "location": "Longview Commons",
+   "first_seen": 1796616615425,
+   "customers": 4,
+   "start": 1796616615425,
+   "cause": null,
+   "last_seen": 1796653217169,
    "cleared": null
   },
   {
@@ -41,21 +125,7 @@
    "start": 1796650586000,
    "cause": "Planned",
    "last_seen": 1796652617611,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1100,-83.5696",
-   "utility": "Georgia Power",
-   "lat": 34.11001,
-   "lon": -83.56957,
-   "county": "Jackson",
-   "location": "Gordon Street near Jefferson (30549)",
-   "first_seen": 1796649616617,
-   "customers": 7,
-   "start": 1796649616617,
-   "cause": null,
-   "last_seen": 1796652617611,
-   "cleared": null
+   "cleared": 1796653217169
   },
   {
    "key": "jackson:608268",
@@ -69,35 +139,7 @@
    "start": 1796649523000,
    "cause": null,
    "last_seen": 1796652617611,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.7671,-83.7122",
-   "utility": "Georgia Power",
-   "lat": 33.76713,
-   "lon": -83.71222,
-   "county": "Walton",
-   "location": "Vine Street near Monroe (30655)",
-   "first_seen": 1796633415574,
-   "customers": 4,
-   "start": 1796633415574,
-   "cause": null,
-   "last_seen": 1796652617611,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.4030,-83.1869",
-   "utility": "Georgia Power",
-   "lat": 33.40299,
-   "lon": -83.18692,
-   "county": "Greene",
-   "location": "Longview Commons",
-   "first_seen": 1796616615425,
-   "customers": 4,
-   "start": 1796616615425,
-   "cause": null,
-   "last_seen": 1796652617611,
-   "cleared": null
+   "cleared": 1796653217169
   },
   {
    "key": "jackson:608267",
@@ -238,6 +280,20 @@
    "cause": null,
    "last_seen": 1796634620053,
    "cleared": 1796635215624
+  },
+  {
+   "key": "gapower:33.7671,-83.7122",
+   "utility": "Georgia Power",
+   "lat": 33.76713,
+   "lon": -83.71222,
+   "county": "Walton",
+   "location": "Vine Street near Monroe (30655)",
+   "first_seen": 1796633415574,
+   "customers": 4,
+   "start": 1796633415574,
+   "cause": null,
+   "last_seen": 1796652617611,
+   "cleared": 1796653217169
   },
   {
    "key": "gapower:33.9538,-83.4166",
@@ -1094,20 +1150,6 @@
    "cleared": 1796570423528
   },
   {
-   "key": "walton:C1210539",
-   "utility": "Walton EMC",
-   "lat": 33.91283505309093,
-   "lon": -83.47840180804582,
-   "county": "Oconee",
-   "location": "Jones Road (30622)",
-   "first_seen": 1796566216575,
-   "customers": 1,
-   "start": 1796566216575,
-   "cause": null,
-   "last_seen": 1796566216575,
-   "cleared": 1796566816621
-  },
-  {
    "key": "walton:C1210537",
    "utility": "Walton EMC",
    "lat": 33.77425160870485,
@@ -1140,21 +1182,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796652617611,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1796653217169,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796652617611
+   "last_ok": 1796653217169
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796652617611,
+   "last_ok": 1796653217169,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1162,7 +1204,7 @@
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796652617611
+   "last_ok": 1796653217169
   }
  },
  "skipped": {
@@ -1206,6 +1248,7 @@
   "gapower:34.3269,-83.8064": 1796639420280,
   "gapower:33.6249,-83.6060": 1796648428184,
   "gapower:34.2726,-83.8454": 1796650817030,
-  "gapower:34.2722,-83.8452": 1796650817030
+  "gapower:34.2722,-83.8452": 1796650817030,
+  "gapower:34.2853,-83.8396": 1796653217169
  }
 }
