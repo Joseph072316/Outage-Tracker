@@ -1,5 +1,5 @@
 {
- "checked": 1796710214702,
+ "checked": 1796710818458,
  "outages": [
   {
    "key": "gapower:33.5371,-83.0800",
@@ -1010,34 +1010,6 @@
    "cleared": 1796653824723
   },
   {
-   "key": "walton:D1210718",
-   "utility": "Walton EMC",
-   "lat": 33.867084527997505,
-   "lon": -83.64321717993789,
-   "county": "Walton",
-   "location": "Ike Stone Road near Bradley (30656)",
-   "first_seen": 1796614219711,
-   "customers": 2,
-   "start": 1796614219711,
-   "cause": "line down at 3215 ike stone from tree",
-   "last_seen": 1796623224427,
-   "cleared": 1796623816786
-  },
-  {
-   "key": "gapower:34.1300,-83.5962",
-   "utility": "Georgia Power",
-   "lat": 34.13005,
-   "lon": -83.59617,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1796610017229,
-   "customers": 4,
-   "start": 1796610017229,
-   "cause": null,
-   "last_seen": 1796623224427,
-   "cleared": 1796623816786
-  },
-  {
    "key": "rayle:2026-12-05-0032",
    "utility": "Rayle EMC",
    "lat": 33.49711643175436,
@@ -1057,20 +1029,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796710214702,
+   "last_ok": 1796710818458,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796710214702
+   "last_ok": 1796710818458
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796710214702,
+   "last_ok": 1796710818458,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1078,7 +1050,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796710214702
+   "last_ok": 1796710818458
   }
  },
  "skipped": {
