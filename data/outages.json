@@ -1,6 +1,20 @@
 {
- "checked": 1796701216211,
+ "checked": 1796701404049,
  "outages": [
+  {
+   "key": "walton:C1210765",
+   "utility": "Walton EMC",
+   "lat": 33.90837682752611,
+   "lon": -83.40605854708863,
+   "county": "Oconee",
+   "location": "White Oak Drive (30606)",
+   "first_seen": 1796701404049,
+   "customers": 1,
+   "start": 1796701404049,
+   "cause": null,
+   "last_seen": 1796701404049,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9833,-83.2913",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 5,
    "start": 1796686181078,
    "cause": null,
-   "last_seen": 1796701216211,
+   "last_seen": 1796701404049,
    "cleared": null
   },
   {
@@ -1197,20 +1211,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796701216211,
+   "last_ok": 1796701404049,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796701216211
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796701404049
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796701216211,
+   "last_ok": 1796701404049,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1218,7 +1232,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796701216211
+   "last_ok": 1796701404049
   }
  },
  "skipped": {
