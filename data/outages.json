@@ -1,5 +1,5 @@
 {
- "checked": 1796694014712,
+ "checked": 1796694571139,
  "outages": [
   {
    "key": "gapower:33.9833,-83.2913",
@@ -12,7 +12,7 @@
    "customers": 5,
    "start": 1796686181078,
    "cause": null,
-   "last_seen": 1796694014712,
+   "last_seen": 1796694571139,
    "cleared": null
   },
   {
@@ -1360,20 +1360,6 @@
    "cleared": 1796611820938
   },
   {
-   "key": "walton:D1210703",
-   "utility": "Walton EMC",
-   "lat": 33.86302893313513,
-   "lon": -83.56142974552724,
-   "county": "Oconee",
-   "location": "Ridgeway Road (30622)",
-   "first_seen": 1796604615670,
-   "customers": 9,
-   "start": 1796604615670,
-   "cause": null,
-   "last_seen": 1796607225468,
-   "cleared": 1796607614967
-  },
-  {
    "key": "jackson:608166",
    "utility": "Jackson EMC",
    "lat": 34.03828555487207,
@@ -1491,20 +1477,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796694014712,
+   "last_ok": 1796694571139,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796694014712
+   "last_ok": 1796694571139
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796694014712,
+   "last_ok": 1796694571139,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1512,7 +1498,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796694014712
+   "last_ok": 1796694571139
   }
  },
  "skipped": {
