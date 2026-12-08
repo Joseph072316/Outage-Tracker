@@ -1,5 +1,5 @@
 {
- "checked": 1796758494930,
+ "checked": 1796758817035,
  "outages": [
   {
    "key": "walton:C1210779",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796757623767,
    "cause": null,
-   "last_seen": 1796758494930,
+   "last_seen": 1796758817035,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796756426034,
    "cause": null,
-   "last_seen": 1796758494930,
+   "last_seen": 1796758817035,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796756426034,
    "cause": null,
-   "last_seen": 1796758494930,
+   "last_seen": 1796758817035,
    "cleared": null
   },
   {
@@ -646,20 +646,6 @@
    "cleared": 1796677815485
   },
   {
-   "key": "gapower:33.9378,-83.4717",
-   "utility": "Georgia Power",
-   "lat": 33.93777,
-   "lon": -83.47168,
-   "county": "Clarke",
-   "location": "Mellwood Drive near Athens (30622)",
-   "first_seen": 1796670026169,
-   "customers": 4,
-   "start": 1796670026169,
-   "cause": null,
-   "last_seen": 1796672029102,
-   "cleared": 1796672416244
-  },
-  {
    "key": "jackson:608352",
    "utility": "Jackson EMC",
    "lat": 34.06700713580237,
@@ -672,20 +658,6 @@
    "cause": "Planned",
    "last_seen": 1796679616438,
    "cleared": 1796680217719
-  },
-  {
-   "key": "gapower:33.9378,-83.3891",
-   "utility": "Georgia Power",
-   "lat": 33.93778,
-   "lon": -83.38908,
-   "county": "Clarke",
-   "location": "Milledge Circle near Athens (30606)",
-   "first_seen": 1796669415988,
-   "customers": 4,
-   "start": 1796669415988,
-   "cause": null,
-   "last_seen": 1796672029102,
-   "cleared": 1796672416244
   },
   {
    "key": "jackson:608321",
@@ -714,34 +686,6 @@
    "cause": null,
    "last_seen": 1796673625330,
    "cleared": 1796674216209
-  },
-  {
-   "key": "gapower:33.6608,-83.7099",
-   "utility": "Georgia Power",
-   "lat": 33.6608,
-   "lon": -83.70987,
-   "county": "Walton",
-   "location": "Annie P. Henderson Drive near Social Circle (30025)",
-   "first_seen": 1796658616796,
-   "customers": 4,
-   "start": 1796658616796,
-   "cause": null,
-   "last_seen": 1796672029102,
-   "cleared": 1796672416244
-  },
-  {
-   "key": "gapower:34.1221,-83.5706",
-   "utility": "Georgia Power",
-   "lat": 34.12212,
-   "lon": -83.57056,
-   "county": "Jackson",
-   "location": "Clay Drive near Jefferson (30549)",
-   "first_seen": 1796658616796,
-   "customers": 15,
-   "start": 1796658616796,
-   "cause": null,
-   "last_seen": 1796672029102,
-   "cleared": 1796672416244
   }
  ],
  "sources": {
@@ -749,20 +693,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796758494930,
+   "last_ok": 1796758817035,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796758494930
+   "last_ok": 1796758817035
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796758494930,
+   "last_ok": 1796758817035,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -770,12 +714,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796758494930
+   "last_ok": 1796758817035
   }
  },
  "skipped": {
-  "walton:C1210754": 1796672416244,
-  "gapower:33.6142,-83.8365": 1796672416244,
   "rayle:2026-12-07-0058": 1796674216209,
   "gapower:33.9353,-83.7291": 1796676015271,
   "gapower:34.3053,-83.6290": 1796676015271,
