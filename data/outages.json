@@ -1,6 +1,20 @@
 {
- "checked": 1796742622677,
+ "checked": 1796743217224,
  "outages": [
+  {
+   "key": "rayle:2026-12-08-0064",
+   "utility": "Rayle EMC",
+   "lat": 33.93569514439591,
+   "lon": -83.14914448467948,
+   "county": "Oglethorpe",
+   "location": "Onnie Colquitt Road (30630)",
+   "first_seen": 1796743217224,
+   "customers": 3,
+   "start": 1796742550000,
+   "cause": null,
+   "last_seen": 1796743217224,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9356,-83.3790",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796742028587,
    "cause": null,
-   "last_seen": 1796742622677,
+   "last_seen": 1796743217224,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 10,
    "start": 1796741418603,
    "cause": null,
-   "last_seen": 1796742622677,
+   "last_seen": 1796743217224,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1796741003000,
    "cause": "Planned",
-   "last_seen": 1796742622677,
+   "last_seen": 1796743217224,
    "cleared": null
   },
   {
@@ -54,21 +68,7 @@
    "customers": 1,
    "start": 1796740847000,
    "cause": null,
-   "last_seen": 1796742622677,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2508,-83.5539",
-   "utility": "Georgia Power",
-   "lat": 34.25085,
-   "lon": -83.55392,
-   "county": "Jackson",
-   "location": "Banks Street near Maysville (30558)",
-   "first_seen": 1796740816906,
-   "customers": 78,
-   "start": 1796740816906,
-   "cause": null,
-   "last_seen": 1796742622677,
+   "last_seen": 1796743217224,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1796740816906,
    "cause": null,
-   "last_seen": 1796742622677,
+   "last_seen": 1796743217224,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1796740223589,
    "cause": null,
-   "last_seen": 1796742622677,
+   "last_seen": 1796743217224,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1796740223589,
    "cause": null,
-   "last_seen": 1796742622677,
+   "last_seen": 1796743217224,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 1,
    "start": 1796738427059,
    "cause": null,
-   "last_seen": 1796742622677,
+   "last_seen": 1796743217224,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 4,
    "start": 1796738427059,
    "cause": null,
-   "last_seen": 1796742622677,
+   "last_seen": 1796743217224,
    "cleared": null
   },
   {
@@ -152,7 +152,7 @@
    "customers": 1,
    "start": 1796737807000,
    "cause": "Planned",
-   "last_seen": 1796742622677,
+   "last_seen": 1796743217224,
    "cleared": null
   },
   {
@@ -166,7 +166,7 @@
    "customers": 7,
    "start": 1796736752000,
    "cause": "Planned",
-   "last_seen": 1796742622677,
+   "last_seen": 1796743217224,
    "cleared": null
   },
   {
@@ -182,6 +182,20 @@
    "cause": null,
    "last_seen": 1796742028587,
    "cleared": 1796742622677
+  },
+  {
+   "key": "gapower:34.2508,-83.5539",
+   "utility": "Georgia Power",
+   "lat": 34.25085,
+   "lon": -83.55392,
+   "county": "Jackson",
+   "location": "Banks Street near Maysville (30558)",
+   "first_seen": 1796740816906,
+   "customers": 78,
+   "start": 1796740816906,
+   "cause": null,
+   "last_seen": 1796742622677,
+   "cleared": 1796743217224
   },
   {
    "key": "gapower:33.9356,-83.3775",
@@ -903,32 +917,31 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796742622677,
+   "last_ok": 1796743217224,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796742622677
+   "last_ok": 1796743217224
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796742622677,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796743217224,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
+   "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796742622677
+   "last_ok": 1796743217224
   }
  },
  "skipped": {
-  "gapower:34.3347,-83.8052": 1796656224775,
   "gapower:33.5551,-82.9040": 1796658616796,
   "gapower:34.3157,-83.8467": 1796659227543,
   "gapower:33.5924,-83.4178": 1796661021462,
@@ -959,6 +972,8 @@
   "gapower:34.3207,-83.8269": 1796740816906,
   "gapower:34.2925,-83.6165": 1796741418603,
   "gapower:34.2802,-83.8590": 1796741418603,
-  "gapower:34.0072,-83.7514": 1796742622677
+  "gapower:34.0072,-83.7514": 1796742622677,
+  "gapower:34.1850,-83.9296": 1796743217224,
+  "gapower:34.3347,-83.8052": 1796743217224
  }
 }
