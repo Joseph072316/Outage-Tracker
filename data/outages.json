@@ -1,5 +1,5 @@
 {
- "checked": 1796714415040,
+ "checked": 1796715024803,
  "outages": [
   {
    "key": "gapower:33.5371,-83.0800",
@@ -954,20 +954,6 @@
    "cleared": 1796638120874
   },
   {
-   "key": "jackson:608246",
-   "utility": "Jackson EMC",
-   "lat": 34.046183284876086,
-   "lon": -83.26220264969332,
-   "county": "Madison",
-   "location": "Foote McClellan Road near Patterson (30628)",
-   "first_seen": 1796625617404,
-   "customers": 1,
-   "start": 1796625235000,
-   "cause": null,
-   "last_seen": 1796628015016,
-   "cleared": 1796628620335
-  },
-  {
    "key": "gapower:33.4030,-83.1869",
    "utility": "Georgia Power",
    "lat": 33.40299,
@@ -1001,20 +987,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796714415040,
+   "last_ok": 1796715024803,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796714415040
+   "last_ok": 1796715024803
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796714415040,
+   "last_ok": 1796715024803,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1022,7 +1008,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796714415040
+   "last_ok": 1796715024803
   }
  },
  "skipped": {
