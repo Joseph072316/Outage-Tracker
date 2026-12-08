@@ -1,5 +1,5 @@
 {
- "checked": 1796759416184,
+ "checked": 1796760026812,
  "outages": [
   {
    "key": "walton:C1210779",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796757623767,
    "cause": null,
-   "last_seen": 1796759416184,
+   "last_seen": 1796760026812,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796756426034,
    "cause": null,
-   "last_seen": 1796759416184,
+   "last_seen": 1796760026812,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796756426034,
    "cause": null,
-   "last_seen": 1796759416184,
+   "last_seen": 1796760026812,
    "cleared": null
   },
   {
@@ -576,62 +576,6 @@
    "cleared": 1796676619735
   },
   {
-   "key": "gapower:33.6639,-83.7016",
-   "utility": "Georgia Power",
-   "lat": 33.66392,
-   "lon": -83.70162,
-   "county": "Walton",
-   "location": "Fairplay Drive near Social Circle (30025)",
-   "first_seen": 1796672029102,
-   "customers": 4,
-   "start": 1796672029102,
-   "cause": null,
-   "last_seen": 1796673016879,
-   "cleared": 1796673625330
-  },
-  {
-   "key": "gapower:33.6618,-83.7049",
-   "utility": "Georgia Power",
-   "lat": 33.66178,
-   "lon": -83.70486,
-   "county": "Walton",
-   "location": "Fairplay Drive near Social Circle (30025)",
-   "first_seen": 1796672029102,
-   "customers": 4,
-   "start": 1796672029102,
-   "cause": null,
-   "last_seen": 1796673016879,
-   "cleared": 1796673625330
-  },
-  {
-   "key": "walton:D1210752",
-   "utility": "Walton EMC",
-   "lat": 33.91725451655364,
-   "lon": -83.59989183578631,
-   "county": "Oconee",
-   "location": "Barber Creek Road (30666)",
-   "first_seen": 1796670615909,
-   "customers": 3,
-   "start": 1796670615909,
-   "cause": null,
-   "last_seen": 1796673016879,
-   "cleared": 1796673625330
-  },
-  {
-   "key": "walton:C1210753",
-   "utility": "Walton EMC",
-   "lat": 33.74848984746416,
-   "lon": -83.88827964115316,
-   "county": "Walton",
-   "location": "Gum Creek Court (30052)",
-   "first_seen": 1796670615909,
-   "customers": 1,
-   "start": 1796670615909,
-   "cause": null,
-   "last_seen": 1796673016879,
-   "cleared": 1796673625330
-  },
-  {
    "key": "gapower:33.9171,-83.3777",
    "utility": "Georgia Power",
    "lat": 33.91711,
@@ -693,20 +637,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796759416184,
+   "last_ok": 1796760026812,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796759416184
+   "last_ok": 1796760026812
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796759416184,
+   "last_ok": 1796760026812,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -714,7 +658,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796759416184
+   "last_ok": 1796760026812
   }
  },
  "skipped": {
@@ -749,6 +693,7 @@
   "gapower:33.9772,-83.7049": 1796755223376,
   "gapower:34.2997,-83.6226": 1796756426034,
   "gapower:33.5782,-83.4780": 1796757623767,
-  "gapower:33.5793,-83.4789": 1796757623767
+  "gapower:33.5793,-83.4789": 1796757623767,
+  "gapower:34.0163,-83.7372": 1796760026812
  }
 }
