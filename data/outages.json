@@ -1,5 +1,5 @@
 {
- "checked": 1796698214915,
+ "checked": 1796698822663,
  "outages": [
   {
    "key": "gapower:33.9833,-83.2913",
@@ -12,7 +12,7 @@
    "customers": 5,
    "start": 1796686181078,
    "cause": null,
-   "last_seen": 1796698214915,
+   "last_seen": 1796698822663,
    "cleared": null
   },
   {
@@ -1220,20 +1220,6 @@
    "cleared": 1796613620640
   },
   {
-   "key": "jackson:608205",
-   "utility": "Jackson EMC",
-   "lat": 34.12439878658206,
-   "lon": -83.32061110947491,
-   "county": "Madison",
-   "location": "Buford Carey Road (30647)",
-   "first_seen": 1796608216267,
-   "customers": 2,
-   "start": 1796606544000,
-   "cause": null,
-   "last_seen": 1796611214584,
-   "cleared": 1796611820938
-  },
-  {
    "key": "rayle:2026-12-06-0038",
    "utility": "Rayle EMC",
    "lat": 33.76966098987283,
@@ -1246,20 +1232,6 @@
    "cause": null,
    "last_seen": 1796613016406,
    "cleared": 1796613620640
-  },
-  {
-   "key": "jackson:608206",
-   "utility": "Jackson EMC",
-   "lat": 34.05745172213969,
-   "lon": -83.57900251783501,
-   "county": "Jackson",
-   "location": "Hunter Road near Arcade (30549)",
-   "first_seen": 1796608216267,
-   "customers": 1,
-   "start": 1796606460000,
-   "cause": null,
-   "last_seen": 1796611820938,
-   "cleared": 1796612421457
   },
   {
    "key": "jackson:608203",
@@ -1304,48 +1276,6 @@
    "cleared": 1796616030747
   },
   {
-   "key": "walton:D1210708",
-   "utility": "Walton EMC",
-   "lat": 33.892646020652464,
-   "lon": -83.45779723093978,
-   "county": "Oconee",
-   "location": "Tarpley Lane near Den Court (30677)",
-   "first_seen": 1796605816773,
-   "customers": 9,
-   "start": 1796605816773,
-   "cause": null,
-   "last_seen": 1796611214584,
-   "cleared": 1796611820938
-  },
-  {
-   "key": "gapower:33.5351,-83.2098",
-   "utility": "Georgia Power",
-   "lat": 33.5351,
-   "lon": -83.20977,
-   "county": "Greene",
-   "location": "Lake Oconee Parkway near Greensboro (30642)",
-   "first_seen": 1796605816773,
-   "customers": 17,
-   "start": 1796605816773,
-   "cause": null,
-   "last_seen": 1796611214584,
-   "cleared": 1796611820938
-  },
-  {
-   "key": "jackson:608166",
-   "utility": "Jackson EMC",
-   "lat": 34.03828555487207,
-   "lon": -83.36853622988934,
-   "county": "Jackson",
-   "location": "Nowhere Road near Athens (30601)",
-   "first_seen": 1796604615670,
-   "customers": 327,
-   "start": 1796604017000,
-   "cause": null,
-   "last_seen": 1796611820938,
-   "cleared": 1796612421457
-  },
-  {
    "key": "jackson:608154",
    "utility": "Jackson EMC",
    "lat": 34.17308604978245,
@@ -1379,20 +1309,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796698214915,
+   "last_ok": 1796698822663,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796698214915
+   "last_ok": 1796698822663
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796698214915,
+   "last_ok": 1796698822663,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1400,7 +1330,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796698214915
+   "last_ok": 1796698822663
   }
  },
  "skipped": {
