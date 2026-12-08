@@ -1,5 +1,5 @@
 {
- "checked": 1796729420535,
+ "checked": 1796730015978,
  "outages": [
   {
    "key": "gapower:33.5371,-83.0800",
@@ -786,20 +786,6 @@
    "cleared": 1796649019426
   },
   {
-   "key": "walton:D1210728",
-   "utility": "Walton EMC",
-   "lat": 33.79489203599224,
-   "lon": -83.85960930809041,
-   "county": "Walton",
-   "location": "Atkinson Road near Youth (30052)",
-   "first_seen": 1796639420280,
-   "customers": 16,
-   "start": 1796639420280,
-   "cause": null,
-   "last_seen": 1796642416009,
-   "cleared": 1796643021923
-  },
-  {
    "key": "gapower:33.7671,-83.7122",
    "utility": "Georgia Power",
    "lat": 33.76713,
@@ -847,20 +833,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796729420535,
+   "last_ok": 1796730015978,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796729420535
+   "last_ok": 1796730015978
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796729420535,
+   "last_ok": 1796730015978,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -868,7 +854,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796729420535
+   "last_ok": 1796730015978
   }
  },
  "skipped": {
