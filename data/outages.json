@@ -1,5 +1,5 @@
 {
- "checked": 1796754016954,
+ "checked": 1796754613186,
  "outages": [
   {
    "key": "gapower:33.9918,-83.3618",
@@ -12,7 +12,7 @@
    "customers": 8,
    "start": 1796752829999,
    "cause": null,
-   "last_seen": 1796754016954,
+   "last_seen": 1796754613186,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 1,
    "start": 1796746817775,
    "cause": null,
-   "last_seen": 1796754016954,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6601,-83.7096",
-   "utility": "Georgia Power",
-   "lat": 33.66009,
-   "lon": -83.70956,
-   "county": "Walton",
-   "location": "A P Henderson Drive near Social Circle (30025)",
-   "first_seen": 1796746817775,
-   "customers": 4,
-   "start": 1796746817775,
-   "cause": null,
-   "last_seen": 1796754016954,
+   "last_seen": 1796754613186,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 4,
    "start": 1796742028587,
    "cause": null,
-   "last_seen": 1796754016954,
+   "last_seen": 1796754613186,
    "cleared": null
   },
   {
@@ -84,6 +70,20 @@
    "cause": null,
    "last_seen": 1796751024598,
    "cleared": 1796751601185
+  },
+  {
+   "key": "gapower:33.6601,-83.7096",
+   "utility": "Georgia Power",
+   "lat": 33.66009,
+   "lon": -83.70956,
+   "county": "Walton",
+   "location": "A P Henderson Drive near Social Circle (30025)",
+   "first_seen": 1796746817775,
+   "customers": 4,
+   "start": 1796746817775,
+   "cause": null,
+   "last_seen": 1796754016954,
+   "cleared": 1796754613186
   },
   {
    "key": "jackson:608442",
@@ -744,20 +744,6 @@
    "cleared": 1796672029102
   },
   {
-   "key": "gapower:34.1412,-83.5848",
-   "utility": "Georgia Power",
-   "lat": 34.14125,
-   "lon": -83.58479,
-   "county": "Jackson",
-   "location": "Hickory Hills Drive near Jefferson (30549)",
-   "first_seen": 1796659227543,
-   "customers": 4,
-   "start": 1796659227543,
-   "cause": null,
-   "last_seen": 1796667015727,
-   "cleared": 1796667617880
-  },
-  {
    "key": "gapower:33.6608,-83.7099",
    "utility": "Georgia Power",
    "lat": 33.6608,
@@ -798,20 +784,6 @@
    "cause": "Planned",
    "last_seen": 1796670615909,
    "cleared": 1796672029102
-  },
-  {
-   "key": "gapower:34.0935,-83.7578",
-   "utility": "Georgia Power",
-   "lat": 34.09352,
-   "lon": -83.75776,
-   "county": "Jackson",
-   "location": "Towne Center Parkway near Hoschton (30517)",
-   "first_seen": 1796652617611,
-   "customers": 4,
-   "start": 1796652617611,
-   "cause": null,
-   "last_seen": 1796667015727,
-   "cleared": 1796667617880
   },
   {
    "key": "jackson:608288",
@@ -861,32 +833,31 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796754016954,
+   "last_ok": 1796754613186,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796754016954
+   "last_ok": 1796754613186
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796754016954,
+   "last_ok": 1796754613186,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796754016954
+   "last_ok": 1796754613186
   }
  },
  "skipped": {
-  "gapower:34.3392,-83.6257": 1796667617880,
   "gapower:34.2742,-83.8259": 1796670615909,
   "walton:C1210754": 1796672416244,
   "gapower:33.6142,-83.8365": 1796672416244,
