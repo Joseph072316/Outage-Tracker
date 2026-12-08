@@ -1,5 +1,5 @@
 {
- "checked": 1796713814678,
+ "checked": 1796714415040,
  "outages": [
   {
    "key": "gapower:33.5371,-83.0800",
@@ -968,34 +968,6 @@
    "cleared": 1796628620335
   },
   {
-   "key": "jackson:608245",
-   "utility": "Jackson EMC",
-   "lat": 34.08674711226893,
-   "lon": -83.08995967709227,
-   "county": "Madison",
-   "location": "Paoli Road near Paoli (30629)",
-   "first_seen": 1796622615097,
-   "customers": 3,
-   "start": 1796617236000,
-   "cause": null,
-   "last_seen": 1796626828806,
-   "cleared": 1796627419889
-  },
-  {
-   "key": "gapower:33.8505,-83.3204",
-   "utility": "Georgia Power",
-   "lat": 33.85054,
-   "lon": -83.32043,
-   "county": "Oconee",
-   "location": "Golf Course Lane near Old Mill Chase (30605)",
-   "first_seen": 1796617220929,
-   "customers": 4,
-   "start": 1796617220929,
-   "cause": null,
-   "last_seen": 1796626828806,
-   "cleared": 1796627419889
-  },
-  {
    "key": "gapower:33.4030,-83.1869",
    "utility": "Georgia Power",
    "lat": 33.40299,
@@ -1029,20 +1001,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796713814678,
+   "last_ok": 1796714415040,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796713814678
+   "last_ok": 1796714415040
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796713814678,
+   "last_ok": 1796714415040,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1050,7 +1022,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796713814678
+   "last_ok": 1796714415040
   }
  },
  "skipped": {
