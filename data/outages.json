@@ -1,6 +1,20 @@
 {
- "checked": 1796757017707,
+ "checked": 1796757623767,
  "outages": [
+  {
+   "key": "walton:C1210779",
+   "utility": "Walton EMC",
+   "lat": 33.900235130574025,
+   "lon": -83.39851306430953,
+   "county": "Oconee",
+   "location": "Rockinwood Drive (30606)",
+   "first_seen": 1796757623767,
+   "customers": 1,
+   "start": 1796757623767,
+   "cause": null,
+   "last_seen": 1796757623767,
+   "cleared": null
+  },
   {
    "key": "walton:C1210777",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796756426034,
    "cause": null,
-   "last_seen": 1796757017707,
+   "last_seen": 1796757623767,
    "cleared": null
   },
   {
@@ -26,35 +40,7 @@
    "customers": 1,
    "start": 1796756426034,
    "cause": null,
-   "last_seen": 1796757017707,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9918,-83.3618",
-   "utility": "Georgia Power",
-   "lat": 33.99175,
-   "lon": -83.36184,
-   "county": "Clarke",
-   "location": "Sayemore Drive near Athens (30601)",
-   "first_seen": 1796752829999,
-   "customers": 8,
-   "start": 1796752829999,
-   "cause": null,
-   "last_seen": 1796757017707,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9356,-83.3790",
-   "utility": "Georgia Power",
-   "lat": 33.93564,
-   "lon": -83.37899,
-   "county": "Clarke",
-   "location": "O'Farrell Street near Athens (30602)",
-   "first_seen": 1796742028587,
-   "customers": 4,
-   "start": 1796742028587,
-   "cause": null,
-   "last_seen": 1796757017707,
+   "last_seen": 1796757623767,
    "cleared": null
   },
   {
@@ -70,6 +56,20 @@
    "cause": "Planned",
    "last_seen": 1796756426034,
    "cleared": 1796757017707
+  },
+  {
+   "key": "gapower:33.9918,-83.3618",
+   "utility": "Georgia Power",
+   "lat": 33.99175,
+   "lon": -83.36184,
+   "county": "Clarke",
+   "location": "Sayemore Drive near Athens (30601)",
+   "first_seen": 1796752829999,
+   "customers": 8,
+   "start": 1796752829999,
+   "cause": null,
+   "last_seen": 1796757017707,
+   "cleared": 1796757623767
   },
   {
    "key": "walton:C1210774",
@@ -168,6 +168,20 @@
    "cause": null,
    "last_seen": 1796748615425,
    "cleared": 1796749225559
+  },
+  {
+   "key": "gapower:33.9356,-83.3790",
+   "utility": "Georgia Power",
+   "lat": 33.93564,
+   "lon": -83.37899,
+   "county": "Clarke",
+   "location": "O'Farrell Street near Athens (30602)",
+   "first_seen": 1796742028587,
+   "customers": 4,
+   "start": 1796742028587,
+   "cause": null,
+   "last_seen": 1796757017707,
+   "cleared": 1796757623767
   },
   {
    "key": "gapower:34.2483,-83.5617",
@@ -777,28 +791,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796757017707,
+   "last_ok": 1796757623767,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796757017707
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1796757623767
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796757017707,
+   "last_ok": 1796757623767,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796757017707
+   "last_ok": 1796757623767
   }
  },
  "skipped": {
@@ -833,6 +847,8 @@
   "gapower:34.0018,-83.7532": 1796744418621,
   "gapower:34.2826,-83.8632": 1796744418621,
   "gapower:33.9772,-83.7049": 1796755223376,
-  "gapower:34.2997,-83.6226": 1796756426034
+  "gapower:34.2997,-83.6226": 1796756426034,
+  "gapower:33.5782,-83.4780": 1796757623767,
+  "gapower:33.5793,-83.4789": 1796757623767
  }
 }
