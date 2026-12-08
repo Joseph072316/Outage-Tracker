@@ -1,5 +1,5 @@
 {
- "checked": 1796758219959,
+ "checked": 1796758494930,
  "outages": [
   {
    "key": "walton:C1210779",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796757623767,
    "cause": null,
-   "last_seen": 1796758219959,
+   "last_seen": 1796758494930,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796756426034,
    "cause": null,
-   "last_seen": 1796758219959,
+   "last_seen": 1796758494930,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796756426034,
    "cause": null,
-   "last_seen": 1796758219959,
+   "last_seen": 1796758494930,
    "cleared": null
   },
   {
@@ -702,20 +702,6 @@
    "cleared": 1796680217719
   },
   {
-   "key": "gapower:33.8680,-83.8708",
-   "utility": "Georgia Power",
-   "lat": 33.86797,
-   "lon": -83.87075,
-   "county": "Walton",
-   "location": "Highland Court (30655)",
-   "first_seen": 1796664018934,
-   "customers": 4,
-   "start": 1796664018934,
-   "cause": null,
-   "last_seen": 1796670615909,
-   "cleared": 1796672029102
-  },
-  {
    "key": "rayle:2026-12-07-0055",
    "utility": "Rayle EMC",
    "lat": 33.40123585332072,
@@ -728,20 +714,6 @@
    "cause": null,
    "last_seen": 1796673625330,
    "cleared": 1796674216209
-  },
-  {
-   "key": "jackson:608311",
-   "utility": "Jackson EMC",
-   "lat": 34.14980530781513,
-   "lon": -83.49791159712625,
-   "county": "Jackson",
-   "location": "South Apple Valley Road near Apple Valley (30529)",
-   "first_seen": 1796661021462,
-   "customers": 1,
-   "start": 1796660630000,
-   "cause": "Planned",
-   "last_seen": 1796670615909,
-   "cleared": 1796672029102
   },
   {
    "key": "gapower:33.6608,-83.7099",
@@ -770,20 +742,6 @@
    "cause": null,
    "last_seen": 1796672029102,
    "cleared": 1796672416244
-  },
-  {
-   "key": "jackson:608301",
-   "utility": "Jackson EMC",
-   "lat": 34.021095587640275,
-   "lon": -83.38732000248291,
-   "county": "Clarke",
-   "location": "Rocky Drive near Athens (30607)",
-   "first_seen": 1796656224775,
-   "customers": 4,
-   "start": 1796655540000,
-   "cause": "Planned",
-   "last_seen": 1796670615909,
-   "cleared": 1796672029102
   }
  ],
  "sources": {
@@ -791,20 +749,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796758219959,
+   "last_ok": 1796758494930,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796758219959
+   "last_ok": 1796758494930
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796758219959,
+   "last_ok": 1796758494930,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -812,7 +770,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796758219959
+   "last_ok": 1796758494930
   }
  },
  "skipped": {
