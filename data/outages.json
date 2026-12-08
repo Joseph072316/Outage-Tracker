@@ -1,5 +1,5 @@
 {
- "checked": 1796727626036,
+ "checked": 1796728215465,
  "outages": [
   {
    "key": "gapower:33.5371,-83.0800",
@@ -814,34 +814,6 @@
    "cleared": 1796643021923
   },
   {
-   "key": "walton:D1210727",
-   "utility": "Walton EMC",
-   "lat": 33.76089607715552,
-   "lon": -83.72497637600276,
-   "county": "Walton",
-   "location": "Monroe Jersey Road Southeast near Monroe (30655)",
-   "first_seen": 1796637627130,
-   "customers": 13,
-   "start": 1796637627130,
-   "cause": null,
-   "last_seen": 1796640616238,
-   "cleared": 1796641228330
-  },
-  {
-   "key": "gapower:33.9252,-83.3192",
-   "utility": "Georgia Power",
-   "lat": 33.92516,
-   "lon": -83.31922,
-   "county": "Clarke",
-   "location": "Horseshoe Circle near Athens (30605)",
-   "first_seen": 1796635215624,
-   "customers": 13,
-   "start": 1796635215624,
-   "cause": null,
-   "last_seen": 1796640616238,
-   "cleared": 1796641228330
-  },
-  {
    "key": "gapower:33.7671,-83.7122",
    "utility": "Georgia Power",
    "lat": 33.76713,
@@ -854,20 +826,6 @@
    "cause": null,
    "last_seen": 1796652617611,
    "cleared": 1796653217169
-  },
-  {
-   "key": "walton:C1210723",
-   "utility": "Walton EMC",
-   "lat": 33.76020311211048,
-   "lon": -83.72323701625804,
-   "county": "Walton",
-   "location": "Criswell Road Southeast near Monroe (30655)",
-   "first_seen": 1796631616257,
-   "customers": 1,
-   "start": 1796631616257,
-   "cause": null,
-   "last_seen": 1796640616238,
-   "cleared": 1796641228330
   },
   {
    "key": "gapower:33.4030,-83.1869",
@@ -903,20 +861,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796727626036,
+   "last_ok": 1796728215465,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796727626036
+   "last_ok": 1796728215465
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796727626036,
+   "last_ok": 1796728215465,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -924,7 +882,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796727626036
+   "last_ok": 1796728215465
   }
  },
  "skipped": {
