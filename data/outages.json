@@ -1,5 +1,5 @@
 {
- "checked": 1796701821481,
+ "checked": 1796702421746,
  "outages": [
   {
    "key": "walton:C1210765",
@@ -13,21 +13,7 @@
    "start": 1796701404049,
    "cause": null,
    "last_seen": 1796701821481,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9833,-83.2913",
-   "utility": "Georgia Power",
-   "lat": 33.98331,
-   "lon": -83.29125,
-   "county": "Clarke",
-   "location": "Oakmont Court near Athens (30683)",
-   "first_seen": 1796686181078,
-   "customers": 5,
-   "start": 1796686181078,
-   "cause": null,
-   "last_seen": 1796701821481,
-   "cleared": null
+   "cleared": 1796702421746
   },
   {
    "key": "walton:C1210763",
@@ -42,6 +28,20 @@
    "cause": null,
    "last_seen": 1796689220413,
    "cleared": 1796689819642
+  },
+  {
+   "key": "gapower:33.9833,-83.2913",
+   "utility": "Georgia Power",
+   "lat": 33.98331,
+   "lon": -83.29125,
+   "county": "Clarke",
+   "location": "Oakmont Court near Athens (30683)",
+   "first_seen": 1796686181078,
+   "customers": 5,
+   "start": 1796686181078,
+   "cause": null,
+   "last_seen": 1796701821481,
+   "cleared": 1796702421746
   },
   {
    "key": "walton:C1210760",
@@ -1141,28 +1141,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796701821481,
+   "last_ok": 1796702421746,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796701821481
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796702421746
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796701821481,
+   "last_ok": 1796702421746,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796701821481
+   "last_ok": 1796702421746
   }
  },
  "skipped": {
