@@ -1,5 +1,5 @@
 {
- "checked": 1796701404049,
+ "checked": 1796701821481,
  "outages": [
   {
    "key": "walton:C1210765",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796701404049,
    "cause": null,
-   "last_seen": 1796701404049,
+   "last_seen": 1796701821481,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 5,
    "start": 1796686181078,
    "cause": null,
-   "last_seen": 1796701404049,
+   "last_seen": 1796701821481,
    "cleared": null
   },
   {
@@ -1080,48 +1080,6 @@
    "cleared": 1796623816786
   },
   {
-   "key": "gapower:33.9753,-83.3730",
-   "utility": "Georgia Power",
-   "lat": 33.97526,
-   "lon": -83.373,
-   "county": "Clarke",
-   "location": "Northside Drive near Athens (30601)",
-   "first_seen": 1796613620640,
-   "customers": 21,
-   "start": 1796613620640,
-   "cause": null,
-   "last_seen": 1796615160624,
-   "cleared": 1796615415473
-  },
-  {
-   "key": "gapower:33.9816,-83.3901",
-   "utility": "Georgia Power",
-   "lat": 33.9816,
-   "lon": -83.39011,
-   "county": "Clarke",
-   "location": "Dairy Pak Drive near Athens (30607)",
-   "first_seen": 1796611214584,
-   "customers": 4,
-   "start": 1796611214584,
-   "cause": null,
-   "last_seen": 1796615160624,
-   "cleared": 1796615415473
-  },
-  {
-   "key": "gapower:33.9750,-83.3718",
-   "utility": "Georgia Power",
-   "lat": 33.97502,
-   "lon": -83.37184,
-   "county": "Clarke",
-   "location": "Lake Street near Athens (30601)",
-   "first_seen": 1796610622386,
-   "customers": 10,
-   "start": 1796610622386,
-   "cause": null,
-   "last_seen": 1796615160624,
-   "cleared": 1796615415473
-  },
-  {
    "key": "gapower:34.1300,-83.5962",
    "utility": "Georgia Power",
    "lat": 34.13005,
@@ -1134,34 +1092,6 @@
    "cause": null,
    "last_seen": 1796623224427,
    "cleared": 1796623816786
-  },
-  {
-   "key": "gapower:33.9686,-83.3087",
-   "utility": "Georgia Power",
-   "lat": 33.96858,
-   "lon": -83.30868,
-   "county": "Clarke",
-   "location": "Moss Road near Athens (30645)",
-   "first_seen": 1796610017229,
-   "customers": 4,
-   "start": 1796610017229,
-   "cause": null,
-   "last_seen": 1796615160624,
-   "cleared": 1796615415473
-  },
-  {
-   "key": "jackson:608215",
-   "utility": "Jackson EMC",
-   "lat": 34.01630798249438,
-   "lon": -83.34349119976461,
-   "county": "Clarke",
-   "location": "Danielsville Road near Athens (30601)",
-   "first_seen": 1796610017229,
-   "customers": 51,
-   "start": 1796609236000,
-   "cause": null,
-   "last_seen": 1796614814945,
-   "cleared": 1796615160624
   },
   {
    "key": "jackson:608203",
@@ -1211,20 +1141,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796701404049,
+   "last_ok": 1796701821481,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796701404049
+   "last_ok": 1796701821481
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796701404049,
+   "last_ok": 1796701821481,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1232,7 +1162,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796701404049
+   "last_ok": 1796701821481
   }
  },
  "skipped": {
