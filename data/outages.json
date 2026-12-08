@@ -1,5 +1,5 @@
 {
- "checked": 1796709623545,
+ "checked": 1796710214702,
  "outages": [
   {
    "key": "gapower:33.5371,-83.0800",
@@ -1010,20 +1010,6 @@
    "cleared": 1796653824723
   },
   {
-   "key": "gapower:33.6225,-83.0662",
-   "utility": "Georgia Power",
-   "lat": 33.62255,
-   "lon": -83.06622,
-   "county": "Greene",
-   "location": "North Rhodes Street near Union Point (30669)",
-   "first_seen": 1796614814945,
-   "customers": 58,
-   "start": 1796614814945,
-   "cause": null,
-   "last_seen": 1796623047519,
-   "cleared": 1796623224427
-  },
-  {
    "key": "walton:D1210718",
    "utility": "Walton EMC",
    "lat": 33.867084527997505,
@@ -1071,20 +1057,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796709623545,
+   "last_ok": 1796710214702,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796709623545
+   "last_ok": 1796710214702
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796709623545,
+   "last_ok": 1796710214702,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1092,7 +1078,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796709623545
+   "last_ok": 1796710214702
   }
  },
  "skipped": {
