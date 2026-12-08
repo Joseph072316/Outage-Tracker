@@ -1,6 +1,20 @@
 {
- "checked": 1796754613186,
+ "checked": 1796755223376,
  "outages": [
+  {
+   "key": "jackson:608451",
+   "utility": "Jackson EMC",
+   "lat": 34.13732234392118,
+   "lon": -83.09593347373249,
+   "county": "Madison",
+   "location": "Vineyard Creek Church Road near Jeptha (30629)",
+   "first_seen": 1796755223376,
+   "customers": 1,
+   "start": 1796754575000,
+   "cause": null,
+   "last_seen": 1796755223376,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9918,-83.3618",
    "utility": "Georgia Power",
@@ -12,21 +26,7 @@
    "customers": 8,
    "start": 1796752829999,
    "cause": null,
-   "last_seen": 1796754613186,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1210773",
-   "utility": "Walton EMC",
-   "lat": 33.84231287815746,
-   "lon": -83.72617580394805,
-   "county": "Walton",
-   "location": "Clifford Court near Walker Park (30656)",
-   "first_seen": 1796746817775,
-   "customers": 1,
-   "start": 1796746817775,
-   "cause": null,
-   "last_seen": 1796754613186,
+   "last_seen": 1796755223376,
    "cleared": null
   },
   {
@@ -40,7 +40,21 @@
    "customers": 4,
    "start": 1796742028587,
    "cause": null,
-   "last_seen": 1796754613186,
+   "last_seen": 1796755223376,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.2483,-83.5617",
+   "utility": "Georgia Power",
+   "lat": 34.24834,
+   "lon": -83.56168,
+   "county": "Jackson",
+   "location": "1st Street near Maysville (30558)",
+   "first_seen": 1796742028587,
+   "customers": 4,
+   "start": 1796742028587,
+   "cause": null,
+   "last_seen": 1796755223376,
    "cleared": null
   },
   {
@@ -70,6 +84,20 @@
    "cause": null,
    "last_seen": 1796751024598,
    "cleared": 1796751601185
+  },
+  {
+   "key": "walton:C1210773",
+   "utility": "Walton EMC",
+   "lat": 33.84231287815746,
+   "lon": -83.72617580394805,
+   "county": "Walton",
+   "location": "Clifford Court near Walker Park (30656)",
+   "first_seen": 1796746817775,
+   "customers": 1,
+   "start": 1796746817775,
+   "cause": null,
+   "last_seen": 1796754613186,
+   "cleared": 1796755223376
   },
   {
    "key": "gapower:33.6601,-83.7096",
@@ -126,20 +154,6 @@
    "cause": null,
    "last_seen": 1796748615425,
    "cleared": 1796749225559
-  },
-  {
-   "key": "gapower:34.2483,-83.5617",
-   "utility": "Georgia Power",
-   "lat": 34.24834,
-   "lon": -83.56168,
-   "county": "Jackson",
-   "location": "1st Street near Maysville (30558)",
-   "first_seen": 1796742028587,
-   "customers": 4,
-   "start": 1796742028587,
-   "cause": null,
-   "last_seen": 1796742028587,
-   "cleared": 1796742622677
   },
   {
    "key": "gapower:34.1219,-83.5708",
@@ -688,20 +702,6 @@
    "cleared": 1796672029102
   },
   {
-   "key": "gapower:34.1479,-83.2508",
-   "utility": "Georgia Power",
-   "lat": 34.14794,
-   "lon": -83.25084,
-   "county": "Madison",
-   "location": "Bond Road (30633)",
-   "first_seen": 1796664018934,
-   "customers": 70,
-   "start": 1796664018934,
-   "cause": null,
-   "last_seen": 1796667617880,
-   "cleared": 1796668220725
-  },
-  {
    "key": "rayle:2026-12-07-0055",
    "utility": "Rayle EMC",
    "lat": 33.40123585332072,
@@ -786,34 +786,6 @@
    "cleared": 1796672029102
   },
   {
-   "key": "jackson:608288",
-   "utility": "Jackson EMC",
-   "lat": 34.11452260794561,
-   "lon": -83.28854125382738,
-   "county": "Madison",
-   "location": "Wedgewood Drive (30647)",
-   "first_seen": 1796653217169,
-   "customers": 1,
-   "start": 1796652210000,
-   "cause": "Planned",
-   "last_seen": 1796668220725,
-   "cleared": 1796668815194
-  },
-  {
-   "key": "jackson:608283",
-   "utility": "Jackson EMC",
-   "lat": 34.221403558183155,
-   "lon": -83.22510222845402,
-   "county": "Madison",
-   "location": "Evangelical Church Road near Shiloh (30633)",
-   "first_seen": 1796653217169,
-   "customers": 2,
-   "start": 1796651690000,
-   "cause": "Planned",
-   "last_seen": 1796668220725,
-   "cleared": 1796668815194
-  },
-  {
    "key": "walton:C1210730",
    "utility": "Walton EMC",
    "lat": 33.81500884008825,
@@ -832,29 +804,29 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796754613186,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796755223376,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796754613186
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796755223376
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796754613186,
+   "last_ok": 1796755223376,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796754613186
+   "last_ok": 1796755223376
   }
  },
  "skipped": {
@@ -888,6 +860,7 @@
   "gapower:33.6036,-83.3777": 1796744418621,
   "gapower:33.9971,-83.8796": 1796744418621,
   "gapower:34.0018,-83.7532": 1796744418621,
-  "gapower:34.2826,-83.8632": 1796744418621
+  "gapower:34.2826,-83.8632": 1796744418621,
+  "gapower:33.9772,-83.7049": 1796755223376
  }
 }
