@@ -1,5 +1,5 @@
 {
- "checked": 1796768418230,
+ "checked": 1796769019379,
  "outages": [
   {
    "key": "gapower:33.9296,-83.3244",
@@ -12,7 +12,7 @@
    "customers": 46,
    "start": 1796768255825,
    "cause": null,
-   "last_seen": 1796768418230,
+   "last_seen": 1796769019379,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796764777653,
    "cause": null,
-   "last_seen": 1796768418230,
+   "last_seen": 1796769019379,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 5,
    "start": 1796761222000,
    "cause": "Planned",
-   "last_seen": 1796768418230,
+   "last_seen": 1796769019379,
    "cleared": null
   },
   {
@@ -548,34 +548,6 @@
    "cleared": 1796686181078
   },
   {
-   "key": "gapower:33.9916,-83.4091",
-   "utility": "Georgia Power",
-   "lat": 33.99164,
-   "lon": -83.40915,
-   "county": "Clarke",
-   "location": "Club Drive near Athens (30607)",
-   "first_seen": 1796681417580,
-   "customers": 4,
-   "start": 1796681417580,
-   "cause": null,
-   "last_seen": 1796682023129,
-   "cleared": 1796682599462
-  },
-  {
-   "key": "walton:C1210759",
-   "utility": "Walton EMC",
-   "lat": 33.917583817448936,
-   "lon": -83.60154738661137,
-   "county": "Oconee",
-   "location": "Barber Creek Road (30666)",
-   "first_seen": 1796681417580,
-   "customers": 1,
-   "start": 1796681417580,
-   "cause": null,
-   "last_seen": 1796681417580,
-   "cleared": 1796682023129
-  },
-  {
    "key": "gapower:33.9822,-83.2912",
    "utility": "Georgia Power",
    "lat": 33.9822,
@@ -595,20 +567,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796768418230,
+   "last_ok": 1796769019379,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796768418230
+   "last_ok": 1796769019379
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796768418230,
+   "last_ok": 1796769019379,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -616,11 +588,10 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796768418230
+   "last_ok": 1796769019379
   }
  },
  "skipped": {
-  "gapower:34.2804,-83.8599": 1796682599462,
   "walton:C1210761": 1796683816281,
   "gapower:34.0031,-83.7119": 1796684425412,
   "walton:C1210762": 1796686181078,
