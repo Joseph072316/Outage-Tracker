@@ -1,5 +1,5 @@
 {
- "checked": 1796735415817,
+ "checked": 1796736016268,
  "outages": [
   {
    "key": "rayle:2026-12-08-0060",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796732640000,
    "cause": null,
-   "last_seen": 1796735415817,
+   "last_seen": 1796736016268,
    "cleared": null
   },
   {
@@ -786,20 +786,6 @@
    "cleared": 1796652617611
   },
   {
-   "key": "jackson:608264",
-   "utility": "Jackson EMC",
-   "lat": 34.17308604978245,
-   "lon": -83.20377622360606,
-   "county": "Madison",
-   "location": "Evans Road near Bluestone (30633)",
-   "first_seen": 1796646010547,
-   "customers": 1,
-   "start": 1796645664302,
-   "cause": null,
-   "last_seen": 1796648428184,
-   "cleared": 1796649019426
-  },
-  {
    "key": "gapower:33.7671,-83.7122",
    "utility": "Georgia Power",
    "lat": 33.76713,
@@ -847,20 +833,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796735415817,
+   "last_ok": 1796736016268,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796735415817
+   "last_ok": 1796736016268
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796735415817,
+   "last_ok": 1796736016268,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -868,7 +854,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796735415817
+   "last_ok": 1796736016268
   }
  },
  "skipped": {
@@ -900,6 +886,7 @@
   "gapower:34.0024,-83.9043": 1796689220413,
   "gapower:33.5968,-83.4908": 1796691015887,
   "gapower:34.3131,-83.8247": 1796706621567,
-  "gapower:34.1852,-83.9313": 1796733029130
+  "gapower:34.1852,-83.9313": 1796733029130,
+  "gapower:33.5074,-83.6773": 1796736016268
  }
 }
