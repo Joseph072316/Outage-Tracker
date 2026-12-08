@@ -1,6 +1,34 @@
 {
- "checked": 1796755815850,
+ "checked": 1796756426034,
  "outages": [
+  {
+   "key": "walton:C1210777",
+   "utility": "Walton EMC",
+   "lat": 33.75077480875049,
+   "lon": -83.89626551893151,
+   "county": "Walton",
+   "location": "Kent Rock Estates North (30053)",
+   "first_seen": 1796756426034,
+   "customers": 1,
+   "start": 1796756426034,
+   "cause": null,
+   "last_seen": 1796756426034,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1210776",
+   "utility": "Walton EMC",
+   "lat": 33.78850179283673,
+   "lon": -83.7834939853701,
+   "county": "Walton",
+   "location": "Averys Walk",
+   "first_seen": 1796756426034,
+   "customers": 1,
+   "start": 1796756426034,
+   "cause": null,
+   "last_seen": 1796756426034,
+   "cleared": null
+  },
   {
    "key": "jackson:608451",
    "utility": "Jackson EMC",
@@ -12,7 +40,7 @@
    "customers": 1,
    "start": 1796754575000,
    "cause": "Planned",
-   "last_seen": 1796755815850,
+   "last_seen": 1796756426034,
    "cleared": null
   },
   {
@@ -26,21 +54,7 @@
    "customers": 8,
    "start": 1796752829999,
    "cause": null,
-   "last_seen": 1796755815850,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1210773",
-   "utility": "Walton EMC",
-   "lat": 33.84231287815746,
-   "lon": -83.72617580394805,
-   "county": "Walton",
-   "location": "Clifford Court near Walker Park (30656)",
-   "first_seen": 1796746817775,
-   "customers": 1,
-   "start": 1796746817775,
-   "cause": null,
-   "last_seen": 1796755815850,
+   "last_seen": 1796756426034,
    "cleared": null
   },
   {
@@ -54,21 +68,7 @@
    "customers": 4,
    "start": 1796742028587,
    "cause": null,
-   "last_seen": 1796755815850,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2483,-83.5617",
-   "utility": "Georgia Power",
-   "lat": 34.24834,
-   "lon": -83.56168,
-   "county": "Jackson",
-   "location": "1st Street near Maysville (30558)",
-   "first_seen": 1796742028587,
-   "customers": 4,
-   "start": 1796742028587,
-   "cause": null,
-   "last_seen": 1796755815850,
+   "last_seen": 1796756426034,
    "cleared": null
   },
   {
@@ -98,6 +98,20 @@
    "cause": null,
    "last_seen": 1796751024598,
    "cleared": 1796751601185
+  },
+  {
+   "key": "walton:C1210773",
+   "utility": "Walton EMC",
+   "lat": 33.84231287815746,
+   "lon": -83.72617580394805,
+   "county": "Walton",
+   "location": "Clifford Court near Walker Park (30656)",
+   "first_seen": 1796746817775,
+   "customers": 1,
+   "start": 1796746817775,
+   "cause": null,
+   "last_seen": 1796755815850,
+   "cleared": 1796756426034
   },
   {
    "key": "gapower:33.6601,-83.7096",
@@ -154,6 +168,20 @@
    "cause": null,
    "last_seen": 1796748615425,
    "cleared": 1796749225559
+  },
+  {
+   "key": "gapower:34.2483,-83.5617",
+   "utility": "Georgia Power",
+   "lat": 34.24834,
+   "lon": -83.56168,
+   "county": "Jackson",
+   "location": "1st Street near Maysville (30558)",
+   "first_seen": 1796742028587,
+   "customers": 4,
+   "start": 1796742028587,
+   "cause": null,
+   "last_seen": 1796755815850,
+   "cleared": 1796756426034
   },
   {
    "key": "gapower:34.1219,-83.5708",
@@ -674,20 +702,6 @@
    "cleared": 1796680217719
   },
   {
-   "key": "rayle:2026-12-07-0053",
-   "utility": "Rayle EMC",
-   "lat": 33.401085142987995,
-   "lon": -83.15522529302675,
-   "county": "Greene",
-   "location": "White Oak Drive",
-   "first_seen": 1796667015727,
-   "customers": 1,
-   "start": 1796666441000,
-   "cause": null,
-   "last_seen": 1796668815194,
-   "cleared": 1796669415988
-  },
-  {
    "key": "gapower:33.8680,-83.8708",
    "utility": "Georgia Power",
    "lat": 33.86797,
@@ -714,20 +728,6 @@
    "cause": null,
    "last_seen": 1796673625330,
    "cleared": 1796674216209
-  },
-  {
-   "key": "rayle:2026-12-07-0051",
-   "utility": "Rayle EMC",
-   "lat": 33.4016849801039,
-   "lon": -83.15426431720866,
-   "county": "Greene",
-   "location": "White Oak Drive",
-   "first_seen": 1796664620893,
-   "customers": 27,
-   "start": 1796664006000,
-   "cause": null,
-   "last_seen": 1796668815194,
-   "cleared": 1796669415988
   },
   {
    "key": "jackson:608311",
@@ -784,20 +784,6 @@
    "cause": "Planned",
    "last_seen": 1796670615909,
    "cleared": 1796672029102
-  },
-  {
-   "key": "walton:C1210730",
-   "utility": "Walton EMC",
-   "lat": 33.81500884008825,
-   "lon": -83.65229597405747,
-   "county": "Walton",
-   "location": "Bethany Church Road near Mount Vernon (30656)",
-   "first_seen": 1796646622291,
-   "customers": 1,
-   "start": 1796646622291,
-   "cause": null,
-   "last_seen": 1796668815194,
-   "cleared": 1796669415988
   }
  ],
  "sources": {
@@ -805,28 +791,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796755815850,
+   "last_ok": 1796756426034,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796755815850
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796756426034
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796755815850,
+   "last_ok": 1796756426034,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796755815850
+   "last_ok": 1796756426034
   }
  },
  "skipped": {
@@ -861,6 +847,7 @@
   "gapower:33.9971,-83.8796": 1796744418621,
   "gapower:34.0018,-83.7532": 1796744418621,
   "gapower:34.2826,-83.8632": 1796744418621,
-  "gapower:33.9772,-83.7049": 1796755223376
+  "gapower:33.9772,-83.7049": 1796755223376,
+  "gapower:34.2997,-83.6226": 1796756426034
  }
 }
