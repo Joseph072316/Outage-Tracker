@@ -1,5 +1,5 @@
 {
- "checked": 1796755223376,
+ "checked": 1796755815850,
  "outages": [
   {
    "key": "jackson:608451",
@@ -11,8 +11,8 @@
    "first_seen": 1796755223376,
    "customers": 1,
    "start": 1796754575000,
-   "cause": null,
-   "last_seen": 1796755223376,
+   "cause": "Planned",
+   "last_seen": 1796755815850,
    "cleared": null
   },
   {
@@ -26,7 +26,21 @@
    "customers": 8,
    "start": 1796752829999,
    "cause": null,
-   "last_seen": 1796755223376,
+   "last_seen": 1796755815850,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1210773",
+   "utility": "Walton EMC",
+   "lat": 33.84231287815746,
+   "lon": -83.72617580394805,
+   "county": "Walton",
+   "location": "Clifford Court near Walker Park (30656)",
+   "first_seen": 1796746817775,
+   "customers": 1,
+   "start": 1796746817775,
+   "cause": null,
+   "last_seen": 1796755815850,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1796742028587,
    "cause": null,
-   "last_seen": 1796755223376,
+   "last_seen": 1796755815850,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1796742028587,
    "cause": null,
-   "last_seen": 1796755223376,
+   "last_seen": 1796755815850,
    "cleared": null
   },
   {
@@ -84,20 +98,6 @@
    "cause": null,
    "last_seen": 1796751024598,
    "cleared": 1796751601185
-  },
-  {
-   "key": "walton:C1210773",
-   "utility": "Walton EMC",
-   "lat": 33.84231287815746,
-   "lon": -83.72617580394805,
-   "county": "Walton",
-   "location": "Clifford Court near Walker Park (30656)",
-   "first_seen": 1796746817775,
-   "customers": 1,
-   "start": 1796746817775,
-   "cause": null,
-   "last_seen": 1796754613186,
-   "cleared": 1796755223376
   },
   {
    "key": "gapower:33.6601,-83.7096",
@@ -805,20 +805,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796755223376,
+   "last_ok": 1796755815850,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796755223376
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796755815850
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796755223376,
+   "last_ok": 1796755815850,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -826,7 +826,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796755223376
+   "last_ok": 1796755815850
   }
  },
  "skipped": {
