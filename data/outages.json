@@ -1,5 +1,5 @@
 {
- "checked": 1796746817775,
+ "checked": 1796747422757,
  "outages": [
   {
    "key": "walton:C1210773",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796746817775,
    "cause": null,
-   "last_seen": 1796746817775,
+   "last_seen": 1796747422757,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796746817775,
    "cause": null,
-   "last_seen": 1796746817775,
+   "last_seen": 1796747422757,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796745550081,
    "cause": null,
-   "last_seen": 1796746817775,
+   "last_seen": 1796747422757,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796743821882,
    "cause": null,
-   "last_seen": 1796746817775,
+   "last_seen": 1796747422757,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 3,
    "start": 1796742550000,
    "cause": null,
-   "last_seen": 1796746817775,
+   "last_seen": 1796747422757,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1796742028587,
    "cause": null,
-   "last_seen": 1796746817775,
+   "last_seen": 1796747422757,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 10,
    "start": 1796741418603,
    "cause": null,
-   "last_seen": 1796746817775,
+   "last_seen": 1796747422757,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 1,
    "start": 1796741003000,
    "cause": "Planned",
-   "last_seen": 1796746817775,
+   "last_seen": 1796747422757,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 1,
    "start": 1796740847000,
    "cause": null,
-   "last_seen": 1796746817775,
+   "last_seen": 1796747422757,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 4,
    "start": 1796740223589,
    "cause": null,
-   "last_seen": 1796746817775,
+   "last_seen": 1796747422757,
    "cleared": null
   },
   {
@@ -152,7 +152,7 @@
    "customers": 4,
    "start": 1796740223589,
    "cause": null,
-   "last_seen": 1796746817775,
+   "last_seen": 1796747422757,
    "cleared": null
   },
   {
@@ -166,21 +166,7 @@
    "customers": 1,
    "start": 1796738427059,
    "cause": null,
-   "last_seen": 1796746817775,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9231,-83.3164",
-   "utility": "Georgia Power",
-   "lat": 33.92309,
-   "lon": -83.31642,
-   "county": "Clarke",
-   "location": "Sandstone Drive near Athens (30605)",
-   "first_seen": 1796738427059,
-   "customers": 4,
-   "start": 1796738427059,
-   "cause": null,
-   "last_seen": 1796746817775,
+   "last_seen": 1796747422757,
    "cleared": null
   },
   {
@@ -194,7 +180,7 @@
    "customers": 7,
    "start": 1796736752000,
    "cause": "Planned",
-   "last_seen": 1796746817775,
+   "last_seen": 1796747422757,
    "cleared": null
   },
   {
@@ -252,6 +238,20 @@
    "cause": null,
    "last_seen": 1796741306718,
    "cleared": 1796741418603
+  },
+  {
+   "key": "gapower:33.9231,-83.3164",
+   "utility": "Georgia Power",
+   "lat": 33.92309,
+   "lon": -83.31642,
+   "county": "Clarke",
+   "location": "Sandstone Drive near Athens (30605)",
+   "first_seen": 1796738427059,
+   "customers": 4,
+   "start": 1796738427059,
+   "cause": null,
+   "last_seen": 1796746817775,
+   "cleared": 1796747422757
   },
   {
    "key": "jackson:608406",
@@ -786,20 +786,6 @@
    "cleared": 1796667015727
   },
   {
-   "key": "gapower:33.4334,-83.2171",
-   "utility": "Georgia Power",
-   "lat": 33.43336,
-   "lon": -83.2171,
-   "county": "Greene",
-   "location": "Hattie's View",
-   "first_seen": 1796656224775,
-   "customers": 4,
-   "start": 1796656224775,
-   "cause": null,
-   "last_seen": 1796660416411,
-   "cleared": 1796661021462
-  },
-  {
    "key": "jackson:608301",
    "utility": "Jackson EMC",
    "lat": 34.021095587640275,
@@ -856,20 +842,6 @@
    "cleared": 1796668815194
   },
   {
-   "key": "jackson:608285",
-   "utility": "Jackson EMC",
-   "lat": 34.11618111310111,
-   "lon": -83.28865803481432,
-   "county": "Madison",
-   "location": "Wedgewood Drive (30647)",
-   "first_seen": 1796653217169,
-   "customers": 1,
-   "start": 1796651770000,
-   "cause": "Planned",
-   "last_seen": 1796660416411,
-   "cleared": 1796661021462
-  },
-  {
    "key": "jackson:608283",
    "utility": "Jackson EMC",
    "lat": 34.221403558183155,
@@ -903,32 +875,31 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796746817775,
+   "last_ok": 1796747422757,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796746817775
+   "last_ok": 1796747422757
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796746817775,
+   "last_ok": 1796747422757,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
+   "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796746817775
+   "last_ok": 1796747422757
   }
  },
  "skipped": {
-  "gapower:33.5924,-83.4178": 1796661021462,
   "gapower:33.9772,-83.7049": 1796664018934,
   "gapower:33.5940,-83.8969": 1796665815128,
   "gapower:34.3392,-83.6257": 1796667617880,
