@@ -1,5 +1,5 @@
 {
- "checked": 1796692823389,
+ "checked": 1796693420213,
  "outages": [
   {
    "key": "gapower:33.9833,-83.2913",
@@ -12,7 +12,7 @@
    "customers": 5,
    "start": 1796686181078,
    "cause": null,
-   "last_seen": 1796692823389,
+   "last_seen": 1796693420213,
    "cleared": null
   },
   {
@@ -1430,20 +1430,6 @@
    "cleared": 1796614219711
   },
   {
-   "key": "jackson:608153",
-   "utility": "Jackson EMC",
-   "lat": 34.08762499907653,
-   "lon": -83.22076336563111,
-   "county": "Madison",
-   "location": "Pine Tree Road (30633)",
-   "first_seen": 1796601015180,
-   "customers": 6,
-   "start": 1796600570000,
-   "cause": null,
-   "last_seen": 1796606415887,
-   "cleared": 1796607018568
-  },
-  {
    "key": "jackson:608150",
    "utility": "Jackson EMC",
    "lat": 34.16627048184202,
@@ -1486,20 +1472,6 @@
    "cleared": 1796609416368
   },
   {
-   "key": "gapower:33.9510,-83.4405",
-   "utility": "Georgia Power",
-   "lat": 33.95104,
-   "lon": -83.44048,
-   "county": "Clarke",
-   "location": "Inner Loop 10 near Athens (30606)",
-   "first_seen": 1796590822593,
-   "customers": 81,
-   "start": 1796590822593,
-   "cause": null,
-   "last_seen": 1796606415887,
-   "cleared": 1796607018568
-  },
-  {
    "key": "rayle:2026-12-05-0032",
    "utility": "Rayle EMC",
    "lat": 33.49711643175436,
@@ -1519,20 +1491,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796692823389,
+   "last_ok": 1796693420213,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796692823389
+   "last_ok": 1796693420213
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796692823389,
+   "last_ok": 1796693420213,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1540,11 +1512,10 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796692823389
+   "last_ok": 1796693420213
   }
  },
  "skipped": {
-  "gapower:34.0068,-83.7396": 1796607018568,
   "rayle:2026-12-06-0041": 1796607225468,
   "gapower:34.0320,-83.9100": 1796608827175,
   "gapower:34.2920,-83.8571": 1796608827175,
