@@ -1,6 +1,20 @@
 {
- "checked": 1796740816906,
+ "checked": 1796741306718,
  "outages": [
+  {
+   "key": "rayle:2026-12-08-0063",
+   "utility": "Rayle EMC",
+   "lat": 33.99950388144071,
+   "lon": -83.01268326927726,
+   "county": "Oglethorpe",
+   "location": "Turner Hill Road near Point Peter (30627)",
+   "first_seen": 1796741306718,
+   "customers": 1,
+   "start": 1796740847000,
+   "cause": null,
+   "last_seen": 1796741306718,
+   "cleared": null
+  },
   {
    "key": "gapower:34.2508,-83.5539",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 78,
    "start": 1796740816906,
    "cause": null,
-   "last_seen": 1796740816906,
+   "last_seen": 1796741306718,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796740816906,
    "cause": null,
-   "last_seen": 1796740816906,
+   "last_seen": 1796741306718,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1796740223589,
    "cause": null,
-   "last_seen": 1796740816906,
+   "last_seen": 1796741306718,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1796740223589,
    "cause": null,
-   "last_seen": 1796740816906,
+   "last_seen": 1796741306718,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 68,
    "start": 1796740223589,
    "cause": null,
-   "last_seen": 1796740816906,
+   "last_seen": 1796741306718,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 1,
    "start": 1796738427059,
    "cause": null,
-   "last_seen": 1796740816906,
+   "last_seen": 1796741306718,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 4,
    "start": 1796738427059,
    "cause": null,
-   "last_seen": 1796740816906,
+   "last_seen": 1796741306718,
    "cleared": null
   },
   {
@@ -110,7 +124,7 @@
    "customers": 1,
    "start": 1796737807000,
    "cause": "Planned",
-   "last_seen": 1796740816906,
+   "last_seen": 1796741306718,
    "cleared": null
   },
   {
@@ -124,7 +138,7 @@
    "customers": 7,
    "start": 1796736752000,
    "cause": "Planned",
-   "last_seen": 1796740816906,
+   "last_seen": 1796741306718,
    "cleared": null
   },
   {
@@ -833,20 +847,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796740816906,
+   "last_ok": 1796741306718,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796740816906
+   "last_ok": 1796741306718
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796740816906,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796741306718,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -854,7 +868,7 @@
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796740816906
+   "last_ok": 1796741306718
   }
  },
  "skipped": {
