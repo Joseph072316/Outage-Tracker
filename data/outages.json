@@ -1,5 +1,5 @@
 {
- "checked": 1796739016708,
+ "checked": 1796739617939,
  "outages": [
   {
    "key": "walton:C1210767",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796738427059,
    "cause": null,
-   "last_seen": 1796739016708,
+   "last_seen": 1796739617939,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796738427059,
    "cause": null,
-   "last_seen": 1796739016708,
+   "last_seen": 1796739617939,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796737807000,
    "cause": "Planned",
-   "last_seen": 1796739016708,
+   "last_seen": 1796739617939,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 7,
    "start": 1796736752000,
    "cause": "Planned",
-   "last_seen": 1796739016708,
+   "last_seen": 1796739617939,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1796732640000,
    "cause": null,
-   "last_seen": 1796739016708,
+   "last_seen": 1796739617939,
    "cleared": null
   },
   {
@@ -758,20 +758,6 @@
    "cleared": 1796668815194
   },
   {
-   "key": "jackson:608273",
-   "utility": "Jackson EMC",
-   "lat": 34.018794890409396,
-   "lon": -83.29793763170058,
-   "county": "Madison",
-   "location": "near Hull (30645)",
-   "first_seen": 1796652028506,
-   "customers": 1,
-   "start": 1796650586000,
-   "cause": "Planned",
-   "last_seen": 1796652617611,
-   "cleared": 1796653217169
-  },
-  {
    "key": "gapower:34.1100,-83.5696",
    "utility": "Georgia Power",
    "lat": 34.11001,
@@ -786,20 +772,6 @@
    "cleared": 1796653824723
   },
   {
-   "key": "jackson:608268",
-   "utility": "Jackson EMC",
-   "lat": 34.08088438057306,
-   "lon": -83.44123688584327,
-   "county": "Jackson",
-   "location": "Old Kings Bridge Road near Nicholson (30565)",
-   "first_seen": 1796650225116,
-   "customers": 1,
-   "start": 1796649523000,
-   "cause": null,
-   "last_seen": 1796652617611,
-   "cleared": 1796653217169
-  },
-  {
    "key": "walton:C1210730",
    "utility": "Walton EMC",
    "lat": 33.81500884008825,
@@ -812,34 +784,6 @@
    "cause": null,
    "last_seen": 1796668815194,
    "cleared": 1796669415988
-  },
-  {
-   "key": "walton:C1210731",
-   "utility": "Walton EMC",
-   "lat": 33.87511307281038,
-   "lon": -83.69626660023113,
-   "county": "Walton",
-   "location": "Clarence Odum Road Northwest (30656)",
-   "first_seen": 1796646622291,
-   "customers": 1,
-   "start": 1796646622291,
-   "cause": null,
-   "last_seen": 1796652028506,
-   "cleared": 1796652617611
-  },
-  {
-   "key": "gapower:33.7671,-83.7122",
-   "utility": "Georgia Power",
-   "lat": 33.76713,
-   "lon": -83.71222,
-   "county": "Walton",
-   "location": "Vine Street near Monroe (30655)",
-   "first_seen": 1796633415574,
-   "customers": 4,
-   "start": 1796633415574,
-   "cause": null,
-   "last_seen": 1796652617611,
-   "cleared": 1796653217169
   },
   {
    "key": "gapower:33.4030,-83.1869",
@@ -861,20 +805,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796739016708,
+   "last_ok": 1796739617939,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796739016708
+   "last_ok": 1796739617939
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796739016708,
+   "last_ok": 1796739617939,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -882,11 +826,10 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796739016708
+   "last_ok": 1796739617939
   }
  },
  "skipped": {
-  "gapower:34.2853,-83.8396": 1796653217169,
   "gapower:33.5463,-83.4730": 1796653824723,
   "gapower:34.3207,-83.8269": 1796654416321,
   "gapower:34.3259,-83.1545": 1796655629510,
@@ -915,6 +858,7 @@
   "gapower:34.1852,-83.9313": 1796733029130,
   "gapower:33.5074,-83.6773": 1796736016268,
   "gapower:34.2976,-83.8194": 1796737220709,
-  "gapower:34.1846,-83.9310": 1796737816906
+  "gapower:34.1846,-83.9310": 1796737816906,
+  "gapower:33.6135,-83.4388": 1796739617939
  }
 }
