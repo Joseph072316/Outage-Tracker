@@ -1,5 +1,5 @@
 {
- "checked": 1796690417348,
+ "checked": 1796691015887,
  "outages": [
   {
    "key": "gapower:33.9833,-83.2913",
@@ -12,7 +12,7 @@
    "customers": 5,
    "start": 1796686181078,
    "cause": null,
-   "last_seen": 1796690417348,
+   "last_seen": 1796691015887,
    "cleared": null
   },
   {
@@ -1388,34 +1388,6 @@
    "cleared": 1796612421457
   },
   {
-   "key": "walton:C1210700",
-   "utility": "Walton EMC",
-   "lat": 33.859323474399076,
-   "lon": -83.55913001789568,
-   "county": "Oconee",
-   "location": "Ridgeway Road (30622)",
-   "first_seen": 1796604014602,
-   "customers": 1,
-   "start": 1796604014602,
-   "cause": null,
-   "last_seen": 1796604014602,
-   "cleared": 1796604615670
-  },
-  {
-   "key": "walton:C1210699",
-   "utility": "Walton EMC",
-   "lat": 33.86079482633939,
-   "lon": -83.55981057827256,
-   "county": "Oconee",
-   "location": "Ridgeway Road (30622)",
-   "first_seen": 1796604014602,
-   "customers": 1,
-   "start": 1796604014602,
-   "cause": null,
-   "last_seen": 1796604014602,
-   "cleared": 1796604615670
-  },
-  {
    "key": "jackson:608208",
    "utility": "Jackson EMC",
    "lat": 34.146058381944314,
@@ -1561,20 +1533,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796690417348,
+   "last_ok": 1796691015887,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796690417348
+   "last_ok": 1796691015887
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796690417348,
+   "last_ok": 1796691015887,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1582,12 +1554,10 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796690417348
+   "last_ok": 1796691015887
   }
  },
  "skipped": {
-  "gapower:33.8942,-83.9480": 1796604615670,
-  "gapower:33.9726,-83.8924": 1796604615670,
   "gapower:33.9969,-83.9034": 1796606415887,
   "gapower:34.0068,-83.7396": 1796607018568,
   "rayle:2026-12-06-0041": 1796607225468,
@@ -1622,6 +1592,7 @@
   "walton:C1210762": 1796686181078,
   "gapower:33.5955,-83.4867": 1796687414934,
   "gapower:33.5974,-83.4929": 1796687414934,
-  "gapower:34.0024,-83.9043": 1796689220413
+  "gapower:34.0024,-83.9043": 1796689220413,
+  "gapower:33.5968,-83.4908": 1796691015887
  }
 }
