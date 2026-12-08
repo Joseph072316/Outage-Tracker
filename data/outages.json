@@ -1,5 +1,5 @@
 {
- "checked": 1796761700734,
+ "checked": 1796761820696,
  "outages": [
   {
    "key": "walton:C1210782",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796761700734,
    "cause": null,
-   "last_seen": 1796761700734,
+   "last_seen": 1796761820696,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 5,
    "start": 1796761222000,
    "cause": "Planned",
-   "last_seen": 1796761700734,
+   "last_seen": 1796761820696,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796756426034,
    "cause": null,
-   "last_seen": 1796761700734,
+   "last_seen": 1796761820696,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1796756426034,
    "cause": null,
-   "last_seen": 1796761700734,
+   "last_seen": 1796761820696,
    "cleared": null
   },
   {
@@ -576,20 +576,6 @@
    "cleared": 1796676619735
   },
   {
-   "key": "walton:C1210755",
-   "utility": "Walton EMC",
-   "lat": 33.82595482911956,
-   "lon": -83.7979166242776,
-   "county": "Walton",
-   "location": "Brickhill Bluff near Between",
-   "first_seen": 1796673625330,
-   "customers": 1,
-   "start": 1796673625330,
-   "cause": null,
-   "last_seen": 1796675036193,
-   "cleared": 1796675420389
-  },
-  {
    "key": "gapower:34.0612,-83.1280",
    "utility": "Georgia Power",
    "lat": 34.06124,
@@ -651,20 +637,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796761700734,
+   "last_ok": 1796761820696,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796761700734
+   "last_ok": 1796761820696
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796761700734,
+   "last_ok": 1796761820696,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -672,7 +658,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796761700734
+   "last_ok": 1796761820696
   }
  },
  "skipped": {
