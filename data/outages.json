@@ -1,5 +1,5 @@
 {
- "checked": 1796762416352,
+ "checked": 1796763016873,
  "outages": [
   {
    "key": "walton:C1210782",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796761700734,
    "cause": null,
-   "last_seen": 1796762416352,
+   "last_seen": 1796763016873,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 5,
    "start": 1796761222000,
    "cause": "Planned",
-   "last_seen": 1796762416352,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1210777",
-   "utility": "Walton EMC",
-   "lat": 33.75077480875049,
-   "lon": -83.89626551893151,
-   "county": "Walton",
-   "location": "Kent Rock Estates North (30053)",
-   "first_seen": 1796756426034,
-   "customers": 1,
-   "start": 1796756426034,
-   "cause": null,
-   "last_seen": 1796762416352,
+   "last_seen": 1796763016873,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 1,
    "start": 1796756426034,
    "cause": null,
-   "last_seen": 1796762416352,
+   "last_seen": 1796763016873,
    "cleared": null
   },
   {
@@ -70,6 +56,20 @@
    "cause": null,
    "last_seen": 1796760026812,
    "cleared": 1796760617529
+  },
+  {
+   "key": "walton:C1210777",
+   "utility": "Walton EMC",
+   "lat": 33.75077480875049,
+   "lon": -83.89626551893151,
+   "county": "Walton",
+   "location": "Kent Rock Estates North (30053)",
+   "first_seen": 1796756426034,
+   "customers": 1,
+   "start": 1796756426034,
+   "cause": null,
+   "last_seen": 1796762416352,
+   "cleared": 1796763016873
   },
   {
    "key": "jackson:608451",
@@ -637,20 +637,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796762416352,
+   "last_ok": 1796763016873,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796762416352
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796763016873
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796762416352,
+   "last_ok": 1796763016873,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -658,7 +658,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796762416352
+   "last_ok": 1796763016873
   }
  },
  "skipped": {
