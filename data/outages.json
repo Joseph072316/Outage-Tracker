@@ -1,5 +1,5 @@
 {
- "checked": 1796696414948,
+ "checked": 1796697021730,
  "outages": [
   {
    "key": "gapower:33.9833,-83.2913",
@@ -12,7 +12,7 @@
    "customers": 5,
    "start": 1796686181078,
    "cause": null,
-   "last_seen": 1796696414948,
+   "last_seen": 1796697021730,
    "cleared": null
   },
   {
@@ -1164,34 +1164,6 @@
    "cleared": 1796613620640
   },
   {
-   "key": "walton:C1210714",
-   "utility": "Walton EMC",
-   "lat": 33.87213758560166,
-   "lon": -83.64753721505275,
-   "county": "Walton",
-   "location": "Carl Moon Road Northwest near Bradley (30666)",
-   "first_seen": 1796609416368,
-   "customers": 1,
-   "start": 1796609416368,
-   "cause": null,
-   "last_seen": 1796609416368,
-   "cleared": 1796610017229
-  },
-  {
-   "key": "walton:C1210712",
-   "utility": "Walton EMC",
-   "lat": 33.874181498391934,
-   "lon": -83.64655782470786,
-   "county": "Walton",
-   "location": "Carl Moon Road Northwest near Bradley (30666)",
-   "first_seen": 1796609416368,
-   "customers": 1,
-   "start": 1796609416368,
-   "cause": null,
-   "last_seen": 1796609416368,
-   "cleared": 1796610017229
-  },
-  {
    "key": "jackson:608215",
    "utility": "Jackson EMC",
    "lat": 34.01630798249438,
@@ -1374,20 +1346,6 @@
    "cleared": 1796612421457
   },
   {
-   "key": "jackson:608208",
-   "utility": "Jackson EMC",
-   "lat": 34.146058381944314,
-   "lon": -83.58540750581167,
-   "county": "Jackson",
-   "location": "silver Bell Road near Jefferson (30549)",
-   "first_seen": 1796609416368,
-   "customers": 2,
-   "start": 1796602644981,
-   "cause": null,
-   "last_seen": 1796609416368,
-   "cleared": 1796610017229
-  },
-  {
    "key": "jackson:608154",
    "utility": "Jackson EMC",
    "lat": 34.17308604978245,
@@ -1421,20 +1379,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796696414948,
+   "last_ok": 1796697021730,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796696414948
+   "last_ok": 1796697021730
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796696414948,
+   "last_ok": 1796697021730,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -1442,7 +1400,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796696414948
+   "last_ok": 1796697021730
   }
  },
  "skipped": {
