@@ -1,5 +1,5 @@
 {
- "checked": 1796721312794,
+ "checked": 1796721616729,
  "outages": [
   {
    "key": "gapower:33.5371,-83.0800",
@@ -856,20 +856,6 @@
    "cleared": 1796641228330
   },
   {
-   "key": "gapower:33.6671,-83.7273",
-   "utility": "Georgia Power",
-   "lat": 33.66708,
-   "lon": -83.7273,
-   "county": "Walton",
-   "location": "Windsong Drive near Social Circle (30025)",
-   "first_seen": 1796634620053,
-   "customers": 4,
-   "start": 1796634620053,
-   "cause": null,
-   "last_seen": 1796634620053,
-   "cleared": 1796635215624
-  },
-  {
    "key": "gapower:33.7671,-83.7122",
    "utility": "Georgia Power",
    "lat": 33.76713,
@@ -959,20 +945,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796721312794,
+   "last_ok": 1796721616729,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796721312794
+   "last_ok": 1796721616729
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796721312794,
+   "last_ok": 1796721616729,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -980,7 +966,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796721312794
+   "last_ok": 1796721616729
   }
  },
  "skipped": {
