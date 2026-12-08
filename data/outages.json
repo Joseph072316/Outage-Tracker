@@ -1,5 +1,5 @@
 {
- "checked": 1796769615747,
+ "checked": 1796770216814,
  "outages": [
   {
    "key": "gapower:33.9296,-83.3244",
@@ -12,21 +12,7 @@
    "customers": 46,
    "start": 1796768255825,
    "cause": null,
-   "last_seen": 1796769615747,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.4662,-83.2532",
-   "utility": "Georgia Power",
-   "lat": 33.46619,
-   "lon": -83.25324,
-   "county": "Greene",
-   "location": "Golf View Lane near Lake Oconee (30642)",
-   "first_seen": 1796764777653,
-   "customers": 4,
-   "start": 1796764777653,
-   "cause": null,
-   "last_seen": 1796769615747,
+   "last_seen": 1796770216814,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 5,
    "start": 1796761222000,
    "cause": "Planned",
-   "last_seen": 1796769615747,
+   "last_seen": 1796770216814,
    "cleared": null
   },
   {
@@ -56,6 +42,20 @@
    "cause": null,
    "last_seen": 1796768255825,
    "cleared": 1796768418230
+  },
+  {
+   "key": "gapower:33.4662,-83.2532",
+   "utility": "Georgia Power",
+   "lat": 33.46619,
+   "lon": -83.25324,
+   "county": "Greene",
+   "location": "Golf View Lane near Lake Oconee (30642)",
+   "first_seen": 1796764777653,
+   "customers": 4,
+   "start": 1796764777653,
+   "cause": null,
+   "last_seen": 1796769615747,
+   "cleared": 1796770216814
   },
   {
    "key": "walton:C1210782",
@@ -520,20 +520,6 @@
    "cleared": 1796689220413
   },
   {
-   "key": "gapower:34.2073,-83.4770",
-   "utility": "Georgia Power",
-   "lat": 34.20727,
-   "lon": -83.47701,
-   "county": "Jackson",
-   "location": "Westwood Road near Commerce (30599)",
-   "first_seen": 1796682599462,
-   "customers": 4,
-   "start": 1796682599462,
-   "cause": null,
-   "last_seen": 1796682619474,
-   "cleared": 1796683221415
-  },
-  {
    "key": "rayle:2026-12-07-0059",
    "utility": "Rayle EMC",
    "lat": 34.01249796073295,
@@ -567,32 +553,31 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796769615747,
+   "last_ok": 1796770216814,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796769615747
+   "last_ok": 1796770216814
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796769615747,
+   "last_ok": 1796770216814,
    "last_error": 1796560818055
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796769615747
+   "last_ok": 1796770216814
   }
  },
  "skipped": {
-  "walton:C1210761": 1796683816281,
   "gapower:34.0031,-83.7119": 1796684425412,
   "walton:C1210762": 1796686181078,
   "gapower:33.5955,-83.4867": 1796687414934,
