@@ -1,6 +1,34 @@
 {
- "checked": 1796852416405,
+ "checked": 1796853018264,
  "outages": [
+  {
+   "key": "walton:C1210855",
+   "utility": "Walton EMC",
+   "lat": 33.79307773345776,
+   "lon": -83.5947768598491,
+   "county": "Walton",
+   "location": "Old Good Hope Road near Good Hope (30655)",
+   "first_seen": 1796853018264,
+   "customers": 1,
+   "start": 1796853018264,
+   "cause": null,
+   "last_seen": 1796853018264,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1210856",
+   "utility": "Walton EMC",
+   "lat": 33.793041611257074,
+   "lon": -83.59527113928395,
+   "county": "Walton",
+   "location": "Old Good Hope Road near Good Hope (30655)",
+   "first_seen": 1796853018264,
+   "customers": 1,
+   "start": 1796853018264,
+   "cause": null,
+   "last_seen": 1796853018264,
+   "cleared": null
+  },
   {
    "key": "walton:D1210854",
    "utility": "Walton EMC",
@@ -12,7 +40,7 @@
    "customers": 11,
    "start": 1796852416405,
    "cause": null,
-   "last_seen": 1796852416405,
+   "last_seen": 1796853018264,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 4,
    "start": 1796852416405,
    "cause": null,
-   "last_seen": 1796852416405,
+   "last_seen": 1796853018264,
    "cleared": null
   },
   {
@@ -40,21 +68,7 @@
    "customers": 1,
    "start": 1796850294804,
    "cause": null,
-   "last_seen": 1796852416405,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1191,-83.5614",
-   "utility": "Georgia Power",
-   "lat": 34.11907,
-   "lon": -83.56137,
-   "county": "Jackson",
-   "location": "Lacewood Trl near Jefferson (30549)",
-   "first_seen": 1796835017332,
-   "customers": 4,
-   "start": 1796835017332,
-   "cause": null,
-   "last_seen": 1796852416405,
+   "last_seen": 1796853018264,
    "cleared": null
   },
   {
@@ -266,6 +280,20 @@
    "cause": null,
    "last_seen": 1796842825908,
    "cleared": 1796843416350
+  },
+  {
+   "key": "gapower:34.1191,-83.5614",
+   "utility": "Georgia Power",
+   "lat": 34.11907,
+   "lon": -83.56137,
+   "county": "Jackson",
+   "location": "Lacewood Trl near Jefferson (30549)",
+   "first_seen": 1796835017332,
+   "customers": 4,
+   "start": 1796835017332,
+   "cause": null,
+   "last_seen": 1796852416405,
+   "cleared": 1796853018264
   },
   {
    "key": "gapower:33.9121,-83.3984",
@@ -840,20 +868,6 @@
    "cause": "Planned",
    "last_seen": 1796772015111,
    "cleared": 1796772620579
-  },
-  {
-   "key": "walton:C1210776",
-   "utility": "Walton EMC",
-   "lat": 33.78850179283673,
-   "lon": -83.7834939853701,
-   "county": "Walton",
-   "location": "Averys Walk",
-   "first_seen": 1796756426034,
-   "customers": 1,
-   "start": 1796756426034,
-   "cause": null,
-   "last_seen": 1796765423967,
-   "cleared": 1796766016996
   }
  ],
  "sources": {
@@ -861,28 +875,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796852416405,
+   "last_ok": 1796853018264,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796852416405
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1796853018264
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796852416405,
+   "last_ok": 1796853018264,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796852416405
+   "last_ok": 1796853018264
   }
  },
  "skipped": {
@@ -908,6 +922,7 @@
   "gapower:34.3123,-83.8234": 1796846424490,
   "gapower:34.3215,-83.8480": 1796847017824,
   "gapower:33.9969,-83.7095": 1796848220928,
-  "walton:C1210847": 1796849423340
+  "walton:C1210847": 1796849423340,
+  "gapower:34.0013,-83.7015": 1796853018264
  }
 }
