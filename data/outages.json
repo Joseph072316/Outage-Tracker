@@ -1,5 +1,5 @@
 {
- "checked": 1796826622850,
+ "checked": 1796827217755,
  "outages": [
   {
    "key": "gapower:33.6619,-83.6980",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796826622850,
    "cause": null,
-   "last_seen": 1796826622850,
+   "last_seen": 1796827217755,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796824828970,
    "cause": null,
-   "last_seen": 1796826622850,
+   "last_seen": 1796827217755,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796824569000,
    "cause": null,
-   "last_seen": 1796826622850,
+   "last_seen": 1796827217755,
    "cleared": null
   },
   {
@@ -54,7 +54,49 @@
    "customers": 4,
    "start": 1796823618582,
    "cause": null,
-   "last_seen": 1796826622850,
+   "last_seen": 1796827217755,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1210829",
+   "utility": "Walton EMC",
+   "lat": 33.77220171200838,
+   "lon": -83.91165766581545,
+   "county": "Walton",
+   "location": "Center Hill Church Road near Rosebud (30052)",
+   "first_seen": 1796823021054,
+   "customers": 1,
+   "start": 1796823021054,
+   "cause": null,
+   "last_seen": 1796827217755,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9548,-83.4045",
+   "utility": "Georgia Power",
+   "lat": 33.95484,
+   "lon": -83.40447,
+   "county": "Clarke",
+   "location": "Holman Avenue near Athens (30606)",
+   "first_seen": 1796823021054,
+   "customers": 4,
+   "start": 1796823021054,
+   "cause": null,
+   "last_seen": 1796827217755,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8373,-83.9019",
+   "utility": "Georgia Power",
+   "lat": 33.83732,
+   "lon": -83.90192,
+   "county": "Walton",
+   "location": "Magnolia Street near Loganville (30502)",
+   "first_seen": 1796820017688,
+   "customers": 4,
+   "start": 1796820017688,
+   "cause": null,
+   "last_seen": 1796827217755,
    "cleared": null
   },
   {
@@ -69,49 +111,7 @@
    "start": 1796823375000,
    "cause": null,
    "last_seen": 1796826622850,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1210829",
-   "utility": "Walton EMC",
-   "lat": 33.77220171200838,
-   "lon": -83.91165766581545,
-   "county": "Walton",
-   "location": "Center Hill Church Road near Rosebud (30052)",
-   "first_seen": 1796823021054,
-   "customers": 1,
-   "start": 1796823021054,
-   "cause": null,
-   "last_seen": 1796826622850,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9548,-83.4045",
-   "utility": "Georgia Power",
-   "lat": 33.95484,
-   "lon": -83.40447,
-   "county": "Clarke",
-   "location": "Holman Avenue near Athens (30606)",
-   "first_seen": 1796823021054,
-   "customers": 4,
-   "start": 1796823021054,
-   "cause": null,
-   "last_seen": 1796826622850,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8373,-83.9019",
-   "utility": "Georgia Power",
-   "lat": 33.83732,
-   "lon": -83.90192,
-   "county": "Walton",
-   "location": "Magnolia Street near Loganville (30502)",
-   "first_seen": 1796820017688,
-   "customers": 4,
-   "start": 1796820017688,
-   "cause": null,
-   "last_seen": 1796826622850,
-   "cleared": null
+   "cleared": 1796827217755
   },
   {
    "key": "jackson:608496",
@@ -798,20 +798,6 @@
    "cause": "Planned",
    "last_seen": 1796749225559,
    "cleared": 1796749816417
-  },
-  {
-   "key": "rayle:2026-12-08-0060",
-   "utility": "Rayle EMC",
-   "lat": 33.973042012859196,
-   "lon": -82.9379343677453,
-   "county": "Oglethorpe",
-   "location": "near Vesta",
-   "first_seen": 1796733029130,
-   "customers": 1,
-   "start": 1796732640000,
-   "cause": null,
-   "last_seen": 1796739617939,
-   "cleared": 1796740223589
   }
  ],
  "sources": {
@@ -819,20 +805,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796826622850,
+   "last_ok": 1796827217755,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796826622850
+   "last_ok": 1796827217755
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796826622850,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796827217755,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -840,12 +826,10 @@
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796826622850
+   "last_ok": 1796827217755
   }
  },
  "skipped": {
-  "gapower:34.2061,-83.0255": 1796740816906,
-  "gapower:34.3207,-83.8269": 1796740816906,
   "gapower:34.2925,-83.6165": 1796741418603,
   "gapower:34.2802,-83.8590": 1796741418603,
   "gapower:34.0072,-83.7514": 1796742622677,
