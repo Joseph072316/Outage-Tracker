@@ -1,32 +1,18 @@
 {
- "checked": 1796834417035,
+ "checked": 1796835017332,
  "outages": [
   {
-   "key": "gapower:33.9121,-83.3984",
+   "key": "gapower:34.1191,-83.5614",
    "utility": "Georgia Power",
-   "lat": 33.91211,
-   "lon": -83.39837,
-   "county": "Clarke",
-   "location": "Martha Drive near Athens (30606)",
-   "first_seen": 1796834417035,
+   "lat": 34.11907,
+   "lon": -83.56137,
+   "county": "Jackson",
+   "location": "Lacewood Trl near Jefferson (30549)",
+   "first_seen": 1796835017332,
    "customers": 4,
-   "start": 1796834417035,
+   "start": 1796835017332,
    "cause": null,
-   "last_seen": 1796834417035,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1210839",
-   "utility": "Walton EMC",
-   "lat": 33.8485088658411,
-   "lon": -83.49941906604812,
-   "county": "Oconee",
-   "location": "Sunshadow Lane (30621)",
-   "first_seen": 1796831416629,
-   "customers": 1,
-   "start": 1796831416629,
-   "cause": null,
-   "last_seen": 1796834417035,
+   "last_seen": 1796835017332,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 4,
    "start": 1796830822612,
    "cause": null,
-   "last_seen": 1796834417035,
+   "last_seen": 1796835017332,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 6,
    "start": 1796830224468,
    "cause": null,
-   "last_seen": 1796834417035,
+   "last_seen": 1796835017332,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 4,
    "start": 1796829620487,
    "cause": null,
-   "last_seen": 1796834417035,
+   "last_seen": 1796835017332,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 4,
    "start": 1796829620487,
    "cause": null,
-   "last_seen": 1796834417035,
+   "last_seen": 1796835017332,
    "cleared": null
   },
   {
@@ -96,21 +82,7 @@
    "customers": 2,
    "start": 1796829423000,
    "cause": null,
-   "last_seen": 1796834417035,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9283,-83.3218",
-   "utility": "Georgia Power",
-   "lat": 33.9283,
-   "lon": -83.32183,
-   "county": "Clarke",
-   "location": "Broomsedge Trail near Athens (30605)",
-   "first_seen": 1796824828970,
-   "customers": 4,
-   "start": 1796824828970,
-   "cause": null,
-   "last_seen": 1796834417035,
+   "last_seen": 1796835017332,
    "cleared": null
   },
   {
@@ -124,7 +96,7 @@
    "customers": 4,
    "start": 1796823021054,
    "cause": null,
-   "last_seen": 1796834417035,
+   "last_seen": 1796835017332,
    "cleared": null
   },
   {
@@ -138,8 +110,36 @@
    "customers": 4,
    "start": 1796820017688,
    "cause": null,
-   "last_seen": 1796834417035,
+   "last_seen": 1796835017332,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.9121,-83.3984",
+   "utility": "Georgia Power",
+   "lat": 33.91211,
+   "lon": -83.39837,
+   "county": "Clarke",
+   "location": "Martha Drive near Athens (30606)",
+   "first_seen": 1796834417035,
+   "customers": 4,
+   "start": 1796834417035,
+   "cause": null,
+   "last_seen": 1796834417035,
+   "cleared": 1796835017332
+  },
+  {
+   "key": "walton:C1210839",
+   "utility": "Walton EMC",
+   "lat": 33.8485088658411,
+   "lon": -83.49941906604812,
+   "county": "Oconee",
+   "location": "Sunshadow Lane (30621)",
+   "first_seen": 1796831416629,
+   "customers": 1,
+   "start": 1796831416629,
+   "cause": null,
+   "last_seen": 1796834417035,
+   "cleared": 1796835017332
   },
   {
    "key": "gapower:34.1263,-83.5854",
@@ -196,6 +196,20 @@
    "cause": null,
    "last_seen": 1796830822612,
    "cleared": 1796831416629
+  },
+  {
+   "key": "gapower:33.9283,-83.3218",
+   "utility": "Georgia Power",
+   "lat": 33.9283,
+   "lon": -83.32183,
+   "county": "Clarke",
+   "location": "Broomsedge Trail near Athens (30605)",
+   "first_seen": 1796824828970,
+   "customers": 4,
+   "start": 1796824828970,
+   "cause": null,
+   "last_seen": 1796834417035,
+   "cleared": 1796835017332
   },
   {
    "key": "jackson:608499",
@@ -716,20 +730,6 @@
    "cleared": 1796750417008
   },
   {
-   "key": "gapower:34.1412,-83.5792",
-   "utility": "Georgia Power",
-   "lat": 34.14115,
-   "lon": -83.57923,
-   "county": "Jackson",
-   "location": "Forest Street near Jefferson (30549)",
-   "first_seen": 1796743821882,
-   "customers": 4,
-   "start": 1796743821882,
-   "cause": null,
-   "last_seen": 1796747422757,
-   "cleared": 1796748017404
-  },
-  {
    "key": "rayle:2026-12-08-0064",
    "utility": "Rayle EMC",
    "lat": 33.93569514439591,
@@ -875,28 +875,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796834417035,
+   "last_ok": 1796835017332,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796834417035
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796835017332
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796834417035,
+   "last_ok": 1796835017332,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "8 outage(s) in your counties",
+   "message": "7 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796834417035
+   "last_ok": 1796835017332
   }
  },
  "skipped": {
@@ -917,6 +917,7 @@
   "gapower:34.3311,-83.7976": 1796829620487,
   "gapower:34.3276,-83.8014": 1796829620487,
   "gapower:34.0582,-82.9093": 1796830224468,
-  "gapower:33.8886,-83.9262": 1796831416629
+  "gapower:33.8886,-83.9262": 1796831416629,
+  "gapower:33.9314,-83.7314": 1796835017332
  }
 }
