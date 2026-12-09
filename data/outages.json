@@ -1,5 +1,5 @@
 {
- "checked": 1796775616935,
+ "checked": 1796776220549,
  "outages": [
   {
    "key": "gapower:33.9296,-83.3244",
@@ -12,7 +12,7 @@
    "customers": 46,
    "start": 1796768255825,
    "cause": null,
-   "last_seen": 1796775616935,
+   "last_seen": 1796776220549,
    "cleared": null
   },
   {
@@ -478,20 +478,6 @@
    "cleared": 1796702421746
   },
   {
-   "key": "walton:C1210763",
-   "utility": "Walton EMC",
-   "lat": 33.79086294623451,
-   "lon": -83.78261202176304,
-   "county": "Walton",
-   "location": "H. D. Atha Road (30655)",
-   "first_seen": 1796689220413,
-   "customers": 1,
-   "start": 1796689220413,
-   "cause": null,
-   "last_seen": 1796689220413,
-   "cleared": 1796689819642
-  },
-  {
    "key": "gapower:33.9833,-83.2913",
    "utility": "Georgia Power",
    "lat": 33.98331,
@@ -504,20 +490,6 @@
    "cause": null,
    "last_seen": 1796701821481,
    "cleared": 1796702421746
-  },
-  {
-   "key": "walton:C1210760",
-   "utility": "Walton EMC",
-   "lat": 33.90804571156594,
-   "lon": -83.40371469963455,
-   "county": "Oconee",
-   "location": "Natalie Court (30602)",
-   "first_seen": 1796682599462,
-   "customers": 1,
-   "start": 1796682599462,
-   "cause": null,
-   "last_seen": 1796688622386,
-   "cleared": 1796689220413
   }
  ],
  "sources": {
@@ -525,20 +497,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796775616935,
+   "last_ok": 1796776220549,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796775616935
+   "last_ok": 1796776220549
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796775616935,
+   "last_ok": 1796776220549,
    "last_error": 1796560818055
   },
   "gapower": {
@@ -546,11 +518,10 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796775616935
+   "last_ok": 1796776220549
   }
  },
  "skipped": {
-  "gapower:34.0024,-83.9043": 1796689220413,
   "gapower:33.5968,-83.4908": 1796691015887,
   "gapower:34.3131,-83.8247": 1796706621567,
   "gapower:34.1852,-83.9313": 1796733029130,
