@@ -1,5 +1,5 @@
 {
- "checked": 1796859020261,
+ "checked": 1796859619329,
  "outages": [
   {
    "key": "jackson:608560",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796858580000,
    "cause": null,
-   "last_seen": 1796859020261,
+   "last_seen": 1796859619329,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 2,
    "start": 1796856646000,
    "cause": null,
-   "last_seen": 1796859020261,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1210856",
-   "utility": "Walton EMC",
-   "lat": 33.793041611257074,
-   "lon": -83.59527113928395,
-   "county": "Walton",
-   "location": "Old Good Hope Road near Good Hope (30655)",
-   "first_seen": 1796853018264,
-   "customers": 1,
-   "start": 1796853018264,
-   "cause": null,
-   "last_seen": 1796859020261,
+   "last_seen": 1796859619329,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 4,
    "start": 1796852416405,
    "cause": null,
-   "last_seen": 1796859020261,
+   "last_seen": 1796859619329,
    "cleared": null
   },
   {
@@ -70,6 +56,20 @@
    "cause": null,
    "last_seen": 1796855420791,
    "cleared": 1796856015898
+  },
+  {
+   "key": "walton:C1210856",
+   "utility": "Walton EMC",
+   "lat": 33.793041611257074,
+   "lon": -83.59527113928395,
+   "county": "Walton",
+   "location": "Old Good Hope Road near Good Hope (30655)",
+   "first_seen": 1796853018264,
+   "customers": 1,
+   "start": 1796853018264,
+   "cause": null,
+   "last_seen": 1796859020261,
+   "cleared": 1796859619329
   },
   {
    "key": "walton:C1210855",
@@ -854,20 +854,6 @@
    "cause": null,
    "last_seen": 1796793614975,
    "cleared": 1796794219153
-  },
-  {
-   "key": "jackson:608466",
-   "utility": "Jackson EMC",
-   "lat": 34.022845267087305,
-   "lon": -83.38370877504025,
-   "county": "Clarke",
-   "location": "Rocky Drive near Athens (30607)",
-   "first_seen": 1796761700734,
-   "customers": 5,
-   "start": 1796761222000,
-   "cause": "Planned",
-   "last_seen": 1796772015111,
-   "cleared": 1796772620579
   }
  ],
  "sources": {
@@ -875,20 +861,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796859020261,
+   "last_ok": 1796859619329,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796859020261
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796859619329
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796859020261,
+   "last_ok": 1796859619329,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -896,7 +882,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796859020261
+   "last_ok": 1796859619329
   }
  },
  "skipped": {
