@@ -1,20 +1,6 @@
 {
- "checked": 1796855420791,
+ "checked": 1796856015898,
  "outages": [
-  {
-   "key": "jackson:608559",
-   "utility": "Jackson EMC",
-   "lat": 34.140474856696656,
-   "lon": -83.71247420276806,
-   "county": "Jackson",
-   "location": "Settlers Pointe (30567)",
-   "first_seen": 1796855420791,
-   "customers": 1,
-   "start": 1796854920982,
-   "cause": null,
-   "last_seen": 1796855420791,
-   "cleared": null
-  },
   {
    "key": "walton:C1210856",
    "utility": "Walton EMC",
@@ -26,7 +12,7 @@
    "customers": 1,
    "start": 1796853018264,
    "cause": null,
-   "last_seen": 1796855420791,
+   "last_seen": 1796856015898,
    "cleared": null
   },
   {
@@ -40,8 +26,22 @@
    "customers": 4,
    "start": 1796852416405,
    "cause": null,
-   "last_seen": 1796855420791,
+   "last_seen": 1796856015898,
    "cleared": null
+  },
+  {
+   "key": "jackson:608559",
+   "utility": "Jackson EMC",
+   "lat": 34.140474856696656,
+   "lon": -83.71247420276806,
+   "county": "Jackson",
+   "location": "Settlers Pointe (30567)",
+   "first_seen": 1796855420791,
+   "customers": 1,
+   "start": 1796854920982,
+   "cause": null,
+   "last_seen": 1796855420791,
+   "cleared": 1796856015898
   },
   {
    "key": "walton:C1210855",
@@ -860,21 +860,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796855420791,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796856015898,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796855420791
+   "last_ok": 1796856015898
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796855420791,
+   "last_ok": 1796856015898,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -882,7 +882,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796855420791
+   "last_ok": 1796856015898
   }
  },
  "skipped": {
