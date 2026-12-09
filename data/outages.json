@@ -1,5 +1,5 @@
 {
- "checked": 1796847616909,
+ "checked": 1796848220928,
  "outages": [
   {
    "key": "jackson:608549",
@@ -12,49 +12,7 @@
    "customers": 17,
    "start": 1796847050000,
    "cause": null,
-   "last_seen": 1796847616909,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1210845",
-   "utility": "Walton EMC",
-   "lat": 33.87458715636703,
-   "lon": -83.70727320523775,
-   "county": "Walton",
-   "location": "Daniel Cemetery Road near Campton (30656)",
-   "first_seen": 1796844620396,
-   "customers": 1,
-   "start": 1796844620396,
-   "cause": null,
-   "last_seen": 1796847616909,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1200,-83.5773",
-   "utility": "Georgia Power",
-   "lat": 34.12005,
-   "lon": -83.57734,
-   "county": "Jackson",
-   "location": "Hill Street near Jefferson (30549)",
-   "first_seen": 1796844620396,
-   "customers": 4,
-   "start": 1796844620396,
-   "cause": null,
-   "last_seen": 1796847616909,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1292,-83.5902",
-   "utility": "Georgia Power",
-   "lat": 34.12925,
-   "lon": -83.59018,
-   "county": "Jackson",
-   "location": "Monte Lane near Jefferson (30549)",
-   "first_seen": 1796841021746,
-   "customers": 4,
-   "start": 1796841021746,
-   "cause": null,
-   "last_seen": 1796847616909,
+   "last_seen": 1796848220928,
    "cleared": null
   },
   {
@@ -84,6 +42,48 @@
    "cause": null,
    "last_seen": 1796846424490,
    "cleared": 1796847017824
+  },
+  {
+   "key": "walton:C1210845",
+   "utility": "Walton EMC",
+   "lat": 33.87458715636703,
+   "lon": -83.70727320523775,
+   "county": "Walton",
+   "location": "Daniel Cemetery Road near Campton (30656)",
+   "first_seen": 1796844620396,
+   "customers": 1,
+   "start": 1796844620396,
+   "cause": null,
+   "last_seen": 1796847616909,
+   "cleared": 1796848220928
+  },
+  {
+   "key": "gapower:34.1200,-83.5773",
+   "utility": "Georgia Power",
+   "lat": 34.12005,
+   "lon": -83.57734,
+   "county": "Jackson",
+   "location": "Hill Street near Jefferson (30549)",
+   "first_seen": 1796844620396,
+   "customers": 4,
+   "start": 1796844620396,
+   "cause": null,
+   "last_seen": 1796847616909,
+   "cleared": 1796848220928
+  },
+  {
+   "key": "gapower:34.1292,-83.5902",
+   "utility": "Georgia Power",
+   "lat": 34.12925,
+   "lon": -83.59018,
+   "county": "Jackson",
+   "location": "Monte Lane near Jefferson (30549)",
+   "first_seen": 1796841021746,
+   "customers": 4,
+   "start": 1796841021746,
+   "cause": null,
+   "last_seen": 1796847616909,
+   "cleared": 1796848220928
   },
   {
    "key": "gapower:33.6672,-83.1770",
@@ -777,28 +777,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796847616909,
+   "last_ok": 1796848220928,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796847616909
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796848220928
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796847616909,
+   "last_ok": 1796848220928,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796847616909
+   "last_ok": 1796848220928
   }
  },
  "skipped": {
@@ -822,6 +822,7 @@
   "gapower:33.5184,-83.2850": 1796842825908,
   "gapower:34.0108,-83.6999": 1796846424490,
   "gapower:34.3123,-83.8234": 1796846424490,
-  "gapower:34.3215,-83.8480": 1796847017824
+  "gapower:34.3215,-83.8480": 1796847017824,
+  "gapower:33.9969,-83.7095": 1796848220928
  }
 }
