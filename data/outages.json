@@ -1,5 +1,5 @@
 {
- "checked": 1796848817070,
+ "checked": 1796849423340,
  "outages": [
   {
    "key": "jackson:608549",
@@ -12,7 +12,7 @@
    "customers": 17,
    "start": 1796847050000,
    "cause": null,
-   "last_seen": 1796848817070,
+   "last_seen": 1796849423340,
    "cleared": null
   },
   {
@@ -756,20 +756,6 @@
    "cause": null,
    "last_seen": 1796765423967,
    "cleared": 1796766016996
-  },
-  {
-   "key": "walton:C1210777",
-   "utility": "Walton EMC",
-   "lat": 33.75077480875049,
-   "lon": -83.89626551893151,
-   "county": "Walton",
-   "location": "Kent Rock Estates North (30053)",
-   "first_seen": 1796756426034,
-   "customers": 1,
-   "start": 1796756426034,
-   "cause": null,
-   "last_seen": 1796762416352,
-   "cleared": 1796763016873
   }
  ],
  "sources": {
@@ -777,20 +763,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796848817070,
+   "last_ok": 1796849423340,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796848817070
+   "last_ok": 1796849423340
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796848817070,
+   "last_ok": 1796849423340,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -798,7 +784,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796848817070
+   "last_ok": 1796849423340
   }
  },
  "skipped": {
@@ -823,6 +809,7 @@
   "gapower:34.0108,-83.6999": 1796846424490,
   "gapower:34.3123,-83.8234": 1796846424490,
   "gapower:34.3215,-83.8480": 1796847017824,
-  "gapower:33.9969,-83.7095": 1796848220928
+  "gapower:33.9969,-83.7095": 1796848220928,
+  "walton:C1210847": 1796849423340
  }
 }
