@@ -1,5 +1,5 @@
 {
- "checked": 1796832029039,
+ "checked": 1796832618522,
  "outages": [
   {
    "key": "walton:C1210839",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796831416629,
    "cause": null,
-   "last_seen": 1796832029039,
+   "last_seen": 1796832618522,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 6,
    "start": 1796830822612,
    "cause": null,
-   "last_seen": 1796832029039,
+   "last_seen": 1796832618522,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1796830822612,
    "cause": null,
-   "last_seen": 1796832029039,
+   "last_seen": 1796832618522,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 6,
    "start": 1796830224468,
    "cause": null,
-   "last_seen": 1796832029039,
+   "last_seen": 1796832618522,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1796829620487,
    "cause": null,
-   "last_seen": 1796832029039,
+   "last_seen": 1796832618522,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1796829620487,
    "cause": null,
-   "last_seen": 1796832029039,
+   "last_seen": 1796832618522,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 2,
    "start": 1796829423000,
    "cause": null,
-   "last_seen": 1796832029039,
+   "last_seen": 1796832618522,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1796824828970,
    "cause": null,
-   "last_seen": 1796832029039,
+   "last_seen": 1796832618522,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 4,
    "start": 1796823021054,
    "cause": null,
-   "last_seen": 1796832029039,
+   "last_seen": 1796832618522,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 4,
    "start": 1796820017688,
    "cause": null,
-   "last_seen": 1796832029039,
+   "last_seen": 1796832618522,
    "cleared": null
   },
   {
@@ -870,20 +870,6 @@
    "cleared": 1796747422757
   },
   {
-   "key": "jackson:608406",
-   "utility": "Jackson EMC",
-   "lat": 34.15874819118614,
-   "lon": -83.21397210208224,
-   "county": "Madison",
-   "location": "Hill Lake Road (30633)",
-   "first_seen": 1796739016708,
-   "customers": 1,
-   "start": 1796737807000,
-   "cause": "Planned",
-   "last_seen": 1796745627504,
-   "cleared": 1796746217305
-  },
-  {
    "key": "jackson:608401",
    "utility": "Jackson EMC",
    "lat": 34.02091689494341,
@@ -903,20 +889,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796832029039,
+   "last_ok": 1796832618522,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796832029039
+   "last_ok": 1796832618522
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796832029039,
+   "last_ok": 1796832618522,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -924,7 +910,7 @@
    "state": "ok",
    "message": "8 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796832029039
+   "last_ok": 1796832618522
   }
  },
  "skipped": {
