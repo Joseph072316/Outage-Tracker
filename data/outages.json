@@ -1,5 +1,5 @@
 {
- "checked": 1796835628598,
+ "checked": 1796836216879,
  "outages": [
   {
    "key": "jackson:608515",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796835053598,
    "cause": null,
-   "last_seen": 1796835628598,
+   "last_seen": 1796836216879,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796835017332,
    "cause": null,
-   "last_seen": 1796835628598,
+   "last_seen": 1796836216879,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 6,
    "start": 1796830224468,
    "cause": null,
-   "last_seen": 1796835628598,
+   "last_seen": 1796836216879,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796829620487,
    "cause": null,
-   "last_seen": 1796835628598,
+   "last_seen": 1796836216879,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1796829620487,
    "cause": null,
-   "last_seen": 1796835628598,
+   "last_seen": 1796836216879,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 2,
    "start": 1796829423000,
    "cause": null,
-   "last_seen": 1796835628598,
+   "last_seen": 1796836216879,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1796823021054,
    "cause": null,
-   "last_seen": 1796835628598,
+   "last_seen": 1796836216879,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1796820017688,
    "cause": null,
-   "last_seen": 1796835628598,
+   "last_seen": 1796836216879,
    "cleared": null
   },
   {
@@ -786,34 +786,6 @@
    "cleared": 1796751601185
   },
   {
-   "key": "jackson:608412",
-   "utility": "Jackson EMC",
-   "lat": 34.15333648462651,
-   "lon": -83.50167553816723,
-   "county": "Jackson",
-   "location": "South Apple Valley Road near Apple Valley (30529)",
-   "first_seen": 1796741418603,
-   "customers": 1,
-   "start": 1796741003000,
-   "cause": "Planned",
-   "last_seen": 1796749225559,
-   "cleared": 1796749816417
-  },
-  {
-   "key": "rayle:2026-12-08-0063",
-   "utility": "Rayle EMC",
-   "lat": 33.99950388144071,
-   "lon": -83.01268326927726,
-   "county": "Oglethorpe",
-   "location": "Turner Hill Road near Point Peter (30627)",
-   "first_seen": 1796741306718,
-   "customers": 1,
-   "start": 1796740847000,
-   "cause": null,
-   "last_seen": 1796749225559,
-   "cleared": 1796749816417
-  },
-  {
    "key": "gapower:33.6608,-83.7083",
    "utility": "Georgia Power",
    "lat": 33.66078,
@@ -854,20 +826,6 @@
    "cause": null,
    "last_seen": 1796751024598,
    "cleared": 1796751601185
-  },
-  {
-   "key": "jackson:608401",
-   "utility": "Jackson EMC",
-   "lat": 34.02091689494341,
-   "lon": -83.3864306703515,
-   "county": "Clarke",
-   "location": "Rocky Drive near Athens (30607)",
-   "first_seen": 1796737596970,
-   "customers": 7,
-   "start": 1796736752000,
-   "cause": "Planned",
-   "last_seen": 1796749225559,
-   "cleared": 1796749816417
   }
  ],
  "sources": {
@@ -875,20 +833,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796835628598,
+   "last_ok": 1796836216879,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796835628598
+   "last_ok": 1796836216879
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796835628598,
+   "last_ok": 1796836216879,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -896,7 +854,7 @@
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796835628598
+   "last_ok": 1796836216879
   }
  },
  "skipped": {
