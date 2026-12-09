@@ -1,6 +1,146 @@
 {
- "checked": 1796817015749,
+ "checked": 1796817629467,
  "outages": [
+  {
+   "key": "rayle:2026-12-09-0080",
+   "utility": "Rayle EMC",
+   "lat": 33.88940022850193,
+   "lon": -83.1937724171669,
+   "county": "Oglethorpe",
+   "location": "Watkinsville Road (30630)",
+   "first_seen": 1796817629467,
+   "customers": 1,
+   "start": 1796817300000,
+   "cause": null,
+   "last_seen": 1796817629467,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-09-0081",
+   "utility": "Rayle EMC",
+   "lat": 33.89012025548814,
+   "lon": -83.19346907724182,
+   "county": "Oglethorpe",
+   "location": "Athens Road near Crawford (30630)",
+   "first_seen": 1796817629467,
+   "customers": 3,
+   "start": 1796817300000,
+   "cause": null,
+   "last_seen": 1796817629467,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-09-0077",
+   "utility": "Rayle EMC",
+   "lat": 33.887131513056474,
+   "lon": -83.19552696057971,
+   "county": "Oglethorpe",
+   "location": "Wolfskin Road (30619)",
+   "first_seen": 1796817629467,
+   "customers": 3,
+   "start": 1796817060000,
+   "cause": null,
+   "last_seen": 1796817629467,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-09-0076",
+   "utility": "Rayle EMC",
+   "lat": 33.8908448020757,
+   "lon": -83.20411176373919,
+   "county": "Oglethorpe",
+   "location": "Pope Station Drive (30619)",
+   "first_seen": 1796817629467,
+   "customers": 2,
+   "start": 1796817000000,
+   "cause": null,
+   "last_seen": 1796817629467,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-09-0078",
+   "utility": "Rayle EMC",
+   "lat": 33.88690715437241,
+   "lon": -83.16938811229593,
+   "county": "Oglethorpe",
+   "location": "ZIP 30630",
+   "first_seen": 1796817629467,
+   "customers": 2,
+   "start": 1796817000000,
+   "cause": null,
+   "last_seen": 1796817629467,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-09-0074",
+   "utility": "Rayle EMC",
+   "lat": 33.884834056589995,
+   "lon": -83.19991809605672,
+   "county": "Oglethorpe",
+   "location": "Wolfskin Road (30619)",
+   "first_seen": 1796817629467,
+   "customers": 2,
+   "start": 1796816997000,
+   "cause": null,
+   "last_seen": 1796817629467,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-09-0075",
+   "utility": "Rayle EMC",
+   "lat": 33.889312569349286,
+   "lon": -83.20063214173571,
+   "county": "Oglethorpe",
+   "location": "Pope Station Drive (30619)",
+   "first_seen": 1796817629467,
+   "customers": 2,
+   "start": 1796816991000,
+   "cause": null,
+   "last_seen": 1796817629467,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-09-0072",
+   "utility": "Rayle EMC",
+   "lat": 33.8909828847384,
+   "lon": -83.21368064113483,
+   "county": "Oglethorpe",
+   "location": "Athens Road near Crawford (30630)",
+   "first_seen": 1796817629467,
+   "customers": 2,
+   "start": 1796816880000,
+   "cause": null,
+   "last_seen": 1796817629467,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-09-0073",
+   "utility": "Rayle EMC",
+   "lat": 33.888019141881,
+   "lon": -83.17046890034372,
+   "county": "Oglethorpe",
+   "location": "Smokey Place (30630)",
+   "first_seen": 1796817629467,
+   "customers": 1,
+   "start": 1796816820000,
+   "cause": null,
+   "last_seen": 1796817629467,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-09-0079",
+   "utility": "Rayle EMC",
+   "lat": 33.88683256664149,
+   "lon": -83.17424446380113,
+   "county": "Oglethorpe",
+   "location": "Athens Road near Crawford (30630)",
+   "first_seen": 1796817629467,
+   "customers": 1,
+   "start": 1796816820000,
+   "cause": null,
+   "last_seen": 1796817629467,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-09-0071",
    "utility": "Rayle EMC",
@@ -12,7 +152,7 @@
    "customers": 3,
    "start": 1796816640000,
    "cause": null,
-   "last_seen": 1796817015749,
+   "last_seen": 1796817629467,
    "cleared": null
   },
   {
@@ -26,7 +166,7 @@
    "customers": 1,
    "start": 1796816619571,
    "cause": null,
-   "last_seen": 1796817015749,
+   "last_seen": 1796817629467,
    "cleared": null
   },
   {
@@ -40,7 +180,7 @@
    "customers": 1,
    "start": 1796816520000,
    "cause": null,
-   "last_seen": 1796817015749,
+   "last_seen": 1796817629467,
    "cleared": null
   },
   {
@@ -511,20 +651,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796817015749,
+   "last_ok": 1796817629467,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796817015749
+   "last_ok": 1796817629467
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796817015749,
+   "message": "12 outage(s) in your counties",
+   "last_ok": 1796817629467,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -532,7 +672,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796817015749
+   "last_ok": 1796817629467
   }
  },
  "skipped": {
