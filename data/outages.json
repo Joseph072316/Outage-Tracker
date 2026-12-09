@@ -1,6 +1,20 @@
 {
- "checked": 1796835017332,
+ "checked": 1796835628598,
  "outages": [
+  {
+   "key": "jackson:608515",
+   "utility": "Jackson EMC",
+   "lat": 34.14644497722331,
+   "lon": -83.33912538748318,
+   "county": "Madison",
+   "location": null,
+   "first_seen": 1796835628598,
+   "customers": 1,
+   "start": 1796835053598,
+   "cause": null,
+   "last_seen": 1796835628598,
+   "cleared": null
+  },
   {
    "key": "gapower:34.1191,-83.5614",
    "utility": "Georgia Power",
@@ -12,21 +26,7 @@
    "customers": 4,
    "start": 1796835017332,
    "cause": null,
-   "last_seen": 1796835017332,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1284,-83.5888",
-   "utility": "Georgia Power",
-   "lat": 34.12838,
-   "lon": -83.58875,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1796830822612,
-   "customers": 4,
-   "start": 1796830822612,
-   "cause": null,
-   "last_seen": 1796835017332,
+   "last_seen": 1796835628598,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 6,
    "start": 1796830224468,
    "cause": null,
-   "last_seen": 1796835017332,
+   "last_seen": 1796835628598,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796829620487,
    "cause": null,
-   "last_seen": 1796835017332,
+   "last_seen": 1796835628598,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1796829620487,
    "cause": null,
-   "last_seen": 1796835017332,
+   "last_seen": 1796835628598,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 2,
    "start": 1796829423000,
    "cause": null,
-   "last_seen": 1796835017332,
+   "last_seen": 1796835628598,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1796823021054,
    "cause": null,
-   "last_seen": 1796835017332,
+   "last_seen": 1796835628598,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1796820017688,
    "cause": null,
-   "last_seen": 1796835017332,
+   "last_seen": 1796835628598,
    "cleared": null
   },
   {
@@ -140,6 +140,20 @@
    "cause": null,
    "last_seen": 1796834417035,
    "cleared": 1796835017332
+  },
+  {
+   "key": "gapower:34.1284,-83.5888",
+   "utility": "Georgia Power",
+   "lat": 34.12838,
+   "lon": -83.58875,
+   "county": "Jackson",
+   "location": "Holders Siding Road near Jefferson (30549)",
+   "first_seen": 1796830822612,
+   "customers": 4,
+   "start": 1796830822612,
+   "cause": null,
+   "last_seen": 1796835017332,
+   "cleared": 1796835628598
   },
   {
    "key": "gapower:34.1263,-83.5854",
@@ -730,20 +744,6 @@
    "cleared": 1796750417008
   },
   {
-   "key": "rayle:2026-12-08-0064",
-   "utility": "Rayle EMC",
-   "lat": 33.93569514439591,
-   "lon": -83.14914448467948,
-   "county": "Oglethorpe",
-   "location": "Onnie Colquitt Road (30630)",
-   "first_seen": 1796743217224,
-   "customers": 3,
-   "start": 1796742550000,
-   "cause": null,
-   "last_seen": 1796748615425,
-   "cleared": 1796749225559
-  },
-  {
    "key": "gapower:33.9356,-83.3790",
    "utility": "Georgia Power",
    "lat": 33.93564,
@@ -874,29 +874,29 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796835017332,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796835628598,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796835017332
+   "last_ok": 1796835628598
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796835017332,
+   "last_ok": 1796835628598,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
+   "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796835017332
+   "last_ok": 1796835628598
   }
  },
  "skipped": {
