@@ -1,6 +1,48 @@
 {
- "checked": 1796816418596,
+ "checked": 1796817015749,
  "outages": [
+  {
+   "key": "rayle:2026-12-09-0071",
+   "utility": "Rayle EMC",
+   "lat": 33.88725354068583,
+   "lon": -83.1973238160214,
+   "county": "Oglethorpe",
+   "location": "Wolfskin Road (30619)",
+   "first_seen": 1796817015749,
+   "customers": 3,
+   "start": 1796816640000,
+   "cause": null,
+   "last_seen": 1796817015749,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608490",
+   "utility": "Jackson EMC",
+   "lat": 34.179856477961906,
+   "lon": -83.64440885368086,
+   "county": "Jackson",
+   "location": "Wayne Poultry Road (30567)",
+   "first_seen": 1796817015749,
+   "customers": 1,
+   "start": 1796816619571,
+   "cause": null,
+   "last_seen": 1796817015749,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-09-0070",
+   "utility": "Rayle EMC",
+   "lat": 33.88990466259883,
+   "lon": -83.18996438598244,
+   "county": "Oglethorpe",
+   "location": "Athens Road near Crawford (30630)",
+   "first_seen": 1796817015749,
+   "customers": 1,
+   "start": 1796816520000,
+   "cause": null,
+   "last_seen": 1796817015749,
+   "cleared": null
+  },
   {
    "key": "walton:C1210824",
    "utility": "Walton EMC",
@@ -468,21 +510,21 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796816418596,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796817015749,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796816418596
+   "last_ok": 1796817015749
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796816418596,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796817015749,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -490,7 +532,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796816418596
+   "last_ok": 1796817015749
   }
  },
  "skipped": {
