@@ -1,5 +1,5 @@
 {
- "checked": 1796833217083,
+ "checked": 1796833277739,
  "outages": [
   {
    "key": "walton:C1210839",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796831416629,
    "cause": null,
-   "last_seen": 1796833217083,
+   "last_seen": 1796833277739,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 6,
    "start": 1796830822612,
    "cause": null,
-   "last_seen": 1796833217083,
+   "last_seen": 1796833277739,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1796830822612,
    "cause": null,
-   "last_seen": 1796833217083,
+   "last_seen": 1796833277739,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 6,
    "start": 1796830224468,
    "cause": null,
-   "last_seen": 1796833217083,
+   "last_seen": 1796833277739,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1796829620487,
    "cause": null,
-   "last_seen": 1796833217083,
+   "last_seen": 1796833277739,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1796829620487,
    "cause": null,
-   "last_seen": 1796833217083,
+   "last_seen": 1796833277739,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 2,
    "start": 1796829423000,
    "cause": null,
-   "last_seen": 1796833217083,
+   "last_seen": 1796833277739,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1796824828970,
    "cause": null,
-   "last_seen": 1796833217083,
+   "last_seen": 1796833277739,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 4,
    "start": 1796823021054,
    "cause": null,
-   "last_seen": 1796833217083,
+   "last_seen": 1796833277739,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 4,
    "start": 1796820017688,
    "cause": null,
-   "last_seen": 1796833217083,
+   "last_seen": 1796833277739,
    "cleared": null
   },
   {
@@ -800,20 +800,6 @@
    "cleared": 1796749816417
   },
   {
-   "key": "gapower:34.0739,-83.5454",
-   "utility": "Georgia Power",
-   "lat": 34.07388,
-   "lon": -83.54539,
-   "county": "Jackson",
-   "location": "White Oak Trail near Arcade (30549)",
-   "first_seen": 1796740816906,
-   "customers": 4,
-   "start": 1796740816906,
-   "cause": null,
-   "last_seen": 1796746217305,
-   "cleared": 1796746817775
-  },
-  {
    "key": "gapower:33.6608,-83.7083",
    "utility": "Georgia Power",
    "lat": 33.66078,
@@ -889,20 +875,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796833217083,
+   "last_ok": 1796833277739,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796833217083
+   "last_ok": 1796833277739
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796833217083,
+   "last_ok": 1796833277739,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -910,7 +896,7 @@
    "state": "ok",
    "message": "8 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796833217083
+   "last_ok": 1796833277739
   }
  },
  "skipped": {
