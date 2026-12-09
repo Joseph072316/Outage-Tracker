@@ -1,6 +1,62 @@
 {
- "checked": 1796829017262,
+ "checked": 1796829620487,
  "outages": [
+  {
+   "key": "walton:C1210837",
+   "utility": "Walton EMC",
+   "lat": 33.81988046296794,
+   "lon": -83.30903075558298,
+   "county": "Oconee",
+   "location": "Flat Rock Loop near Pioneer Woods (30677)",
+   "first_seen": 1796829620487,
+   "customers": 1,
+   "start": 1796829620487,
+   "cause": null,
+   "last_seen": 1796829620487,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6604,-83.7110",
+   "utility": "Georgia Power",
+   "lat": 33.66037,
+   "lon": -83.71104,
+   "county": "Walton",
+   "location": "A P Henderson Drive near Social Circle (30025)",
+   "first_seen": 1796829620487,
+   "customers": 4,
+   "start": 1796829620487,
+   "cause": null,
+   "last_seen": 1796829620487,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6555,-83.7120",
+   "utility": "Georgia Power",
+   "lat": 33.65545,
+   "lon": -83.71196,
+   "county": "Walton",
+   "location": "Sweet Gum Street near Social Circle (30025)",
+   "first_seen": 1796829620487,
+   "customers": 4,
+   "start": 1796829620487,
+   "cause": null,
+   "last_seen": 1796829620487,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-09-0085",
+   "utility": "Rayle EMC",
+   "lat": 33.47745174500201,
+   "lon": -83.16964260744605,
+   "county": "Unknown",
+   "location": null,
+   "first_seen": 1796829620487,
+   "customers": 2,
+   "start": 1796829423000,
+   "cause": null,
+   "last_seen": 1796829620487,
+   "cleared": null
+  },
   {
    "key": "gapower:33.4978,-83.3152",
    "utility": "Georgia Power",
@@ -12,7 +68,7 @@
    "customers": 4,
    "start": 1796829017262,
    "cause": null,
-   "last_seen": 1796829017262,
+   "last_seen": 1796829620487,
    "cleared": null
   },
   {
@@ -26,7 +82,7 @@
    "customers": 4,
    "start": 1796826622850,
    "cause": null,
-   "last_seen": 1796829017262,
+   "last_seen": 1796829620487,
    "cleared": null
   },
   {
@@ -40,7 +96,49 @@
    "customers": 4,
    "start": 1796824828970,
    "cause": null,
-   "last_seen": 1796829017262,
+   "last_seen": 1796829620487,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1078,-83.6099",
+   "utility": "Georgia Power",
+   "lat": 34.10785,
+   "lon": -83.60992,
+   "county": "Jackson",
+   "location": "Gadwall Circle near Jefferson (30549)",
+   "first_seen": 1796823618582,
+   "customers": 4,
+   "start": 1796823618582,
+   "cause": null,
+   "last_seen": 1796829620487,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9548,-83.4045",
+   "utility": "Georgia Power",
+   "lat": 33.95484,
+   "lon": -83.40447,
+   "county": "Clarke",
+   "location": "Holman Avenue near Athens (30606)",
+   "first_seen": 1796823021054,
+   "customers": 4,
+   "start": 1796823021054,
+   "cause": null,
+   "last_seen": 1796829620487,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8373,-83.9019",
+   "utility": "Georgia Power",
+   "lat": 33.83732,
+   "lon": -83.90192,
+   "county": "Walton",
+   "location": "Magnolia Street near Loganville (30502)",
+   "first_seen": 1796820017688,
+   "customers": 4,
+   "start": 1796820017688,
+   "cause": null,
+   "last_seen": 1796829620487,
    "cleared": null
   },
   {
@@ -55,49 +153,7 @@
    "start": 1796824569000,
    "cause": null,
    "last_seen": 1796829017262,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1078,-83.6099",
-   "utility": "Georgia Power",
-   "lat": 34.10785,
-   "lon": -83.60992,
-   "county": "Jackson",
-   "location": "Gadwall Circle near Jefferson (30549)",
-   "first_seen": 1796823618582,
-   "customers": 4,
-   "start": 1796823618582,
-   "cause": null,
-   "last_seen": 1796829017262,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9548,-83.4045",
-   "utility": "Georgia Power",
-   "lat": 33.95484,
-   "lon": -83.40447,
-   "county": "Clarke",
-   "location": "Holman Avenue near Athens (30606)",
-   "first_seen": 1796823021054,
-   "customers": 4,
-   "start": 1796823021054,
-   "cause": null,
-   "last_seen": 1796829017262,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8373,-83.9019",
-   "utility": "Georgia Power",
-   "lat": 33.83732,
-   "lon": -83.90192,
-   "county": "Walton",
-   "location": "Magnolia Street near Loganville (30502)",
-   "first_seen": 1796820017688,
-   "customers": 4,
-   "start": 1796820017688,
-   "cause": null,
-   "last_seen": 1796829017262,
-   "cleared": null
+   "cleared": 1796829620487
   },
   {
    "key": "rayle:2026-12-09-0084",
@@ -702,20 +758,6 @@
    "cleared": 1796746817775
   },
   {
-   "key": "gapower:34.2508,-83.5539",
-   "utility": "Georgia Power",
-   "lat": 34.25085,
-   "lon": -83.55392,
-   "county": "Jackson",
-   "location": "Banks Street near Maysville (30558)",
-   "first_seen": 1796740816906,
-   "customers": 78,
-   "start": 1796740816906,
-   "cause": null,
-   "last_seen": 1796742622677,
-   "cleared": 1796743217224
-  },
-  {
    "key": "gapower:33.6608,-83.7083",
    "utility": "Georgia Power",
    "lat": 33.66078,
@@ -804,35 +846,32 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796829017262,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796829620487,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796829017262
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796829620487
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796829017262,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796829620487,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
+   "message": "8 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796829017262
+   "last_ok": 1796829620487
   }
  },
  "skipped": {
-  "gapower:34.0072,-83.7514": 1796742622677,
-  "gapower:34.1850,-83.9296": 1796743217224,
-  "gapower:34.3347,-83.8052": 1796743217224,
   "gapower:33.6036,-83.3777": 1796744418621,
   "gapower:33.9971,-83.8796": 1796744418621,
   "gapower:34.0018,-83.7532": 1796744418621,
@@ -849,6 +888,9 @@
   "gapower:34.2823,-83.1475": 1796816418596,
   "gapower:33.4393,-83.6342": 1796821229675,
   "gapower:33.6024,-83.3523": 1796825415916,
-  "gapower:33.8563,-83.9067": 1796826622850
+  "gapower:33.8563,-83.9067": 1796826622850,
+  "gapower:34.3205,-83.8390": 1796829620487,
+  "gapower:34.3311,-83.7976": 1796829620487,
+  "gapower:34.3276,-83.8014": 1796829620487
  }
 }
