@@ -1,6 +1,20 @@
 {
- "checked": 1796846130326,
+ "checked": 1796846424490,
  "outages": [
+  {
+   "key": "gapower:33.9489,-83.3888",
+   "utility": "Georgia Power",
+   "lat": 33.94893,
+   "lon": -83.38876,
+   "county": "Clarke",
+   "location": "Baxter Street near Athens (30606)",
+   "first_seen": 1796846424490,
+   "customers": 4,
+   "start": 1796846424490,
+   "cause": null,
+   "last_seen": 1796846424490,
+   "cleared": null
+  },
   {
    "key": "gapower:34.1029,-83.5671",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796845217605,
    "cause": null,
-   "last_seen": 1796846130326,
+   "last_seen": 1796846424490,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1796844620396,
    "cause": null,
-   "last_seen": 1796846130326,
+   "last_seen": 1796846424490,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1796844620396,
    "cause": null,
-   "last_seen": 1796846130326,
+   "last_seen": 1796846424490,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1796841021746,
    "cause": null,
-   "last_seen": 1796846130326,
+   "last_seen": 1796846424490,
    "cleared": null
   },
   {
@@ -763,28 +777,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796846130326,
+   "last_ok": 1796846424490,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796846130326
+   "last_ok": 1796846424490
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796846130326,
+   "last_ok": 1796846424490,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796846130326
+   "last_ok": 1796846424490
   }
  },
  "skipped": {
@@ -806,6 +820,8 @@
   "gapower:33.8887,-83.9258": 1796837421900,
   "gapower:33.9031,-83.9342": 1796838017399,
   "walton:C1210844": 1796841617193,
-  "gapower:33.5184,-83.2850": 1796842825908
+  "gapower:33.5184,-83.2850": 1796842825908,
+  "gapower:34.0108,-83.6999": 1796846424490,
+  "gapower:34.3123,-83.8234": 1796846424490
  }
 }
