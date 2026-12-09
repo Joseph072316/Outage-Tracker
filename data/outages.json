@@ -1,6 +1,20 @@
 {
- "checked": 1796829620487,
+ "checked": 1796830224468,
  "outages": [
+  {
+   "key": "gapower:33.9189,-83.3767",
+   "utility": "Georgia Power",
+   "lat": 33.91887,
+   "lon": -83.37674,
+   "county": "Clarke",
+   "location": "Milledge Place near Athens (30605)",
+   "first_seen": 1796830224468,
+   "customers": 6,
+   "start": 1796830224468,
+   "cause": null,
+   "last_seen": 1796830224468,
+   "cleared": null
+  },
   {
    "key": "walton:C1210837",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796829620487,
    "cause": null,
-   "last_seen": 1796829620487,
+   "last_seen": 1796830224468,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796829620487,
    "cause": null,
-   "last_seen": 1796829620487,
+   "last_seen": 1796830224468,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1796829620487,
    "cause": null,
-   "last_seen": 1796829620487,
+   "last_seen": 1796830224468,
    "cleared": null
   },
   {
@@ -54,7 +68,77 @@
    "customers": 2,
    "start": 1796829423000,
    "cause": null,
-   "last_seen": 1796829620487,
+   "last_seen": 1796830224468,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6619,-83.6980",
+   "utility": "Georgia Power",
+   "lat": 33.66186,
+   "lon": -83.698,
+   "county": "Walton",
+   "location": "Fairplay Drive near Social Circle (30025)",
+   "first_seen": 1796826622850,
+   "customers": 4,
+   "start": 1796826622850,
+   "cause": null,
+   "last_seen": 1796830224468,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9283,-83.3218",
+   "utility": "Georgia Power",
+   "lat": 33.9283,
+   "lon": -83.32183,
+   "county": "Clarke",
+   "location": "Broomsedge Trail near Athens (30605)",
+   "first_seen": 1796824828970,
+   "customers": 4,
+   "start": 1796824828970,
+   "cause": null,
+   "last_seen": 1796830224468,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1078,-83.6099",
+   "utility": "Georgia Power",
+   "lat": 34.10785,
+   "lon": -83.60992,
+   "county": "Jackson",
+   "location": "Gadwall Circle near Jefferson (30549)",
+   "first_seen": 1796823618582,
+   "customers": 4,
+   "start": 1796823618582,
+   "cause": null,
+   "last_seen": 1796830224468,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9548,-83.4045",
+   "utility": "Georgia Power",
+   "lat": 33.95484,
+   "lon": -83.40447,
+   "county": "Clarke",
+   "location": "Holman Avenue near Athens (30606)",
+   "first_seen": 1796823021054,
+   "customers": 4,
+   "start": 1796823021054,
+   "cause": null,
+   "last_seen": 1796830224468,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8373,-83.9019",
+   "utility": "Georgia Power",
+   "lat": 33.83732,
+   "lon": -83.90192,
+   "county": "Walton",
+   "location": "Magnolia Street near Loganville (30502)",
+   "first_seen": 1796820017688,
+   "customers": 4,
+   "start": 1796820017688,
+   "cause": null,
+   "last_seen": 1796830224468,
    "cleared": null
   },
   {
@@ -69,77 +153,7 @@
    "start": 1796829017262,
    "cause": null,
    "last_seen": 1796829620487,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6619,-83.6980",
-   "utility": "Georgia Power",
-   "lat": 33.66186,
-   "lon": -83.698,
-   "county": "Walton",
-   "location": "Fairplay Drive near Social Circle (30025)",
-   "first_seen": 1796826622850,
-   "customers": 4,
-   "start": 1796826622850,
-   "cause": null,
-   "last_seen": 1796829620487,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9283,-83.3218",
-   "utility": "Georgia Power",
-   "lat": 33.9283,
-   "lon": -83.32183,
-   "county": "Clarke",
-   "location": "Broomsedge Trail near Athens (30605)",
-   "first_seen": 1796824828970,
-   "customers": 4,
-   "start": 1796824828970,
-   "cause": null,
-   "last_seen": 1796829620487,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1078,-83.6099",
-   "utility": "Georgia Power",
-   "lat": 34.10785,
-   "lon": -83.60992,
-   "county": "Jackson",
-   "location": "Gadwall Circle near Jefferson (30549)",
-   "first_seen": 1796823618582,
-   "customers": 4,
-   "start": 1796823618582,
-   "cause": null,
-   "last_seen": 1796829620487,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9548,-83.4045",
-   "utility": "Georgia Power",
-   "lat": 33.95484,
-   "lon": -83.40447,
-   "county": "Clarke",
-   "location": "Holman Avenue near Athens (30606)",
-   "first_seen": 1796823021054,
-   "customers": 4,
-   "start": 1796823021054,
-   "cause": null,
-   "last_seen": 1796829620487,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8373,-83.9019",
-   "utility": "Georgia Power",
-   "lat": 33.83732,
-   "lon": -83.90192,
-   "county": "Walton",
-   "location": "Magnolia Street near Loganville (30502)",
-   "first_seen": 1796820017688,
-   "customers": 4,
-   "start": 1796820017688,
-   "cause": null,
-   "last_seen": 1796829620487,
-   "cleared": null
+   "cleared": 1796830224468
   },
   {
    "key": "jackson:608499",
@@ -847,20 +861,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796829620487,
+   "last_ok": 1796830224468,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796829620487
+   "last_ok": 1796830224468
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796829620487,
+   "last_ok": 1796830224468,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -868,7 +882,7 @@
    "state": "ok",
    "message": "8 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796829620487
+   "last_ok": 1796830224468
   }
  },
  "skipped": {
@@ -891,6 +905,7 @@
   "gapower:33.8563,-83.9067": 1796826622850,
   "gapower:34.3205,-83.8390": 1796829620487,
   "gapower:34.3311,-83.7976": 1796829620487,
-  "gapower:34.3276,-83.8014": 1796829620487
+  "gapower:34.3276,-83.8014": 1796829620487,
+  "gapower:34.0582,-82.9093": 1796830224468
  }
 }
