@@ -1,6 +1,20 @@
 {
- "checked": 1796833822469,
+ "checked": 1796834417035,
  "outages": [
+  {
+   "key": "gapower:33.9121,-83.3984",
+   "utility": "Georgia Power",
+   "lat": 33.91211,
+   "lon": -83.39837,
+   "county": "Clarke",
+   "location": "Martha Drive near Athens (30606)",
+   "first_seen": 1796834417035,
+   "customers": 4,
+   "start": 1796834417035,
+   "cause": null,
+   "last_seen": 1796834417035,
+   "cleared": null
+  },
   {
    "key": "walton:C1210839",
    "utility": "Walton EMC",
@@ -12,7 +26,119 @@
    "customers": 1,
    "start": 1796831416629,
    "cause": null,
-   "last_seen": 1796833822469,
+   "last_seen": 1796834417035,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1284,-83.5888",
+   "utility": "Georgia Power",
+   "lat": 34.12838,
+   "lon": -83.58875,
+   "county": "Jackson",
+   "location": "Holders Siding Road near Jefferson (30549)",
+   "first_seen": 1796830822612,
+   "customers": 4,
+   "start": 1796830822612,
+   "cause": null,
+   "last_seen": 1796834417035,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9189,-83.3767",
+   "utility": "Georgia Power",
+   "lat": 33.91887,
+   "lon": -83.37674,
+   "county": "Clarke",
+   "location": "Milledge Place near Athens (30605)",
+   "first_seen": 1796830224468,
+   "customers": 6,
+   "start": 1796830224468,
+   "cause": null,
+   "last_seen": 1796834417035,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6604,-83.7110",
+   "utility": "Georgia Power",
+   "lat": 33.66037,
+   "lon": -83.71104,
+   "county": "Walton",
+   "location": "A P Henderson Drive near Social Circle (30025)",
+   "first_seen": 1796829620487,
+   "customers": 4,
+   "start": 1796829620487,
+   "cause": null,
+   "last_seen": 1796834417035,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6555,-83.7120",
+   "utility": "Georgia Power",
+   "lat": 33.65545,
+   "lon": -83.71196,
+   "county": "Walton",
+   "location": "Sweet Gum Street near Social Circle (30025)",
+   "first_seen": 1796829620487,
+   "customers": 4,
+   "start": 1796829620487,
+   "cause": null,
+   "last_seen": 1796834417035,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-09-0085",
+   "utility": "Rayle EMC",
+   "lat": 33.47745174500201,
+   "lon": -83.16964260744605,
+   "county": "Unknown",
+   "location": null,
+   "first_seen": 1796829620487,
+   "customers": 2,
+   "start": 1796829423000,
+   "cause": null,
+   "last_seen": 1796834417035,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9283,-83.3218",
+   "utility": "Georgia Power",
+   "lat": 33.9283,
+   "lon": -83.32183,
+   "county": "Clarke",
+   "location": "Broomsedge Trail near Athens (30605)",
+   "first_seen": 1796824828970,
+   "customers": 4,
+   "start": 1796824828970,
+   "cause": null,
+   "last_seen": 1796834417035,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9548,-83.4045",
+   "utility": "Georgia Power",
+   "lat": 33.95484,
+   "lon": -83.40447,
+   "county": "Clarke",
+   "location": "Holman Avenue near Athens (30606)",
+   "first_seen": 1796823021054,
+   "customers": 4,
+   "start": 1796823021054,
+   "cause": null,
+   "last_seen": 1796834417035,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8373,-83.9019",
+   "utility": "Georgia Power",
+   "lat": 33.83732,
+   "lon": -83.90192,
+   "county": "Walton",
+   "location": "Magnolia Street near Loganville (30502)",
+   "first_seen": 1796820017688,
+   "customers": 4,
+   "start": 1796820017688,
+   "cause": null,
+   "last_seen": 1796834417035,
    "cleared": null
   },
   {
@@ -27,119 +153,7 @@
    "start": 1796830822612,
    "cause": null,
    "last_seen": 1796833822469,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1284,-83.5888",
-   "utility": "Georgia Power",
-   "lat": 34.12838,
-   "lon": -83.58875,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1796830822612,
-   "customers": 4,
-   "start": 1796830822612,
-   "cause": null,
-   "last_seen": 1796833822469,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9189,-83.3767",
-   "utility": "Georgia Power",
-   "lat": 33.91887,
-   "lon": -83.37674,
-   "county": "Clarke",
-   "location": "Milledge Place near Athens (30605)",
-   "first_seen": 1796830224468,
-   "customers": 6,
-   "start": 1796830224468,
-   "cause": null,
-   "last_seen": 1796833822469,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6604,-83.7110",
-   "utility": "Georgia Power",
-   "lat": 33.66037,
-   "lon": -83.71104,
-   "county": "Walton",
-   "location": "A P Henderson Drive near Social Circle (30025)",
-   "first_seen": 1796829620487,
-   "customers": 4,
-   "start": 1796829620487,
-   "cause": null,
-   "last_seen": 1796833822469,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6555,-83.7120",
-   "utility": "Georgia Power",
-   "lat": 33.65545,
-   "lon": -83.71196,
-   "county": "Walton",
-   "location": "Sweet Gum Street near Social Circle (30025)",
-   "first_seen": 1796829620487,
-   "customers": 4,
-   "start": 1796829620487,
-   "cause": null,
-   "last_seen": 1796833822469,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-09-0085",
-   "utility": "Rayle EMC",
-   "lat": 33.47745174500201,
-   "lon": -83.16964260744605,
-   "county": "Unknown",
-   "location": null,
-   "first_seen": 1796829620487,
-   "customers": 2,
-   "start": 1796829423000,
-   "cause": null,
-   "last_seen": 1796833822469,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9283,-83.3218",
-   "utility": "Georgia Power",
-   "lat": 33.9283,
-   "lon": -83.32183,
-   "county": "Clarke",
-   "location": "Broomsedge Trail near Athens (30605)",
-   "first_seen": 1796824828970,
-   "customers": 4,
-   "start": 1796824828970,
-   "cause": null,
-   "last_seen": 1796833822469,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9548,-83.4045",
-   "utility": "Georgia Power",
-   "lat": 33.95484,
-   "lon": -83.40447,
-   "county": "Clarke",
-   "location": "Holman Avenue near Athens (30606)",
-   "first_seen": 1796823021054,
-   "customers": 4,
-   "start": 1796823021054,
-   "cause": null,
-   "last_seen": 1796833822469,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8373,-83.9019",
-   "utility": "Georgia Power",
-   "lat": 33.83732,
-   "lon": -83.90192,
-   "county": "Walton",
-   "location": "Magnolia Street near Loganville (30502)",
-   "first_seen": 1796820017688,
-   "customers": 4,
-   "start": 1796820017688,
-   "cause": null,
-   "last_seen": 1796833822469,
-   "cleared": null
+   "cleared": 1796834417035
   },
   {
    "key": "walton:C1210837",
@@ -842,20 +856,6 @@
    "cleared": 1796751601185
   },
   {
-   "key": "gapower:33.9231,-83.3164",
-   "utility": "Georgia Power",
-   "lat": 33.92309,
-   "lon": -83.31642,
-   "county": "Clarke",
-   "location": "Sandstone Drive near Athens (30605)",
-   "first_seen": 1796738427059,
-   "customers": 4,
-   "start": 1796738427059,
-   "cause": null,
-   "last_seen": 1796746817775,
-   "cleared": 1796747422757
-  },
-  {
    "key": "jackson:608401",
    "utility": "Jackson EMC",
    "lat": 34.02091689494341,
@@ -875,20 +875,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796833822469,
+   "last_ok": 1796834417035,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796833822469
+   "last_ok": 1796834417035
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796833822469,
+   "last_ok": 1796834417035,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -896,7 +896,7 @@
    "state": "ok",
    "message": "8 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796833822469
+   "last_ok": 1796834417035
   }
  },
  "skipped": {
