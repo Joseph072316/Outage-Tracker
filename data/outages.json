@@ -1,5 +1,5 @@
 {
- "checked": 1796836816480,
+ "checked": 1796837421900,
  "outages": [
   {
    "key": "jackson:608515",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796835053598,
    "cause": null,
-   "last_seen": 1796836816480,
+   "last_seen": 1796837421900,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796835017332,
    "cause": null,
-   "last_seen": 1796836816480,
+   "last_seen": 1796837421900,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 6,
    "start": 1796830224468,
    "cause": null,
-   "last_seen": 1796836816480,
+   "last_seen": 1796837421900,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796829620487,
    "cause": null,
-   "last_seen": 1796836816480,
+   "last_seen": 1796837421900,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1796829620487,
    "cause": null,
-   "last_seen": 1796836816480,
+   "last_seen": 1796837421900,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 2,
    "start": 1796829423000,
    "cause": null,
-   "last_seen": 1796836816480,
+   "last_seen": 1796837421900,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1796823021054,
    "cause": null,
-   "last_seen": 1796836816480,
+   "last_seen": 1796837421900,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1796820017688,
    "cause": null,
-   "last_seen": 1796836816480,
+   "last_seen": 1796837421900,
    "cleared": null
   },
   {
@@ -730,20 +730,6 @@
    "cleared": 1796754613186
   },
   {
-   "key": "jackson:608442",
-   "utility": "Jackson EMC",
-   "lat": 34.12979747488353,
-   "lon": -83.76348952776031,
-   "county": "Jackson",
-   "location": "Kings Road near Ednaville (30517)",
-   "first_seen": 1796745627504,
-   "customers": 1,
-   "start": 1796745550081,
-   "cause": null,
-   "last_seen": 1796749816417,
-   "cleared": 1796750417008
-  },
-  {
    "key": "gapower:33.9356,-83.3790",
    "utility": "Georgia Power",
    "lat": 33.93564,
@@ -833,20 +819,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796836816480,
+   "last_ok": 1796837421900,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796836816480
+   "last_ok": 1796837421900
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796836816480,
+   "last_ok": 1796837421900,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -854,7 +840,7 @@
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796836816480
+   "last_ok": 1796837421900
   }
  },
  "skipped": {
@@ -876,6 +862,7 @@
   "gapower:34.3276,-83.8014": 1796829620487,
   "gapower:34.0582,-82.9093": 1796830224468,
   "gapower:33.8886,-83.9262": 1796831416629,
-  "gapower:33.9314,-83.7314": 1796835017332
+  "gapower:33.9314,-83.7314": 1796835017332,
+  "gapower:33.8887,-83.9258": 1796837421900
  }
 }
