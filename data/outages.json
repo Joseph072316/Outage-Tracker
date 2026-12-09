@@ -1,60 +1,32 @@
 {
- "checked": 1796851825684,
+ "checked": 1796852416405,
  "outages": [
   {
-   "key": "walton:C1210853",
+   "key": "walton:D1210854",
    "utility": "Walton EMC",
-   "lat": 33.760501634490744,
-   "lon": -83.85684504428912,
+   "lat": 33.76134989044503,
+   "lon": -83.85522642089475,
    "county": "Walton",
    "location": "Scout Hill Drive (30052)",
-   "first_seen": 1796851825684,
-   "customers": 1,
-   "start": 1796851825684,
+   "first_seen": 1796852416405,
+   "customers": 11,
+   "start": 1796852416405,
    "cause": null,
-   "last_seen": 1796851825684,
+   "last_seen": 1796852416405,
    "cleared": null
   },
   {
-   "key": "walton:C1210850",
-   "utility": "Walton EMC",
-   "lat": 33.7596816262441,
-   "lon": -83.85649232587897,
+   "key": "gapower:33.6626,-83.7143",
+   "utility": "Georgia Power",
+   "lat": 33.66263,
+   "lon": -83.71434,
    "county": "Walton",
-   "location": "Scout Hill Drive (30052)",
-   "first_seen": 1796851825684,
-   "customers": 1,
-   "start": 1796851825684,
+   "location": "North Cherokee Road near Social Circle (30025)",
+   "first_seen": 1796852416405,
+   "customers": 4,
+   "start": 1796852416405,
    "cause": null,
-   "last_seen": 1796851825684,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1210852",
-   "utility": "Walton EMC",
-   "lat": 33.759236686486275,
-   "lon": -83.85741376004098,
-   "county": "Walton",
-   "location": "Scout Hill Drive (30052)",
-   "first_seen": 1796851825684,
-   "customers": 1,
-   "start": 1796851825684,
-   "cause": null,
-   "last_seen": 1796851825684,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608555",
-   "utility": "Jackson EMC",
-   "lat": 34.08278906888723,
-   "lon": -83.26083721046126,
-   "county": "Madison",
-   "location": "West Kellogg Drive (30628)",
-   "first_seen": 1796851825684,
-   "customers": 1,
-   "start": 1796851731951,
-   "cause": null,
-   "last_seen": 1796851825684,
+   "last_seen": 1796852416405,
    "cleared": null
   },
   {
@@ -68,7 +40,7 @@
    "customers": 1,
    "start": 1796850294804,
    "cause": null,
-   "last_seen": 1796851825684,
+   "last_seen": 1796852416405,
    "cleared": null
   },
   {
@@ -82,8 +54,64 @@
    "customers": 4,
    "start": 1796835017332,
    "cause": null,
-   "last_seen": 1796851825684,
+   "last_seen": 1796852416405,
    "cleared": null
+  },
+  {
+   "key": "walton:C1210853",
+   "utility": "Walton EMC",
+   "lat": 33.760501634490744,
+   "lon": -83.85684504428912,
+   "county": "Walton",
+   "location": "Scout Hill Drive (30052)",
+   "first_seen": 1796851825684,
+   "customers": 1,
+   "start": 1796851825684,
+   "cause": null,
+   "last_seen": 1796851825684,
+   "cleared": 1796852416405
+  },
+  {
+   "key": "walton:C1210850",
+   "utility": "Walton EMC",
+   "lat": 33.7596816262441,
+   "lon": -83.85649232587897,
+   "county": "Walton",
+   "location": "Scout Hill Drive (30052)",
+   "first_seen": 1796851825684,
+   "customers": 1,
+   "start": 1796851825684,
+   "cause": null,
+   "last_seen": 1796851825684,
+   "cleared": 1796852416405
+  },
+  {
+   "key": "walton:C1210852",
+   "utility": "Walton EMC",
+   "lat": 33.759236686486275,
+   "lon": -83.85741376004098,
+   "county": "Walton",
+   "location": "Scout Hill Drive (30052)",
+   "first_seen": 1796851825684,
+   "customers": 1,
+   "start": 1796851825684,
+   "cause": null,
+   "last_seen": 1796851825684,
+   "cleared": 1796852416405
+  },
+  {
+   "key": "jackson:608555",
+   "utility": "Jackson EMC",
+   "lat": 34.08278906888723,
+   "lon": -83.26083721046126,
+   "county": "Madison",
+   "location": "West Kellogg Drive (30628)",
+   "first_seen": 1796851825684,
+   "customers": 1,
+   "start": 1796851731951,
+   "cause": null,
+   "last_seen": 1796851825684,
+   "cleared": 1796852416405
   },
   {
    "key": "jackson:608549",
@@ -832,29 +860,29 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796851825684,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796852416405,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796851825684
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796852416405
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796851825684,
+   "last_ok": 1796852416405,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796851825684
+   "last_ok": 1796852416405
   }
  },
  "skipped": {
