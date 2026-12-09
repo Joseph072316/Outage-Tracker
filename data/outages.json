@@ -1,6 +1,20 @@
 {
- "checked": 1796844620396,
+ "checked": 1796845217605,
  "outages": [
+  {
+   "key": "gapower:34.1029,-83.5671",
+   "utility": "Georgia Power",
+   "lat": 34.10294,
+   "lon": -83.56715,
+   "county": "Jackson",
+   "location": "Dixie Red Avenue near Jefferson (30549)",
+   "first_seen": 1796845217605,
+   "customers": 4,
+   "start": 1796845217605,
+   "cause": null,
+   "last_seen": 1796845217605,
+   "cleared": null
+  },
   {
    "key": "walton:C1210845",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796844620396,
    "cause": null,
-   "last_seen": 1796844620396,
+   "last_seen": 1796845217605,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796844620396,
    "cause": null,
-   "last_seen": 1796844620396,
+   "last_seen": 1796845217605,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1796841021746,
    "cause": null,
-   "last_seen": 1796844620396,
+   "last_seen": 1796845217605,
    "cleared": null
   },
   {
@@ -749,28 +763,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796844620396,
+   "last_ok": 1796845217605,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796844620396
+   "last_ok": 1796845217605
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796844620396,
+   "last_ok": 1796845217605,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796844620396
+   "last_ok": 1796845217605
   }
  },
  "skipped": {
