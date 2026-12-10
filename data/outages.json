@@ -1,20 +1,6 @@
 {
- "checked": 1796922024870,
+ "checked": 1796922618143,
  "outages": [
-  {
-   "key": "gapower:34.1793,-83.7019",
-   "utility": "Georgia Power",
-   "lat": 34.17932,
-   "lon": -83.70188,
-   "county": "Jackson",
-   "location": "North Old Gainesville Highway near Pendergrass (30575)",
-   "first_seen": 1796917217433,
-   "customers": 4,
-   "start": 1796917217433,
-   "cause": null,
-   "last_seen": 1796922024870,
-   "cleared": null
-  },
   {
    "key": "jackson:608629",
    "utility": "Jackson EMC",
@@ -26,7 +12,7 @@
    "customers": 1,
    "start": 1796916946000,
    "cause": "Planned",
-   "last_seen": 1796922024870,
+   "last_seen": 1796922618143,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 6,
    "start": 1796916622428,
    "cause": null,
-   "last_seen": 1796922024870,
+   "last_seen": 1796922618143,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 5,
    "start": 1796913617074,
    "cause": null,
-   "last_seen": 1796922024870,
+   "last_seen": 1796922618143,
    "cleared": null
   },
   {
@@ -126,6 +112,20 @@
    "cause": null,
    "last_seen": 1796918427813,
    "cleared": 1796918687979
+  },
+  {
+   "key": "gapower:34.1793,-83.7019",
+   "utility": "Georgia Power",
+   "lat": 34.17932,
+   "lon": -83.70188,
+   "county": "Jackson",
+   "location": "North Old Gainesville Highway near Pendergrass (30575)",
+   "first_seen": 1796917217433,
+   "customers": 4,
+   "start": 1796917217433,
+   "cause": null,
+   "last_seen": 1796922024870,
+   "cleared": 1796922618143
   },
   {
    "key": "gapower:34.1190,-83.5770",
@@ -688,20 +688,6 @@
    "cleared": 1796853018264
   },
   {
-   "key": "gapower:34.1284,-83.5888",
-   "utility": "Georgia Power",
-   "lat": 34.12838,
-   "lon": -83.58875,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1796830822612,
-   "customers": 4,
-   "start": 1796830822612,
-   "cause": null,
-   "last_seen": 1796835017332,
-   "cleared": 1796835628598
-  },
-  {
    "key": "gapower:33.9189,-83.3767",
    "utility": "Georgia Power",
    "lat": 33.91887,
@@ -791,7 +777,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796922024870,
+   "last_ok": 1796922618143,
    "last_error": 1794900016445
   },
   "walton": {
@@ -799,21 +785,21 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailablerview.md",
    "last_ok": 1796881815999,
-   "last_error": 1796922024870
+   "last_error": 1796922618143
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796922024870,
+   "last_ok": 1796922618143,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796922024870
+   "last_ok": 1796922618143
   }
  },
  "skipped": {
