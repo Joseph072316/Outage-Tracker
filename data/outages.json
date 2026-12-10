@@ -1,5 +1,5 @@
 {
- "checked": 1796930417779,
+ "checked": 1796931022806,
  "outages": [
   {
    "key": "jackson:608653",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796930055612,
    "cause": null,
-   "last_seen": 1796930417779,
+   "last_seen": 1796931022806,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796929822090,
    "cause": null,
-   "last_seen": 1796930417779,
+   "last_seen": 1796931022806,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 994,
    "start": 1796929225579,
    "cause": null,
-   "last_seen": 1796930417779,
+   "last_seen": 1796931022806,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796927421872,
    "cause": null,
-   "last_seen": 1796930417779,
+   "last_seen": 1796931022806,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 5,
    "start": 1796926216445,
    "cause": null,
-   "last_seen": 1796930417779,
+   "last_seen": 1796931022806,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 10,
    "start": 1796926216445,
    "cause": null,
-   "last_seen": 1796930417779,
+   "last_seen": 1796931022806,
    "cleared": null
   },
   {
@@ -730,20 +730,6 @@
    "cleared": 1796848220928
   },
   {
-   "key": "gapower:33.6672,-83.1770",
-   "utility": "Georgia Power",
-   "lat": 33.66722,
-   "lon": -83.17699,
-   "county": "Greene",
-   "location": "Penfield Road near Penfield",
-   "first_seen": 1796839223363,
-   "customers": 4,
-   "start": 1796839223363,
-   "cause": null,
-   "last_seen": 1796843416350,
-   "cleared": 1796844018096
-  },
-  {
    "key": "gapower:34.1191,-83.5614",
    "utility": "Georgia Power",
    "lat": 34.11907,
@@ -756,20 +742,6 @@
    "cause": null,
    "last_seen": 1796852416405,
    "cleared": 1796853018264
-  },
-  {
-   "key": "gapower:33.9189,-83.3767",
-   "utility": "Georgia Power",
-   "lat": 33.91887,
-   "lon": -83.37674,
-   "county": "Clarke",
-   "location": "Milledge Place near Athens (30605)",
-   "first_seen": 1796830224468,
-   "customers": 6,
-   "start": 1796830224468,
-   "cause": null,
-   "last_seen": 1796844018096,
-   "cleared": 1796844620396
   }
  ],
  "sources": {
@@ -777,7 +749,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796930417779,
+   "last_ok": 1796931022806,
    "last_error": 1794900016445
   },
   "walton": {
@@ -785,13 +757,13 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailablerview.md",
    "last_ok": 1796881815999,
-   "last_error": 1796930417779
+   "last_error": 1796931022806
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796930417779,
+   "last_ok": 1796931022806,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -799,7 +771,7 @@
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796930417779
+   "last_ok": 1796931022806
   }
  },
  "skipped": {
