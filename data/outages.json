@@ -1,5 +1,5 @@
 {
- "checked": 1796861273743,
+ "checked": 1796861417830,
  "outages": [
   {
    "key": "rayle:2026-12-09-0086",
@@ -12,21 +12,7 @@
    "customers": 2,
    "start": 1796856646000,
    "cause": null,
-   "last_seen": 1796861273743,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6626,-83.7143",
-   "utility": "Georgia Power",
-   "lat": 33.66263,
-   "lon": -83.71434,
-   "county": "Walton",
-   "location": "North Cherokee Road near Social Circle (30025)",
-   "first_seen": 1796852416405,
-   "customers": 4,
-   "start": 1796852416405,
-   "cause": null,
-   "last_seen": 1796861273743,
+   "last_seen": 1796861417830,
    "cleared": null
   },
   {
@@ -84,6 +70,20 @@
    "cause": null,
    "last_seen": 1796853018264,
    "cleared": 1796853486626
+  },
+  {
+   "key": "gapower:33.6626,-83.7143",
+   "utility": "Georgia Power",
+   "lat": 33.66263,
+   "lon": -83.71434,
+   "county": "Walton",
+   "location": "North Cherokee Road near Social Circle (30025)",
+   "first_seen": 1796852416405,
+   "customers": 4,
+   "start": 1796852416405,
+   "cause": null,
+   "last_seen": 1796861273743,
+   "cleared": 1796861417830
   },
   {
    "key": "walton:D1210854",
@@ -861,28 +861,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796861273743,
+   "last_ok": 1796861417830,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796861273743
+   "last_ok": 1796861417830
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796861273743,
+   "last_ok": 1796861417830,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796861273743
+   "last_ok": 1796861417830
   }
  },
  "skipped": {
