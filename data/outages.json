@@ -1,6 +1,48 @@
 {
- "checked": 1796916622428,
+ "checked": 1796917217433,
  "outages": [
+  {
+   "key": "gapower:34.1190,-83.5770",
+   "utility": "Georgia Power",
+   "lat": 34.11897,
+   "lon": -83.57699,
+   "county": "Jackson",
+   "location": "Hill Street near Jefferson (30549)",
+   "first_seen": 1796917217433,
+   "customers": 4,
+   "start": 1796917217433,
+   "cause": null,
+   "last_seen": 1796917217433,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1793,-83.7019",
+   "utility": "Georgia Power",
+   "lat": 34.17932,
+   "lon": -83.70188,
+   "county": "Jackson",
+   "location": "North Old Gainesville Highway near Pendergrass (30575)",
+   "first_seen": 1796917217433,
+   "customers": 4,
+   "start": 1796917217433,
+   "cause": null,
+   "last_seen": 1796917217433,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608629",
+   "utility": "Jackson EMC",
+   "lat": 34.06065186383883,
+   "lon": -83.23522624170745,
+   "county": "Madison",
+   "location": "Kincaid Cemetery Road (30628)",
+   "first_seen": 1796917217433,
+   "customers": 1,
+   "start": 1796916946000,
+   "cause": null,
+   "last_seen": 1796917217433,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9212,-83.3183",
    "utility": "Georgia Power",
@@ -12,7 +54,63 @@
    "customers": 6,
    "start": 1796916622428,
    "cause": null,
-   "last_seen": 1796916622428,
+   "last_seen": 1796917217433,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1267,-83.5860",
+   "utility": "Georgia Power",
+   "lat": 34.12671,
+   "lon": -83.58602,
+   "county": "Jackson",
+   "location": "Holders Siding Road near Jefferson (30549)",
+   "first_seen": 1796915417047,
+   "customers": 4,
+   "start": 1796915417047,
+   "cause": null,
+   "last_seen": 1796917217433,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1345,-83.5880",
+   "utility": "Georgia Power",
+   "lat": 34.13446,
+   "lon": -83.58799,
+   "county": "Jackson",
+   "location": "Jett Roberts Road near Jefferson (30549)",
+   "first_seen": 1796915417047,
+   "customers": 4,
+   "start": 1796915417047,
+   "cause": null,
+   "last_seen": 1796917217433,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608618",
+   "utility": "Jackson EMC",
+   "lat": 34.012100921507326,
+   "lon": -83.2903468675487,
+   "county": "Madison",
+   "location": "Oak Drive near Hull (30601)",
+   "first_seen": 1796915417047,
+   "customers": 1,
+   "start": 1796914254000,
+   "cause": "Planned",
+   "last_seen": 1796917217433,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1213,-83.5851",
+   "utility": "Georgia Power",
+   "lat": 34.12129,
+   "lon": -83.5851,
+   "county": "Jackson",
+   "location": "Turner Drive near Jefferson (30549)",
+   "first_seen": 1796913617074,
+   "customers": 5,
+   "start": 1796913617074,
+   "cause": null,
+   "last_seen": 1796917217433,
    "cleared": null
   },
   {
@@ -27,49 +125,7 @@
    "start": 1796916017396,
    "cause": null,
    "last_seen": 1796916622428,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1267,-83.5860",
-   "utility": "Georgia Power",
-   "lat": 34.12671,
-   "lon": -83.58602,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1796915417047,
-   "customers": 4,
-   "start": 1796915417047,
-   "cause": null,
-   "last_seen": 1796916622428,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1345,-83.5880",
-   "utility": "Georgia Power",
-   "lat": 34.13446,
-   "lon": -83.58799,
-   "county": "Jackson",
-   "location": "Jett Roberts Road near Jefferson (30549)",
-   "first_seen": 1796915417047,
-   "customers": 4,
-   "start": 1796915417047,
-   "cause": null,
-   "last_seen": 1796916622428,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608618",
-   "utility": "Jackson EMC",
-   "lat": 34.012100921507326,
-   "lon": -83.2903468675487,
-   "county": "Madison",
-   "location": "Oak Drive near Hull (30601)",
-   "first_seen": 1796915417047,
-   "customers": 1,
-   "start": 1796914254000,
-   "cause": "Planned",
-   "last_seen": 1796916622428,
-   "cleared": null
+   "cleared": 1796917217433
   },
   {
    "key": "gapower:34.1322,-83.5896",
@@ -83,21 +139,7 @@
    "start": 1796914217385,
    "cause": null,
    "last_seen": 1796916622428,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1213,-83.5851",
-   "utility": "Georgia Power",
-   "lat": 34.12129,
-   "lon": -83.5851,
-   "county": "Jackson",
-   "location": "Turner Drive near Jefferson (30549)",
-   "first_seen": 1796913617074,
-   "customers": 5,
-   "start": 1796913617074,
-   "cause": null,
-   "last_seen": 1796916622428,
-   "cleared": null
+   "cleared": 1796917217433
   },
   {
    "key": "jackson:608604",
@@ -702,20 +744,6 @@
    "cleared": 1796842055445
   },
   {
-   "key": "gapower:33.4978,-83.3152",
-   "utility": "Georgia Power",
-   "lat": 33.4978,
-   "lon": -83.31523,
-   "county": "Unknown",
-   "location": null,
-   "first_seen": 1796829017262,
-   "customers": 4,
-   "start": 1796829017262,
-   "cause": null,
-   "last_seen": 1796829620487,
-   "cleared": 1796830224468
-  },
-  {
    "key": "gapower:33.6619,-83.6980",
    "utility": "Georgia Power",
    "lat": 33.66186,
@@ -790,8 +818,8 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796916622428,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796917217433,
    "last_error": 1794900016445
   },
   "walton": {
@@ -799,13 +827,13 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailablerview.md",
    "last_ok": 1796881815999,
-   "last_error": 1796916622428
+   "last_error": 1796917217433
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796916622428,
+   "last_ok": 1796917217433,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -813,11 +841,10 @@
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796916622428
+   "last_ok": 1796917217433
   }
  },
  "skipped": {
-  "gapower:34.0582,-82.9093": 1796830224468,
   "gapower:33.8886,-83.9262": 1796831416629,
   "gapower:33.9314,-83.7314": 1796835017332,
   "gapower:33.8887,-83.9258": 1796837421900,
