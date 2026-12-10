@@ -1,5 +1,5 @@
 {
- "checked": 1796905475897,
+ "checked": 1796905826230,
  "outages": [
   {
    "key": "rayle:2026-12-09-0087",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796865840000,
    "cause": null,
-   "last_seen": 1796905475897,
+   "last_seen": 1796905826230,
    "cleared": null
   },
   {
@@ -674,20 +674,6 @@
    "cleared": 1796821229675
   },
   {
-   "key": "rayle:2026-12-09-0082",
-   "utility": "Rayle EMC",
-   "lat": 33.97921275739289,
-   "lon": -83.22615748850933,
-   "county": "Oglethorpe",
-   "location": "Poplar Lane (30628)",
-   "first_seen": 1796818216226,
-   "customers": 2,
-   "start": 1796817420000,
-   "cause": null,
-   "last_seen": 1796818816383,
-   "cleared": 1796819424768
-  },
-  {
    "key": "jackson:608490",
    "utility": "Jackson EMC",
    "lat": 34.179856477961906,
@@ -700,20 +686,6 @@
    "cause": null,
    "last_seen": 1796821816538,
    "cleared": 1796822416628
-  },
-  {
-   "key": "rayle:2026-12-09-0070",
-   "utility": "Rayle EMC",
-   "lat": 33.88990466259883,
-   "lon": -83.18996438598244,
-   "county": "Oglethorpe",
-   "location": "Athens Road near Crawford (30630)",
-   "first_seen": 1796817015749,
-   "customers": 213,
-   "start": 1796816520000,
-   "cause": null,
-   "last_seen": 1796818816383,
-   "cleared": 1796819424768
   }
  ],
  "sources": {
@@ -721,7 +693,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796905475897,
+   "last_ok": 1796905826230,
    "last_error": 1794900016445
   },
   "walton": {
@@ -729,13 +701,13 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailable",
    "last_ok": 1796881815999,
-   "last_error": 1796905475897
+   "last_error": 1796905826230
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796905475897,
+   "last_ok": 1796905826230,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -743,7 +715,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796905475897
+   "last_ok": 1796905826230
   }
  },
  "skipped": {
