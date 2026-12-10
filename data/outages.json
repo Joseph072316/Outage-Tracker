@@ -1,6 +1,20 @@
 {
- "checked": 1796922618143,
+ "checked": 1796923217269,
  "outages": [
+  {
+   "key": "jackson:608635",
+   "utility": "Jackson EMC",
+   "lat": 34.1091378199308,
+   "lon": -83.57077394983132,
+   "county": "Jackson",
+   "location": "Fairfield Drive near Jefferson (30549)",
+   "first_seen": 1796923217269,
+   "customers": 1,
+   "start": 1796922846000,
+   "cause": "Planned",
+   "last_seen": 1796923217269,
+   "cleared": null
+  },
   {
    "key": "jackson:608629",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796916946000,
    "cause": "Planned",
-   "last_seen": 1796922618143,
+   "last_seen": 1796923217269,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 6,
    "start": 1796916622428,
    "cause": null,
-   "last_seen": 1796922618143,
+   "last_seen": 1796923217269,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 5,
    "start": 1796913617074,
    "cause": null,
-   "last_seen": 1796922618143,
+   "last_seen": 1796923217269,
    "cleared": null
   },
   {
@@ -776,8 +790,8 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796922618143,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796923217269,
    "last_error": 1794900016445
   },
   "walton": {
@@ -785,13 +799,13 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailablerview.md",
    "last_ok": 1796881815999,
-   "last_error": 1796922618143
+   "last_error": 1796923217269
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796922618143,
+   "last_ok": 1796923217269,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -799,7 +813,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796922618143
+   "last_ok": 1796923217269
   }
  },
  "skipped": {
