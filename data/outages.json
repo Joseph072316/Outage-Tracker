@@ -1,6 +1,20 @@
 {
- "checked": 1796941825898,
+ "checked": 1796942416245,
  "outages": [
+  {
+   "key": "walton:C1210876",
+   "utility": "Walton EMC",
+   "lat": 33.74908394238302,
+   "lon": -83.6201150058932,
+   "county": "Walton",
+   "location": "Double Bridges Road (30641)",
+   "first_seen": 1796942416245,
+   "customers": 1,
+   "start": 1796942416245,
+   "cause": null,
+   "last_seen": 1796942416245,
+   "cleared": null
+  },
   {
    "key": "jackson:608670",
    "utility": "Jackson EMC",
@@ -13,7 +27,7 @@
    "start": 1796939409033,
    "cause": null,
    "last_seen": 1796941825898,
-   "cleared": null
+   "cleared": 1796942416245
   },
   {
    "key": "jackson:608669",
@@ -604,20 +618,6 @@
    "cleared": 1796863817608
   },
   {
-   "key": "jackson:608559",
-   "utility": "Jackson EMC",
-   "lat": 34.140474856696656,
-   "lon": -83.71247420276806,
-   "county": "Jackson",
-   "location": "Settlers Pointe (30567)",
-   "first_seen": 1796855420791,
-   "customers": 1,
-   "start": 1796854920982,
-   "cause": null,
-   "last_seen": 1796855420791,
-   "cleared": 1796856015898
-  },
-  {
    "key": "walton:C1210856",
    "utility": "Walton EMC",
    "lat": 33.793041611257074,
@@ -650,15 +650,15 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796941825898,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796942416245,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
-   "state": "error",
-   "message": "HTTP Error 403: Forbidden",
-   "last_ok": 1796881815999,
+   "state": "ok",
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796942416245,
    "last_error": 1796941825898
   },
   "rayle": {
@@ -666,14 +666,14 @@
    "state": "error",
    "message": "<urlopen error timed out>",
    "last_ok": 1796941216367,
-   "last_error": 1796941825898
+   "last_error": 1796942416245
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796941825898
+   "last_ok": 1796942416245
   }
  },
  "skipped": {
