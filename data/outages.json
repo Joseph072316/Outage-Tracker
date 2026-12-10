@@ -1,6 +1,20 @@
 {
- "checked": 1796907639044,
+ "checked": 1796908242570,
  "outages": [
+  {
+   "key": "jackson:608582",
+   "utility": "Jackson EMC",
+   "lat": 34.1581312146849,
+   "lon": -83.5079547620041,
+   "county": "Jackson",
+   "location": "South Apple Valley Road near Apple Valley (30529)",
+   "first_seen": 1796908242570,
+   "customers": 2,
+   "start": 1796907470000,
+   "cause": "Planned",
+   "last_seen": 1796908242570,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-09-0087",
    "utility": "Rayle EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796865840000,
    "cause": null,
-   "last_seen": 1796907639044,
+   "last_seen": 1796908242570,
    "cleared": null
   },
   {
@@ -678,8 +692,8 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796907639044,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796908242570,
    "last_error": 1794900016445
   },
   "walton": {
@@ -687,13 +701,13 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailable",
    "last_ok": 1796881815999,
-   "last_error": 1796907639044
+   "last_error": 1796908242570
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796907639044,
+   "last_ok": 1796908242570,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -701,7 +715,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796907639044
+   "last_ok": 1796908242570
   }
  },
  "skipped": {
