@@ -1,5 +1,5 @@
 {
- "checked": 1796914217385,
+ "checked": 1796914823978,
  "outages": [
   {
    "key": "gapower:34.1322,-83.5896",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796914217385,
    "cause": null,
-   "last_seen": 1796914217385,
+   "last_seen": 1796914823978,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 5,
    "start": 1796913617074,
    "cause": null,
-   "last_seen": 1796914217385,
+   "last_seen": 1796914823978,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796913364000,
    "cause": null,
-   "last_seen": 1796914217385,
+   "last_seen": 1796914823978,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1796913299000,
    "cause": "Planned",
-   "last_seen": 1796914217385,
+   "last_seen": 1796914823978,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1796909426477,
    "cause": null,
-   "last_seen": 1796914217385,
+   "last_seen": 1796914823978,
    "cleared": null
   },
   {
@@ -82,7 +82,21 @@
    "customers": 8,
    "start": 1796909426477,
    "cause": null,
-   "last_seen": 1796914217385,
+   "last_seen": 1796914823978,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608582",
+   "utility": "Jackson EMC",
+   "lat": 34.1581312146849,
+   "lon": -83.5079547620041,
+   "county": "Jackson",
+   "location": "South Apple Valley Road near Apple Valley (30529)",
+   "first_seen": 1796908242570,
+   "customers": 2,
+   "start": 1796907470000,
+   "cause": "Planned",
+   "last_seen": 1796914823978,
    "cleared": null
   },
   {
@@ -97,21 +111,7 @@
    "start": 1796909426477,
    "cause": null,
    "last_seen": 1796914217385,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608582",
-   "utility": "Jackson EMC",
-   "lat": 34.1581312146849,
-   "lon": -83.5079547620041,
-   "county": "Jackson",
-   "location": "South Apple Valley Road near Apple Valley (30529)",
-   "first_seen": 1796908242570,
-   "customers": 2,
-   "start": 1796907470000,
-   "cause": "Planned",
-   "last_seen": 1796914217385,
-   "cleared": null
+   "cleared": 1796914823978
   },
   {
    "key": "gapower:34.1260,-83.5849",
@@ -749,7 +749,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796914217385,
+   "last_ok": 1796914823978,
    "last_error": 1794900016445
   },
   "walton": {
@@ -757,21 +757,21 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailablerview.md",
    "last_ok": 1796881815999,
-   "last_error": 1796914217385
+   "last_error": 1796914823978
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796914217385,
+   "last_ok": 1796914823978,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796914217385
+   "last_ok": 1796914823978
   }
  },
  "skipped": {
