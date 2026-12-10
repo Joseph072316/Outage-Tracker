@@ -1,20 +1,6 @@
 {
- "checked": 1796933740695,
+ "checked": 1796934016728,
  "outages": [
-  {
-   "key": "gapower:33.8982,-83.1083",
-   "utility": "Georgia Power",
-   "lat": 33.89825,
-   "lon": -83.1083,
-   "county": "Oglethorpe",
-   "location": "Buddy Faust Road (30630)",
-   "first_seen": 1796929822090,
-   "customers": 4,
-   "start": 1796929822090,
-   "cause": null,
-   "last_seen": 1796933740695,
-   "cleared": null
-  },
   {
    "key": "gapower:34.0074,-83.4248",
    "utility": "Georgia Power",
@@ -26,7 +12,7 @@
    "customers": 994,
    "start": 1796929225579,
    "cause": null,
-   "last_seen": 1796933740695,
+   "last_seen": 1796934016728,
    "cleared": null
   },
   {
@@ -70,6 +56,20 @@
    "cause": null,
    "last_seen": 1796933416865,
    "cleared": 1796933740695
+  },
+  {
+   "key": "gapower:33.8982,-83.1083",
+   "utility": "Georgia Power",
+   "lat": 33.89825,
+   "lon": -83.1083,
+   "county": "Oglethorpe",
+   "location": "Buddy Faust Road (30630)",
+   "first_seen": 1796929822090,
+   "customers": 4,
+   "start": 1796929822090,
+   "cause": null,
+   "last_seen": 1796933740695,
+   "cleared": 1796934016728
   },
   {
    "key": "gapower:34.1289,-83.5895",
@@ -749,7 +749,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796933740695,
+   "last_ok": 1796934016728,
    "last_error": 1794900016445
   },
   "walton": {
@@ -757,21 +757,21 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailablerview.md",
    "last_ok": 1796881815999,
-   "last_error": 1796933740695
+   "last_error": 1796934016728
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796933740695,
+   "last_ok": 1796934016728,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796933740695
+   "last_ok": 1796934016728
   }
  },
  "skipped": {
