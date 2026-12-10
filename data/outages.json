@@ -1,34 +1,6 @@
 {
- "checked": 1796919018472,
+ "checked": 1796919617160,
  "outages": [
-  {
-   "key": "gapower:33.8353,-83.8919",
-   "utility": "Georgia Power",
-   "lat": 33.83532,
-   "lon": -83.89193,
-   "county": "Walton",
-   "location": "Clifford Street near Loganville (30052)",
-   "first_seen": 1796917821446,
-   "customers": 4,
-   "start": 1796917821446,
-   "cause": null,
-   "last_seen": 1796919018472,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1190,-83.5770",
-   "utility": "Georgia Power",
-   "lat": 34.11897,
-   "lon": -83.57699,
-   "county": "Jackson",
-   "location": "Hill Street near Jefferson (30549)",
-   "first_seen": 1796917217433,
-   "customers": 4,
-   "start": 1796917217433,
-   "cause": null,
-   "last_seen": 1796919018472,
-   "cleared": null
-  },
   {
    "key": "gapower:34.1793,-83.7019",
    "utility": "Georgia Power",
@@ -40,7 +12,7 @@
    "customers": 4,
    "start": 1796917217433,
    "cause": null,
-   "last_seen": 1796919018472,
+   "last_seen": 1796919617160,
    "cleared": null
   },
   {
@@ -54,7 +26,7 @@
    "customers": 1,
    "start": 1796916946000,
    "cause": "Planned",
-   "last_seen": 1796919018472,
+   "last_seen": 1796919617160,
    "cleared": null
   },
   {
@@ -68,7 +40,7 @@
    "customers": 6,
    "start": 1796916622428,
    "cause": null,
-   "last_seen": 1796919018472,
+   "last_seen": 1796919617160,
    "cleared": null
   },
   {
@@ -82,7 +54,7 @@
    "customers": 4,
    "start": 1796915417047,
    "cause": null,
-   "last_seen": 1796919018472,
+   "last_seen": 1796919617160,
    "cleared": null
   },
   {
@@ -96,7 +68,7 @@
    "customers": 4,
    "start": 1796915417047,
    "cause": null,
-   "last_seen": 1796919018472,
+   "last_seen": 1796919617160,
    "cleared": null
   },
   {
@@ -110,7 +82,7 @@
    "customers": 1,
    "start": 1796914254000,
    "cause": "Planned",
-   "last_seen": 1796919018472,
+   "last_seen": 1796919617160,
    "cleared": null
   },
   {
@@ -124,7 +96,7 @@
    "customers": 5,
    "start": 1796913617074,
    "cause": null,
-   "last_seen": 1796919018472,
+   "last_seen": 1796919617160,
    "cleared": null
   },
   {
@@ -140,6 +112,20 @@
    "cause": null,
    "last_seen": 1796918427813,
    "cleared": 1796918687979
+  },
+  {
+   "key": "gapower:33.8353,-83.8919",
+   "utility": "Georgia Power",
+   "lat": 33.83532,
+   "lon": -83.89193,
+   "county": "Walton",
+   "location": "Clifford Street near Loganville (30052)",
+   "first_seen": 1796917821446,
+   "customers": 4,
+   "start": 1796917821446,
+   "cause": null,
+   "last_seen": 1796919018472,
+   "cleared": 1796919617160
   },
   {
    "key": "rayle:2026-12-10-0091",
@@ -168,6 +154,20 @@
    "cause": null,
    "last_seen": 1796918427813,
    "cleared": 1796918687979
+  },
+  {
+   "key": "gapower:34.1190,-83.5770",
+   "utility": "Georgia Power",
+   "lat": 34.11897,
+   "lon": -83.57699,
+   "county": "Jackson",
+   "location": "Hill Street near Jefferson (30549)",
+   "first_seen": 1796917217433,
+   "customers": 4,
+   "start": 1796917217433,
+   "cause": null,
+   "last_seen": 1796919018472,
+   "cleared": 1796919617160
   },
   {
    "key": "gapower:34.1276,-83.5872",
@@ -833,7 +833,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796919018472,
+   "last_ok": 1796919617160,
    "last_error": 1794900016445
   },
   "walton": {
@@ -841,21 +841,21 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailablerview.md",
    "last_ok": 1796881815999,
-   "last_error": 1796919018472
+   "last_error": 1796919617160
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796919018472,
+   "last_ok": 1796919617160,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796919018472
+   "last_ok": 1796919617160
   }
  },
  "skipped": {
