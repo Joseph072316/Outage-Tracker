@@ -1,5 +1,5 @@
 {
- "checked": 1796941216367,
+ "checked": 1796941825898,
  "outages": [
   {
    "key": "jackson:608670",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796939409033,
    "cause": null,
-   "last_seen": 1796941216367,
+   "last_seen": 1796941825898,
    "cleared": null
   },
   {
@@ -644,62 +644,6 @@
    "cause": null,
    "last_seen": 1796861273743,
    "cleared": 1796861417830
-  },
-  {
-   "key": "walton:D1210854",
-   "utility": "Walton EMC",
-   "lat": 33.76134989044503,
-   "lon": -83.85522642089475,
-   "county": "Walton",
-   "location": "Scout Hill Drive (30052)",
-   "first_seen": 1796852416405,
-   "customers": 11,
-   "start": 1796852416405,
-   "cause": null,
-   "last_seen": 1796854221531,
-   "cleared": 1796854816393
-  },
-  {
-   "key": "walton:C1210853",
-   "utility": "Walton EMC",
-   "lat": 33.760501634490744,
-   "lon": -83.85684504428912,
-   "county": "Walton",
-   "location": "Scout Hill Drive (30052)",
-   "first_seen": 1796851825684,
-   "customers": 1,
-   "start": 1796851825684,
-   "cause": null,
-   "last_seen": 1796854816393,
-   "cleared": 1796855420791
-  },
-  {
-   "key": "walton:C1210850",
-   "utility": "Walton EMC",
-   "lat": 33.7596816262441,
-   "lon": -83.85649232587897,
-   "county": "Walton",
-   "location": "Scout Hill Drive (30052)",
-   "first_seen": 1796851825684,
-   "customers": 1,
-   "start": 1796851825684,
-   "cause": null,
-   "last_seen": 1796854816393,
-   "cleared": 1796855420791
-  },
-  {
-   "key": "walton:C1210852",
-   "utility": "Walton EMC",
-   "lat": 33.759236686486275,
-   "lon": -83.85741376004098,
-   "county": "Walton",
-   "location": "Scout Hill Drive (30052)",
-   "first_seen": 1796851825684,
-   "customers": 1,
-   "start": 1796851825684,
-   "cause": null,
-   "last_seen": 1796854816393,
-   "cleared": 1796855420791
   }
  ],
  "sources": {
@@ -707,7 +651,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796941216367,
+   "last_ok": 1796941825898,
    "last_error": 1794900016445
   },
   "walton": {
@@ -715,21 +659,21 @@
    "state": "error",
    "message": "HTTP Error 403: Forbidden",
    "last_ok": 1796881815999,
-   "last_error": 1796941216367
+   "last_error": 1796941825898
   },
   "rayle": {
    "name": "Rayle EMC",
-   "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "state": "error",
+   "message": "<urlopen error timed out>",
    "last_ok": 1796941216367,
-   "last_error": 1796788829536
+   "last_error": 1796941825898
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796941216367
+   "last_ok": 1796941825898
   }
  },
  "skipped": {
