@@ -1,6 +1,20 @@
 {
- "checked": 1796896823854,
+ "checked": 1796897416905,
  "outages": [
+  {
+   "key": "gapower:33.9150,-83.3817",
+   "utility": "Georgia Power",
+   "lat": 33.91498,
+   "lon": -83.38172,
+   "county": "Clarke",
+   "location": "Venita Drive near Athens (30602)",
+   "first_seen": 1796897416905,
+   "customers": 4,
+   "start": 1796897416905,
+   "cause": null,
+   "last_seen": 1796897416905,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-09-0087",
    "utility": "Rayle EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1796865840000,
    "cause": null,
-   "last_seen": 1796896823854,
+   "last_seen": 1796897416905,
    "cleared": null
   },
   {
@@ -861,7 +875,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796896823854,
+   "last_ok": 1796897416905,
    "last_error": 1794900016445
   },
   "walton": {
@@ -869,21 +883,21 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailable",
    "last_ok": 1796881815999,
-   "last_error": 1796896823854
+   "last_error": 1796897416905
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796896823854,
+   "last_ok": 1796897416905,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796896823854
+   "last_ok": 1796897416905
   }
  },
  "skipped": {
