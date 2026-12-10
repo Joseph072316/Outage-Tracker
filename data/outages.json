@@ -1,6 +1,20 @@
 {
- "checked": 1796866220319,
+ "checked": 1796866816803,
  "outages": [
+  {
+   "key": "rayle:2026-12-09-0087",
+   "utility": "Rayle EMC",
+   "lat": 33.85547560114606,
+   "lon": -83.12777200143458,
+   "county": "Oglethorpe",
+   "location": "Cunningham Road (30630)",
+   "first_seen": 1796866816803,
+   "customers": 1,
+   "start": 1796865840000,
+   "cause": null,
+   "last_seen": 1796866816803,
+   "cleared": null
+  },
   {
    "key": "jackson:608560",
    "utility": "Jackson EMC",
@@ -861,20 +875,20 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796866220319,
+   "last_ok": 1796866816803,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796866220319
+   "last_ok": 1796866816803
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796866220319,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796866816803,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -882,7 +896,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796866220319
+   "last_ok": 1796866816803
   }
  },
  "skipped": {
