@@ -1,6 +1,34 @@
 {
- "checked": 1796926822798,
+ "checked": 1796927421872,
  "outages": [
+  {
+   "key": "gapower:34.1289,-83.5895",
+   "utility": "Georgia Power",
+   "lat": 34.12886,
+   "lon": -83.58951,
+   "county": "Jackson",
+   "location": "Holders Siding Road near Jefferson (30549)",
+   "first_seen": 1796927421872,
+   "customers": 4,
+   "start": 1796927421872,
+   "cause": null,
+   "last_seen": 1796927421872,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608652",
+   "utility": "Jackson EMC",
+   "lat": 34.20073659366628,
+   "lon": -83.49617784862767,
+   "county": "Jackson",
+   "location": "O B Garrison Road (30529)",
+   "first_seen": 1796927421872,
+   "customers": 66,
+   "start": 1796926712000,
+   "cause": null,
+   "last_seen": 1796927421872,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9499,-83.3882",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 5,
    "start": 1796926216445,
    "cause": null,
-   "last_seen": 1796926822798,
+   "last_seen": 1796927421872,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 10,
    "start": 1796926216445,
    "cause": null,
-   "last_seen": 1796926822798,
+   "last_seen": 1796927421872,
    "cleared": null
   },
   {
@@ -40,7 +68,7 @@
    "customers": 4,
    "start": 1796925623719,
    "cause": null,
-   "last_seen": 1796926822798,
+   "last_seen": 1796927421872,
    "cleared": null
   },
   {
@@ -54,7 +82,7 @@
    "customers": 1,
    "start": 1796922846000,
    "cause": "Planned",
-   "last_seen": 1796926822798,
+   "last_seen": 1796927421872,
    "cleared": null
   },
   {
@@ -68,7 +96,7 @@
    "customers": 6,
    "start": 1796916622428,
    "cause": null,
-   "last_seen": 1796926822798,
+   "last_seen": 1796927421872,
    "cleared": null
   },
   {
@@ -82,7 +110,7 @@
    "customers": 5,
    "start": 1796913617074,
    "cause": null,
-   "last_seen": 1796926822798,
+   "last_seen": 1796927421872,
    "cleared": null
   },
   {
@@ -762,8 +790,8 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796926822798,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796927421872,
    "last_error": 1794900016445
   },
   "walton": {
@@ -771,21 +799,21 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailablerview.md",
    "last_ok": 1796881815999,
-   "last_error": 1796926822798
+   "last_error": 1796927421872
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796926822798,
+   "last_ok": 1796927421872,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796926822798
+   "last_ok": 1796927421872
   }
  },
  "skipped": {
