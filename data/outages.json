@@ -1,5 +1,5 @@
 {
- "checked": 1796923217269,
+ "checked": 1796923822979,
  "outages": [
   {
    "key": "jackson:608635",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796922846000,
    "cause": "Planned",
-   "last_seen": 1796923217269,
+   "last_seen": 1796923822979,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796916946000,
    "cause": "Planned",
-   "last_seen": 1796923217269,
+   "last_seen": 1796923822979,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 6,
    "start": 1796916622428,
    "cause": null,
-   "last_seen": 1796923217269,
+   "last_seen": 1796923822979,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 5,
    "start": 1796913617074,
    "cause": null,
-   "last_seen": 1796923217269,
+   "last_seen": 1796923822979,
    "cleared": null
   },
   {
@@ -791,7 +791,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796923217269,
+   "last_ok": 1796923822979,
    "last_error": 1794900016445
   },
   "walton": {
@@ -799,13 +799,13 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailablerview.md",
    "last_ok": 1796881815999,
-   "last_error": 1796923217269
+   "last_error": 1796923822979
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796923217269,
+   "last_ok": 1796923822979,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -813,11 +813,10 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796923217269
+   "last_ok": 1796923822979
   }
  },
  "skipped": {
-  "gapower:33.8887,-83.9258": 1796837421900,
   "gapower:33.9031,-83.9342": 1796838017399,
   "walton:C1210844": 1796841617193,
   "gapower:33.5184,-83.2850": 1796842825908,
