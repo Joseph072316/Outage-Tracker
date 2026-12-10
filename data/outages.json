@@ -1,6 +1,20 @@
 {
- "checked": 1796935216088,
+ "checked": 1796935817915,
  "outages": [
+  {
+   "key": "gapower:33.9674,-83.4013",
+   "utility": "Georgia Power",
+   "lat": 33.96735,
+   "lon": -83.40129,
+   "county": "Clarke",
+   "location": "Buena Vista Avenue near Athens (30601)",
+   "first_seen": 1796935817915,
+   "customers": 4,
+   "start": 1796935817915,
+   "cause": null,
+   "last_seen": 1796935817915,
+   "cleared": null
+  },
   {
    "key": "gapower:34.0074,-83.4248",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 994,
    "start": 1796929225579,
    "cause": null,
-   "last_seen": 1796935216088,
+   "last_seen": 1796935817915,
    "cleared": null
   },
   {
@@ -707,7 +721,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796935216088,
+   "last_ok": 1796935817915,
    "last_error": 1794900016445
   },
   "walton": {
@@ -715,21 +729,21 @@
    "state": "error",
    "message": "HTTP Error 403: Forbidden",
    "last_ok": 1796881815999,
-   "last_error": 1796935216088
+   "last_error": 1796935817915
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796935216088,
+   "last_ok": 1796935817915,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796935216088
+   "last_ok": 1796935817915
   }
  },
  "skipped": {
