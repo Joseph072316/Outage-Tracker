@@ -1,6 +1,34 @@
 {
- "checked": 1796917217433,
+ "checked": 1796917821446,
  "outages": [
+  {
+   "key": "gapower:33.8353,-83.8919",
+   "utility": "Georgia Power",
+   "lat": 33.83532,
+   "lon": -83.89193,
+   "county": "Walton",
+   "location": "Clifford Street near Loganville (30052)",
+   "first_seen": 1796917821446,
+   "customers": 4,
+   "start": 1796917821446,
+   "cause": null,
+   "last_seen": 1796917821446,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-10-0090",
+   "utility": "Rayle EMC",
+   "lat": 33.55338616116313,
+   "lon": -83.23432372481116,
+   "county": "Greene",
+   "location": "Cedar Grove Road (30642)",
+   "first_seen": 1796917821446,
+   "customers": 1,
+   "start": 1796917327000,
+   "cause": null,
+   "last_seen": 1796917821446,
+   "cleared": null
+  },
   {
    "key": "gapower:34.1190,-83.5770",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 4,
    "start": 1796917217433,
    "cause": null,
-   "last_seen": 1796917217433,
+   "last_seen": 1796917821446,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 4,
    "start": 1796917217433,
    "cause": null,
-   "last_seen": 1796917217433,
+   "last_seen": 1796917821446,
    "cleared": null
   },
   {
@@ -40,7 +68,7 @@
    "customers": 1,
    "start": 1796916946000,
    "cause": null,
-   "last_seen": 1796917217433,
+   "last_seen": 1796917821446,
    "cleared": null
   },
   {
@@ -54,7 +82,7 @@
    "customers": 6,
    "start": 1796916622428,
    "cause": null,
-   "last_seen": 1796917217433,
+   "last_seen": 1796917821446,
    "cleared": null
   },
   {
@@ -68,7 +96,7 @@
    "customers": 4,
    "start": 1796915417047,
    "cause": null,
-   "last_seen": 1796917217433,
+   "last_seen": 1796917821446,
    "cleared": null
   },
   {
@@ -82,7 +110,7 @@
    "customers": 4,
    "start": 1796915417047,
    "cause": null,
-   "last_seen": 1796917217433,
+   "last_seen": 1796917821446,
    "cleared": null
   },
   {
@@ -96,7 +124,7 @@
    "customers": 1,
    "start": 1796914254000,
    "cause": "Planned",
-   "last_seen": 1796917217433,
+   "last_seen": 1796917821446,
    "cleared": null
   },
   {
@@ -110,7 +138,7 @@
    "customers": 5,
    "start": 1796913617074,
    "cause": null,
-   "last_seen": 1796917217433,
+   "last_seen": 1796917821446,
    "cleared": null
   },
   {
@@ -744,20 +772,6 @@
    "cleared": 1796842055445
   },
   {
-   "key": "gapower:33.6619,-83.6980",
-   "utility": "Georgia Power",
-   "lat": 33.66186,
-   "lon": -83.698,
-   "county": "Walton",
-   "location": "Fairplay Drive near Social Circle (30025)",
-   "first_seen": 1796826622850,
-   "customers": 4,
-   "start": 1796826622850,
-   "cause": null,
-   "last_seen": 1796830822612,
-   "cleared": 1796831416629
-  },
-  {
    "key": "gapower:33.9283,-83.3218",
    "utility": "Georgia Power",
    "lat": 33.9283,
@@ -770,20 +784,6 @@
    "cause": null,
    "last_seen": 1796834417035,
    "cleared": 1796835017332
-  },
-  {
-   "key": "gapower:34.1078,-83.6099",
-   "utility": "Georgia Power",
-   "lat": 34.10785,
-   "lon": -83.60992,
-   "county": "Jackson",
-   "location": "Gadwall Circle near Jefferson (30549)",
-   "first_seen": 1796823618582,
-   "customers": 4,
-   "start": 1796823618582,
-   "cause": null,
-   "last_seen": 1796830822612,
-   "cleared": 1796831416629
   },
   {
    "key": "gapower:33.9548,-83.4045",
@@ -819,7 +819,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796917217433,
+   "last_ok": 1796917821446,
    "last_error": 1794900016445
   },
   "walton": {
@@ -827,25 +827,24 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailablerview.md",
    "last_ok": 1796881815999,
-   "last_error": 1796917217433
+   "last_error": 1796917821446
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796917217433,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796917821446,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
+   "message": "7 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796917217433
+   "last_ok": 1796917821446
   }
  },
  "skipped": {
-  "gapower:33.8886,-83.9262": 1796831416629,
   "gapower:33.9314,-83.7314": 1796835017332,
   "gapower:33.8887,-83.9258": 1796837421900,
   "gapower:33.9031,-83.9342": 1796838017399,
