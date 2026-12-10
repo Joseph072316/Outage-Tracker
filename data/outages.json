@@ -1,6 +1,20 @@
 {
- "checked": 1796938816516,
+ "checked": 1796939416654,
  "outages": [
+  {
+   "key": "jackson:608669",
+   "utility": "Jackson EMC",
+   "lat": 34.160465294824306,
+   "lon": -83.16518459899491,
+   "county": "Madison",
+   "location": "GA 191 near Bluestone (30633)",
+   "first_seen": 1796939416654,
+   "customers": 1,
+   "start": 1796939211632,
+   "cause": null,
+   "last_seen": 1796939416654,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9687,-83.4011",
    "utility": "Georgia Power",
@@ -13,7 +27,7 @@
    "start": 1796938816516,
    "cause": null,
    "last_seen": 1796938816516,
-   "cleared": null
+   "cleared": 1796939416654
   },
   {
    "key": "gapower:33.9680,-83.4013",
@@ -720,8 +734,8 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796938816516,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796939416654,
    "last_error": 1794900016445
   },
   "walton": {
@@ -729,21 +743,21 @@
    "state": "error",
    "message": "HTTP Error 403: Forbidden",
    "last_ok": 1796881815999,
-   "last_error": 1796938816516
+   "last_error": 1796939416654
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796938816516,
+   "last_ok": 1796939416654,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796938816516
+   "last_ok": 1796939416654
   }
  },
  "skipped": {
