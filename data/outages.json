@@ -1,6 +1,20 @@
 {
- "checked": 1796919617160,
+ "checked": 1796920222250,
  "outages": [
+  {
+   "key": "gapower:33.6810,-83.1748",
+   "utility": "Georgia Power",
+   "lat": 33.68097,
+   "lon": -83.17476,
+   "county": "Greene",
+   "location": "Maxeys Road near Penfield (30669)",
+   "first_seen": 1796920222250,
+   "customers": 4,
+   "start": 1796920222250,
+   "cause": null,
+   "last_seen": 1796920222250,
+   "cleared": null
+  },
   {
    "key": "gapower:34.1793,-83.7019",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1796917217433,
    "cause": null,
-   "last_seen": 1796919617160,
+   "last_seen": 1796920222250,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1796916946000,
    "cause": "Planned",
-   "last_seen": 1796919617160,
+   "last_seen": 1796920222250,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 6,
    "start": 1796916622428,
    "cause": null,
-   "last_seen": 1796919617160,
+   "last_seen": 1796920222250,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1796915417047,
    "cause": null,
-   "last_seen": 1796919617160,
+   "last_seen": 1796920222250,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 4,
    "start": 1796915417047,
    "cause": null,
-   "last_seen": 1796919617160,
+   "last_seen": 1796920222250,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 1,
    "start": 1796914254000,
    "cause": "Planned",
-   "last_seen": 1796919617160,
+   "last_seen": 1796920222250,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 5,
    "start": 1796913617074,
    "cause": null,
-   "last_seen": 1796919617160,
+   "last_seen": 1796920222250,
    "cleared": null
   },
   {
@@ -833,7 +847,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796919617160,
+   "last_ok": 1796920222250,
    "last_error": 1794900016445
   },
   "walton": {
@@ -841,21 +855,21 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailablerview.md",
    "last_ok": 1796881815999,
-   "last_error": 1796919617160
+   "last_error": 1796920222250
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796919617160,
+   "last_ok": 1796920222250,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796919617160
+   "last_ok": 1796920222250
   }
  },
  "skipped": {
