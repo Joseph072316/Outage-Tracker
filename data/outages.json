@@ -1,5 +1,5 @@
 {
- "checked": 1796946017401,
+ "checked": 1796946616398,
  "outages": [
   {
    "key": "walton:C1210876",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796942416245,
    "cause": null,
-   "last_seen": 1796946017401,
+   "last_seen": 1796946616398,
    "cleared": null
   },
   {
@@ -618,20 +618,6 @@
    "cleared": 1796863817608
   },
   {
-   "key": "walton:C1210856",
-   "utility": "Walton EMC",
-   "lat": 33.793041611257074,
-   "lon": -83.59527113928395,
-   "county": "Walton",
-   "location": "Old Good Hope Road near Good Hope (30655)",
-   "first_seen": 1796853018264,
-   "customers": 1,
-   "start": 1796853018264,
-   "cause": null,
-   "last_seen": 1796859020261,
-   "cleared": 1796859619329
-  },
-  {
    "key": "gapower:33.6626,-83.7143",
    "utility": "Georgia Power",
    "lat": 33.66263,
@@ -651,14 +637,14 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796946017401,
+   "last_ok": 1796946616398,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796946017401,
+   "last_ok": 1796946616398,
    "last_error": 1796941825898
   },
   "rayle": {
@@ -666,14 +652,14 @@
    "state": "error",
    "message": "<urlopen error timed out>",
    "last_ok": 1796941216367,
-   "last_error": 1796946017401
+   "last_error": 1796946616398
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796946017401
+   "last_ok": 1796946616398
   }
  },
  "skipped": {
