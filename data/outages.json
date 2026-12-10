@@ -1,5 +1,5 @@
 {
- "checked": 1796923822979,
+ "checked": 1796924214766,
  "outages": [
   {
    "key": "jackson:608635",
@@ -12,21 +12,7 @@
    "customers": 1,
    "start": 1796922846000,
    "cause": "Planned",
-   "last_seen": 1796923822979,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608629",
-   "utility": "Jackson EMC",
-   "lat": 34.06065186383883,
-   "lon": -83.23522624170745,
-   "county": "Madison",
-   "location": "Kincaid Cemetery Road (30628)",
-   "first_seen": 1796917217433,
-   "customers": 1,
-   "start": 1796916946000,
-   "cause": "Planned",
-   "last_seen": 1796923822979,
+   "last_seen": 1796924214766,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 6,
    "start": 1796916622428,
    "cause": null,
-   "last_seen": 1796923822979,
+   "last_seen": 1796924214766,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 5,
    "start": 1796913617074,
    "cause": null,
-   "last_seen": 1796923822979,
+   "last_seen": 1796924214766,
    "cleared": null
   },
   {
@@ -154,6 +140,20 @@
    "cause": null,
    "last_seen": 1796919018472,
    "cleared": 1796919617160
+  },
+  {
+   "key": "jackson:608629",
+   "utility": "Jackson EMC",
+   "lat": 34.06065186383883,
+   "lon": -83.23522624170745,
+   "county": "Madison",
+   "location": "Kincaid Cemetery Road (30628)",
+   "first_seen": 1796917217433,
+   "customers": 1,
+   "start": 1796916946000,
+   "cause": "Planned",
+   "last_seen": 1796923822979,
+   "cleared": 1796924214766
   },
   {
    "key": "gapower:34.1276,-83.5872",
@@ -790,8 +790,8 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796923822979,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796924214766,
    "last_error": 1794900016445
   },
   "walton": {
@@ -799,13 +799,13 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailablerview.md",
    "last_ok": 1796881815999,
-   "last_error": 1796923822979
+   "last_error": 1796924214766
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796923822979,
+   "last_ok": 1796924214766,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -813,7 +813,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796923822979
+   "last_ok": 1796924214766
   }
  },
  "skipped": {
