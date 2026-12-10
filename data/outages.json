@@ -1,5 +1,5 @@
 {
- "checked": 1796928616376,
+ "checked": 1796928908084,
  "outages": [
   {
    "key": "gapower:34.1289,-83.5895",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796927421872,
    "cause": null,
-   "last_seen": 1796928616376,
+   "last_seen": 1796928908084,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 66,
    "start": 1796926712000,
    "cause": null,
-   "last_seen": 1796928616376,
+   "last_seen": 1796928908084,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 5,
    "start": 1796926216445,
    "cause": null,
-   "last_seen": 1796928616376,
+   "last_seen": 1796928908084,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 10,
    "start": 1796926216445,
    "cause": null,
-   "last_seen": 1796928616376,
+   "last_seen": 1796928908084,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1796925623719,
    "cause": null,
-   "last_seen": 1796928616376,
+   "last_seen": 1796928908084,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 1,
    "start": 1796922846000,
    "cause": "Planned",
-   "last_seen": 1796928616376,
+   "last_seen": 1796928908084,
    "cleared": null
   },
   {
@@ -777,7 +777,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796928616376,
+   "last_ok": 1796928908084,
    "last_error": 1794900016445
   },
   "walton": {
@@ -785,13 +785,13 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailablerview.md",
    "last_ok": 1796881815999,
-   "last_error": 1796928616376
+   "last_error": 1796928908084
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796928616376,
+   "last_ok": 1796928908084,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -799,7 +799,7 @@
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796928616376
+   "last_ok": 1796928908084
   }
  },
  "skipped": {
