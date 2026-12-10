@@ -1,20 +1,6 @@
 {
- "checked": 1796920817239,
+ "checked": 1796921421507,
  "outages": [
-  {
-   "key": "gapower:33.6810,-83.1748",
-   "utility": "Georgia Power",
-   "lat": 33.68097,
-   "lon": -83.17476,
-   "county": "Greene",
-   "location": "Maxeys Road near Penfield (30669)",
-   "first_seen": 1796920222250,
-   "customers": 4,
-   "start": 1796920222250,
-   "cause": null,
-   "last_seen": 1796920817239,
-   "cleared": null
-  },
   {
    "key": "gapower:34.1793,-83.7019",
    "utility": "Georgia Power",
@@ -26,7 +12,7 @@
    "customers": 4,
    "start": 1796917217433,
    "cause": null,
-   "last_seen": 1796920817239,
+   "last_seen": 1796921421507,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 1,
    "start": 1796916946000,
    "cause": "Planned",
-   "last_seen": 1796920817239,
+   "last_seen": 1796921421507,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 6,
    "start": 1796916622428,
    "cause": null,
-   "last_seen": 1796920817239,
+   "last_seen": 1796921421507,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 1,
    "start": 1796914254000,
    "cause": "Planned",
-   "last_seen": 1796920817239,
+   "last_seen": 1796921421507,
    "cleared": null
   },
   {
@@ -82,8 +68,22 @@
    "customers": 5,
    "start": 1796913617074,
    "cause": null,
-   "last_seen": 1796920817239,
+   "last_seen": 1796921421507,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.6810,-83.1748",
+   "utility": "Georgia Power",
+   "lat": 33.68097,
+   "lon": -83.17476,
+   "county": "Greene",
+   "location": "Maxeys Road near Penfield (30669)",
+   "first_seen": 1796920222250,
+   "customers": 4,
+   "start": 1796920222250,
+   "cause": null,
+   "last_seen": 1796920817239,
+   "cleared": 1796921421507
   },
   {
    "key": "rayle:2026-12-10-0092",
@@ -688,34 +688,6 @@
    "cleared": 1796853018264
   },
   {
-   "key": "gapower:33.9121,-83.3984",
-   "utility": "Georgia Power",
-   "lat": 33.91211,
-   "lon": -83.39837,
-   "county": "Clarke",
-   "location": "Martha Drive near Athens (30606)",
-   "first_seen": 1796834417035,
-   "customers": 4,
-   "start": 1796834417035,
-   "cause": null,
-   "last_seen": 1796834417035,
-   "cleared": 1796835017332
-  },
-  {
-   "key": "walton:C1210839",
-   "utility": "Walton EMC",
-   "lat": 33.8485088658411,
-   "lon": -83.49941906604812,
-   "county": "Oconee",
-   "location": "Sunshadow Lane (30621)",
-   "first_seen": 1796831416629,
-   "customers": 1,
-   "start": 1796831416629,
-   "cause": null,
-   "last_seen": 1796834417035,
-   "cleared": 1796835017332
-  },
-  {
    "key": "gapower:34.1284,-83.5888",
    "utility": "Georgia Power",
    "lat": 34.12838,
@@ -786,20 +758,6 @@
    "cleared": 1796842055445
   },
   {
-   "key": "gapower:33.9283,-83.3218",
-   "utility": "Georgia Power",
-   "lat": 33.9283,
-   "lon": -83.32183,
-   "county": "Clarke",
-   "location": "Broomsedge Trail near Athens (30605)",
-   "first_seen": 1796824828970,
-   "customers": 4,
-   "start": 1796824828970,
-   "cause": null,
-   "last_seen": 1796834417035,
-   "cleared": 1796835017332
-  },
-  {
    "key": "gapower:33.9548,-83.4045",
    "utility": "Georgia Power",
    "lat": 33.95484,
@@ -833,7 +791,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796920817239,
+   "last_ok": 1796921421507,
    "last_error": 1794900016445
   },
   "walton": {
@@ -841,25 +799,24 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailablerview.md",
    "last_ok": 1796881815999,
-   "last_error": 1796920817239
+   "last_error": 1796921421507
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796920817239,
+   "last_ok": 1796921421507,
    "last_error": 1796788829536
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796920817239
+   "last_ok": 1796921421507
   }
  },
  "skipped": {
-  "gapower:33.9314,-83.7314": 1796835017332,
   "gapower:33.8887,-83.9258": 1796837421900,
   "gapower:33.9031,-83.9342": 1796838017399,
   "walton:C1210844": 1796841617193,
@@ -878,6 +835,7 @@
   "gapower:33.9644,-83.6671": 1796913022114,
   "gapower:34.0187,-83.7325": 1796913022114,
   "gapower:34.2985,-83.6226": 1796916017396,
-  "gapower:34.3251,-83.8262": 1796916017396
+  "gapower:34.3251,-83.8262": 1796916017396,
+  "gapower:34.3027,-83.7678": 1796921421507
  }
 }
