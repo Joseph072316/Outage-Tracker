@@ -1,6 +1,20 @@
 {
- "checked": 1796939416654,
+ "checked": 1796940023154,
  "outages": [
+  {
+   "key": "jackson:608670",
+   "utility": "Jackson EMC",
+   "lat": 34.16175124134691,
+   "lon": -83.16532832944038,
+   "county": "Madison",
+   "location": "GA 191 near Bluestone (30633)",
+   "first_seen": 1796940023154,
+   "customers": 1,
+   "start": 1796939409033,
+   "cause": null,
+   "last_seen": 1796940023154,
+   "cleared": null
+  },
   {
    "key": "jackson:608669",
    "utility": "Jackson EMC",
@@ -13,7 +27,7 @@
    "start": 1796939211632,
    "cause": null,
    "last_seen": 1796939416654,
-   "cleared": null
+   "cleared": 1796940023154
   },
   {
    "key": "gapower:33.9687,-83.4011",
@@ -618,20 +632,6 @@
    "cleared": 1796859619329
   },
   {
-   "key": "walton:C1210855",
-   "utility": "Walton EMC",
-   "lat": 33.79307773345776,
-   "lon": -83.5947768598491,
-   "county": "Walton",
-   "location": "Old Good Hope Road near Good Hope (30655)",
-   "first_seen": 1796853018264,
-   "customers": 1,
-   "start": 1796853018264,
-   "cause": null,
-   "last_seen": 1796853018264,
-   "cleared": 1796853486626
-  },
-  {
    "key": "gapower:33.6626,-83.7143",
    "utility": "Georgia Power",
    "lat": 33.66263,
@@ -714,20 +714,6 @@
    "cause": null,
    "last_seen": 1796853624332,
    "cleared": 1796854221531
-  },
-  {
-   "key": "gapower:34.1191,-83.5614",
-   "utility": "Georgia Power",
-   "lat": 34.11907,
-   "lon": -83.56137,
-   "county": "Jackson",
-   "location": "Lacewood Trl near Jefferson (30549)",
-   "first_seen": 1796835017332,
-   "customers": 4,
-   "start": 1796835017332,
-   "cause": null,
-   "last_seen": 1796852416405,
-   "cleared": 1796853018264
   }
  ],
  "sources": {
@@ -735,7 +721,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796939416654,
+   "last_ok": 1796940023154,
    "last_error": 1794900016445
   },
   "walton": {
@@ -743,13 +729,13 @@
    "state": "error",
    "message": "HTTP Error 403: Forbidden",
    "last_ok": 1796881815999,
-   "last_error": 1796939416654
+   "last_error": 1796940023154
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796939416654,
+   "last_ok": 1796940023154,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -757,11 +743,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796939416654
+   "last_ok": 1796940023154
   }
  },
  "skipped": {
-  "gapower:34.0013,-83.7015": 1796853018264,
   "gapower:34.2952,-83.8204": 1796868024756,
   "gapower:34.2432,-83.0757": 1796907639044,
   "gapower:33.9777,-83.7055": 1796908818778,
