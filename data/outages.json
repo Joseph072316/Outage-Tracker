@@ -1,5 +1,5 @@
 {
- "checked": 1796924417288,
+ "checked": 1796925018674,
  "outages": [
   {
    "key": "jackson:608635",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796922846000,
    "cause": "Planned",
-   "last_seen": 1796924417288,
+   "last_seen": 1796925018674,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 6,
    "start": 1796916622428,
    "cause": null,
-   "last_seen": 1796924417288,
+   "last_seen": 1796925018674,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 5,
    "start": 1796913617074,
    "cause": null,
-   "last_seen": 1796924417288,
+   "last_seen": 1796925018674,
    "cleared": null
   },
   {
@@ -646,34 +646,6 @@
    "cleared": 1796843416350
   },
   {
-   "key": "walton:C1210842",
-   "utility": "Walton EMC",
-   "lat": 33.86977695436403,
-   "lon": -83.7195449996243,
-   "county": "Walton",
-   "location": "State Route 11 near Campton (30656)",
-   "first_seen": 1796838017399,
-   "customers": 1,
-   "start": 1796838017399,
-   "cause": null,
-   "last_seen": 1796838017399,
-   "cleared": 1796838617588
-  },
-  {
-   "key": "jackson:608520",
-   "utility": "Jackson EMC",
-   "lat": 34.11656784505323,
-   "lon": -83.73148255418268,
-   "county": "Jackson",
-   "location": "McEver Lane (30548)",
-   "first_seen": 1796838017399,
-   "customers": 1,
-   "start": 1796837653000,
-   "cause": "Planned",
-   "last_seen": 1796838017399,
-   "cleared": 1796838617588
-  },
-  {
    "key": "jackson:608515",
    "utility": "Jackson EMC",
    "lat": 34.14644497722331,
@@ -716,34 +688,6 @@
    "cleared": 1796844620396
   },
   {
-   "key": "gapower:33.6604,-83.7110",
-   "utility": "Georgia Power",
-   "lat": 33.66037,
-   "lon": -83.71104,
-   "county": "Walton",
-   "location": "A P Henderson Drive near Social Circle (30025)",
-   "first_seen": 1796829620487,
-   "customers": 4,
-   "start": 1796829620487,
-   "cause": null,
-   "last_seen": 1796838017399,
-   "cleared": 1796838617588
-  },
-  {
-   "key": "gapower:33.6555,-83.7120",
-   "utility": "Georgia Power",
-   "lat": 33.65545,
-   "lon": -83.71196,
-   "county": "Walton",
-   "location": "Sweet Gum Street near Social Circle (30025)",
-   "first_seen": 1796829620487,
-   "customers": 4,
-   "start": 1796829620487,
-   "cause": null,
-   "last_seen": 1796838017399,
-   "cleared": 1796838617588
-  },
-  {
    "key": "rayle:2026-12-09-0085",
    "utility": "Rayle EMC",
    "lat": 33.47745174500201,
@@ -770,20 +714,6 @@
    "cause": null,
    "last_seen": 1796842216773,
    "cleared": 1796842825908
-  },
-  {
-   "key": "gapower:33.8373,-83.9019",
-   "utility": "Georgia Power",
-   "lat": 33.83732,
-   "lon": -83.90192,
-   "county": "Walton",
-   "location": "Magnolia Street near Loganville (30502)",
-   "first_seen": 1796820017688,
-   "customers": 4,
-   "start": 1796820017688,
-   "cause": null,
-   "last_seen": 1796837421900,
-   "cleared": 1796838017399
   }
  ],
  "sources": {
@@ -791,7 +721,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796924417288,
+   "last_ok": 1796925018674,
    "last_error": 1794900016445
   },
   "walton": {
@@ -799,13 +729,13 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailablerview.md",
    "last_ok": 1796881815999,
-   "last_error": 1796924417288
+   "last_error": 1796925018674
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796924417288,
+   "last_ok": 1796925018674,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -813,11 +743,10 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796924417288
+   "last_ok": 1796925018674
   }
  },
  "skipped": {
-  "gapower:33.9031,-83.9342": 1796838017399,
   "walton:C1210844": 1796841617193,
   "gapower:33.5184,-83.2850": 1796842825908,
   "gapower:34.0108,-83.6999": 1796846424490,
