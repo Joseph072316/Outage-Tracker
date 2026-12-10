@@ -1,5 +1,5 @@
 {
- "checked": 1796907020088,
+ "checked": 1796907639044,
  "outages": [
   {
    "key": "rayle:2026-12-09-0087",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796865840000,
    "cause": null,
-   "last_seen": 1796907020088,
+   "last_seen": 1796907639044,
    "cleared": null
   },
   {
@@ -660,20 +660,6 @@
    "cleared": 1796838017399
   },
   {
-   "key": "walton:C1210826",
-   "utility": "Walton EMC",
-   "lat": 33.86087972346694,
-   "lon": -83.74398613892322,
-   "county": "Walton",
-   "location": "Bold Springs Road near Nicholasville (30656)",
-   "first_seen": 1796820017688,
-   "customers": 1,
-   "start": 1796820017688,
-   "cause": null,
-   "last_seen": 1796820715799,
-   "cleared": 1796821229675
-  },
-  {
    "key": "jackson:608490",
    "utility": "Jackson EMC",
    "lat": 34.179856477961906,
@@ -693,7 +679,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796907020088,
+   "last_ok": 1796907639044,
    "last_error": 1794900016445
   },
   "walton": {
@@ -701,13 +687,13 @@
    "state": "error",
    "message": "HTTP Error 503: Service Unavailable",
    "last_ok": 1796881815999,
-   "last_error": 1796907020088
+   "last_error": 1796907639044
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796907020088,
+   "last_ok": 1796907639044,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -715,11 +701,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796907020088
+   "last_ok": 1796907639044
   }
  },
  "skipped": {
-  "gapower:33.4393,-83.6342": 1796821229675,
   "gapower:33.6024,-83.3523": 1796825415916,
   "gapower:33.8563,-83.9067": 1796826622850,
   "gapower:34.3205,-83.8390": 1796829620487,
@@ -738,6 +723,7 @@
   "gapower:33.9969,-83.7095": 1796848220928,
   "walton:C1210847": 1796849423340,
   "gapower:34.0013,-83.7015": 1796853018264,
-  "gapower:34.2952,-83.8204": 1796868024756
+  "gapower:34.2952,-83.8204": 1796868024756,
+  "gapower:34.2432,-83.0757": 1796907639044
  }
 }
