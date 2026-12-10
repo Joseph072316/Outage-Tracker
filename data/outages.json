@@ -1,5 +1,5 @@
 {
- "checked": 1796938222556,
+ "checked": 1796938500815,
  "outages": [
   {
    "key": "gapower:33.9680,-83.4013",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1796937019652,
    "cause": null,
-   "last_seen": 1796938222556,
+   "last_seen": 1796938500815,
    "cleared": null
   },
   {
@@ -702,20 +702,6 @@
    "cleared": 1796854221531
   },
   {
-   "key": "jackson:608549",
-   "utility": "Jackson EMC",
-   "lat": 34.087067021227526,
-   "lon": -83.25934600708942,
-   "county": "Madison",
-   "location": "Kellog Drive (30628)",
-   "first_seen": 1796847616909,
-   "customers": 17,
-   "start": 1796847050000,
-   "cause": null,
-   "last_seen": 1796851217326,
-   "cleared": 1796851825684
-  },
-  {
    "key": "gapower:34.1191,-83.5614",
    "utility": "Georgia Power",
    "lat": 34.11907,
@@ -735,7 +721,7 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796938222556,
+   "last_ok": 1796938500815,
    "last_error": 1794900016445
   },
   "walton": {
@@ -743,13 +729,13 @@
    "state": "error",
    "message": "HTTP Error 403: Forbidden",
    "last_ok": 1796881815999,
-   "last_error": 1796938222556
+   "last_error": 1796938500815
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796938222556,
+   "last_ok": 1796938500815,
    "last_error": 1796788829536
   },
   "gapower": {
@@ -757,7 +743,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796938222556
+   "last_ok": 1796938500815
   }
  },
  "skipped": {
