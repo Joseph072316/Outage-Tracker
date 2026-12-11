@@ -1,5 +1,5 @@
 {
- "checked": 1797006016518,
+ "checked": 1797006626515,
  "outages": [
   {
    "key": "gapower:33.9627,-83.3597",
@@ -12,7 +12,7 @@
    "customers": 9,
    "start": 1797006016518,
    "cause": null,
-   "last_seen": 1797006016518,
+   "last_seen": 1797006626515,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1797006016518,
    "cause": null,
-   "last_seen": 1797006016518,
+   "last_seen": 1797006626515,
    "cleared": null
   },
   {
@@ -40,7 +40,35 @@
    "customers": 4,
    "start": 1797006016518,
    "cause": null,
-   "last_seen": 1797006016518,
+   "last_seen": 1797006626515,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211064",
+   "utility": "Walton EMC",
+   "lat": 33.8192111771013,
+   "lon": -83.77683271655502,
+   "county": "Walton",
+   "location": "Hillside Road (30655)",
+   "first_seen": 1797003616822,
+   "customers": 1,
+   "start": 1797003616822,
+   "cause": null,
+   "last_seen": 1797006626515,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-11-0104",
+   "utility": "Rayle EMC",
+   "lat": 33.860448036322595,
+   "lon": -83.22864151289807,
+   "county": "Oglethorpe",
+   "location": "Deerfield (30619)",
+   "first_seen": 1796996417358,
+   "customers": 2,
+   "start": 1796995712000,
+   "cause": null,
+   "last_seen": 1797006626515,
    "cleared": null
   },
   {
@@ -55,35 +83,7 @@
    "start": 1797004217668,
    "cause": null,
    "last_seen": 1797006016518,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211064",
-   "utility": "Walton EMC",
-   "lat": 33.8192111771013,
-   "lon": -83.77683271655502,
-   "county": "Walton",
-   "location": "Hillside Road (30655)",
-   "first_seen": 1797003616822,
-   "customers": 1,
-   "start": 1797003616822,
-   "cause": null,
-   "last_seen": 1797006016518,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-11-0104",
-   "utility": "Rayle EMC",
-   "lat": 33.860448036322595,
-   "lon": -83.22864151289807,
-   "county": "Oglethorpe",
-   "location": "Deerfield (30619)",
-   "first_seen": 1796996417358,
-   "customers": 2,
-   "start": 1796995712000,
-   "cause": null,
-   "last_seen": 1797006016518,
-   "cleared": null
+   "cleared": 1797006626515
   },
   {
    "key": "jackson:608755",
@@ -870,20 +870,6 @@
    "cleared": 1796921421507
   },
   {
-   "key": "gapower:33.8353,-83.8919",
-   "utility": "Georgia Power",
-   "lat": 33.83532,
-   "lon": -83.89193,
-   "county": "Walton",
-   "location": "Clifford Street near Loganville (30052)",
-   "first_seen": 1796917821446,
-   "customers": 4,
-   "start": 1796917821446,
-   "cause": null,
-   "last_seen": 1796919018472,
-   "cleared": 1796919617160
-  },
-  {
    "key": "gapower:34.1793,-83.7019",
    "utility": "Georgia Power",
    "lat": 34.17932,
@@ -896,20 +882,6 @@
    "cause": null,
    "last_seen": 1796922024870,
    "cleared": 1796922618143
-  },
-  {
-   "key": "gapower:34.1190,-83.5770",
-   "utility": "Georgia Power",
-   "lat": 34.11897,
-   "lon": -83.57699,
-   "county": "Jackson",
-   "location": "Hill Street near Jefferson (30549)",
-   "first_seen": 1796917217433,
-   "customers": 4,
-   "start": 1796917217433,
-   "cause": null,
-   "last_seen": 1796919018472,
-   "cleared": 1796919617160
   },
   {
    "key": "jackson:608629",
@@ -1001,21 +973,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797006016518,
+   "last_ok": 1797006626515,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797006016518,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797006626515,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797006016518,
+   "last_ok": 1797006626515,
    "last_error": 1796988622247
   },
   "gapower": {
@@ -1023,7 +995,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797006016518
+   "last_ok": 1797006626515
   }
  },
  "skipped": {
