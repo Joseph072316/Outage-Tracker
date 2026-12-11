@@ -1,6 +1,20 @@
 {
- "checked": 1796950830907,
+ "checked": 1796951202747,
  "outages": [
+  {
+   "key": "walton:D1210894",
+   "utility": "Walton EMC",
+   "lat": 33.89797113291069,
+   "lon": -83.64596490320226,
+   "county": "Walton",
+   "location": "Sims Bridge Road Northwest near Gratis (30666)",
+   "first_seen": 1796951202747,
+   "customers": 9,
+   "start": 1796951202747,
+   "cause": null,
+   "last_seen": 1796951202747,
+   "cleared": null
+  },
   {
    "key": "walton:C1210892",
    "utility": "Walton EMC",
@@ -13,7 +27,7 @@
    "start": 1796950216753,
    "cause": null,
    "last_seen": 1796950830907,
-   "cleared": null
+   "cleared": 1796951202747
   },
   {
    "key": "walton:C1210891",
@@ -623,14 +637,14 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796950830907,
+   "last_ok": 1796951202747,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796950830907,
+   "last_ok": 1796951202747,
    "last_error": 1796941825898
   },
   "rayle": {
@@ -638,14 +652,14 @@
    "state": "error",
    "message": "<urlopen error timed out>",
    "last_ok": 1796941216367,
-   "last_error": 1796950830907
+   "last_error": 1796951202747
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796950830907
+   "last_ok": 1796951202747
   }
  },
  "skipped": {
