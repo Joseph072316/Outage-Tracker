@@ -1,5 +1,5 @@
 {
- "checked": 1796971815992,
+ "checked": 1796972425920,
  "outages": [
   {
    "key": "jackson:608732",
@@ -12,7 +12,7 @@
    "customers": 18,
    "start": 1796971178000,
    "cause": null,
-   "last_seen": 1796971815992,
+   "last_seen": 1796972425920,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 2,
    "start": 1796970527095,
    "cause": null,
-   "last_seen": 1796971815992,
+   "last_seen": 1796972425920,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1796970015913,
    "cause": null,
-   "last_seen": 1796971815992,
+   "last_seen": 1796972425920,
    "cleared": null
   },
   {
@@ -54,35 +54,7 @@
    "customers": 2,
    "start": 1796964666000,
    "cause": null,
-   "last_seen": 1796971815992,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1211019",
-   "utility": "Walton EMC",
-   "lat": 33.77989481808658,
-   "lon": -83.82706668708083,
-   "county": "Walton",
-   "location": "Wood Haven Lane (30052)",
-   "first_seen": 1796961017030,
-   "customers": 8,
-   "start": 1796961017030,
-   "cause": null,
-   "last_seen": 1796971815992,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211018",
-   "utility": "Walton EMC",
-   "lat": 33.780380351024604,
-   "lon": -83.82687974115596,
-   "county": "Walton",
-   "location": "Wood Haven Lane (30052)",
-   "first_seen": 1796961017030,
-   "customers": 1,
-   "start": 1796961017030,
-   "cause": null,
-   "last_seen": 1796971815992,
+   "last_seen": 1796972425920,
    "cleared": null
   },
   {
@@ -96,7 +68,7 @@
    "customers": 4,
    "start": 1796959820800,
    "cause": null,
-   "last_seen": 1796971815992,
+   "last_seen": 1796972425920,
    "cleared": null
   },
   {
@@ -110,7 +82,7 @@
    "customers": 4,
    "start": 1796959215803,
    "cause": null,
-   "last_seen": 1796971815992,
+   "last_seen": 1796972425920,
    "cleared": null
   },
   {
@@ -210,6 +182,34 @@
    "cause": null,
    "last_seen": 1796964615531,
    "cleared": 1796965223063
+  },
+  {
+   "key": "walton:D1211019",
+   "utility": "Walton EMC",
+   "lat": 33.77989481808658,
+   "lon": -83.82706668708083,
+   "county": "Walton",
+   "location": "Wood Haven Lane (30052)",
+   "first_seen": 1796961017030,
+   "customers": 8,
+   "start": 1796961017030,
+   "cause": null,
+   "last_seen": 1796971815992,
+   "cleared": 1796972425920
+  },
+  {
+   "key": "walton:C1211018",
+   "utility": "Walton EMC",
+   "lat": 33.780380351024604,
+   "lon": -83.82687974115596,
+   "county": "Walton",
+   "location": "Wood Haven Lane (30052)",
+   "first_seen": 1796961017030,
+   "customers": 1,
+   "start": 1796961017030,
+   "cause": null,
+   "last_seen": 1796971815992,
+   "cleared": 1796972425920
   },
   {
    "key": "walton:D1211017",
@@ -1015,14 +1015,14 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796971815992,
+   "last_ok": 1796972425920,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1796971815992,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1796972425920,
    "last_error": 1796965819001
   },
   "rayle": {
@@ -1030,14 +1030,14 @@
    "state": "error",
    "message": "<urlopen error timed out>",
    "last_ok": 1796941216367,
-   "last_error": 1796971815992
+   "last_error": 1796972425920
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796971815992
+   "last_ok": 1796972425920
   }
  },
  "skipped": {
@@ -1092,6 +1092,7 @@
   "gapower:33.5714,-83.8957": 1796961629734,
   "gapower:33.5726,-83.8979": 1796961629734,
   "gapower:33.5693,-83.8974": 1796961629734,
-  "gapower:33.5710,-83.8936": 1796962217627
+  "gapower:33.5710,-83.8936": 1796962217627,
+  "gapower:33.5812,-83.9022": 1796972425920
  }
 }
