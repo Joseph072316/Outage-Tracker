@@ -1,5 +1,5 @@
 {
- "checked": 1796950216753,
+ "checked": 1796950830907,
  "outages": [
   {
    "key": "walton:C1210892",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796950216753,
    "cause": null,
-   "last_seen": 1796950216753,
+   "last_seen": 1796950830907,
    "cleared": null
   },
   {
@@ -616,20 +616,6 @@
    "cause": null,
    "last_seen": 1796913022114,
    "cleared": 1796913617074
-  },
-  {
-   "key": "rayle:2026-12-09-0086",
-   "utility": "Rayle EMC",
-   "lat": 34.011606907997326,
-   "lon": -83.11217449825946,
-   "county": "Oglethorpe",
-   "location": "Almond Drive (30629)",
-   "first_seen": 1796857224914,
-   "customers": 2,
-   "start": 1796856646000,
-   "cause": null,
-   "last_seen": 1796863216901,
-   "cleared": 1796863817608
   }
  ],
  "sources": {
@@ -637,14 +623,14 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796950216753,
+   "last_ok": 1796950830907,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796950216753,
+   "last_ok": 1796950830907,
    "last_error": 1796941825898
   },
   "rayle": {
@@ -652,14 +638,14 @@
    "state": "error",
    "message": "<urlopen error timed out>",
    "last_ok": 1796941216367,
-   "last_error": 1796950216753
+   "last_error": 1796950830907
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796950216753
+   "last_ok": 1796950830907
   }
  },
  "skipped": {
