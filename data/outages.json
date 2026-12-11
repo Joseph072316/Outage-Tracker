@@ -1,6 +1,20 @@
 {
- "checked": 1796949021193,
+ "checked": 1796949617160,
  "outages": [
+  {
+   "key": "walton:C1210891",
+   "utility": "Walton EMC",
+   "lat": 33.837237110295035,
+   "lon": -83.56435664933534,
+   "county": "Walton",
+   "location": "Snows Mill Road near Snows Mill (30666)",
+   "first_seen": 1796949617160,
+   "customers": 1,
+   "start": 1796949617160,
+   "cause": null,
+   "last_seen": 1796949617160,
+   "cleared": null
+  },
   {
    "key": "walton:C1210876",
    "utility": "Walton EMC",
@@ -609,14 +623,14 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796949021193,
+   "last_ok": 1796949617160,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796949021193,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796949617160,
    "last_error": 1796941825898
   },
   "rayle": {
@@ -624,14 +638,14 @@
    "state": "error",
    "message": "<urlopen error timed out>",
    "last_ok": 1796941216367,
-   "last_error": 1796949021193
+   "last_error": 1796949617160
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796949021193
+   "last_ok": 1796949617160
   }
  },
  "skipped": {
