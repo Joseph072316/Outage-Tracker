@@ -1,6 +1,20 @@
 {
- "checked": 1796972425920,
+ "checked": 1796973017338,
  "outages": [
+  {
+   "key": "walton:C1211057",
+   "utility": "Walton EMC",
+   "lat": 33.75636835212632,
+   "lon": -83.71500223983946,
+   "county": "Walton",
+   "location": "Walnut Drive (30655)",
+   "first_seen": 1796973017338,
+   "customers": 1,
+   "start": 1796973017338,
+   "cause": null,
+   "last_seen": 1796973017338,
+   "cleared": null
+  },
   {
    "key": "jackson:608732",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 18,
    "start": 1796971178000,
    "cause": null,
-   "last_seen": 1796972425920,
+   "last_seen": 1796973017338,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 2,
    "start": 1796970527095,
    "cause": null,
-   "last_seen": 1796972425920,
+   "last_seen": 1796973017338,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1796970015913,
    "cause": null,
-   "last_seen": 1796972425920,
+   "last_seen": 1796973017338,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 2,
    "start": 1796964666000,
    "cause": null,
-   "last_seen": 1796972425920,
+   "last_seen": 1796973017338,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 4,
    "start": 1796959820800,
    "cause": null,
-   "last_seen": 1796972425920,
+   "last_seen": 1796973017338,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 4,
    "start": 1796959215803,
    "cause": null,
-   "last_seen": 1796972425920,
+   "last_seen": 1796973017338,
    "cleared": null
   },
   {
@@ -1015,14 +1029,14 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796972425920,
+   "last_ok": 1796973017338,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796972425920,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796973017338,
    "last_error": 1796965819001
   },
   "rayle": {
@@ -1030,14 +1044,14 @@
    "state": "error",
    "message": "<urlopen error timed out>",
    "last_ok": 1796941216367,
-   "last_error": 1796972425920
+   "last_error": 1796973017338
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796972425920
+   "last_ok": 1796973017338
   }
  },
  "skipped": {
@@ -1093,6 +1107,15 @@
   "gapower:33.5726,-83.8979": 1796961629734,
   "gapower:33.5693,-83.8974": 1796961629734,
   "gapower:33.5710,-83.8936": 1796962217627,
-  "gapower:33.5812,-83.9022": 1796972425920
+  "gapower:33.5812,-83.9022": 1796972425920,
+  "gapower:33.5753,-83.8859": 1796973017338,
+  "gapower:33.5733,-83.8989": 1796973017338,
+  "gapower:33.5767,-83.8968": 1796973017338,
+  "gapower:33.5736,-83.8938": 1796973017338,
+  "gapower:33.5741,-83.8933": 1796973017338,
+  "gapower:33.5770,-83.8977": 1796973017338,
+  "gapower:33.5706,-83.8952": 1796973017338,
+  "gapower:33.5704,-83.8946": 1796973017338,
+  "gapower:33.5717,-83.8931": 1796973017338
  }
 }
