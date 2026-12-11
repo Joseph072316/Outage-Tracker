@@ -1,5 +1,5 @@
 {
- "checked": 1797020415805,
+ "checked": 1797021027703,
  "outages": [
   {
    "key": "walton:D1211068",
@@ -12,7 +12,7 @@
    "customers": 2,
    "start": 1797019209571,
    "cause": null,
-   "last_seen": 1797020415805,
+   "last_seen": 1797021027703,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1796954423615,
    "cause": null,
-   "last_seen": 1797020415805,
+   "last_seen": 1797021027703,
    "cleared": null
   },
   {
@@ -842,20 +842,6 @@
    "cleared": 1796936423779
   },
   {
-   "key": "gapower:33.8982,-83.1083",
-   "utility": "Georgia Power",
-   "lat": 33.89825,
-   "lon": -83.1083,
-   "county": "Oglethorpe",
-   "location": "Buddy Faust Road (30630)",
-   "first_seen": 1796929822090,
-   "customers": 4,
-   "start": 1796929822090,
-   "cause": null,
-   "last_seen": 1796933740695,
-   "cleared": 1796934016728
-  },
-  {
    "key": "gapower:34.0074,-83.4248",
    "utility": "Georgia Power",
    "lat": 34.00737,
@@ -889,21 +875,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797020415805,
+   "last_ok": 1797021027703,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797020415805,
+   "last_ok": 1797021027703,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797020415805,
+   "last_ok": 1797021027703,
    "last_error": 1796988622247
   },
   "gapower": {
@@ -911,7 +897,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797020415805
+   "last_ok": 1797021027703
   }
  },
  "skipped": {
