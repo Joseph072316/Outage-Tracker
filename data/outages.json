@@ -1,5 +1,5 @@
 {
- "checked": 1796965223063,
+ "checked": 1796965819001,
  "outages": [
   {
    "key": "gapower:33.9199,-83.3601",
@@ -12,7 +12,7 @@
    "customers": 57,
    "start": 1796965223063,
    "cause": null,
-   "last_seen": 1796965223063,
+   "last_seen": 1796965819001,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 2,
    "start": 1796964666000,
    "cause": null,
-   "last_seen": 1796965223063,
+   "last_seen": 1796965819001,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 9,
    "start": 1796964267000,
    "cause": null,
-   "last_seen": 1796965223063,
+   "last_seen": 1796965819001,
    "cleared": null
   },
   {
@@ -54,21 +54,7 @@
    "customers": 151,
    "start": 1796964016568,
    "cause": null,
-   "last_seen": 1796965223063,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1187,-83.2076",
-   "utility": "Georgia Power",
-   "lat": 34.11873,
-   "lon": -83.20756,
-   "county": "Madison",
-   "location": "Madison Street near Danielsville (30633)",
-   "first_seen": 1796963420171,
-   "customers": 39,
-   "start": 1796963420171,
-   "cause": null,
-   "last_seen": 1796965223063,
+   "last_seen": 1796965819001,
    "cleared": null
   },
   {
@@ -124,7 +110,7 @@
    "customers": 4,
    "start": 1796959820800,
    "cause": null,
-   "last_seen": 1796965223063,
+   "last_seen": 1796965819001,
    "cleared": null
   },
   {
@@ -138,7 +124,7 @@
    "customers": 27,
    "start": 1796959560000,
    "cause": null,
-   "last_seen": 1796965223063,
+   "last_seen": 1796965819001,
    "cleared": null
   },
   {
@@ -152,7 +138,7 @@
    "customers": 4,
    "start": 1796959215803,
    "cause": null,
-   "last_seen": 1796965223063,
+   "last_seen": 1796965819001,
    "cleared": null
   },
   {
@@ -168,6 +154,20 @@
    "cause": null,
    "last_seen": 1796965223063,
    "cleared": null
+  },
+  {
+   "key": "gapower:34.1187,-83.2076",
+   "utility": "Georgia Power",
+   "lat": 34.11873,
+   "lon": -83.20756,
+   "county": "Madison",
+   "location": "Madison Street near Danielsville (30633)",
+   "first_seen": 1796963420171,
+   "customers": 39,
+   "start": 1796963420171,
+   "cause": null,
+   "last_seen": 1796965223063,
+   "cleared": 1796965819001
   },
   {
    "key": "gapower:33.9213,-83.3595",
@@ -945,29 +945,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796965223063,
+   "last_ok": 1796965819001,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
-   "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "state": "error",
+   "message": "HTTP Error 403: Forbidden",
    "last_ok": 1796965223063,
-   "last_error": 1796941825898
+   "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "error",
    "message": "<urlopen error timed out>",
    "last_ok": 1796941216367,
-   "last_error": 1796965223063
+   "last_error": 1796965819001
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796965223063
+   "last_ok": 1796965819001
   }
  },
  "skipped": {
