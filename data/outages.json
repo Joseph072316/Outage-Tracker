@@ -1,6 +1,20 @@
 {
- "checked": 1797000016695,
+ "checked": 1797000620425,
  "outages": [
+  {
+   "key": "jackson:608755",
+   "utility": "Jackson EMC",
+   "lat": 34.174676517511365,
+   "lon": -83.6474451593416,
+   "county": "Jackson",
+   "location": "Toy Wright Road near Jefferson (30567)",
+   "first_seen": 1797000620425,
+   "customers": 2,
+   "start": 1797000556579,
+   "cause": null,
+   "last_seen": 1797000620425,
+   "cleared": null
+  },
   {
    "key": "jackson:608748",
    "utility": "Jackson EMC",
@@ -12,7 +26,35 @@
    "customers": 2,
    "start": 1796999159212,
    "cause": "Planned",
-   "last_seen": 1797000016695,
+   "last_seen": 1797000620425,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608745",
+   "utility": "Jackson EMC",
+   "lat": 34.16007876371756,
+   "lon": -83.59718441918812,
+   "county": "Jackson",
+   "location": "Bailey Drive near Jefferson",
+   "first_seen": 1796998221798,
+   "customers": 6,
+   "start": 1796997275000,
+   "cause": null,
+   "last_seen": 1797000620425,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-11-0104",
+   "utility": "Rayle EMC",
+   "lat": 33.860448036322595,
+   "lon": -83.22864151289807,
+   "county": "Oglethorpe",
+   "location": "Deerfield (30619)",
+   "first_seen": 1796996417358,
+   "customers": 2,
+   "start": 1796995712000,
+   "cause": null,
+   "last_seen": 1797000620425,
    "cleared": null
   },
   {
@@ -27,35 +69,7 @@
    "start": 1796997774453,
    "cause": null,
    "last_seen": 1797000016695,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608745",
-   "utility": "Jackson EMC",
-   "lat": 34.16007876371756,
-   "lon": -83.59718441918812,
-   "county": "Jackson",
-   "location": "Bailey Drive near Jefferson",
-   "first_seen": 1796998221798,
-   "customers": 6,
-   "start": 1796997275000,
-   "cause": null,
-   "last_seen": 1797000016695,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-11-0104",
-   "utility": "Rayle EMC",
-   "lat": 33.860448036322595,
-   "lon": -83.22864151289807,
-   "county": "Oglethorpe",
-   "location": "Deerfield (30619)",
-   "first_seen": 1796996417358,
-   "customers": 2,
-   "start": 1796995712000,
-   "cause": null,
-   "last_seen": 1797000016695,
-   "cleared": null
+   "cleared": 1797000620425
   },
   {
    "key": "rayle:2026-12-11-0103",
@@ -1052,20 +1066,6 @@
    "cleared": 1796914823978
   },
   {
-   "key": "gapower:34.1260,-83.5849",
-   "utility": "Georgia Power",
-   "lat": 34.126,
-   "lon": -83.58492,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1796909426477,
-   "customers": 4,
-   "start": 1796909426477,
-   "cause": null,
-   "last_seen": 1796913617074,
-   "cleared": 1796914217385
-  },
-  {
    "key": "jackson:608582",
    "utility": "Jackson EMC",
    "lat": 34.1581312146849,
@@ -1078,20 +1078,6 @@
    "cause": "Planned",
    "last_seen": 1796916017396,
    "cleared": 1796916622428
-  },
-  {
-   "key": "rayle:2026-12-09-0087",
-   "utility": "Rayle EMC",
-   "lat": 33.85547560114606,
-   "lon": -83.12777200143458,
-   "county": "Oglethorpe",
-   "location": "Cunningham Road (30630)",
-   "first_seen": 1796866816803,
-   "customers": 1,
-   "start": 1796865840000,
-   "cause": null,
-   "last_seen": 1796913022114,
-   "cleared": 1796913617074
   }
  ],
  "sources": {
@@ -1099,21 +1085,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797000016695,
+   "last_ok": 1797000620425,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797000016695,
+   "last_ok": 1797000620425,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797000016695,
+   "last_ok": 1797000620425,
    "last_error": 1796988622247
   },
   "gapower": {
@@ -1121,7 +1107,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797000016695
+   "last_ok": 1797000620425
   }
  },
  "skipped": {
