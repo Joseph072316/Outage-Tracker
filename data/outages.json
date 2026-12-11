@@ -1,6 +1,20 @@
 {
- "checked": 1796957601725,
+ "checked": 1796958022844,
  "outages": [
+  {
+   "key": "walton:C1211011",
+   "utility": "Walton EMC",
+   "lat": 33.65274464451847,
+   "lon": -83.64948501427489,
+   "county": "Walton",
+   "location": "Hawkins Academy Road (30025)",
+   "first_seen": 1796958022844,
+   "customers": 1,
+   "start": 1796958022844,
+   "cause": null,
+   "last_seen": 1796958022844,
+   "cleared": null
+  },
   {
    "key": "gapower:34.1223,-83.2013",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 106,
    "start": 1796956221445,
    "cause": null,
-   "last_seen": 1796957601725,
+   "last_seen": 1796958022844,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1796956221445,
    "cause": null,
-   "last_seen": 1796957601725,
+   "last_seen": 1796958022844,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 3,
    "start": 1796955616883,
    "cause": null,
-   "last_seen": 1796957601725,
+   "last_seen": 1796958022844,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 121,
    "start": 1796955015208,
    "cause": null,
-   "last_seen": 1796957601725,
+   "last_seen": 1796958022844,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 32,
    "start": 1796953816925,
    "cause": null,
-   "last_seen": 1796957601725,
+   "last_seen": 1796958022844,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 9,
    "start": 1796951202747,
    "cause": null,
-   "last_seen": 1796957601725,
+   "last_seen": 1796958022844,
    "cleared": null
   },
   {
@@ -721,14 +735,14 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796957601725,
+   "last_ok": 1796958022844,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1796957601725,
+   "message": "4 outage(s) in your counties",
+   "last_ok": 1796958022844,
    "last_error": 1796941825898
   },
   "rayle": {
@@ -736,14 +750,14 @@
    "state": "error",
    "message": "<urlopen error timed out>",
    "last_ok": 1796941216367,
-   "last_error": 1796957601725
+   "last_error": 1796958022844
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796957601725
+   "last_ok": 1796958022844
   }
  },
  "skipped": {
@@ -772,6 +786,7 @@
   "gapower:34.3070,-83.8351": 1796955015208,
   "gapower:33.8405,-83.9226": 1796956221445,
   "gapower:34.2275,-83.8243": 1796956814685,
-  "gapower:34.3451,-83.1158": 1796957415309
+  "gapower:34.3451,-83.1158": 1796957415309,
+  "gapower:33.4488,-83.6255": 1796958022844
  }
 }
