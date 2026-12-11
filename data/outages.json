@@ -1,6 +1,20 @@
 {
- "checked": 1796959215803,
+ "checked": 1796959820800,
  "outages": [
+  {
+   "key": "gapower:34.2507,-83.5601",
+   "utility": "Georgia Power",
+   "lat": 34.2507,
+   "lon": -83.56011,
+   "county": "Jackson",
+   "location": "Maysville Road near Maysville (30558)",
+   "first_seen": 1796959820800,
+   "customers": 4,
+   "start": 1796959820800,
+   "cause": null,
+   "last_seen": 1796959820800,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9445,-83.3844",
    "utility": "Georgia Power",
@@ -12,7 +26,21 @@
    "customers": 4,
    "start": 1796959215803,
    "cause": null,
-   "last_seen": 1796959215803,
+   "last_seen": 1796959820800,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608697",
+   "utility": "Jackson EMC",
+   "lat": 34.20468911539676,
+   "lon": -83.62725103175178,
+   "county": "Jackson",
+   "location": "Holly Springs Road near Holly Springs (30507:30543)",
+   "first_seen": 1796959820800,
+   "customers": 5,
+   "start": 1796958920000,
+   "cause": null,
+   "last_seen": 1796959820800,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 1,
    "start": 1796958022844,
    "cause": null,
-   "last_seen": 1796959215803,
+   "last_seen": 1796959820800,
    "cleared": null
   },
   {
@@ -40,7 +68,7 @@
    "customers": 106,
    "start": 1796956221445,
    "cause": null,
-   "last_seen": 1796959215803,
+   "last_seen": 1796959820800,
    "cleared": null
   },
   {
@@ -54,7 +82,7 @@
    "customers": 4,
    "start": 1796956221445,
    "cause": null,
-   "last_seen": 1796959215803,
+   "last_seen": 1796959820800,
    "cleared": null
   },
   {
@@ -68,7 +96,7 @@
    "customers": 3,
    "start": 1796955616883,
    "cause": null,
-   "last_seen": 1796959215803,
+   "last_seen": 1796959820800,
    "cleared": null
   },
   {
@@ -82,7 +110,7 @@
    "customers": 32,
    "start": 1796953816925,
    "cause": null,
-   "last_seen": 1796959215803,
+   "last_seen": 1796959820800,
    "cleared": null
   },
   {
@@ -96,7 +124,7 @@
    "customers": 9,
    "start": 1796951202747,
    "cause": null,
-   "last_seen": 1796959215803,
+   "last_seen": 1796959820800,
    "cleared": null
   },
   {
@@ -716,20 +744,6 @@
    "cleared": 1796898021397
   },
   {
-   "key": "rayle:2026-12-09-0088",
-   "utility": "Rayle EMC",
-   "lat": 33.86805743070526,
-   "lon": -83.05358416222613,
-   "county": "Oglethorpe",
-   "location": "ZIP 30648",
-   "first_seen": 1796867035862,
-   "customers": 20,
-   "start": 1796866858000,
-   "cause": null,
-   "last_seen": 1796872215873,
-   "cleared": 1796872816507
-  },
-  {
    "key": "rayle:2026-12-09-0087",
    "utility": "Rayle EMC",
    "lat": 33.85547560114606,
@@ -748,15 +762,15 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796959215803,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796959820800,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "4 outage(s) in your counties",
-   "last_ok": 1796959215803,
+   "last_ok": 1796959820800,
    "last_error": 1796941825898
   },
   "rayle": {
@@ -764,14 +778,14 @@
    "state": "error",
    "message": "<urlopen error timed out>",
    "last_ok": 1796941216367,
-   "last_error": 1796959215803
+   "last_error": 1796959820800
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796959215803
+   "last_ok": 1796959820800
   }
  },
  "skipped": {
