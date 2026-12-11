@@ -1,5 +1,5 @@
 {
- "checked": 1796961017030,
+ "checked": 1796961629734,
  "outages": [
   {
    "key": "walton:D1211019",
@@ -12,7 +12,7 @@
    "customers": 8,
    "start": 1796961017030,
    "cause": null,
-   "last_seen": 1796961017030,
+   "last_seen": 1796961629734,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 7,
    "start": 1796961017030,
    "cause": null,
-   "last_seen": 1796961017030,
+   "last_seen": 1796961629734,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1796961017030,
    "cause": null,
-   "last_seen": 1796961017030,
+   "last_seen": 1796961629734,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796959820800,
    "cause": null,
-   "last_seen": 1796961017030,
+   "last_seen": 1796961629734,
    "cleared": null
   },
   {
@@ -68,7 +68,21 @@
    "customers": 27,
    "start": 1796959560000,
    "cause": null,
-   "last_seen": 1796961017030,
+   "last_seen": 1796961629734,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9445,-83.3844",
+   "utility": "Georgia Power",
+   "lat": 33.94454,
+   "lon": -83.38441,
+   "county": "Clarke",
+   "location": "East Cloverhurst Avenue near Athens (30609)",
+   "first_seen": 1796959215803,
+   "customers": 4,
+   "start": 1796959215803,
+   "cause": null,
+   "last_seen": 1796961629734,
    "cleared": null
   },
   {
@@ -82,49 +96,7 @@
    "customers": 5,
    "start": 1796958920000,
    "cause": null,
-   "last_seen": 1796961017030,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211011",
-   "utility": "Walton EMC",
-   "lat": 33.65274464451847,
-   "lon": -83.64948501427489,
-   "county": "Walton",
-   "location": "Hawkins Academy Road (30025)",
-   "first_seen": 1796958022844,
-   "customers": 1,
-   "start": 1796958022844,
-   "cause": null,
-   "last_seen": 1796961017030,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1223,-83.2013",
-   "utility": "Georgia Power",
-   "lat": 34.12225,
-   "lon": -83.20129,
-   "county": "Madison",
-   "location": "Racetrack Road (30633)",
-   "first_seen": 1796956221445,
-   "customers": 106,
-   "start": 1796956221445,
-   "cause": null,
-   "last_seen": 1796961017030,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0945,-83.2337",
-   "utility": "Georgia Power",
-   "lat": 34.0945,
-   "lon": -83.23372,
-   "county": "Madison",
-   "location": "Colonial Drive",
-   "first_seen": 1796956221445,
-   "customers": 4,
-   "start": 1796956221445,
-   "cause": null,
-   "last_seen": 1796961017030,
+   "last_seen": 1796961629734,
    "cleared": null
   },
   {
@@ -138,7 +110,7 @@
    "customers": 3,
    "start": 1796955616883,
    "cause": null,
-   "last_seen": 1796961017030,
+   "last_seen": 1796961629734,
    "cleared": null
   },
   {
@@ -152,7 +124,7 @@
    "customers": 9,
    "start": 1796951202747,
    "cause": null,
-   "last_seen": 1796961017030,
+   "last_seen": 1796961629734,
    "cleared": null
   },
   {
@@ -198,18 +170,46 @@
    "cleared": 1796961017030
   },
   {
-   "key": "gapower:33.9445,-83.3844",
-   "utility": "Georgia Power",
-   "lat": 33.94454,
-   "lon": -83.38441,
-   "county": "Clarke",
-   "location": "East Cloverhurst Avenue near Athens (30609)",
-   "first_seen": 1796959215803,
-   "customers": 4,
-   "start": 1796959215803,
+   "key": "walton:C1211011",
+   "utility": "Walton EMC",
+   "lat": 33.65274464451847,
+   "lon": -83.64948501427489,
+   "county": "Walton",
+   "location": "Hawkins Academy Road (30025)",
+   "first_seen": 1796958022844,
+   "customers": 1,
+   "start": 1796958022844,
    "cause": null,
-   "last_seen": 1796960415916,
-   "cleared": 1796961017030
+   "last_seen": 1796961017030,
+   "cleared": 1796961629734
+  },
+  {
+   "key": "gapower:34.1223,-83.2013",
+   "utility": "Georgia Power",
+   "lat": 34.12225,
+   "lon": -83.20129,
+   "county": "Madison",
+   "location": "Racetrack Road (30633)",
+   "first_seen": 1796956221445,
+   "customers": 106,
+   "start": 1796956221445,
+   "cause": null,
+   "last_seen": 1796961017030,
+   "cleared": 1796961629734
+  },
+  {
+   "key": "gapower:34.0945,-83.2337",
+   "utility": "Georgia Power",
+   "lat": 34.0945,
+   "lon": -83.23372,
+   "county": "Madison",
+   "location": "Colonial Drive",
+   "first_seen": 1796956221445,
+   "customers": 4,
+   "start": 1796956221445,
+   "cause": null,
+   "last_seen": 1796961017030,
+   "cleared": 1796961629734
   },
   {
    "key": "gapower:33.9948,-83.3543",
@@ -861,14 +861,14 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796961017030,
+   "last_ok": 1796961629734,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
-   "last_ok": 1796961017030,
+   "message": "5 outage(s) in your counties",
+   "last_ok": 1796961629734,
    "last_error": 1796941825898
   },
   "rayle": {
@@ -876,14 +876,14 @@
    "state": "error",
    "message": "<urlopen error timed out>",
    "last_ok": 1796941216367,
-   "last_error": 1796961017030
+   "last_error": 1796961629734
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796961017030
+   "last_ok": 1796961629734
   }
  },
  "skipped": {
@@ -914,6 +914,29 @@
   "gapower:34.2275,-83.8243": 1796956814685,
   "gapower:34.3451,-83.1158": 1796957415309,
   "gapower:33.4488,-83.6255": 1796958022844,
-  "gapower:33.9185,-83.9249": 1796958616898
+  "gapower:33.9185,-83.9249": 1796958616898,
+  "gapower:33.5711,-83.8877": 1796961629734,
+  "gapower:33.5670,-83.8996": 1796961629734,
+  "gapower:33.5740,-83.8999": 1796961629734,
+  "gapower:33.5733,-83.8930": 1796961629734,
+  "gapower:33.5684,-83.8974": 1796961629734,
+  "gapower:33.5688,-83.8976": 1796961629734,
+  "gapower:33.5759,-83.8944": 1796961629734,
+  "gapower:33.5746,-83.8947": 1796961629734,
+  "gapower:33.5758,-83.8924": 1796961629734,
+  "gapower:33.5764,-83.8957": 1796961629734,
+  "gapower:33.5735,-83.8958": 1796961629734,
+  "gapower:33.5737,-83.8953": 1796961629734,
+  "gapower:33.5766,-83.8991": 1796961629734,
+  "gapower:33.5765,-83.8986": 1796961629734,
+  "gapower:33.5768,-83.8973": 1796961629734,
+  "gapower:33.5766,-83.9002": 1796961629734,
+  "gapower:33.5729,-83.8944": 1796961629734,
+  "gapower:33.5715,-83.8970": 1796961629734,
+  "gapower:33.5707,-83.8953": 1796961629734,
+  "gapower:33.5713,-83.8965": 1796961629734,
+  "gapower:33.5714,-83.8957": 1796961629734,
+  "gapower:33.5726,-83.8979": 1796961629734,
+  "gapower:33.5693,-83.8974": 1796961629734
  }
 }
