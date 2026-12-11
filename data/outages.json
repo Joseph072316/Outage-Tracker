@@ -1,6 +1,20 @@
 {
- "checked": 1797013997214,
+ "checked": 1797014423763,
  "outages": [
+  {
+   "key": "gapower:33.4701,-83.2018",
+   "utility": "Georgia Power",
+   "lat": 33.47009,
+   "lon": -83.20178,
+   "county": "Greene",
+   "location": "Wingedfoot Drive (30642)",
+   "first_seen": 1797014423763,
+   "customers": 4,
+   "start": 1797014423763,
+   "cause": null,
+   "last_seen": 1797014423763,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9229,-83.4127",
    "utility": "Georgia Power",
@@ -938,20 +952,6 @@
    "cause": null,
    "last_seen": 1796928016411,
    "cleared": 1796928616376
-  },
-  {
-   "key": "gapower:34.1213,-83.5851",
-   "utility": "Georgia Power",
-   "lat": 34.12129,
-   "lon": -83.5851,
-   "county": "Jackson",
-   "location": "Turner Drive near Jefferson (30549)",
-   "first_seen": 1796913617074,
-   "customers": 5,
-   "start": 1796913617074,
-   "cause": null,
-   "last_seen": 1796927421872,
-   "cleared": 1796928016411
   }
  ],
  "sources": {
@@ -959,29 +959,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797013997214,
+   "last_ok": 1797014423763,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797013997214,
+   "last_ok": 1797014423763,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797013997214,
+   "last_ok": 1797014423763,
    "last_error": 1796988622247
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797013997214
+   "last_ok": 1797014423763
   }
  },
  "skipped": {
@@ -1049,6 +1049,7 @@
   "gapower:34.3002,-83.6256": 1797006016518,
   "gapower:34.3236,-83.8289": 1797007817193,
   "gapower:34.3122,-83.8310": 1797007817193,
-  "gapower:34.3097,-83.7804": 1797013822020
+  "gapower:34.3097,-83.7804": 1797013822020,
+  "gapower:34.3072,-83.6328": 1797014423763
  }
 }
