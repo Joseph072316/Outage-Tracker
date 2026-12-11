@@ -1,6 +1,20 @@
 {
- "checked": 1796995219406,
+ "checked": 1796995822876,
  "outages": [
+  {
+   "key": "rayle:2026-12-11-0103",
+   "utility": "Rayle EMC",
+   "lat": 34.003375147990404,
+   "lon": -83.01340568940807,
+   "county": "Oglethorpe",
+   "location": "Turner Hill Road near Point Peter (30627)",
+   "first_seen": 1796995822876,
+   "customers": 2,
+   "start": 1796995644000,
+   "cause": null,
+   "last_seen": 1796995822876,
+   "cleared": null
+  },
   {
    "key": "walton:D1211058",
    "utility": "Walton EMC",
@@ -1029,21 +1043,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796995219406,
+   "last_ok": 1796995822876,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796995219406,
+   "last_ok": 1796995822876,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1796995219406,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1796995822876,
    "last_error": 1796988622247
   },
   "gapower": {
@@ -1051,7 +1065,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796995219406
+   "last_ok": 1796995822876
   }
  },
  "skipped": {
