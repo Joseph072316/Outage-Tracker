@@ -1,60 +1,18 @@
 {
- "checked": 1797012617207,
+ "checked": 1797013222664,
  "outages": [
   {
-   "key": "gapower:33.9955,-83.4255",
+   "key": "gapower:33.9229,-83.4127",
    "utility": "Georgia Power",
-   "lat": 33.99554,
-   "lon": -83.42553,
+   "lat": 33.92289,
+   "lon": -83.41267,
    "county": "Clarke",
-   "location": "South Ridge Drive near Athens (30607)",
-   "first_seen": 1797012617207,
-   "customers": 6,
-   "start": 1797012617207,
-   "cause": null,
-   "last_seen": 1797012617207,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9664,-83.4016",
-   "utility": "Georgia Power",
-   "lat": 33.96638,
-   "lon": -83.40161,
-   "county": "Clarke",
-   "location": "Buena Vista Avenue near Athens (30601)",
-   "first_seen": 1797011417974,
-   "customers": 9,
-   "start": 1797011417974,
-   "cause": null,
-   "last_seen": 1797012617207,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6634,-83.7023",
-   "utility": "Georgia Power",
-   "lat": 33.66343,
-   "lon": -83.70232,
-   "county": "Walton",
-   "location": "Ronthor Drive near Social Circle (30025)",
-   "first_seen": 1797010817759,
-   "customers": 12,
-   "start": 1797010817759,
-   "cause": null,
-   "last_seen": 1797012617207,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9557,-83.5091",
-   "utility": "Georgia Power",
-   "lat": 33.95568,
-   "lon": -83.50907,
-   "county": "Clarke",
-   "location": "Huff Lake Road near Athens (30622)",
-   "first_seen": 1797010225543,
+   "location": "Township Lane near Athens (30606)",
+   "first_seen": 1797013222664,
    "customers": 4,
-   "start": 1797010225543,
+   "start": 1797013222664,
    "cause": null,
-   "last_seen": 1797012617207,
+   "last_seen": 1797013222664,
    "cleared": null
   },
   {
@@ -68,7 +26,7 @@
    "customers": 9,
    "start": 1797006016518,
    "cause": null,
-   "last_seen": 1797012617207,
+   "last_seen": 1797013222664,
    "cleared": null
   },
   {
@@ -82,8 +40,64 @@
    "customers": 1,
    "start": 1797003616822,
    "cause": null,
-   "last_seen": 1797012617207,
+   "last_seen": 1797013222664,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.9955,-83.4255",
+   "utility": "Georgia Power",
+   "lat": 33.99554,
+   "lon": -83.42553,
+   "county": "Clarke",
+   "location": "South Ridge Drive near Athens (30607)",
+   "first_seen": 1797012617207,
+   "customers": 6,
+   "start": 1797012617207,
+   "cause": null,
+   "last_seen": 1797012617207,
+   "cleared": 1797013222664
+  },
+  {
+   "key": "gapower:33.9664,-83.4016",
+   "utility": "Georgia Power",
+   "lat": 33.96638,
+   "lon": -83.40161,
+   "county": "Clarke",
+   "location": "Buena Vista Avenue near Athens (30601)",
+   "first_seen": 1797011417974,
+   "customers": 9,
+   "start": 1797011417974,
+   "cause": null,
+   "last_seen": 1797012617207,
+   "cleared": 1797013222664
+  },
+  {
+   "key": "gapower:33.6634,-83.7023",
+   "utility": "Georgia Power",
+   "lat": 33.66343,
+   "lon": -83.70232,
+   "county": "Walton",
+   "location": "Ronthor Drive near Social Circle (30025)",
+   "first_seen": 1797010817759,
+   "customers": 12,
+   "start": 1797010817759,
+   "cause": null,
+   "last_seen": 1797012617207,
+   "cleared": 1797013222664
+  },
+  {
+   "key": "gapower:33.9557,-83.5091",
+   "utility": "Georgia Power",
+   "lat": 33.95568,
+   "lon": -83.50907,
+   "county": "Clarke",
+   "location": "Huff Lake Road near Athens (30622)",
+   "first_seen": 1797010225543,
+   "customers": 4,
+   "start": 1797010225543,
+   "cause": null,
+   "last_seen": 1797012617207,
+   "cleared": 1797013222664
   },
   {
    "key": "gapower:33.6524,-83.7036",
@@ -945,29 +959,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797012617207,
+   "last_ok": 1797013222664,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797012617207,
+   "last_ok": 1797013222664,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797012617207,
+   "last_ok": 1797013222664,
    "last_error": 1796988622247
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797012617207
+   "last_ok": 1797013222664
   }
  },
  "skipped": {
