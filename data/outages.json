@@ -1,6 +1,20 @@
 {
- "checked": 1797003616822,
+ "checked": 1797004217668,
  "outages": [
+  {
+   "key": "walton:C1211065",
+   "utility": "Walton EMC",
+   "lat": 33.771684032136676,
+   "lon": -83.43334671488537,
+   "county": "Oconee",
+   "location": "Macon Highway near Farmington (30638)",
+   "first_seen": 1797004217668,
+   "customers": 1,
+   "start": 1797004217668,
+   "cause": null,
+   "last_seen": 1797004217668,
+   "cleared": null
+  },
   {
    "key": "walton:C1211064",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1797003616822,
    "cause": null,
-   "last_seen": 1797003616822,
+   "last_seen": 1797004217668,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 6,
    "start": 1796997275000,
    "cause": null,
-   "last_seen": 1797003616822,
+   "last_seen": 1797004217668,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 2,
    "start": 1796995712000,
    "cause": null,
-   "last_seen": 1797003616822,
+   "last_seen": 1797004217668,
    "cleared": null
   },
   {
@@ -926,20 +940,6 @@
    "cleared": 1796928616376
   },
   {
-   "key": "gapower:34.1276,-83.5872",
-   "utility": "Georgia Power",
-   "lat": 34.12764,
-   "lon": -83.58719,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1796916017396,
-   "customers": 4,
-   "start": 1796916017396,
-   "cause": null,
-   "last_seen": 1796916622428,
-   "cleared": 1796917217433
-  },
-  {
    "key": "gapower:34.1267,-83.5860",
    "utility": "Georgia Power",
    "lat": 34.12671,
@@ -982,20 +982,6 @@
    "cleared": 1796922024870
   },
   {
-   "key": "gapower:34.1322,-83.5896",
-   "utility": "Georgia Power",
-   "lat": 34.13222,
-   "lon": -83.58958,
-   "county": "Jackson",
-   "location": "Jett Roberts Road near Jefferson (30549)",
-   "first_seen": 1796914217385,
-   "customers": 4,
-   "start": 1796914217385,
-   "cause": null,
-   "last_seen": 1796916622428,
-   "cleared": 1796917217433
-  },
-  {
    "key": "gapower:34.1213,-83.5851",
    "utility": "Georgia Power",
    "lat": 34.12129,
@@ -1015,21 +1001,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797003616822,
+   "last_ok": 1797004217668,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797003616822,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797004217668,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797003616822,
+   "last_ok": 1797004217668,
    "last_error": 1796988622247
   },
   "gapower": {
@@ -1037,7 +1023,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797003616822
+   "last_ok": 1797004217668
   }
  },
  "skipped": {
