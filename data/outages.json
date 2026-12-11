@@ -1,6 +1,20 @@
 {
- "checked": 1797010225543,
+ "checked": 1797010817759,
  "outages": [
+  {
+   "key": "gapower:33.6634,-83.7023",
+   "utility": "Georgia Power",
+   "lat": 33.66343,
+   "lon": -83.70232,
+   "county": "Walton",
+   "location": "Ronthor Drive near Social Circle (30025)",
+   "first_seen": 1797010817759,
+   "customers": 12,
+   "start": 1797010817759,
+   "cause": null,
+   "last_seen": 1797010817759,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9557,-83.5091",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1797010225543,
    "cause": null,
-   "last_seen": 1797010225543,
+   "last_seen": 1797010817759,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 9,
    "start": 1797006016518,
    "cause": null,
-   "last_seen": 1797010225543,
+   "last_seen": 1797010817759,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1797003616822,
    "cause": null,
-   "last_seen": 1797010225543,
+   "last_seen": 1797010817759,
    "cleared": null
   },
   {
@@ -870,20 +884,6 @@
    "cleared": 1796929822090
   },
   {
-   "key": "jackson:608629",
-   "utility": "Jackson EMC",
-   "lat": 34.06065186383883,
-   "lon": -83.23522624170745,
-   "county": "Madison",
-   "location": "Kincaid Cemetery Road (30628)",
-   "first_seen": 1796917217433,
-   "customers": 1,
-   "start": 1796916946000,
-   "cause": "Planned",
-   "last_seen": 1796923822979,
-   "cleared": 1796924214766
-  },
-  {
    "key": "gapower:33.9212,-83.3183",
    "utility": "Georgia Power",
    "lat": 33.9212,
@@ -917,29 +917,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797010225543,
+   "last_ok": 1797010817759,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797010225543,
+   "last_ok": 1797010817759,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797010225543,
+   "last_ok": 1797010817759,
    "last_error": 1796988622247
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797010225543
+   "last_ok": 1797010817759
   }
  },
  "skipped": {
