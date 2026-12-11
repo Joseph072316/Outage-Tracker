@@ -1,5 +1,5 @@
 {
- "checked": 1796978416748,
+ "checked": 1796979017879,
  "outages": [
   {
    "key": "walton:D1211058",
@@ -12,7 +12,7 @@
    "customers": 2,
    "start": 1796977218183,
    "cause": null,
-   "last_seen": 1796978416748,
+   "last_seen": 1796979017879,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1796973017338,
    "cause": null,
-   "last_seen": 1796978416748,
+   "last_seen": 1796979017879,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 18,
    "start": 1796971178000,
    "cause": null,
-   "last_seen": 1796978416748,
+   "last_seen": 1796979017879,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 2,
    "start": 1796970527095,
    "cause": null,
-   "last_seen": 1796978416748,
+   "last_seen": 1796979017879,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1796970015913,
    "cause": null,
-   "last_seen": 1796978416748,
+   "last_seen": 1796979017879,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1796959215803,
    "cause": null,
-   "last_seen": 1796978416748,
+   "last_seen": 1796979017879,
    "cleared": null
   },
   {
@@ -1043,14 +1043,14 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796978416748,
+   "last_ok": 1796979017879,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1796978416748,
+   "last_ok": 1796979017879,
    "last_error": 1796965819001
   },
   "rayle": {
@@ -1058,14 +1058,14 @@
    "state": "error",
    "message": "<urlopen error timed out>",
    "last_ok": 1796941216367,
-   "last_error": 1796978416748
+   "last_error": 1796979017879
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796978416748
+   "last_ok": 1796979017879
   }
  },
  "skipped": {
