@@ -1,5 +1,5 @@
 {
- "checked": 1796973017338,
+ "checked": 1796973615744,
  "outages": [
   {
    "key": "walton:C1211057",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1796973017338,
    "cause": null,
-   "last_seen": 1796973017338,
+   "last_seen": 1796973615744,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 18,
    "start": 1796971178000,
    "cause": null,
-   "last_seen": 1796973017338,
+   "last_seen": 1796973615744,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 2,
    "start": 1796970527095,
    "cause": null,
-   "last_seen": 1796973017338,
+   "last_seen": 1796973615744,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1796970015913,
    "cause": null,
-   "last_seen": 1796973017338,
+   "last_seen": 1796973615744,
    "cleared": null
   },
   {
@@ -68,21 +68,7 @@
    "customers": 2,
    "start": 1796964666000,
    "cause": null,
-   "last_seen": 1796973017338,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2507,-83.5601",
-   "utility": "Georgia Power",
-   "lat": 34.2507,
-   "lon": -83.56011,
-   "county": "Jackson",
-   "location": "Maysville Road near Maysville (30558)",
-   "first_seen": 1796959820800,
-   "customers": 4,
-   "start": 1796959820800,
-   "cause": null,
-   "last_seen": 1796973017338,
+   "last_seen": 1796973615744,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 4,
    "start": 1796959215803,
    "cause": null,
-   "last_seen": 1796973017338,
+   "last_seen": 1796973615744,
    "cleared": null
   },
   {
@@ -280,6 +266,20 @@
    "cause": null,
    "last_seen": 1796960415916,
    "cleared": 1796961017030
+  },
+  {
+   "key": "gapower:34.2507,-83.5601",
+   "utility": "Georgia Power",
+   "lat": 34.2507,
+   "lon": -83.56011,
+   "county": "Jackson",
+   "location": "Maysville Road near Maysville (30558)",
+   "first_seen": 1796959820800,
+   "customers": 4,
+   "start": 1796959820800,
+   "cause": null,
+   "last_seen": 1796973017338,
+   "cleared": 1796973615744
   },
   {
    "key": "jackson:608703",
@@ -1029,14 +1029,14 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1796973017338,
+   "last_ok": 1796973615744,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796973017338,
+   "last_ok": 1796973615744,
    "last_error": 1796965819001
   },
   "rayle": {
@@ -1044,14 +1044,14 @@
    "state": "error",
    "message": "<urlopen error timed out>",
    "last_ok": 1796941216367,
-   "last_error": 1796973017338
+   "last_error": 1796973615744
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796973017338
+   "last_ok": 1796973615744
   }
  },
  "skipped": {
@@ -1116,6 +1116,11 @@
   "gapower:33.5770,-83.8977": 1796973017338,
   "gapower:33.5706,-83.8952": 1796973017338,
   "gapower:33.5704,-83.8946": 1796973017338,
-  "gapower:33.5717,-83.8931": 1796973017338
+  "gapower:33.5717,-83.8931": 1796973017338,
+  "gapower:33.5745,-83.8905": 1796973615744,
+  "gapower:33.5735,-83.8871": 1796973615744,
+  "gapower:33.5748,-83.9005": 1796973615744,
+  "gapower:33.5714,-83.8965": 1796973615744,
+  "gapower:33.5712,-83.8965": 1796973615744
  }
 }
