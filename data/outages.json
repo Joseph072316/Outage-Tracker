@@ -1,6 +1,20 @@
 {
- "checked": 1797016217008,
+ "checked": 1797016816039,
  "outages": [
+  {
+   "key": "gapower:33.5391,-83.0880",
+   "utility": "Georgia Power",
+   "lat": 33.53911,
+   "lon": -83.088,
+   "county": "Greene",
+   "location": "Main Street near Siloam (30665)",
+   "first_seen": 1797016816039,
+   "customers": 4,
+   "start": 1797016816039,
+   "cause": null,
+   "last_seen": 1797016816039,
+   "cleared": null
+  },
   {
    "key": "jackson:608780",
    "utility": "Jackson EMC",
@@ -12,7 +26,21 @@
    "customers": 6,
    "start": 1797015220000,
    "cause": null,
-   "last_seen": 1797016217008,
+   "last_seen": 1797016816039,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6550,-83.7122",
+   "utility": "Georgia Power",
+   "lat": 33.65503,
+   "lon": -83.71218,
+   "county": "Walton",
+   "location": "Holly Street near Social Circle (30025)",
+   "first_seen": 1796925623719,
+   "customers": 4,
+   "start": 1796925623719,
+   "cause": null,
+   "last_seen": 1797016816039,
    "cleared": null
   },
   {
@@ -884,20 +912,6 @@
    "cleared": 1796933416865
   },
   {
-   "key": "jackson:608652",
-   "utility": "Jackson EMC",
-   "lat": 34.20073659366628,
-   "lon": -83.49617784862767,
-   "county": "Jackson",
-   "location": "O B Garrison Road (30529)",
-   "first_seen": 1796927421872,
-   "customers": 66,
-   "start": 1796926712000,
-   "cause": null,
-   "last_seen": 1796929225579,
-   "cleared": 1796929822090
-  },
-  {
    "key": "gapower:33.9499,-83.3882",
    "utility": "Georgia Power",
    "lat": 33.94988,
@@ -924,34 +938,6 @@
    "cause": null,
    "last_seen": 1796931022806,
    "cleared": 1796931617307
-  },
-  {
-   "key": "gapower:33.6550,-83.7122",
-   "utility": "Georgia Power",
-   "lat": 33.65503,
-   "lon": -83.71218,
-   "county": "Walton",
-   "location": "Holly Street near Social Circle (30025)",
-   "first_seen": 1796925623719,
-   "customers": 4,
-   "start": 1796925623719,
-   "cause": null,
-   "last_seen": 1796929225579,
-   "cleared": 1796929822090
-  },
-  {
-   "key": "jackson:608635",
-   "utility": "Jackson EMC",
-   "lat": 34.1091378199308,
-   "lon": -83.57077394983132,
-   "county": "Jackson",
-   "location": "Fairfield Drive near Jefferson (30549)",
-   "first_seen": 1796923217269,
-   "customers": 1,
-   "start": 1796922846000,
-   "cause": "Planned",
-   "last_seen": 1796929225579,
-   "cleared": 1796929822090
   }
  ],
  "sources": {
@@ -959,29 +945,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797016217008,
+   "last_ok": 1797016816039,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797016217008,
+   "last_ok": 1797016816039,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797016217008,
+   "last_ok": 1797016816039,
    "last_error": 1796988622247
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797016217008
+   "last_ok": 1797016816039
   }
  },
  "skipped": {
