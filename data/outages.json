@@ -1,6 +1,48 @@
 {
- "checked": 1796959820800,
+ "checked": 1796960415916,
  "outages": [
+  {
+   "key": "walton:C1211015",
+   "utility": "Walton EMC",
+   "lat": 33.80917821777716,
+   "lon": -83.86189811121238,
+   "county": "Walton",
+   "location": "Camelot Way (30052)",
+   "first_seen": 1796960415916,
+   "customers": 1,
+   "start": 1796960415916,
+   "cause": null,
+   "last_seen": 1796960415916,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211014",
+   "utility": "Walton EMC",
+   "lat": 33.811067125357084,
+   "lon": -83.85599520061396,
+   "county": "Walton",
+   "location": "Camelot Way (30052)",
+   "first_seen": 1796960415916,
+   "customers": 1,
+   "start": 1796960415916,
+   "cause": null,
+   "last_seen": 1796960415916,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211016",
+   "utility": "Walton EMC",
+   "lat": 33.78040730524316,
+   "lon": -83.82935892731025,
+   "county": "Walton",
+   "location": "Wood Haven Lane (30052)",
+   "first_seen": 1796960415916,
+   "customers": 1,
+   "start": 1796960415916,
+   "cause": null,
+   "last_seen": 1796960415916,
+   "cleared": null
+  },
   {
    "key": "gapower:34.2507,-83.5601",
    "utility": "Georgia Power",
@@ -12,7 +54,7 @@
    "customers": 4,
    "start": 1796959820800,
    "cause": null,
-   "last_seen": 1796959820800,
+   "last_seen": 1796960415916,
    "cleared": null
   },
   {
@@ -26,7 +68,7 @@
    "customers": 4,
    "start": 1796959215803,
    "cause": null,
-   "last_seen": 1796959820800,
+   "last_seen": 1796960415916,
    "cleared": null
   },
   {
@@ -40,7 +82,7 @@
    "customers": 5,
    "start": 1796958920000,
    "cause": null,
-   "last_seen": 1796959820800,
+   "last_seen": 1796960415916,
    "cleared": null
   },
   {
@@ -54,7 +96,7 @@
    "customers": 1,
    "start": 1796958022844,
    "cause": null,
-   "last_seen": 1796959820800,
+   "last_seen": 1796960415916,
    "cleared": null
   },
   {
@@ -68,7 +110,7 @@
    "customers": 106,
    "start": 1796956221445,
    "cause": null,
-   "last_seen": 1796959820800,
+   "last_seen": 1796960415916,
    "cleared": null
   },
   {
@@ -82,7 +124,7 @@
    "customers": 4,
    "start": 1796956221445,
    "cause": null,
-   "last_seen": 1796959820800,
+   "last_seen": 1796960415916,
    "cleared": null
   },
   {
@@ -96,21 +138,7 @@
    "customers": 3,
    "start": 1796955616883,
    "cause": null,
-   "last_seen": 1796959820800,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1210979",
-   "utility": "Walton EMC",
-   "lat": 33.7823744082357,
-   "lon": -83.76872611169314,
-   "county": "Walton",
-   "location": "GA 138 (30052)",
-   "first_seen": 1796953816925,
-   "customers": 32,
-   "start": 1796953816925,
-   "cause": null,
-   "last_seen": 1796959820800,
+   "last_seen": 1796960415916,
    "cleared": null
   },
   {
@@ -124,7 +152,7 @@
    "customers": 9,
    "start": 1796951202747,
    "cause": null,
-   "last_seen": 1796959820800,
+   "last_seen": 1796960415916,
    "cleared": null
   },
   {
@@ -154,6 +182,20 @@
    "cause": null,
    "last_seen": 1796956221445,
    "cleared": 1796956814685
+  },
+  {
+   "key": "walton:D1210979",
+   "utility": "Walton EMC",
+   "lat": 33.7823744082357,
+   "lon": -83.76872611169314,
+   "county": "Walton",
+   "location": "GA 138 (30052)",
+   "first_seen": 1796953816925,
+   "customers": 32,
+   "start": 1796953816925,
+   "cause": null,
+   "last_seen": 1796959820800,
+   "cleared": 1796960415916
   },
   {
    "key": "walton:C1210892",
@@ -763,14 +805,14 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1796959820800,
+   "last_ok": 1796960415916,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
-   "last_ok": 1796959820800,
+   "message": "6 outage(s) in your counties",
+   "last_ok": 1796960415916,
    "last_error": 1796941825898
   },
   "rayle": {
@@ -778,14 +820,14 @@
    "state": "error",
    "message": "<urlopen error timed out>",
    "last_ok": 1796941216367,
-   "last_error": 1796959820800
+   "last_error": 1796960415916
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796959820800
+   "last_ok": 1796960415916
   }
  },
  "skipped": {
