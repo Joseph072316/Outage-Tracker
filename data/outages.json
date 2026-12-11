@@ -1,34 +1,6 @@
 {
- "checked": 1796988017719,
+ "checked": 1796988622247,
  "outages": [
-  {
-   "key": "gapower:33.7507,-83.1637",
-   "utility": "Georgia Power",
-   "lat": 33.75072,
-   "lon": -83.16373,
-   "county": "Oglethorpe",
-   "location": "Brookwood Drive near Maxeys (30669)",
-   "first_seen": 1796970015913,
-   "customers": 4,
-   "start": 1796970015913,
-   "cause": null,
-   "last_seen": 1796988017719,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9445,-83.3844",
-   "utility": "Georgia Power",
-   "lat": 33.94454,
-   "lon": -83.38441,
-   "county": "Clarke",
-   "location": "East Cloverhurst Avenue near Athens (30609)",
-   "first_seen": 1796959215803,
-   "customers": 4,
-   "start": 1796959215803,
-   "cause": null,
-   "last_seen": 1796988017719,
-   "cleared": null
-  },
   {
    "key": "walton:D1211058",
    "utility": "Walton EMC",
@@ -84,6 +56,20 @@
    "cause": null,
    "last_seen": 1796980816900,
    "cleared": 1796981421361
+  },
+  {
+   "key": "gapower:33.7507,-83.1637",
+   "utility": "Georgia Power",
+   "lat": 33.75072,
+   "lon": -83.16373,
+   "county": "Oglethorpe",
+   "location": "Brookwood Drive near Maxeys (30669)",
+   "first_seen": 1796970015913,
+   "customers": 4,
+   "start": 1796970015913,
+   "cause": null,
+   "last_seen": 1796988017719,
+   "cleared": 1796988622247
   },
   {
    "key": "gapower:33.7527,-83.1654",
@@ -308,6 +294,20 @@
    "cause": null,
    "last_seen": 1796971220504,
    "cleared": 1796971815992
+  },
+  {
+   "key": "gapower:33.9445,-83.3844",
+   "utility": "Georgia Power",
+   "lat": 33.94454,
+   "lon": -83.38441,
+   "county": "Clarke",
+   "location": "East Cloverhurst Avenue near Athens (30609)",
+   "first_seen": 1796959215803,
+   "customers": 4,
+   "start": 1796959215803,
+   "cause": null,
+   "last_seen": 1796988017719,
+   "cleared": 1796988622247
   },
   {
    "key": "jackson:608697",
@@ -1029,14 +1029,14 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796988017719,
+   "last_ok": 1796988622247,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1796988017719,
+   "last_ok": 1796988622247,
    "last_error": 1796965819001
   },
   "rayle": {
@@ -1044,14 +1044,14 @@
    "state": "error",
    "message": "<urlopen error timed out>",
    "last_ok": 1796941216367,
-   "last_error": 1796988017719
+   "last_error": 1796988622247
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796988017719
+   "last_ok": 1796988622247
   }
  },
  "skipped": {
