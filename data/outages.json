@@ -1,46 +1,46 @@
 {
- "checked": 1796960415916,
+ "checked": 1796961017030,
  "outages": [
   {
-   "key": "walton:C1211015",
+   "key": "walton:D1211019",
    "utility": "Walton EMC",
-   "lat": 33.80917821777716,
-   "lon": -83.86189811121238,
-   "county": "Walton",
-   "location": "Camelot Way (30052)",
-   "first_seen": 1796960415916,
-   "customers": 1,
-   "start": 1796960415916,
-   "cause": null,
-   "last_seen": 1796960415916,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211014",
-   "utility": "Walton EMC",
-   "lat": 33.811067125357084,
-   "lon": -83.85599520061396,
-   "county": "Walton",
-   "location": "Camelot Way (30052)",
-   "first_seen": 1796960415916,
-   "customers": 1,
-   "start": 1796960415916,
-   "cause": null,
-   "last_seen": 1796960415916,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211016",
-   "utility": "Walton EMC",
-   "lat": 33.78040730524316,
-   "lon": -83.82935892731025,
+   "lat": 33.77989481808658,
+   "lon": -83.82706668708083,
    "county": "Walton",
    "location": "Wood Haven Lane (30052)",
-   "first_seen": 1796960415916,
-   "customers": 1,
-   "start": 1796960415916,
+   "first_seen": 1796961017030,
+   "customers": 8,
+   "start": 1796961017030,
    "cause": null,
-   "last_seen": 1796960415916,
+   "last_seen": 1796961017030,
+   "cleared": null
+  },
+  {
+   "key": "walton:D1211017",
+   "utility": "Walton EMC",
+   "lat": 33.8063891162275,
+   "lon": -83.8636241863522,
+   "county": "Walton",
+   "location": "Atkinson Road near Youth (30052)",
+   "first_seen": 1796961017030,
+   "customers": 7,
+   "start": 1796961017030,
+   "cause": null,
+   "last_seen": 1796961017030,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211018",
+   "utility": "Walton EMC",
+   "lat": 33.780380351024604,
+   "lon": -83.82687974115596,
+   "county": "Walton",
+   "location": "Wood Haven Lane (30052)",
+   "first_seen": 1796961017030,
+   "customers": 1,
+   "start": 1796961017030,
+   "cause": null,
+   "last_seen": 1796961017030,
    "cleared": null
   },
   {
@@ -54,21 +54,21 @@
    "customers": 4,
    "start": 1796959820800,
    "cause": null,
-   "last_seen": 1796960415916,
+   "last_seen": 1796961017030,
    "cleared": null
   },
   {
-   "key": "gapower:33.9445,-83.3844",
-   "utility": "Georgia Power",
-   "lat": 33.94454,
-   "lon": -83.38441,
-   "county": "Clarke",
-   "location": "East Cloverhurst Avenue near Athens (30609)",
-   "first_seen": 1796959215803,
-   "customers": 4,
-   "start": 1796959215803,
+   "key": "jackson:608703",
+   "utility": "Jackson EMC",
+   "lat": 34.056513983310154,
+   "lon": -83.4608021927341,
+   "county": "Jackson",
+   "location": "Timber Ridge Drive (30607)",
+   "first_seen": 1796961017030,
+   "customers": 27,
+   "start": 1796959560000,
    "cause": null,
-   "last_seen": 1796960415916,
+   "last_seen": 1796961017030,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 5,
    "start": 1796958920000,
    "cause": null,
-   "last_seen": 1796960415916,
+   "last_seen": 1796961017030,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 1,
    "start": 1796958022844,
    "cause": null,
-   "last_seen": 1796960415916,
+   "last_seen": 1796961017030,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 106,
    "start": 1796956221445,
    "cause": null,
-   "last_seen": 1796960415916,
+   "last_seen": 1796961017030,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 4,
    "start": 1796956221445,
    "cause": null,
-   "last_seen": 1796960415916,
+   "last_seen": 1796961017030,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 3,
    "start": 1796955616883,
    "cause": null,
-   "last_seen": 1796960415916,
+   "last_seen": 1796961017030,
    "cleared": null
   },
   {
@@ -152,8 +152,64 @@
    "customers": 9,
    "start": 1796951202747,
    "cause": null,
-   "last_seen": 1796960415916,
+   "last_seen": 1796961017030,
    "cleared": null
+  },
+  {
+   "key": "walton:C1211015",
+   "utility": "Walton EMC",
+   "lat": 33.80917821777716,
+   "lon": -83.86189811121238,
+   "county": "Walton",
+   "location": "Camelot Way (30052)",
+   "first_seen": 1796960415916,
+   "customers": 1,
+   "start": 1796960415916,
+   "cause": null,
+   "last_seen": 1796960415916,
+   "cleared": 1796961017030
+  },
+  {
+   "key": "walton:C1211014",
+   "utility": "Walton EMC",
+   "lat": 33.811067125357084,
+   "lon": -83.85599520061396,
+   "county": "Walton",
+   "location": "Camelot Way (30052)",
+   "first_seen": 1796960415916,
+   "customers": 1,
+   "start": 1796960415916,
+   "cause": null,
+   "last_seen": 1796960415916,
+   "cleared": 1796961017030
+  },
+  {
+   "key": "walton:C1211016",
+   "utility": "Walton EMC",
+   "lat": 33.78040730524316,
+   "lon": -83.82935892731025,
+   "county": "Walton",
+   "location": "Wood Haven Lane (30052)",
+   "first_seen": 1796960415916,
+   "customers": 1,
+   "start": 1796960415916,
+   "cause": null,
+   "last_seen": 1796960415916,
+   "cleared": 1796961017030
+  },
+  {
+   "key": "gapower:33.9445,-83.3844",
+   "utility": "Georgia Power",
+   "lat": 33.94454,
+   "lon": -83.38441,
+   "county": "Clarke",
+   "location": "East Cloverhurst Avenue near Athens (30609)",
+   "first_seen": 1796959215803,
+   "customers": 4,
+   "start": 1796959215803,
+   "cause": null,
+   "last_seen": 1796960415916,
+   "cleared": 1796961017030
   },
   {
    "key": "gapower:33.9948,-83.3543",
@@ -804,15 +860,15 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1796960415916,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1796961017030,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "6 outage(s) in your counties",
-   "last_ok": 1796960415916,
+   "last_ok": 1796961017030,
    "last_error": 1796941825898
   },
   "rayle": {
@@ -820,14 +876,14 @@
    "state": "error",
    "message": "<urlopen error timed out>",
    "last_ok": 1796941216367,
-   "last_error": 1796960415916
+   "last_error": 1796961017030
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1796960415916
+   "last_ok": 1796961017030
   }
  },
  "skipped": {
