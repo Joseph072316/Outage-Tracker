@@ -1,6 +1,20 @@
 {
- "checked": 1797024623303,
+ "checked": 1797025216209,
  "outages": [
+  {
+   "key": "gapower:33.9460,-83.5581",
+   "utility": "Georgia Power",
+   "lat": 33.946,
+   "lon": -83.55808,
+   "county": "Oconee",
+   "location": "Aiken Road near Bogart (30622)",
+   "first_seen": 1797025216209,
+   "customers": 4,
+   "start": 1797025216209,
+   "cause": null,
+   "last_seen": 1797025216209,
+   "cleared": null
+  },
   {
    "key": "walton:D1211068",
    "utility": "Walton EMC",
@@ -847,29 +861,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797024623303,
+   "last_ok": 1797025216209,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797024623303,
+   "last_ok": 1797025216209,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797024623303,
+   "last_ok": 1797025216209,
    "last_error": 1796988622247
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797024623303
+   "last_ok": 1797025216209
   }
  },
  "skipped": {
