@@ -1,6 +1,20 @@
 {
- "checked": 1797015017830,
+ "checked": 1797015624257,
  "outages": [
+  {
+   "key": "jackson:608780",
+   "utility": "Jackson EMC",
+   "lat": 34.07755107294147,
+   "lon": -83.63634198242833,
+   "county": "Jackson",
+   "location": "Old Winder-Jefferson Highway (30549)",
+   "first_seen": 1797015624257,
+   "customers": 6,
+   "start": 1797015220000,
+   "cause": null,
+   "last_seen": 1797015624257,
+   "cleared": null
+  },
   {
    "key": "gapower:33.4701,-83.2018",
    "utility": "Georgia Power",
@@ -13,7 +27,7 @@
    "start": 1797014423763,
    "cause": null,
    "last_seen": 1797015017830,
-   "cleared": null
+   "cleared": 1797015624257
   },
   {
    "key": "gapower:33.9229,-83.4127",
@@ -944,30 +958,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797015017830,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797015624257,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797015017830,
+   "last_ok": 1797015624257,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797015017830,
+   "last_ok": 1797015624257,
    "last_error": 1796988622247
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797015017830
+   "last_ok": 1797015624257
   }
  },
  "skipped": {
