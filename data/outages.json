@@ -1,5 +1,5 @@
 {
- "checked": 1797007216273,
+ "checked": 1797007817193,
  "outages": [
   {
    "key": "gapower:33.9627,-83.3597",
@@ -12,7 +12,7 @@
    "customers": 9,
    "start": 1797006016518,
    "cause": null,
-   "last_seen": 1797007216273,
+   "last_seen": 1797007817193,
    "cleared": null
   },
   {
@@ -26,7 +26,21 @@
    "customers": 4,
    "start": 1797006016518,
    "cause": null,
-   "last_seen": 1797007216273,
+   "last_seen": 1797007817193,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211064",
+   "utility": "Walton EMC",
+   "lat": 33.8192111771013,
+   "lon": -83.77683271655502,
+   "county": "Walton",
+   "location": "Hillside Road (30655)",
+   "first_seen": 1797003616822,
+   "customers": 1,
+   "start": 1797003616822,
+   "cause": null,
+   "last_seen": 1797007817193,
    "cleared": null
   },
   {
@@ -41,35 +55,7 @@
    "start": 1797006016518,
    "cause": null,
    "last_seen": 1797007216273,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211064",
-   "utility": "Walton EMC",
-   "lat": 33.8192111771013,
-   "lon": -83.77683271655502,
-   "county": "Walton",
-   "location": "Hillside Road (30655)",
-   "first_seen": 1797003616822,
-   "customers": 1,
-   "start": 1797003616822,
-   "cause": null,
-   "last_seen": 1797007216273,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-11-0104",
-   "utility": "Rayle EMC",
-   "lat": 33.860448036322595,
-   "lon": -83.22864151289807,
-   "county": "Oglethorpe",
-   "location": "Deerfield (30619)",
-   "first_seen": 1796996417358,
-   "customers": 2,
-   "start": 1796995712000,
-   "cause": null,
-   "last_seen": 1797007216273,
-   "cleared": null
+   "cleared": 1797007817193
   },
   {
    "key": "walton:C1211065",
@@ -140,6 +126,20 @@
    "cause": null,
    "last_seen": 1797005417866,
    "cleared": 1797006016518
+  },
+  {
+   "key": "rayle:2026-12-11-0104",
+   "utility": "Rayle EMC",
+   "lat": 33.860448036322595,
+   "lon": -83.22864151289807,
+   "county": "Oglethorpe",
+   "location": "Deerfield (30619)",
+   "first_seen": 1796996417358,
+   "customers": 2,
+   "start": 1796995712000,
+   "cause": null,
+   "last_seen": 1797007216273,
+   "cleared": 1797007817193
   },
   {
    "key": "rayle:2026-12-11-0103",
@@ -912,34 +912,6 @@
    "cleared": 1796928616376
   },
   {
-   "key": "gapower:34.1267,-83.5860",
-   "utility": "Georgia Power",
-   "lat": 34.12671,
-   "lon": -83.58602,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1796915417047,
-   "customers": 4,
-   "start": 1796915417047,
-   "cause": null,
-   "last_seen": 1796920222250,
-   "cleared": 1796920817239
-  },
-  {
-   "key": "gapower:34.1345,-83.5880",
-   "utility": "Georgia Power",
-   "lat": 34.13446,
-   "lon": -83.58799,
-   "county": "Jackson",
-   "location": "Jett Roberts Road near Jefferson (30549)",
-   "first_seen": 1796915417047,
-   "customers": 4,
-   "start": 1796915417047,
-   "cause": null,
-   "last_seen": 1796920222250,
-   "cleared": 1796920817239
-  },
-  {
    "key": "jackson:608618",
    "utility": "Jackson EMC",
    "lat": 34.012100921507326,
@@ -973,29 +945,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797007216273,
+   "last_ok": 1797007817193,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797007216273,
+   "last_ok": 1797007817193,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797007216273,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797007817193,
    "last_error": 1796988622247
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797007216273
+   "last_ok": 1797007817193
   }
  },
  "skipped": {
@@ -1061,6 +1033,8 @@
   "walton:C1211061": 1796992758417,
   "gapower:34.0080,-83.7218": 1797006016518,
   "gapower:34.3009,-83.6244": 1797006016518,
-  "gapower:34.3002,-83.6256": 1797006016518
+  "gapower:34.3002,-83.6256": 1797006016518,
+  "gapower:34.3236,-83.8289": 1797007817193,
+  "gapower:34.3122,-83.8310": 1797007817193
  }
 }
