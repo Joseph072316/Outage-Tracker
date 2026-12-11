@@ -1,5 +1,5 @@
 {
- "checked": 1797002418468,
+ "checked": 1797003024775,
  "outages": [
   {
    "key": "jackson:608748",
@@ -12,7 +12,7 @@
    "customers": 2,
    "start": 1796999159212,
    "cause": "Planned",
-   "last_seen": 1797002418468,
+   "last_seen": 1797003024775,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 6,
    "start": 1796997275000,
    "cause": null,
-   "last_seen": 1797002418468,
+   "last_seen": 1797003024775,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 2,
    "start": 1796995712000,
    "cause": null,
-   "last_seen": 1797002418468,
+   "last_seen": 1797003024775,
    "cleared": null
   },
   {
@@ -994,62 +994,6 @@
    "cause": null,
    "last_seen": 1796927421872,
    "cleared": 1796928016411
-  },
-  {
-   "key": "jackson:608604",
-   "utility": "Jackson EMC",
-   "lat": 34.05803222193045,
-   "lon": -83.4255612841332,
-   "county": "Jackson",
-   "location": "New Kings Bridge Road near Center (30607)",
-   "first_seen": 1796914217385,
-   "customers": 1,
-   "start": 1796913364000,
-   "cause": null,
-   "last_seen": 1796916017396,
-   "cleared": 1796916622428
-  },
-  {
-   "key": "gapower:33.9184,-83.3434",
-   "utility": "Georgia Power",
-   "lat": 33.91837,
-   "lon": -83.34335,
-   "county": "Clarke",
-   "location": "Barnett Shoals Road near Athens (30605)",
-   "first_seen": 1796909426477,
-   "customers": 4,
-   "start": 1796909426477,
-   "cause": null,
-   "last_seen": 1796916017396,
-   "cleared": 1796916622428
-  },
-  {
-   "key": "gapower:33.9171,-83.3439",
-   "utility": "Georgia Power",
-   "lat": 33.91713,
-   "lon": -83.34386,
-   "county": "Clarke",
-   "location": "Barnett Shoals Road near Athens (30605)",
-   "first_seen": 1796909426477,
-   "customers": 8,
-   "start": 1796909426477,
-   "cause": null,
-   "last_seen": 1796916017396,
-   "cleared": 1796916622428
-  },
-  {
-   "key": "jackson:608582",
-   "utility": "Jackson EMC",
-   "lat": 34.1581312146849,
-   "lon": -83.5079547620041,
-   "county": "Jackson",
-   "location": "South Apple Valley Road near Apple Valley (30529)",
-   "first_seen": 1796908242570,
-   "customers": 2,
-   "start": 1796907470000,
-   "cause": "Planned",
-   "last_seen": 1796916017396,
-   "cleared": 1796916622428
   }
  ],
  "sources": {
@@ -1057,21 +1001,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797002418468,
+   "last_ok": 1797003024775,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797002418468,
+   "last_ok": 1797003024775,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797002418468,
+   "last_ok": 1797003024775,
    "last_error": 1796988622247
   },
   "gapower": {
@@ -1079,7 +1023,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797002418468
+   "last_ok": 1797003024775
   }
  },
  "skipped": {
