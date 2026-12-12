@@ -1,5 +1,5 @@
 {
- "checked": 1797069622398,
+ "checked": 1797070216747,
  "outages": [
   {
    "key": "walton:C1211079",
@@ -352,48 +352,6 @@
    "cleared": 1796997624010
   },
   {
-   "key": "walton:D1211058",
-   "utility": "Walton EMC",
-   "lat": 33.75705246916615,
-   "lon": -83.71401322063831,
-   "county": "Walton",
-   "location": "Walnut Drive (30655)",
-   "first_seen": 1796977218183,
-   "customers": 2,
-   "start": 1796977218183,
-   "cause": null,
-   "last_seen": 1796982619308,
-   "cleared": 1796983224387
-  },
-  {
-   "key": "walton:C1211057",
-   "utility": "Walton EMC",
-   "lat": 33.75636835212632,
-   "lon": -83.71500223983946,
-   "county": "Walton",
-   "location": "Walnut Drive (30655)",
-   "first_seen": 1796973017338,
-   "customers": 1,
-   "start": 1796973017338,
-   "cause": null,
-   "last_seen": 1796982619308,
-   "cleared": 1796983224387
-  },
-  {
-   "key": "jackson:608732",
-   "utility": "Jackson EMC",
-   "lat": 34.006508558444445,
-   "lon": -83.36453872687446,
-   "county": "Clarke",
-   "location": "Nowhere Road near Athens (30601)",
-   "first_seen": 1796971815992,
-   "customers": 18,
-   "start": 1796971178000,
-   "cause": null,
-   "last_seen": 1796983224387,
-   "cleared": 1796983816072
-  },
-  {
    "key": "gapower:33.7507,-83.1637",
    "utility": "Georgia Power",
    "lat": 33.75072,
@@ -455,21 +413,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797069622398,
+   "last_ok": 1797070216747,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797069622398,
+   "last_ok": 1797070216747,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
-   "state": "error",
-   "message": "<urlopen error [Errno 104] Connection reset by peer>",
-   "last_ok": 1797069015194,
+   "state": "ok",
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797070216747,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -477,7 +435,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797069622398
+   "last_ok": 1797070216747
   }
  },
  "skipped": {
