@@ -1,5 +1,5 @@
 {
- "checked": 1797058823028,
+ "checked": 1797059418234,
  "outages": [
   {
    "key": "walton:C1211079",
@@ -436,34 +436,6 @@
    "cleared": 1796974817397
   },
   {
-   "key": "walton:D1211019",
-   "utility": "Walton EMC",
-   "lat": 33.77989481808658,
-   "lon": -83.82706668708083,
-   "county": "Walton",
-   "location": "Wood Haven Lane (30052)",
-   "first_seen": 1796961017030,
-   "customers": 8,
-   "start": 1796961017030,
-   "cause": null,
-   "last_seen": 1796971815992,
-   "cleared": 1796972425920
-  },
-  {
-   "key": "walton:C1211018",
-   "utility": "Walton EMC",
-   "lat": 33.780380351024604,
-   "lon": -83.82687974115596,
-   "county": "Walton",
-   "location": "Wood Haven Lane (30052)",
-   "first_seen": 1796961017030,
-   "customers": 1,
-   "start": 1796961017030,
-   "cause": null,
-   "last_seen": 1796971815992,
-   "cleared": 1796972425920
-  },
-  {
    "key": "gapower:34.2507,-83.5601",
    "utility": "Georgia Power",
    "lat": 34.2507,
@@ -525,21 +497,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797058823028,
+   "last_ok": 1797059418234,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797058823028,
+   "last_ok": 1797059418234,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797058823028,
+   "last_ok": 1797059418234,
    "last_error": 1796988622247
   },
   "gapower": {
@@ -547,20 +519,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797058823028
+   "last_ok": 1797059418234
   }
  },
  "skipped": {
-  "gapower:33.5812,-83.9022": 1796972425920,
-  "gapower:33.5753,-83.8859": 1796973017338,
-  "gapower:33.5733,-83.8989": 1796973017338,
-  "gapower:33.5767,-83.8968": 1796973017338,
-  "gapower:33.5736,-83.8938": 1796973017338,
-  "gapower:33.5741,-83.8933": 1796973017338,
-  "gapower:33.5770,-83.8977": 1796973017338,
-  "gapower:33.5706,-83.8952": 1796973017338,
-  "gapower:33.5704,-83.8946": 1796973017338,
-  "gapower:33.5717,-83.8931": 1796973017338,
   "gapower:33.5745,-83.8905": 1796973615744,
   "gapower:33.5735,-83.8871": 1796973615744,
   "gapower:33.5748,-83.9005": 1796973615744,
