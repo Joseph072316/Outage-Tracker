@@ -1,5 +1,5 @@
 {
- "checked": 1797114016466,
+ "checked": 1797114620951,
  "outages": [
   {
    "key": "jackson:608803",
@@ -238,20 +238,6 @@
    "cause": null,
    "last_seen": 1797045616659,
    "cleared": 1797046219521
-  },
-  {
-   "key": "gapower:33.9498,-83.5608",
-   "utility": "Georgia Power",
-   "lat": 33.9498,
-   "lon": -83.56078,
-   "county": "Oconee",
-   "location": "Atlanta Highway near Bogart (30622)",
-   "first_seen": 1797027617887,
-   "customers": 4,
-   "start": 1797027617887,
-   "cause": null,
-   "last_seen": 1797027617887,
-   "cleared": 1797028219879
   }
  ],
  "sources": {
@@ -259,21 +245,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797114016466,
+   "last_ok": 1797114620951,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797114016466,
+   "last_ok": 1797114620951,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797114016466,
+   "last_ok": 1797114620951,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -281,11 +267,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797114016466
+   "last_ok": 1797114620951
   }
  },
  "skipped": {
-  "walton:D1211073": 1797027617887,
   "gapower:33.5674,-83.3978": 1797028815952,
   "gapower:34.3078,-83.8234": 1797031820074,
   "gapower:33.9655,-83.9442": 1797042621537,
