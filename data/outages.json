@@ -1,5 +1,5 @@
 {
- "checked": 1797058215425,
+ "checked": 1797058823028,
  "outages": [
   {
    "key": "walton:C1211079",
@@ -436,20 +436,6 @@
    "cleared": 1796974817397
   },
   {
-   "key": "gapower:33.6486,-83.7344",
-   "utility": "Georgia Power",
-   "lat": 33.64855,
-   "lon": -83.73437,
-   "county": "Walton",
-   "location": "Lakewood Drive near Social Circle (30025)",
-   "first_seen": 1796964016568,
-   "customers": 151,
-   "start": 1796964016568,
-   "cause": null,
-   "last_seen": 1796971220504,
-   "cleared": 1796971815992
-  },
-  {
    "key": "walton:D1211019",
    "utility": "Walton EMC",
    "lat": 33.77989481808658,
@@ -490,20 +476,6 @@
    "cause": null,
    "last_seen": 1796973017338,
    "cleared": 1796973615744
-  },
-  {
-   "key": "jackson:608703",
-   "utility": "Jackson EMC",
-   "lat": 34.056513983310154,
-   "lon": -83.4608021927341,
-   "county": "Jackson",
-   "location": "Timber Ridge Drive (30607)",
-   "first_seen": 1796961017030,
-   "customers": 27,
-   "start": 1796959560000,
-   "cause": null,
-   "last_seen": 1796971220504,
-   "cleared": 1796971815992
   },
   {
    "key": "gapower:33.9445,-83.3844",
@@ -553,21 +525,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797058215425,
+   "last_ok": 1797058823028,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797058215425,
+   "last_ok": 1797058823028,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797058215425,
+   "last_ok": 1797058823028,
    "last_error": 1796988622247
   },
   "gapower": {
@@ -575,7 +547,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797058215425
+   "last_ok": 1797058823028
   }
  },
  "skipped": {
