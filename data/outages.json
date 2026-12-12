@@ -1,6 +1,20 @@
 {
- "checked": 1797091819643,
+ "checked": 1797092421913,
  "outages": [
+  {
+   "key": "walton:C1211092",
+   "utility": "Walton EMC",
+   "lat": 33.91943081406093,
+   "lon": -83.31441432060159,
+   "county": "Clarke",
+   "location": "Sandstone Drive near Athens (30605)",
+   "first_seen": 1797092421913,
+   "customers": 1,
+   "start": 1797092421913,
+   "cause": null,
+   "last_seen": 1797092421913,
+   "cleared": null
+  },
   {
    "key": "walton:C1211090",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1797091819643,
    "cause": null,
-   "last_seen": 1797091819643,
+   "last_seen": 1797092421913,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1797091819643,
    "cause": null,
-   "last_seen": 1797091819643,
+   "last_seen": 1797092421913,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1797090021877,
    "cause": null,
-   "last_seen": 1797091819643,
+   "last_seen": 1797092421913,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 9,
    "start": 1797083766000,
    "cause": "Planned",
-   "last_seen": 1797091819643,
+   "last_seen": 1797092421913,
    "cleared": null
   },
   {
@@ -408,20 +422,6 @@
    "cleared": 1797013822020
   },
   {
-   "key": "jackson:608745",
-   "utility": "Jackson EMC",
-   "lat": 34.16007876371756,
-   "lon": -83.59718441918812,
-   "county": "Jackson",
-   "location": "Bailey Drive near Jefferson",
-   "first_seen": 1796998221798,
-   "customers": 6,
-   "start": 1796997275000,
-   "cause": null,
-   "last_seen": 1797005417866,
-   "cleared": 1797006016518
-  },
-  {
    "key": "rayle:2026-12-11-0104",
    "utility": "Rayle EMC",
    "lat": 33.860448036322595,
@@ -469,21 +469,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797091819643,
+   "last_ok": 1797092421913,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797091819643,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1797092421913,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797091819643,
+   "last_ok": 1797092421913,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -491,13 +491,10 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797091819643
+   "last_ok": 1797092421913
   }
  },
  "skipped": {
-  "gapower:34.0080,-83.7218": 1797006016518,
-  "gapower:34.3009,-83.6244": 1797006016518,
-  "gapower:34.3002,-83.6256": 1797006016518,
   "gapower:34.3236,-83.8289": 1797007817193,
   "gapower:34.3122,-83.8310": 1797007817193,
   "gapower:34.3097,-83.7804": 1797013822020,
