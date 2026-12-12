@@ -1,5 +1,5 @@
 {
- "checked": 1797067820041,
+ "checked": 1797068416956,
  "outages": [
   {
    "key": "walton:C1211079",
@@ -394,20 +394,6 @@
    "cleared": 1796983816072
   },
   {
-   "key": "jackson:608726",
-   "utility": "Jackson EMC",
-   "lat": 34.073064293268104,
-   "lon": -83.27137444874546,
-   "county": "Madison",
-   "location": "Ed Collins Drive near Diamond Hill (30646)",
-   "first_seen": 1796971220504,
-   "customers": 2,
-   "start": 1796970527095,
-   "cause": null,
-   "last_seen": 1796980816900,
-   "cleared": 1796981421361
-  },
-  {
    "key": "gapower:33.7507,-83.1637",
    "utility": "Georgia Power",
    "lat": 33.75072,
@@ -469,21 +455,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797067820041,
+   "last_ok": 1797068416956,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797067820041,
+   "last_ok": 1797068416956,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797067820041,
+   "last_ok": 1797068416956,
    "last_error": 1796988622247
   },
   "gapower": {
@@ -491,7 +477,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797067820041
+   "last_ok": 1797068416956
   }
  },
  "skipped": {
