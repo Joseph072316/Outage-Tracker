@@ -1,5 +1,5 @@
 {
- "checked": 1797037226050,
+ "checked": 1797037816150,
  "outages": [
   {
    "key": "gapower:33.9498,-83.5608",
@@ -758,20 +758,6 @@
    "cleared": 1796962815627
   },
   {
-   "key": "walton:C1210892",
-   "utility": "Walton EMC",
-   "lat": 33.89837641640486,
-   "lon": -83.64770415855776,
-   "county": "Walton",
-   "location": "Luther Adams Road Northwest (30656)",
-   "first_seen": 1796950216753,
-   "customers": 1,
-   "start": 1796950216753,
-   "cause": null,
-   "last_seen": 1796950830907,
-   "cleared": 1796951202747
-  },
-  {
    "key": "gapower:33.6550,-83.7122",
    "utility": "Georgia Power",
    "lat": 33.65503,
@@ -791,21 +777,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797037226050,
+   "last_ok": 1797037816150,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797037226050,
+   "last_ok": 1797037816150,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797037226050,
+   "last_ok": 1797037816150,
    "last_error": 1796988622247
   },
   "gapower": {
@@ -813,7 +799,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797037226050
+   "last_ok": 1797037816150
   }
  },
  "skipped": {
