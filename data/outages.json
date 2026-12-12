@@ -1,5 +1,5 @@
 {
- "checked": 1797055815558,
+ "checked": 1797056416158,
  "outages": [
   {
    "key": "walton:C1211079",
@@ -422,20 +422,6 @@
    "cleared": 1796988622247
   },
   {
-   "key": "gapower:33.7527,-83.1654",
-   "utility": "Georgia Power",
-   "lat": 33.75271,
-   "lon": -83.16539,
-   "county": "Oglethorpe",
-   "location": "Cherry Street near Maxeys (30671)",
-   "first_seen": 1796967025812,
-   "customers": 19,
-   "start": 1796967025812,
-   "cause": null,
-   "last_seen": 1796969416923,
-   "cleared": 1796970015913
-  },
-  {
    "key": "jackson:608717",
    "utility": "Jackson EMC",
    "lat": 34.06473000883911,
@@ -581,21 +567,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797055815558,
+   "last_ok": 1797056416158,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797055815558,
+   "last_ok": 1797056416158,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797055815558,
+   "last_ok": 1797056416158,
    "last_error": 1796988622247
   },
   "gapower": {
@@ -603,7 +589,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797055815558
+   "last_ok": 1797056416158
   }
  },
  "skipped": {
