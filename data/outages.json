@@ -1,32 +1,32 @@
 {
- "checked": 1797085221034,
+ "checked": 1797085821189,
  "outages": [
   {
-   "key": "walton:C1211088",
+   "key": "walton:D1211089",
    "utility": "Walton EMC",
-   "lat": 33.87390609177328,
-   "lon": -83.31317695568828,
+   "lat": 33.872809485481866,
+   "lon": -83.31229496571761,
    "county": "Clarke",
-   "location": "Idylwood Drive near Athens (30605)",
-   "first_seen": 1797084617314,
-   "customers": 1,
-   "start": 1797084617314,
+   "location": "Barnett Shoals Road near Athens (30605)",
+   "first_seen": 1797085821189,
+   "customers": 3,
+   "start": 1797085821189,
    "cause": null,
-   "last_seen": 1797085221034,
+   "last_seen": 1797085821189,
    "cleared": null
   },
   {
-   "key": "walton:C1211087",
-   "utility": "Walton EMC",
-   "lat": 33.87385829304886,
-   "lon": -83.31557515337576,
+   "key": "gapower:33.9442,-83.3492",
+   "utility": "Georgia Power",
+   "lat": 33.94417,
+   "lon": -83.34918,
    "county": "Clarke",
-   "location": "Idylwood Drive near Athens (30605)",
-   "first_seen": 1797084617314,
-   "customers": 1,
-   "start": 1797084617314,
+   "location": "Johnson Drive near Athens (30605)",
+   "first_seen": 1797085821189,
+   "customers": 6,
+   "start": 1797085821189,
    "cause": null,
-   "last_seen": 1797085221034,
+   "last_seen": 1797085821189,
    "cleared": null
   },
   {
@@ -40,8 +40,36 @@
    "customers": 9,
    "start": 1797083766000,
    "cause": "Planned",
-   "last_seen": 1797085221034,
+   "last_seen": 1797085821189,
    "cleared": null
+  },
+  {
+   "key": "walton:C1211088",
+   "utility": "Walton EMC",
+   "lat": 33.87390609177328,
+   "lon": -83.31317695568828,
+   "county": "Clarke",
+   "location": "Idylwood Drive near Athens (30605)",
+   "first_seen": 1797084617314,
+   "customers": 1,
+   "start": 1797084617314,
+   "cause": null,
+   "last_seen": 1797085221034,
+   "cleared": 1797085821189
+  },
+  {
+   "key": "walton:C1211087",
+   "utility": "Walton EMC",
+   "lat": 33.87385829304886,
+   "lon": -83.31557515337576,
+   "county": "Clarke",
+   "location": "Idylwood Drive near Athens (30605)",
+   "first_seen": 1797084617314,
+   "customers": 1,
+   "start": 1797084617314,
+   "cause": null,
+   "last_seen": 1797085221034,
+   "cleared": 1797085821189
   },
   {
    "key": "gapower:33.9885,-83.4300",
@@ -441,29 +469,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797085221034,
+   "last_ok": 1797085821189,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797085221034,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797085821189,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797085221034,
+   "last_ok": 1797085821189,
    "last_error": 1797069622398
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797085221034
+   "last_ok": 1797085821189
   }
  },
  "skipped": {
@@ -479,6 +507,7 @@
   "gapower:33.5674,-83.3978": 1797028815952,
   "gapower:34.3078,-83.8234": 1797031820074,
   "gapower:33.9655,-83.9442": 1797042621537,
-  "gapower:33.8933,-83.8901": 1797078620219
+  "gapower:33.8933,-83.8901": 1797078620219,
+  "gapower:34.3069,-83.6319": 1797085821189
  }
 }
