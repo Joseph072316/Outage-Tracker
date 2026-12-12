@@ -1,5 +1,5 @@
 {
- "checked": 1797033627165,
+ "checked": 1797034221048,
  "outages": [
   {
    "key": "gapower:33.9498,-83.5608",
@@ -786,20 +786,6 @@
    "cleared": 1796950216753
   },
   {
-   "key": "walton:C1210876",
-   "utility": "Walton EMC",
-   "lat": 33.74908394238302,
-   "lon": -83.6201150058932,
-   "county": "Walton",
-   "location": "Double Bridges Road (30641)",
-   "first_seen": 1796942416245,
-   "customers": 1,
-   "start": 1796942416245,
-   "cause": null,
-   "last_seen": 1796947227225,
-   "cleared": 1796947818928
-  },
-  {
    "key": "gapower:33.6550,-83.7122",
    "utility": "Georgia Power",
    "lat": 33.65503,
@@ -819,21 +805,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797033627165,
+   "last_ok": 1797034221048,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797033627165,
+   "last_ok": 1797034221048,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797033627165,
+   "last_ok": 1797034221048,
    "last_error": 1796988622247
   },
   "gapower": {
@@ -841,7 +827,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797033627165
+   "last_ok": 1797034221048
   }
  },
  "skipped": {
