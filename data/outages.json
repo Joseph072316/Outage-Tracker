@@ -1,5 +1,5 @@
 {
- "checked": 1797052215018,
+ "checked": 1797052822148,
  "outages": [
   {
    "key": "walton:C1211079",
@@ -13,7 +13,7 @@
    "start": 1797049819653,
    "cause": null,
    "last_seen": 1797052215018,
-   "cleared": null
+   "cleared": 1797052822148
   },
   {
    "key": "jackson:608792",
@@ -506,20 +506,6 @@
    "cleared": 1796971815992
   },
   {
-   "key": "gapower:34.1187,-83.2076",
-   "utility": "Georgia Power",
-   "lat": 34.11873,
-   "lon": -83.20756,
-   "county": "Madison",
-   "location": "Madison Street near Danielsville (30633)",
-   "first_seen": 1796963420171,
-   "customers": 39,
-   "start": 1796963420171,
-   "cause": null,
-   "last_seen": 1796965223063,
-   "cleared": 1796965819001
-  },
-  {
    "key": "walton:D1211019",
    "utility": "Walton EMC",
    "lat": 33.77989481808658,
@@ -651,21 +637,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797052215018,
+   "last_ok": 1797052822148,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797052215018,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797052822148,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797052215018,
+   "last_ok": 1797052822148,
    "last_error": 1796988622247
   },
   "gapower": {
@@ -673,7 +659,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797052215018
+   "last_ok": 1797052822148
   }
  },
  "skipped": {
