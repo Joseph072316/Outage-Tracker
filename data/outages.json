@@ -1,5 +1,5 @@
 {
- "checked": 1797046815510,
+ "checked": 1797047419108,
  "outages": [
   {
    "key": "jackson:608792",
@@ -562,48 +562,6 @@
    "cleared": 1796969213222
   },
   {
-   "key": "walton:C1211015",
-   "utility": "Walton EMC",
-   "lat": 33.80917821777716,
-   "lon": -83.86189811121238,
-   "county": "Walton",
-   "location": "Camelot Way (30052)",
-   "first_seen": 1796960415916,
-   "customers": 1,
-   "start": 1796960415916,
-   "cause": null,
-   "last_seen": 1796960415916,
-   "cleared": 1796961017030
-  },
-  {
-   "key": "walton:C1211014",
-   "utility": "Walton EMC",
-   "lat": 33.811067125357084,
-   "lon": -83.85599520061396,
-   "county": "Walton",
-   "location": "Camelot Way (30052)",
-   "first_seen": 1796960415916,
-   "customers": 1,
-   "start": 1796960415916,
-   "cause": null,
-   "last_seen": 1796960415916,
-   "cleared": 1796961017030
-  },
-  {
-   "key": "walton:C1211016",
-   "utility": "Walton EMC",
-   "lat": 33.78040730524316,
-   "lon": -83.82935892731025,
-   "county": "Walton",
-   "location": "Wood Haven Lane (30052)",
-   "first_seen": 1796960415916,
-   "customers": 1,
-   "start": 1796960415916,
-   "cause": null,
-   "last_seen": 1796960415916,
-   "cleared": 1796961017030
-  },
-  {
    "key": "gapower:34.2507,-83.5601",
    "utility": "Georgia Power",
    "lat": 34.2507,
@@ -730,20 +688,6 @@
    "cleared": 1797022825605
   },
   {
-   "key": "walton:D1210979",
-   "utility": "Walton EMC",
-   "lat": 33.7823744082357,
-   "lon": -83.76872611169314,
-   "county": "Walton",
-   "location": "GA 138 (30052)",
-   "first_seen": 1796953816925,
-   "customers": 32,
-   "start": 1796953816925,
-   "cause": null,
-   "last_seen": 1796959820800,
-   "cleared": 1796960415916
-  },
-  {
    "key": "walton:D1210894",
    "utility": "Walton EMC",
    "lat": 33.89797113291069,
@@ -777,21 +721,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797046815510,
+   "last_ok": 1797047419108,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797046815510,
+   "last_ok": 1797047419108,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797046815510,
+   "last_ok": 1797047419108,
    "last_error": 1796988622247
   },
   "gapower": {
@@ -799,7 +743,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797046815510
+   "last_ok": 1797047419108
   }
  },
  "skipped": {
