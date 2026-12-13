@@ -1,5 +1,5 @@
 {
- "checked": 1797186627880,
+ "checked": 1797187216192,
  "outages": [
   {
    "key": "walton:C1211204",
@@ -12,21 +12,7 @@
    "customers": 1,
    "start": 1797181821196,
    "cause": null,
-   "last_seen": 1797186627880,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6774,-83.0855",
-   "utility": "Georgia Power",
-   "lat": 33.6774,
-   "lon": -83.08553,
-   "county": "Greene",
-   "location": "Woodville Road near Woodville (30669)",
-   "first_seen": 1797175819918,
-   "customers": 4,
-   "start": 1797175819918,
-   "cause": null,
-   "last_seen": 1797186627880,
+   "last_seen": 1797187216192,
    "cleared": null
   },
   {
@@ -140,6 +126,20 @@
    "cause": "Truck hit pole near 1020 James Huff Rd per 911",
    "last_seen": 1797180015515,
    "cleared": 1797180916695
+  },
+  {
+   "key": "gapower:33.6774,-83.0855",
+   "utility": "Georgia Power",
+   "lat": 33.6774,
+   "lon": -83.08553,
+   "county": "Greene",
+   "location": "Woodville Road near Woodville (30669)",
+   "first_seen": 1797175819918,
+   "customers": 4,
+   "start": 1797175819918,
+   "cause": null,
+   "last_seen": 1797186627880,
+   "cleared": 1797187216192
   },
   {
    "key": "jackson:608826",
@@ -301,29 +301,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797186627880,
+   "last_ok": 1797187216192,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797186627880,
+   "last_ok": 1797187216192,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797186627880,
+   "last_ok": 1797187216192,
    "last_error": 1797069622398
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797186627880
+   "last_ok": 1797187216192
   }
  },
  "skipped": {
