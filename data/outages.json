@@ -1,60 +1,32 @@
 {
- "checked": 1797180015515,
+ "checked": 1797180916695,
  "outages": [
   {
-   "key": "walton:C1211188",
+   "key": "walton:D1211200",
    "utility": "Walton EMC",
-   "lat": 33.767882762685744,
-   "lon": -83.87811848699364,
+   "lat": 33.77131837793271,
+   "lon": -83.88060403958615,
    "county": "Walton",
-   "location": "Cotton Lane (30052)",
-   "first_seen": 1797180015515,
-   "customers": 1,
-   "start": 1797180015515,
+   "location": "Center Hill Church Road near Youth (30052)",
+   "first_seen": 1797180916695,
+   "customers": 26,
+   "start": 1797180916695,
    "cause": null,
-   "last_seen": 1797180015515,
+   "last_seen": 1797180916695,
    "cleared": null
   },
   {
-   "key": "walton:C1211192",
+   "key": "walton:C1211196",
    "utility": "Walton EMC",
-   "lat": 33.76766658849684,
-   "lon": -83.87937091393898,
-   "county": "Walton",
-   "location": "Planters Place (30052)",
-   "first_seen": 1797180015515,
+   "lat": 33.93633483317059,
+   "lon": -83.44306464077053,
+   "county": "Clarke",
+   "location": "Benjamin Drive near Athens (30606)",
+   "first_seen": 1797180916695,
    "customers": 1,
-   "start": 1797180015515,
+   "start": 1797180916695,
    "cause": null,
-   "last_seen": 1797180015515,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211190",
-   "utility": "Walton EMC",
-   "lat": 33.76601274852679,
-   "lon": -83.87858575723217,
-   "county": "Walton",
-   "location": "Cotton Lane (30052)",
-   "first_seen": 1797180015515,
-   "customers": 1,
-   "start": 1797180015515,
-   "cause": null,
-   "last_seen": 1797180015515,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1211133",
-   "utility": "Walton EMC",
-   "lat": 33.84697483447742,
-   "lon": -83.69916128449482,
-   "county": "Walton",
-   "location": "Ike Stone Road (30656)",
-   "first_seen": 1797179419224,
-   "customers": 634,
-   "start": 1797179419224,
-   "cause": "Truck hit pole near 1020 James Huff Rd per 911",
-   "last_seen": 1797180015515,
+   "last_seen": 1797180916695,
    "cleared": null
   },
   {
@@ -68,7 +40,7 @@
    "customers": 1,
    "start": 1797179419224,
    "cause": null,
-   "last_seen": 1797180015515,
+   "last_seen": 1797180916695,
    "cleared": null
   },
   {
@@ -82,7 +54,7 @@
    "customers": 4,
    "start": 1797175819918,
    "cause": null,
-   "last_seen": 1797180015515,
+   "last_seen": 1797180916695,
    "cleared": null
   },
   {
@@ -96,7 +68,7 @@
    "customers": 4,
    "start": 1797168021346,
    "cause": null,
-   "last_seen": 1797180015515,
+   "last_seen": 1797180916695,
    "cleared": null
   },
   {
@@ -110,7 +82,7 @@
    "customers": 6,
    "start": 1797096015121,
    "cause": null,
-   "last_seen": 1797180015515,
+   "last_seen": 1797180916695,
    "cleared": null
   },
   {
@@ -124,8 +96,64 @@
    "customers": 4,
    "start": 1797090021877,
    "cause": null,
-   "last_seen": 1797180015515,
+   "last_seen": 1797180916695,
    "cleared": null
+  },
+  {
+   "key": "walton:C1211188",
+   "utility": "Walton EMC",
+   "lat": 33.767882762685744,
+   "lon": -83.87811848699364,
+   "county": "Walton",
+   "location": "Cotton Lane (30052)",
+   "first_seen": 1797180015515,
+   "customers": 1,
+   "start": 1797180015515,
+   "cause": null,
+   "last_seen": 1797180015515,
+   "cleared": 1797180916695
+  },
+  {
+   "key": "walton:C1211192",
+   "utility": "Walton EMC",
+   "lat": 33.76766658849684,
+   "lon": -83.87937091393898,
+   "county": "Walton",
+   "location": "Planters Place (30052)",
+   "first_seen": 1797180015515,
+   "customers": 1,
+   "start": 1797180015515,
+   "cause": null,
+   "last_seen": 1797180015515,
+   "cleared": 1797180916695
+  },
+  {
+   "key": "walton:C1211190",
+   "utility": "Walton EMC",
+   "lat": 33.76601274852679,
+   "lon": -83.87858575723217,
+   "county": "Walton",
+   "location": "Cotton Lane (30052)",
+   "first_seen": 1797180015515,
+   "customers": 1,
+   "start": 1797180015515,
+   "cause": null,
+   "last_seen": 1797180015515,
+   "cleared": 1797180916695
+  },
+  {
+   "key": "walton:D1211133",
+   "utility": "Walton EMC",
+   "lat": 33.84697483447742,
+   "lon": -83.69916128449482,
+   "county": "Walton",
+   "location": "Ike Stone Road (30656)",
+   "first_seen": 1797179419224,
+   "customers": 634,
+   "start": 1797179419224,
+   "cause": "Truck hit pole near 1020 James Huff Rd per 911",
+   "last_seen": 1797180015515,
+   "cleared": 1797180916695
   },
   {
    "key": "jackson:608826",
@@ -273,21 +301,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797180015515,
+   "last_ok": 1797180916695,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
-   "last_ok": 1797180015515,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1797180916695,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797180015515,
+   "last_ok": 1797180916695,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -295,7 +323,7 @@
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797180015515
+   "last_ok": 1797180916695
   }
  },
  "skipped": {
