@@ -1,20 +1,6 @@
 {
- "checked": 1797169216288,
+ "checked": 1797169816687,
  "outages": [
-  {
-   "key": "gapower:33.5678,-83.1788",
-   "utility": "Georgia Power",
-   "lat": 33.56778,
-   "lon": -83.17882,
-   "county": "Greene",
-   "location": "Martin Luther King Jr Drive near Greensboro (30642)",
-   "first_seen": 1797169216288,
-   "customers": 4,
-   "start": 1797169216288,
-   "cause": null,
-   "last_seen": 1797169216288,
-   "cleared": null
-  },
   {
    "key": "gapower:33.6674,-83.7536",
    "utility": "Georgia Power",
@@ -26,7 +12,7 @@
    "customers": 4,
    "start": 1797169216288,
    "cause": null,
-   "last_seen": 1797169216288,
+   "last_seen": 1797169816687,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 4,
    "start": 1797168021346,
    "cause": null,
-   "last_seen": 1797169216288,
+   "last_seen": 1797169816687,
    "cleared": null
   },
   {
@@ -54,8 +40,22 @@
    "customers": 4,
    "start": 1797166220658,
    "cause": null,
-   "last_seen": 1797169216288,
+   "last_seen": 1797169816687,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.5678,-83.1788",
+   "utility": "Georgia Power",
+   "lat": 33.56778,
+   "lon": -83.17882,
+   "county": "Greene",
+   "location": "Martin Luther King Jr Drive near Greensboro (30642)",
+   "first_seen": 1797169216288,
+   "customers": 4,
+   "start": 1797169216288,
+   "cause": null,
+   "last_seen": 1797169216288,
+   "cleared": 1797169816687
   },
   {
    "key": "gapower:33.9263,-83.3361",
@@ -273,29 +273,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797169216288,
+   "last_ok": 1797169816687,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797169216288,
+   "last_ok": 1797169816687,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797169216288,
+   "last_ok": 1797169816687,
    "last_error": 1797069622398
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797169216288
+   "last_ok": 1797169816687
   }
  },
  "skipped": {
