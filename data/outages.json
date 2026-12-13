@@ -1,6 +1,20 @@
 {
- "checked": 1797190815396,
+ "checked": 1797191415499,
  "outages": [
+  {
+   "key": "walton:C1211204",
+   "utility": "Walton EMC",
+   "lat": 33.93605862082694,
+   "lon": -83.44335805928229,
+   "county": "Clarke",
+   "location": "Timothy Road near Athens (30606)",
+   "first_seen": 1797181821196,
+   "customers": 1,
+   "start": 1797181821196,
+   "cause": null,
+   "last_seen": 1797191415499,
+   "cleared": null
+  },
   {
    "key": "walton:C1211211",
    "utility": "Walton EMC",
@@ -13,21 +27,7 @@
    "start": 1797190815396,
    "cause": null,
    "last_seen": 1797190815396,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211204",
-   "utility": "Walton EMC",
-   "lat": 33.93605862082694,
-   "lon": -83.44335805928229,
-   "county": "Clarke",
-   "location": "Timothy Road near Athens (30606)",
-   "first_seen": 1797181821196,
-   "customers": 1,
-   "start": 1797181821196,
-   "cause": null,
-   "last_seen": 1797190815396,
-   "cleared": null
+   "cleared": 1797191415499
   },
   {
    "key": "rayle:2026-12-13-0110",
@@ -301,21 +301,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797190815396,
+   "last_ok": 1797191415499,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797190815396,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797191415499,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797190815396,
+   "last_ok": 1797191415499,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -323,7 +323,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797190815396
+   "last_ok": 1797191415499
   }
  },
  "skipped": {
