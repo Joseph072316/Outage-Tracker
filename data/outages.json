@@ -1,6 +1,20 @@
 {
- "checked": 1797200421444,
+ "checked": 1797200660755,
  "outages": [
+  {
+   "key": "walton:C1211219",
+   "utility": "Walton EMC",
+   "lat": 33.79593193521498,
+   "lon": -83.9405256416723,
+   "county": "Walton",
+   "location": "Walker Bennett Road near Rosebud (30052)",
+   "first_seen": 1797200660755,
+   "customers": 1,
+   "start": 1797200660755,
+   "cause": null,
+   "last_seen": 1797200660755,
+   "cleared": null
+  },
   {
    "key": "jackson:608838",
    "utility": "Jackson EMC",
@@ -315,21 +329,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797200421444,
+   "last_ok": 1797200660755,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797200421444,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797200660755,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797200421444,
+   "last_ok": 1797200660755,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -337,7 +351,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797200421444
+   "last_ok": 1797200660755
   }
  },
  "skipped": {
