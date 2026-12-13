@@ -1,5 +1,5 @@
 {
- "checked": 1797174023152,
+ "checked": 1797174616086,
  "outages": [
   {
    "key": "jackson:608826",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1797173506000,
    "cause": null,
-   "last_seen": 1797174023152,
+   "last_seen": 1797174616086,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1797170428903,
    "cause": null,
-   "last_seen": 1797174023152,
+   "last_seen": 1797174616086,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1797169216288,
    "cause": null,
-   "last_seen": 1797174023152,
+   "last_seen": 1797174616086,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1797168021346,
    "cause": null,
-   "last_seen": 1797174023152,
+   "last_seen": 1797174616086,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 6,
    "start": 1797096015121,
    "cause": null,
-   "last_seen": 1797174023152,
+   "last_seen": 1797174616086,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1797090021877,
    "cause": null,
-   "last_seen": 1797174023152,
+   "last_seen": 1797174616086,
    "cleared": null
   },
   {
@@ -245,21 +245,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797174023152,
+   "last_ok": 1797174616086,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797174023152,
+   "last_ok": 1797174616086,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797174023152,
+   "last_ok": 1797174616086,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -267,12 +267,10 @@
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797174023152
+   "last_ok": 1797174616086
   }
  },
  "skipped": {
-  "gapower:33.6320,-83.8892": 1797088215761,
-  "gapower:33.6349,-83.8880": 1797088215761,
   "gapower:34.2860,-83.1430": 1797093614848,
   "walton:C1211096": 1797096015121,
   "gapower:34.1865,-83.9190": 1797097815710,
@@ -285,6 +283,9 @@
   "gapower:33.5100,-83.6943": 1797170428903,
   "walton:C1211118": 1797173414828,
   "walton:C1211119": 1797173414828,
-  "walton:C1211120": 1797173734761
+  "walton:C1211120": 1797173734761,
+  "walton:G1211121": 1797174616086,
+  "gapower:33.6320,-83.8892": 1797174616086,
+  "gapower:33.6349,-83.8880": 1797174616086
  }
 }
