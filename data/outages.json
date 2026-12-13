@@ -1,6 +1,48 @@
 {
- "checked": 1797179419224,
+ "checked": 1797180015515,
  "outages": [
+  {
+   "key": "walton:C1211188",
+   "utility": "Walton EMC",
+   "lat": 33.767882762685744,
+   "lon": -83.87811848699364,
+   "county": "Walton",
+   "location": "Cotton Lane (30052)",
+   "first_seen": 1797180015515,
+   "customers": 1,
+   "start": 1797180015515,
+   "cause": null,
+   "last_seen": 1797180015515,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211192",
+   "utility": "Walton EMC",
+   "lat": 33.76766658849684,
+   "lon": -83.87937091393898,
+   "county": "Walton",
+   "location": "Planters Place (30052)",
+   "first_seen": 1797180015515,
+   "customers": 1,
+   "start": 1797180015515,
+   "cause": null,
+   "last_seen": 1797180015515,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211190",
+   "utility": "Walton EMC",
+   "lat": 33.76601274852679,
+   "lon": -83.87858575723217,
+   "county": "Walton",
+   "location": "Cotton Lane (30052)",
+   "first_seen": 1797180015515,
+   "customers": 1,
+   "start": 1797180015515,
+   "cause": null,
+   "last_seen": 1797180015515,
+   "cleared": null
+  },
   {
    "key": "walton:D1211133",
    "utility": "Walton EMC",
@@ -11,8 +53,8 @@
    "first_seen": 1797179419224,
    "customers": 634,
    "start": 1797179419224,
-   "cause": "This has been automatically entered for you by your dataVoice Scada interface",
-   "last_seen": 1797179419224,
+   "cause": "Truck hit pole near 1020 James Huff Rd per 911",
+   "last_seen": 1797180015515,
    "cleared": null
   },
   {
@@ -26,7 +68,7 @@
    "customers": 1,
    "start": 1797179419224,
    "cause": null,
-   "last_seen": 1797179419224,
+   "last_seen": 1797180015515,
    "cleared": null
   },
   {
@@ -40,7 +82,7 @@
    "customers": 4,
    "start": 1797175819918,
    "cause": null,
-   "last_seen": 1797179419224,
+   "last_seen": 1797180015515,
    "cleared": null
   },
   {
@@ -54,7 +96,7 @@
    "customers": 4,
    "start": 1797168021346,
    "cause": null,
-   "last_seen": 1797179419224,
+   "last_seen": 1797180015515,
    "cleared": null
   },
   {
@@ -68,7 +110,7 @@
    "customers": 6,
    "start": 1797096015121,
    "cause": null,
-   "last_seen": 1797179419224,
+   "last_seen": 1797180015515,
    "cleared": null
   },
   {
@@ -82,7 +124,7 @@
    "customers": 4,
    "start": 1797090021877,
    "cause": null,
-   "last_seen": 1797179419224,
+   "last_seen": 1797180015515,
    "cleared": null
   },
   {
@@ -212,48 +254,6 @@
    "cleared": 1797098425184
   },
   {
-   "key": "walton:C1211092",
-   "utility": "Walton EMC",
-   "lat": 33.91943081406093,
-   "lon": -83.31441432060159,
-   "county": "Clarke",
-   "location": "Sandstone Drive near Athens (30605)",
-   "first_seen": 1797092421913,
-   "customers": 1,
-   "start": 1797092421913,
-   "cause": null,
-   "last_seen": 1797092421913,
-   "cleared": 1797093020143
-  },
-  {
-   "key": "walton:C1211090",
-   "utility": "Walton EMC",
-   "lat": 33.91970310391422,
-   "lon": -83.31333614043284,
-   "county": "Clarke",
-   "location": "Sandstone Drive near Athens (30605)",
-   "first_seen": 1797091819643,
-   "customers": 1,
-   "start": 1797091819643,
-   "cause": null,
-   "last_seen": 1797092421913,
-   "cleared": 1797093020143
-  },
-  {
-   "key": "walton:C1211091",
-   "utility": "Walton EMC",
-   "lat": 33.9198936807106,
-   "lon": -83.31426090034473,
-   "county": "Clarke",
-   "location": "Sandstone Drive near Athens (30605)",
-   "first_seen": 1797091819643,
-   "customers": 1,
-   "start": 1797091819643,
-   "cause": null,
-   "last_seen": 1797092421913,
-   "cleared": 1797093020143
-  },
-  {
    "key": "jackson:608794",
    "utility": "Jackson EMC",
    "lat": 34.12613146102894,
@@ -273,21 +273,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797179419224,
+   "last_ok": 1797180015515,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797179419224,
+   "message": "5 outage(s) in your counties",
+   "last_ok": 1797180015515,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797179419224,
+   "last_ok": 1797180015515,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -295,11 +295,10 @@
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797179419224
+   "last_ok": 1797180015515
   }
  },
  "skipped": {
-  "gapower:34.2860,-83.1430": 1797093614848,
   "walton:C1211096": 1797096015121,
   "gapower:34.1865,-83.9190": 1797097815710,
   "gapower:33.5727,-83.8946": 1797107419524,
