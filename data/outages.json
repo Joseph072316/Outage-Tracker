@@ -1,5 +1,5 @@
 {
- "checked": 1797177015630,
+ "checked": 1797177244515,
  "outages": [
   {
    "key": "gapower:33.6774,-83.0855",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797175819918,
    "cause": null,
-   "last_seen": 1797177015630,
+   "last_seen": 1797177244515,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1797170428903,
    "cause": null,
-   "last_seen": 1797177015630,
+   "last_seen": 1797177244515,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1797168021346,
    "cause": null,
-   "last_seen": 1797177015630,
+   "last_seen": 1797177244515,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 6,
    "start": 1797096015121,
    "cause": null,
-   "last_seen": 1797177015630,
+   "last_seen": 1797177244515,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1797090021877,
    "cause": null,
-   "last_seen": 1797177015630,
+   "last_seen": 1797177244515,
    "cleared": null
   },
   {
@@ -226,20 +226,6 @@
    "cleared": 1797093020143
   },
   {
-   "key": "walton:D1211089",
-   "utility": "Walton EMC",
-   "lat": 33.872809485481866,
-   "lon": -83.31229496571761,
-   "county": "Clarke",
-   "location": "Barnett Shoals Road near Athens (30605)",
-   "first_seen": 1797085821189,
-   "customers": 3,
-   "start": 1797085821189,
-   "cause": null,
-   "last_seen": 1797090021877,
-   "cleared": 1797090616480
-  },
-  {
    "key": "jackson:608794",
    "utility": "Jackson EMC",
    "lat": 34.12613146102894,
@@ -259,21 +245,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797177015630,
+   "last_ok": 1797177244515,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797177015630,
+   "last_ok": 1797177244515,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797177015630,
+   "last_ok": 1797177244515,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -281,7 +267,7 @@
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797177015630
+   "last_ok": 1797177244515
   }
  },
  "skipped": {
