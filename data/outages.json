@@ -1,6 +1,20 @@
 {
- "checked": 1797170110860,
+ "checked": 1797170428903,
  "outages": [
+  {
+   "key": "gapower:33.6537,-83.7210",
+   "utility": "Georgia Power",
+   "lat": 33.65373,
+   "lon": -83.72104,
+   "county": "Walton",
+   "location": "Hickory Drive near Social Circle (30025)",
+   "first_seen": 1797170428903,
+   "customers": 4,
+   "start": 1797170428903,
+   "cause": null,
+   "last_seen": 1797170428903,
+   "cleared": null
+  },
   {
    "key": "gapower:33.6674,-83.7536",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1797169216288,
    "cause": null,
-   "last_seen": 1797170110860,
+   "last_seen": 1797170428903,
    "cleared": null
   },
   {
@@ -26,21 +40,35 @@
    "customers": 4,
    "start": 1797168021346,
    "cause": null,
-   "last_seen": 1797170110860,
+   "last_seen": 1797170428903,
    "cleared": null
   },
   {
-   "key": "gapower:33.9483,-83.3566",
+   "key": "gapower:33.6555,-83.7130",
    "utility": "Georgia Power",
-   "lat": 33.94831,
-   "lon": -83.35657,
-   "county": "Clarke",
-   "location": "Old Winterville Road near Athens (30601)",
-   "first_seen": 1797166220658,
-   "customers": 4,
-   "start": 1797166220658,
+   "lat": 33.65549,
+   "lon": -83.71304,
+   "county": "Walton",
+   "location": "Holly Street near Social Circle (30025)",
+   "first_seen": 1797096015121,
+   "customers": 6,
+   "start": 1797096015121,
    "cause": null,
-   "last_seen": 1797170110860,
+   "last_seen": 1797170428903,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6553,-83.7126",
+   "utility": "Georgia Power",
+   "lat": 33.65528,
+   "lon": -83.71261,
+   "county": "Walton",
+   "location": "Holly Street near Social Circle (30025)",
+   "first_seen": 1797090021877,
+   "customers": 4,
+   "start": 1797090021877,
+   "cause": null,
+   "last_seen": 1797170428903,
    "cleared": null
   },
   {
@@ -56,6 +84,20 @@
    "cause": null,
    "last_seen": 1797169216288,
    "cleared": 1797169816687
+  },
+  {
+   "key": "gapower:33.9483,-83.3566",
+   "utility": "Georgia Power",
+   "lat": 33.94831,
+   "lon": -83.35657,
+   "county": "Clarke",
+   "location": "Old Winterville Road near Athens (30601)",
+   "first_seen": 1797166220658,
+   "customers": 4,
+   "start": 1797166220658,
+   "cause": null,
+   "last_seen": 1797170110860,
+   "cleared": 1797170428903
   },
   {
    "key": "gapower:33.9263,-83.3361",
@@ -98,20 +140,6 @@
    "cause": null,
    "last_seen": 1797103215909,
    "cleared": 1797103821996
-  },
-  {
-   "key": "gapower:33.6555,-83.7130",
-   "utility": "Georgia Power",
-   "lat": 33.65549,
-   "lon": -83.71304,
-   "county": "Walton",
-   "location": "Holly Street near Social Circle (30025)",
-   "first_seen": 1797096015121,
-   "customers": 6,
-   "start": 1797096015121,
-   "cause": null,
-   "last_seen": 1797097815710,
-   "cleared": 1797098425184
   },
   {
    "key": "walton:D1211093",
@@ -168,20 +196,6 @@
    "cause": null,
    "last_seen": 1797092421913,
    "cleared": 1797093020143
-  },
-  {
-   "key": "gapower:33.6553,-83.7126",
-   "utility": "Georgia Power",
-   "lat": 33.65528,
-   "lon": -83.71261,
-   "county": "Walton",
-   "location": "Holly Street near Social Circle (30025)",
-   "first_seen": 1797090021877,
-   "customers": 4,
-   "start": 1797090021877,
-   "cause": null,
-   "last_seen": 1797093177344,
-   "cleared": 1797093614848
   },
   {
    "key": "walton:D1211089",
@@ -273,29 +287,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797170110860,
+   "last_ok": 1797170428903,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797170110860,
+   "last_ok": 1797170428903,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797170110860,
+   "last_ok": 1797170428903,
    "last_error": 1797069622398
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797170110860
+   "last_ok": 1797170428903
   }
  },
  "skipped": {
@@ -310,6 +324,7 @@
   "gapower:34.2794,-83.8328": 1797129018887,
   "gapower:34.2668,-83.8418": 1797153014606,
   "walton:C1211105": 1797165620816,
-  "gapower:34.3451,-83.1158": 1797168021346
+  "gapower:34.3451,-83.1158": 1797168021346,
+  "gapower:33.5100,-83.6943": 1797170428903
  }
 }
