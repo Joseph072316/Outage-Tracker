@@ -1,18 +1,18 @@
 {
- "checked": 1797192022266,
+ "checked": 1797192615727,
  "outages": [
   {
-   "key": "walton:C1211204",
+   "key": "walton:C1211212",
    "utility": "Walton EMC",
-   "lat": 33.93605862082694,
-   "lon": -83.44335805928229,
-   "county": "Clarke",
-   "location": "Timothy Road near Athens (30606)",
-   "first_seen": 1797181821196,
+   "lat": 33.70363936663758,
+   "lon": -83.77673728729731,
+   "county": "Walton",
+   "location": "Dally Road (30014)",
+   "first_seen": 1797192615727,
    "customers": 1,
-   "start": 1797181821196,
+   "start": 1797192615727,
    "cause": null,
-   "last_seen": 1797192022266,
+   "last_seen": 1797192615727,
    "cleared": null
   },
   {
@@ -42,6 +42,20 @@
    "cause": null,
    "last_seen": 1797184824042,
    "cleared": 1797185416680
+  },
+  {
+   "key": "walton:C1211204",
+   "utility": "Walton EMC",
+   "lat": 33.93605862082694,
+   "lon": -83.44335805928229,
+   "county": "Clarke",
+   "location": "Timothy Road near Athens (30606)",
+   "first_seen": 1797181821196,
+   "customers": 1,
+   "start": 1797181821196,
+   "cause": null,
+   "last_seen": 1797192022266,
+   "cleared": 1797192615727
   },
   {
    "key": "walton:D1211200",
@@ -301,21 +315,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797192022266,
+   "last_ok": 1797192615727,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797192022266,
+   "last_ok": 1797192615727,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797192022266,
+   "last_ok": 1797192615727,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -323,7 +337,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797192022266
+   "last_ok": 1797192615727
   }
  },
  "skipped": {
