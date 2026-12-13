@@ -1,6 +1,20 @@
 {
- "checked": 1797193216847,
+ "checked": 1797193820853,
  "outages": [
+  {
+   "key": "jackson:608838",
+   "utility": "Jackson EMC",
+   "lat": 34.03828555487207,
+   "lon": -83.36853622988934,
+   "county": "Jackson",
+   "location": "Nowhere Road near Athens (30601)",
+   "first_seen": 1797193820853,
+   "customers": 327,
+   "start": 1797193389000,
+   "cause": null,
+   "last_seen": 1797193820853,
+   "cleared": null
+  },
   {
    "key": "walton:C1211212",
    "utility": "Walton EMC",
@@ -13,7 +27,7 @@
    "start": 1797192615727,
    "cause": null,
    "last_seen": 1797193216847,
-   "cleared": null
+   "cleared": 1797193820853
   },
   {
    "key": "walton:C1211211",
@@ -268,20 +282,6 @@
    "cleared": 1797141016598
   },
   {
-   "key": "jackson:608803",
-   "utility": "Jackson EMC",
-   "lat": 34.161282950950145,
-   "lon": -83.62281335424761,
-   "county": "Jackson",
-   "location": "Hog Mountain Road near Jefferson (30549)",
-   "first_seen": 1797099616134,
-   "customers": 1,
-   "start": 1797098700000,
-   "cause": null,
-   "last_seen": 1797106216632,
-   "cleared": 1797106817130
-  },
-  {
    "key": "gapower:33.6555,-83.7130",
    "utility": "Georgia Power",
    "lat": 33.65549,
@@ -314,22 +314,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797193216847,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797193820853,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797193216847,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797193820853,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797193216847,
+   "last_ok": 1797193820853,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -337,11 +337,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797193216847
+   "last_ok": 1797193820853
   }
  },
  "skipped": {
-  "gapower:33.5727,-83.8946": 1797107419524,
   "gapower:34.3149,-83.8451": 1797115220521,
   "gapower:34.2794,-83.8328": 1797129018887,
   "gapower:34.2668,-83.8418": 1797153014606,
