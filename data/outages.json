@@ -1,6 +1,20 @@
 {
- "checked": 1797190220776,
+ "checked": 1797190815396,
  "outages": [
+  {
+   "key": "walton:C1211211",
+   "utility": "Walton EMC",
+   "lat": 33.79762518740397,
+   "lon": -83.38280128664928,
+   "county": "Oconee",
+   "location": "Woodruff Place (30638)",
+   "first_seen": 1797190815396,
+   "customers": 1,
+   "start": 1797190815396,
+   "cause": null,
+   "last_seen": 1797190815396,
+   "cleared": null
+  },
   {
    "key": "walton:C1211204",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1797181821196,
    "cause": null,
-   "last_seen": 1797190220776,
+   "last_seen": 1797190815396,
    "cleared": null
   },
   {
@@ -254,20 +268,6 @@
    "cleared": 1797106817130
   },
   {
-   "key": "rayle:2026-12-12-0107",
-   "utility": "Rayle EMC",
-   "lat": 33.450542999450235,
-   "lon": -83.186638866816,
-   "county": "Greene",
-   "location": "Armour Bridge Road (30642)",
-   "first_seen": 1797098425184,
-   "customers": 1,
-   "start": 1797097620000,
-   "cause": null,
-   "last_seen": 1797103215909,
-   "cleared": 1797103821996
-  },
-  {
    "key": "gapower:33.6555,-83.7130",
    "utility": "Georgia Power",
    "lat": 33.65549,
@@ -301,21 +301,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797190220776,
+   "last_ok": 1797190815396,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797190220776,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797190815396,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797190220776,
+   "last_ok": 1797190815396,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -323,7 +323,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797190220776
+   "last_ok": 1797190815396
   }
  },
  "skipped": {
