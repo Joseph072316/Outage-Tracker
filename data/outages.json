@@ -1,5 +1,5 @@
 {
- "checked": 1797176416893,
+ "checked": 1797177015630,
  "outages": [
   {
    "key": "gapower:33.6774,-83.0855",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797175819918,
    "cause": null,
-   "last_seen": 1797176416893,
+   "last_seen": 1797177015630,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1797170428903,
    "cause": null,
-   "last_seen": 1797176416893,
+   "last_seen": 1797177015630,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1797168021346,
    "cause": null,
-   "last_seen": 1797176416893,
+   "last_seen": 1797177015630,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 6,
    "start": 1797096015121,
    "cause": null,
-   "last_seen": 1797176416893,
+   "last_seen": 1797177015630,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1797090021877,
    "cause": null,
-   "last_seen": 1797176416893,
+   "last_seen": 1797177015630,
    "cleared": null
   },
   {
@@ -259,21 +259,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797176416893,
+   "last_ok": 1797177015630,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797176416893,
+   "last_ok": 1797177015630,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797176416893,
+   "last_ok": 1797177015630,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -281,7 +281,7 @@
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797176416893
+   "last_ok": 1797177015630
   }
  },
  "skipped": {
@@ -301,6 +301,7 @@
   "walton:G1211121": 1797174616086,
   "gapower:33.6320,-83.8892": 1797174616086,
   "gapower:33.6349,-83.8880": 1797174616086,
-  "walton:C1211122": 1797175214745
+  "walton:C1211122": 1797175214745,
+  "rayle:2026-12-13-0109": 1797177015630
  }
 }
