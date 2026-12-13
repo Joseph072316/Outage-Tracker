@@ -1,6 +1,20 @@
 {
- "checked": 1797201020182,
+ "checked": 1797201616784,
  "outages": [
+  {
+   "key": "walton:D1211231",
+   "utility": "Walton EMC",
+   "lat": 33.79637405554088,
+   "lon": -83.93658417034148,
+   "county": "Walton",
+   "location": "Mc Cullers Road (30052)",
+   "first_seen": 1797201616784,
+   "customers": 27,
+   "start": 1797201616784,
+   "cause": null,
+   "last_seen": 1797201616784,
+   "cleared": null
+  },
   {
    "key": "walton:C1211228",
    "utility": "Walton EMC",
@@ -13,7 +27,7 @@
    "start": 1797201020182,
    "cause": null,
    "last_seen": 1797201020182,
-   "cleared": null
+   "cleared": 1797201616784
   },
   {
    "key": "walton:C1211227",
@@ -27,7 +41,7 @@
    "start": 1797201020182,
    "cause": null,
    "last_seen": 1797201020182,
-   "cleared": null
+   "cleared": 1797201616784
   },
   {
    "key": "walton:C1211220",
@@ -41,7 +55,7 @@
    "start": 1797201020182,
    "cause": null,
    "last_seen": 1797201020182,
-   "cleared": null
+   "cleared": 1797201616784
   },
   {
    "key": "walton:C1211225",
@@ -55,7 +69,7 @@
    "start": 1797201020182,
    "cause": null,
    "last_seen": 1797201020182,
-   "cleared": null
+   "cleared": 1797201616784
   },
   {
    "key": "walton:C1211224",
@@ -69,7 +83,7 @@
    "start": 1797201020182,
    "cause": null,
    "last_seen": 1797201020182,
-   "cleared": null
+   "cleared": 1797201616784
   },
   {
    "key": "walton:C1211223",
@@ -83,7 +97,7 @@
    "start": 1797201020182,
    "cause": null,
    "last_seen": 1797201020182,
-   "cleared": null
+   "cleared": 1797201616784
   },
   {
    "key": "walton:C1211222",
@@ -97,7 +111,7 @@
    "start": 1797201020182,
    "cause": null,
    "last_seen": 1797201020182,
-   "cleared": null
+   "cleared": 1797201616784
   },
   {
    "key": "walton:C1211221",
@@ -111,7 +125,7 @@
    "start": 1797201020182,
    "cause": null,
    "last_seen": 1797201020182,
-   "cleared": null
+   "cleared": 1797201616784
   },
   {
    "key": "walton:C1211226",
@@ -125,7 +139,7 @@
    "start": 1797201020182,
    "cause": null,
    "last_seen": 1797201020182,
-   "cleared": null
+   "cleared": 1797201616784
   },
   {
    "key": "walton:C1211219",
@@ -139,7 +153,7 @@
    "start": 1797200660755,
    "cause": null,
    "last_seen": 1797201020182,
-   "cleared": null
+   "cleared": 1797201616784
   },
   {
    "key": "jackson:608838",
@@ -455,21 +469,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797201020182,
+   "last_ok": 1797201616784,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "10 outage(s) in your counties",
-   "last_ok": 1797201020182,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797201616784,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797201020182,
+   "last_ok": 1797201616784,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -477,7 +491,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797201020182
+   "last_ok": 1797201616784
   }
  },
  "skipped": {
