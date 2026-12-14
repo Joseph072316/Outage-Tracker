@@ -1,5 +1,5 @@
 {
- "checked": 1797283820607,
+ "checked": 1797284416067,
  "outages": [
   {
    "key": "walton:C1211311",
@@ -12,7 +12,21 @@
    "customers": 1,
    "start": 1797283820607,
    "cause": null,
-   "last_seen": 1797283820607,
+   "last_seen": 1797284416067,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608933",
+   "utility": "Jackson EMC",
+   "lat": 34.062467704463245,
+   "lon": -83.50971545996123,
+   "county": "Jackson",
+   "location": "Potter House Road near Red Stone (30549)",
+   "first_seen": 1797284416067,
+   "customers": 7,
+   "start": 1797283218000,
+   "cause": null,
+   "last_seen": 1797284416067,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1797283216645,
    "cause": null,
-   "last_seen": 1797283820607,
+   "last_seen": 1797284416067,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1797282030175,
    "cause": null,
-   "last_seen": 1797283820607,
+   "last_seen": 1797284416067,
    "cleared": null
   },
   {
@@ -54,7 +68,49 @@
    "customers": 1,
    "start": 1797280872912,
    "cause": null,
-   "last_seen": 1797283820607,
+   "last_seen": 1797284416067,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608924",
+   "utility": "Jackson EMC",
+   "lat": 34.159773997558844,
+   "lon": -83.46383849839486,
+   "county": "Jackson",
+   "location": "Nelva Lane (30549)",
+   "first_seen": 1797280816632,
+   "customers": 1,
+   "start": 1797280118128,
+   "cause": null,
+   "last_seen": 1797284416067,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8619,-83.8615",
+   "utility": "Georgia Power",
+   "lat": 33.86189,
+   "lon": -83.86145,
+   "county": "Walton",
+   "location": "Shiloh Road (30502)",
+   "first_seen": 1797277819691,
+   "customers": 4,
+   "start": 1797277819691,
+   "cause": null,
+   "last_seen": 1797284416067,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8353,-83.8919",
+   "utility": "Georgia Power",
+   "lat": 33.83532,
+   "lon": -83.89193,
+   "county": "Walton",
+   "location": "Clifford Street near Loganville (30052)",
+   "first_seen": 1797266428080,
+   "customers": 4,
+   "start": 1797266428080,
+   "cause": null,
+   "last_seen": 1797284416067,
    "cleared": null
   },
   {
@@ -69,63 +125,7 @@
    "start": 1797280219627,
    "cause": null,
    "last_seen": 1797283820607,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608924",
-   "utility": "Jackson EMC",
-   "lat": 34.159773997558844,
-   "lon": -83.46383849839486,
-   "county": "Jackson",
-   "location": "Nelva Lane (30549)",
-   "first_seen": 1797280816632,
-   "customers": 1,
-   "start": 1797280118128,
-   "cause": null,
-   "last_seen": 1797283820607,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8619,-83.8615",
-   "utility": "Georgia Power",
-   "lat": 33.86189,
-   "lon": -83.86145,
-   "county": "Walton",
-   "location": "Shiloh Road (30502)",
-   "first_seen": 1797277819691,
-   "customers": 4,
-   "start": 1797277819691,
-   "cause": null,
-   "last_seen": 1797283820607,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-14-0117",
-   "utility": "Rayle EMC",
-   "lat": 33.6331396198667,
-   "lon": -83.35263627528781,
-   "county": "Greene",
-   "location": "Reid Duvall Road (30650)",
-   "first_seen": 1797276621990,
-   "customers": 4,
-   "start": 1797275236000,
-   "cause": null,
-   "last_seen": 1797283820607,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8353,-83.8919",
-   "utility": "Georgia Power",
-   "lat": 33.83532,
-   "lon": -83.89193,
-   "county": "Walton",
-   "location": "Clifford Street near Loganville (30052)",
-   "first_seen": 1797266428080,
-   "customers": 4,
-   "start": 1797266428080,
-   "cause": null,
-   "last_seen": 1797283820607,
-   "cleared": null
+   "cleared": 1797284416067
   },
   {
    "key": "gapower:33.9389,-83.5177",
@@ -182,6 +182,20 @@
    "cause": null,
    "last_seen": 1797278422707,
    "cleared": 1797279016916
+  },
+  {
+   "key": "rayle:2026-12-14-0117",
+   "utility": "Rayle EMC",
+   "lat": 33.6331396198667,
+   "lon": -83.35263627528781,
+   "county": "Greene",
+   "location": "Reid Duvall Road (30650)",
+   "first_seen": 1797276621990,
+   "customers": 4,
+   "start": 1797275236000,
+   "cause": null,
+   "last_seen": 1797283820607,
+   "cleared": 1797284416067
   },
   {
    "key": "rayle:2026-12-14-0116",
@@ -1308,30 +1322,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797283820607,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1797284416067,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797283820607,
+   "last_ok": 1797284416067,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797283820607,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797284416067,
    "last_error": 1797069622398
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797283820607
+   "last_ok": 1797284416067
   }
  },
  "skipped": {
