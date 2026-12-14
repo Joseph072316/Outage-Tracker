@@ -1,6 +1,20 @@
 {
- "checked": 1797262222663,
+ "checked": 1797262453871,
  "outages": [
+  {
+   "key": "rayle:2026-12-14-0114",
+   "utility": "Rayle EMC",
+   "lat": 33.597099320276975,
+   "lon": -83.20461262209494,
+   "county": "Greene",
+   "location": "Lick Skillet Road (30642)",
+   "first_seen": 1797262453871,
+   "customers": 1,
+   "start": 1797262315000,
+   "cause": null,
+   "last_seen": 1797262453871,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9685,-83.3807",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1797259217810,
    "cause": null,
-   "last_seen": 1797262222663,
+   "last_seen": 1797262453871,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797256217404,
    "cause": null,
-   "last_seen": 1797262222663,
+   "last_seen": 1797262453871,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1797256217404,
    "cause": null,
-   "last_seen": 1797262222663,
+   "last_seen": 1797262453871,
    "cleared": null
   },
   {
@@ -1043,21 +1057,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797262222663,
+   "last_ok": 1797262453871,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797262222663,
+   "last_ok": 1797262453871,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797262222663,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797262453871,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1065,7 +1079,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797262222663
+   "last_ok": 1797262453871
   }
  },
  "skipped": {
