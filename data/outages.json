@@ -1,6 +1,20 @@
 {
- "checked": 1797284416067,
+ "checked": 1797285018896,
  "outages": [
+  {
+   "key": "jackson:608935",
+   "utility": "Jackson EMC",
+   "lat": 34.125306028274906,
+   "lon": -83.43705971977153,
+   "county": "Jackson",
+   "location": "Cabin Creek Drive near Nicholson (30565)",
+   "first_seen": 1797285018896,
+   "customers": 1,
+   "start": 1797284466224,
+   "cause": null,
+   "last_seen": 1797285018896,
+   "cleared": null
+  },
   {
    "key": "walton:C1211311",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1797283820607,
    "cause": null,
-   "last_seen": 1797284416067,
+   "last_seen": 1797285018896,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 7,
    "start": 1797283218000,
    "cause": null,
-   "last_seen": 1797284416067,
+   "last_seen": 1797285018896,
    "cleared": null
   },
   {
@@ -40,7 +54,63 @@
    "customers": 1,
    "start": 1797283216645,
    "cause": null,
-   "last_seen": 1797284416067,
+   "last_seen": 1797285018896,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608927",
+   "utility": "Jackson EMC",
+   "lat": 34.115876188584316,
+   "lon": -83.46805159707796,
+   "county": "Jackson",
+   "location": "Brockton Road near Nicholson (30549)",
+   "first_seen": 1797281415505,
+   "customers": 1,
+   "start": 1797280872912,
+   "cause": null,
+   "last_seen": 1797285018896,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608924",
+   "utility": "Jackson EMC",
+   "lat": 34.159773997558844,
+   "lon": -83.46383849839486,
+   "county": "Jackson",
+   "location": "Nelva Lane (30549)",
+   "first_seen": 1797280816632,
+   "customers": 1,
+   "start": 1797280118128,
+   "cause": null,
+   "last_seen": 1797285018896,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8619,-83.8615",
+   "utility": "Georgia Power",
+   "lat": 33.86189,
+   "lon": -83.86145,
+   "county": "Walton",
+   "location": "Shiloh Road (30502)",
+   "first_seen": 1797277819691,
+   "customers": 4,
+   "start": 1797277819691,
+   "cause": null,
+   "last_seen": 1797285018896,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8353,-83.8919",
+   "utility": "Georgia Power",
+   "lat": 33.83532,
+   "lon": -83.89193,
+   "county": "Walton",
+   "location": "Clifford Street near Loganville (30052)",
+   "first_seen": 1797266428080,
+   "customers": 4,
+   "start": 1797266428080,
+   "cause": null,
+   "last_seen": 1797285018896,
    "cleared": null
   },
   {
@@ -55,63 +125,7 @@
    "start": 1797282030175,
    "cause": null,
    "last_seen": 1797284416067,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608927",
-   "utility": "Jackson EMC",
-   "lat": 34.115876188584316,
-   "lon": -83.46805159707796,
-   "county": "Jackson",
-   "location": "Brockton Road near Nicholson (30549)",
-   "first_seen": 1797281415505,
-   "customers": 1,
-   "start": 1797280872912,
-   "cause": null,
-   "last_seen": 1797284416067,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608924",
-   "utility": "Jackson EMC",
-   "lat": 34.159773997558844,
-   "lon": -83.46383849839486,
-   "county": "Jackson",
-   "location": "Nelva Lane (30549)",
-   "first_seen": 1797280816632,
-   "customers": 1,
-   "start": 1797280118128,
-   "cause": null,
-   "last_seen": 1797284416067,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8619,-83.8615",
-   "utility": "Georgia Power",
-   "lat": 33.86189,
-   "lon": -83.86145,
-   "county": "Walton",
-   "location": "Shiloh Road (30502)",
-   "first_seen": 1797277819691,
-   "customers": 4,
-   "start": 1797277819691,
-   "cause": null,
-   "last_seen": 1797284416067,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8353,-83.8919",
-   "utility": "Georgia Power",
-   "lat": 33.83532,
-   "lon": -83.89193,
-   "county": "Walton",
-   "location": "Clifford Street near Loganville (30052)",
-   "first_seen": 1797266428080,
-   "customers": 4,
-   "start": 1797266428080,
-   "cause": null,
-   "last_seen": 1797284416067,
-   "cleared": null
+   "cleared": 1797285018896
   },
   {
    "key": "gapower:34.1298,-83.5930",
@@ -1302,42 +1316,28 @@
    "cause": null,
    "last_seen": 1797201020182,
    "cleared": 1797201616784
-  },
-  {
-   "key": "jackson:608838",
-   "utility": "Jackson EMC",
-   "lat": 34.03828555487207,
-   "lon": -83.36853622988934,
-   "county": "Jackson",
-   "location": "Nowhere Road near Athens (30601)",
-   "first_seen": 1797193820853,
-   "customers": 327,
-   "start": 1797193389000,
-   "cause": null,
-   "last_seen": 1797198017096,
-   "cleared": 1797198616770
   }
  ],
  "sources": {
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1797284416067,
+   "message": "4 outage(s) in your counties",
+   "last_ok": 1797285018896,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1797284416067,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797285018896,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797284416067,
+   "last_ok": 1797285018896,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1345,11 +1345,10 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797284416067
+   "last_ok": 1797285018896
   }
  },
  "skipped": {
-  "gapower:34.2822,-83.1312": 1797198017096,
   "gapower:33.5948,-83.4418": 1797218415045,
   "gapower:34.3131,-83.8247": 1797237023387,
   "gapower:34.0068,-83.7396": 1797240624278,
