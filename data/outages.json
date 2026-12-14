@@ -1,6 +1,20 @@
 {
- "checked": 1797219617740,
+ "checked": 1797220215657,
  "outages": [
+  {
+   "key": "walton:C1211236",
+   "utility": "Walton EMC",
+   "lat": 33.81090658154851,
+   "lon": -83.7463929924381,
+   "county": "Walton",
+   "location": "Cedar Ridge Road near Monroe (30655)",
+   "first_seen": 1797220215657,
+   "customers": 1,
+   "start": 1797220215657,
+   "cause": null,
+   "last_seen": 1797220215657,
+   "cleared": null
+  },
   {
    "key": "gapower:33.8896,-83.1587",
    "utility": "Georgia Power",
@@ -539,21 +553,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797219617740,
+   "last_ok": 1797220215657,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797219617740,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797220215657,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797219617740,
+   "last_ok": 1797220215657,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -561,7 +575,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797219617740
+   "last_ok": 1797220215657
   }
  },
  "skipped": {
