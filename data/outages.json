@@ -1,6 +1,20 @@
 {
- "checked": 1797258020716,
+ "checked": 1797258623547,
  "outages": [
+  {
+   "key": "jackson:608898",
+   "utility": "Jackson EMC",
+   "lat": 34.10590975781618,
+   "lon": -83.65169419063608,
+   "county": "Jackson",
+   "location": "Woods Creek Road",
+   "first_seen": 1797258623547,
+   "customers": 1,
+   "start": 1797258602073,
+   "cause": null,
+   "last_seen": 1797258623547,
+   "cleared": null
+  },
   {
    "key": "jackson:608896",
    "utility": "Jackson EMC",
@@ -11,8 +25,50 @@
    "first_seen": 1797258020716,
    "customers": 1,
    "start": 1797257465000,
+   "cause": "Planned",
+   "last_seen": 1797258623547,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9297,-83.4243",
+   "utility": "Georgia Power",
+   "lat": 33.92971,
+   "lon": -83.42434,
+   "county": "Clarke",
+   "location": "Mal Bay Road near Athens (30606)",
+   "first_seen": 1797256217404,
+   "customers": 4,
+   "start": 1797256217404,
    "cause": null,
-   "last_seen": 1797258020716,
+   "last_seen": 1797258623547,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1300,-83.5953",
+   "utility": "Georgia Power",
+   "lat": 34.13,
+   "lon": -83.59535,
+   "county": "Jackson",
+   "location": "Holders Siding Road near Jefferson (30549)",
+   "first_seen": 1797256217404,
+   "customers": 4,
+   "start": 1797256217404,
+   "cause": null,
+   "last_seen": 1797258623547,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1643,-83.6765",
+   "utility": "Georgia Power",
+   "lat": 34.16434,
+   "lon": -83.67651,
+   "county": "Jackson",
+   "location": "Academy Street near Pendergrass (30567)",
+   "first_seen": 1797252617564,
+   "customers": 8,
+   "start": 1797252617564,
+   "cause": null,
+   "last_seen": 1797258623547,
    "cleared": null
   },
   {
@@ -27,49 +83,7 @@
    "start": 1797256273000,
    "cause": "Planned",
    "last_seen": 1797258020716,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9297,-83.4243",
-   "utility": "Georgia Power",
-   "lat": 33.92971,
-   "lon": -83.42434,
-   "county": "Clarke",
-   "location": "Mal Bay Road near Athens (30606)",
-   "first_seen": 1797256217404,
-   "customers": 4,
-   "start": 1797256217404,
-   "cause": null,
-   "last_seen": 1797258020716,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1300,-83.5953",
-   "utility": "Georgia Power",
-   "lat": 34.13,
-   "lon": -83.59535,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1797256217404,
-   "customers": 4,
-   "start": 1797256217404,
-   "cause": null,
-   "last_seen": 1797258020716,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1643,-83.6765",
-   "utility": "Georgia Power",
-   "lat": 34.16434,
-   "lon": -83.67651,
-   "county": "Jackson",
-   "location": "Academy Street near Pendergrass (30567)",
-   "first_seen": 1797252617564,
-   "customers": 8,
-   "start": 1797252617564,
-   "cause": null,
-   "last_seen": 1797258020716,
-   "cleared": null
+   "cleared": 1797258623547
   },
   {
    "key": "jackson:608892",
@@ -1043,21 +1057,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797258020716,
+   "last_ok": 1797258623547,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797258020716,
+   "last_ok": 1797258623547,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797258020716,
+   "last_ok": 1797258623547,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1065,7 +1079,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797258020716
+   "last_ok": 1797258623547
   }
  },
  "skipped": {
