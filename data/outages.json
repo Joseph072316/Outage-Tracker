@@ -1,18 +1,18 @@
 {
- "checked": 1797278422707,
+ "checked": 1797279016916,
  "outages": [
   {
-   "key": "walton:C1211302",
-   "utility": "Walton EMC",
-   "lat": 33.760955845868125,
-   "lon": -83.93002822842742,
-   "county": "Walton",
-   "location": "South Sharon Church Road (30052)",
-   "first_seen": 1797277819691,
-   "customers": 1,
-   "start": 1797277819691,
+   "key": "gapower:33.9389,-83.5177",
+   "utility": "Georgia Power",
+   "lat": 33.93891,
+   "lon": -83.51774,
+   "county": "Oconee",
+   "location": "Dozer Drive near Athens (30622)",
+   "first_seen": 1797279016916,
+   "customers": 4,
+   "start": 1797279016916,
    "cause": null,
-   "last_seen": 1797278422707,
+   "last_seen": 1797279016916,
    "cleared": null
   },
   {
@@ -26,35 +26,7 @@
    "customers": 4,
    "start": 1797277819691,
    "cause": null,
-   "last_seen": 1797278422707,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211300",
-   "utility": "Walton EMC",
-   "lat": 33.79086224921915,
-   "lon": -83.93559531143069,
-   "county": "Walton",
-   "location": "Center Hill Church Road near Rosebud (30052)",
-   "first_seen": 1797277217647,
-   "customers": 1,
-   "start": 1797277217647,
-   "cause": null,
-   "last_seen": 1797278422707,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9034,-83.1452",
-   "utility": "Georgia Power",
-   "lat": 33.90341,
-   "lon": -83.14522,
-   "county": "Oglethorpe",
-   "location": "Legacy Road (30630)",
-   "first_seen": 1797276621990,
-   "customers": 4,
-   "start": 1797276621990,
-   "cause": null,
-   "last_seen": 1797278422707,
+   "last_seen": 1797279016916,
    "cleared": null
   },
   {
@@ -68,7 +40,7 @@
    "customers": 4,
    "start": 1797275236000,
    "cause": null,
-   "last_seen": 1797278422707,
+   "last_seen": 1797279016916,
    "cleared": null
   },
   {
@@ -82,8 +54,50 @@
    "customers": 4,
    "start": 1797266428080,
    "cause": null,
-   "last_seen": 1797278422707,
+   "last_seen": 1797279016916,
    "cleared": null
+  },
+  {
+   "key": "walton:C1211302",
+   "utility": "Walton EMC",
+   "lat": 33.760955845868125,
+   "lon": -83.93002822842742,
+   "county": "Walton",
+   "location": "South Sharon Church Road (30052)",
+   "first_seen": 1797277819691,
+   "customers": 1,
+   "start": 1797277819691,
+   "cause": null,
+   "last_seen": 1797278422707,
+   "cleared": 1797279016916
+  },
+  {
+   "key": "walton:C1211300",
+   "utility": "Walton EMC",
+   "lat": 33.79086224921915,
+   "lon": -83.93559531143069,
+   "county": "Walton",
+   "location": "Center Hill Church Road near Rosebud (30052)",
+   "first_seen": 1797277217647,
+   "customers": 1,
+   "start": 1797277217647,
+   "cause": null,
+   "last_seen": 1797278422707,
+   "cleared": 1797279016916
+  },
+  {
+   "key": "gapower:33.9034,-83.1452",
+   "utility": "Georgia Power",
+   "lat": 33.90341,
+   "lon": -83.14522,
+   "county": "Oglethorpe",
+   "location": "Legacy Road (30630)",
+   "first_seen": 1797276621990,
+   "customers": 4,
+   "start": 1797276621990,
+   "cause": null,
+   "last_seen": 1797278422707,
+   "cleared": 1797279016916
   },
   {
    "key": "rayle:2026-12-14-0116",
@@ -1218,20 +1232,6 @@
    "cause": null,
    "last_seen": 1797193216847,
    "cleared": 1797193820853
-  },
-  {
-   "key": "walton:C1211204",
-   "utility": "Walton EMC",
-   "lat": 33.93605862082694,
-   "lon": -83.44335805928229,
-   "county": "Clarke",
-   "location": "Timothy Road near Athens (30606)",
-   "first_seen": 1797181821196,
-   "customers": 1,
-   "start": 1797181821196,
-   "cause": null,
-   "last_seen": 1797192022266,
-   "cleared": 1797192615727
   }
  ],
  "sources": {
@@ -1239,21 +1239,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797278422707,
+   "last_ok": 1797279016916,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797278422707,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797279016916,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797278422707,
+   "last_ok": 1797279016916,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1261,7 +1261,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797278422707
+   "last_ok": 1797279016916
   }
  },
  "skipped": {
