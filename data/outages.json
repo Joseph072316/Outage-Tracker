@@ -1,18 +1,18 @@
 {
- "checked": 1797287420790,
+ "checked": 1797288018553,
  "outages": [
   {
-   "key": "walton:C1211312",
-   "utility": "Walton EMC",
-   "lat": 33.91313960970907,
-   "lon": -83.52104956731937,
-   "county": "Oconee",
-   "location": "Clotfelter Road (30622)",
-   "first_seen": 1797285627477,
-   "customers": 1,
-   "start": 1797285627477,
+   "key": "gapower:33.9168,-83.3702",
+   "utility": "Georgia Power",
+   "lat": 33.91682,
+   "lon": -83.37025,
+   "county": "Clarke",
+   "location": "Woodstone Drive near Athens (30605)",
+   "first_seen": 1797288018553,
+   "customers": 1368,
+   "start": 1797288018553,
    "cause": null,
-   "last_seen": 1797287420790,
+   "last_seen": 1797288018553,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1797284466224,
    "cause": null,
-   "last_seen": 1797287420790,
+   "last_seen": 1797288018553,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 7,
    "start": 1797283218000,
    "cause": null,
-   "last_seen": 1797287420790,
+   "last_seen": 1797288018553,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1797283216645,
    "cause": null,
-   "last_seen": 1797287420790,
+   "last_seen": 1797288018553,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1797280872912,
    "cause": null,
-   "last_seen": 1797287420790,
+   "last_seen": 1797288018553,
    "cleared": null
   },
   {
@@ -82,8 +82,22 @@
    "customers": 4,
    "start": 1797266428080,
    "cause": null,
-   "last_seen": 1797287420790,
+   "last_seen": 1797288018553,
    "cleared": null
+  },
+  {
+   "key": "walton:C1211312",
+   "utility": "Walton EMC",
+   "lat": 33.91313960970907,
+   "lon": -83.52104956731937,
+   "county": "Oconee",
+   "location": "Clotfelter Road (30622)",
+   "first_seen": 1797285627477,
+   "customers": 1,
+   "start": 1797285627477,
+   "cause": null,
+   "last_seen": 1797287420790,
+   "cleared": 1797288018553
   },
   {
    "key": "walton:C1211311",
@@ -1190,146 +1204,6 @@
    "cause": null,
    "last_seen": 1797205215331,
    "cleared": 1797205818317
-  },
-  {
-   "key": "walton:C1211228",
-   "utility": "Walton EMC",
-   "lat": 33.80478587053944,
-   "lon": -83.9442215201323,
-   "county": "Walton",
-   "location": "Bailey Circle near Rosebud (30052)",
-   "first_seen": 1797201020182,
-   "customers": 1,
-   "start": 1797201020182,
-   "cause": null,
-   "last_seen": 1797201020182,
-   "cleared": 1797201616784
-  },
-  {
-   "key": "walton:C1211227",
-   "utility": "Walton EMC",
-   "lat": 33.80322017740237,
-   "lon": -83.94317481290314,
-   "county": "Walton",
-   "location": "Green Avenue (30052)",
-   "first_seen": 1797201020182,
-   "customers": 1,
-   "start": 1797201020182,
-   "cause": null,
-   "last_seen": 1797201020182,
-   "cleared": 1797201616784
-  },
-  {
-   "key": "walton:C1211220",
-   "utility": "Walton EMC",
-   "lat": 33.80099124082007,
-   "lon": -83.94157884942453,
-   "county": "Walton",
-   "location": "Green Avenue (30052)",
-   "first_seen": 1797201020182,
-   "customers": 1,
-   "start": 1797201020182,
-   "cause": null,
-   "last_seen": 1797201020182,
-   "cleared": 1797201616784
-  },
-  {
-   "key": "walton:C1211225",
-   "utility": "Walton EMC",
-   "lat": 33.801420457037935,
-   "lon": -83.94189103101348,
-   "county": "Walton",
-   "location": "Green Avenue (30052)",
-   "first_seen": 1797201020182,
-   "customers": 1,
-   "start": 1797201020182,
-   "cause": null,
-   "last_seen": 1797201020182,
-   "cleared": 1797201616784
-  },
-  {
-   "key": "walton:C1211224",
-   "utility": "Walton EMC",
-   "lat": 33.80388832635863,
-   "lon": -83.94017750741045,
-   "county": "Walton",
-   "location": "Governors Circle (30052)",
-   "first_seen": 1797201020182,
-   "customers": 1,
-   "start": 1797201020182,
-   "cause": null,
-   "last_seen": 1797201020182,
-   "cleared": 1797201616784
-  },
-  {
-   "key": "walton:C1211223",
-   "utility": "Walton EMC",
-   "lat": 33.80384812251143,
-   "lon": -83.94062912297971,
-   "county": "Walton",
-   "location": "Bailey Circle near Rosebud (30052)",
-   "first_seen": 1797201020182,
-   "customers": 1,
-   "start": 1797201020182,
-   "cause": null,
-   "last_seen": 1797201020182,
-   "cleared": 1797201616784
-  },
-  {
-   "key": "walton:C1211222",
-   "utility": "Walton EMC",
-   "lat": 33.79602285572593,
-   "lon": -83.9427373094185,
-   "county": "Walton",
-   "location": "Walker Bennett Road near Rosebud (30052)",
-   "first_seen": 1797201020182,
-   "customers": 1,
-   "start": 1797201020182,
-   "cause": null,
-   "last_seen": 1797201020182,
-   "cleared": 1797201616784
-  },
-  {
-   "key": "walton:C1211221",
-   "utility": "Walton EMC",
-   "lat": 33.79669905576903,
-   "lon": -83.9397182391325,
-   "county": "Walton",
-   "location": "Green Avenue (30052)",
-   "first_seen": 1797201020182,
-   "customers": 1,
-   "start": 1797201020182,
-   "cause": null,
-   "last_seen": 1797201020182,
-   "cleared": 1797201616784
-  },
-  {
-   "key": "walton:C1211226",
-   "utility": "Walton EMC",
-   "lat": 33.799715836882456,
-   "lon": -83.94286828118487,
-   "county": "Walton",
-   "location": "Green Avenue (30052)",
-   "first_seen": 1797201020182,
-   "customers": 1,
-   "start": 1797201020182,
-   "cause": null,
-   "last_seen": 1797201020182,
-   "cleared": 1797201616784
-  },
-  {
-   "key": "walton:C1211219",
-   "utility": "Walton EMC",
-   "lat": 33.79593193521498,
-   "lon": -83.9405256416723,
-   "county": "Walton",
-   "location": "Walker Bennett Road near Rosebud (30052)",
-   "first_seen": 1797200660755,
-   "customers": 1,
-   "start": 1797200660755,
-   "cause": null,
-   "last_seen": 1797201020182,
-   "cleared": 1797201616784
   }
  ],
  "sources": {
@@ -1337,29 +1211,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797287420790,
+   "last_ok": 1797288018553,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797287420790,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797288018553,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797287420790,
+   "last_ok": 1797288018553,
    "last_error": 1797069622398
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797287420790
+   "last_ok": 1797288018553
   }
  },
  "skipped": {
