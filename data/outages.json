@@ -1,5 +1,5 @@
 {
- "checked": 1797243617062,
+ "checked": 1797244223240,
  "outages": [
   {
    "key": "rayle:2026-12-14-0112",
@@ -9,24 +9,24 @@
    "county": "Oglethorpe",
    "location": "Fifth Circle (30683)",
    "first_seen": 1797243617062,
-   "customers": 1,
+   "customers": 35,
    "start": 1797243384000,
    "cause": null,
-   "last_seen": 1797243617062,
+   "last_seen": 1797244223240,
    "cleared": null
   },
   {
-   "key": "jackson:608869",
+   "key": "jackson:608871",
    "utility": "Jackson EMC",
-   "lat": 34.144497113780126,
-   "lon": -83.75257499705674,
+   "lat": 34.144504548458805,
+   "lon": -83.75173058068955,
    "county": "Jackson",
    "location": "Pocket Road (30567)",
-   "first_seen": 1797238823864,
-   "customers": 4,
-   "start": 1797235867000,
+   "first_seen": 1797244223240,
+   "customers": 2,
+   "start": 1797235885000,
    "cause": null,
-   "last_seen": 1797243617062,
+   "last_seen": 1797244223240,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1797208220999,
    "cause": null,
-   "last_seen": 1797243617062,
+   "last_seen": 1797244223240,
    "cleared": null
   },
   {
@@ -56,6 +56,20 @@
    "cause": null,
    "last_seen": 1797240624278,
    "cleared": 1797241215740
+  },
+  {
+   "key": "jackson:608869",
+   "utility": "Jackson EMC",
+   "lat": 34.144497113780126,
+   "lon": -83.75257499705674,
+   "county": "Jackson",
+   "location": "Pocket Road (30567)",
+   "first_seen": 1797238823864,
+   "customers": 4,
+   "start": 1797235867000,
+   "cause": null,
+   "last_seen": 1797243617062,
+   "cleared": 1797244223240
   },
   {
    "key": "jackson:608865",
@@ -875,21 +889,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797243617062,
+   "last_ok": 1797244223240,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797243617062,
+   "last_ok": 1797244223240,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797243617062,
+   "last_ok": 1797244223240,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -897,7 +911,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797243617062
+   "last_ok": 1797244223240
   }
  },
  "skipped": {
