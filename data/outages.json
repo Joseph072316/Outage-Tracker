@@ -1,5 +1,5 @@
 {
- "checked": 1797249430261,
+ "checked": 1797249626054,
  "outages": [
   {
    "key": "rayle:2026-12-14-0112",
@@ -12,7 +12,7 @@
    "customers": 35,
    "start": 1797243384000,
    "cause": null,
-   "last_seen": 1797249430261,
+   "last_seen": 1797249626054,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 2,
    "start": 1797235885000,
    "cause": null,
-   "last_seen": 1797249430261,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8982,-83.1083",
-   "utility": "Georgia Power",
-   "lat": 33.89825,
-   "lon": -83.1083,
-   "county": "Oglethorpe",
-   "location": "Buddy Faust Road (30630)",
-   "first_seen": 1797208220999,
-   "customers": 4,
-   "start": 1797208220999,
-   "cause": null,
-   "last_seen": 1797249430261,
+   "last_seen": 1797249626054,
    "cleared": null
   },
   {
@@ -420,6 +406,20 @@
    "cause": null,
    "last_seen": 1797213014823,
    "cleared": 1797213625187
+  },
+  {
+   "key": "gapower:33.8982,-83.1083",
+   "utility": "Georgia Power",
+   "lat": 33.89825,
+   "lon": -83.1083,
+   "county": "Oglethorpe",
+   "location": "Buddy Faust Road (30630)",
+   "first_seen": 1797208220999,
+   "customers": 4,
+   "start": 1797208220999,
+   "cause": null,
+   "last_seen": 1797249430261,
+   "cleared": 1797249626054
   },
   {
    "key": "gapower:33.9266,-83.3316",
@@ -889,29 +889,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797249430261,
+   "last_ok": 1797249626054,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797249430261,
+   "last_ok": 1797249626054,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797249430261,
+   "last_ok": 1797249626054,
    "last_error": 1797069622398
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797249430261
+   "last_ok": 1797249626054
   }
  },
  "skipped": {
