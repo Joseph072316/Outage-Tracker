@@ -1,6 +1,20 @@
 {
- "checked": 1797220826368,
+ "checked": 1797221415656,
  "outages": [
+  {
+   "key": "walton:D1211257",
+   "utility": "Walton EMC",
+   "lat": 33.800510634890884,
+   "lon": -83.74727955542103,
+   "county": "Walton",
+   "location": "GA 10 Business near Monroe (30655)",
+   "first_seen": 1797221415656,
+   "customers": 74,
+   "start": 1797221415656,
+   "cause": null,
+   "last_seen": 1797221415656,
+   "cleared": null
+  },
   {
    "key": "walton:C1211254",
    "utility": "Walton EMC",
@@ -13,7 +27,7 @@
    "start": 1797220826368,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211252",
@@ -27,7 +41,7 @@
    "start": 1797220826368,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211253",
@@ -41,7 +55,7 @@
    "start": 1797220826368,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211251",
@@ -55,7 +69,7 @@
    "start": 1797220826368,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211248",
@@ -69,7 +83,7 @@
    "start": 1797220650004,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211243",
@@ -83,7 +97,7 @@
    "start": 1797220650004,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211249",
@@ -97,7 +111,7 @@
    "start": 1797220650004,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211245",
@@ -111,7 +125,7 @@
    "start": 1797220650004,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211240",
@@ -125,7 +139,7 @@
    "start": 1797220650004,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211242",
@@ -139,7 +153,7 @@
    "start": 1797220650004,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211246",
@@ -153,7 +167,7 @@
    "start": 1797220650004,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211244",
@@ -167,7 +181,7 @@
    "start": 1797220650004,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211239",
@@ -181,7 +195,7 @@
    "start": 1797220650004,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211247",
@@ -195,7 +209,7 @@
    "start": 1797220650004,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211241",
@@ -209,7 +223,7 @@
    "start": 1797220650004,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211238",
@@ -223,7 +237,7 @@
    "start": 1797220650004,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211237",
@@ -237,7 +251,7 @@
    "start": 1797220650004,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211250",
@@ -251,7 +265,7 @@
    "start": 1797220650004,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "walton:C1211236",
@@ -265,7 +279,7 @@
    "start": 1797220215657,
    "cause": null,
    "last_seen": 1797220826368,
-   "cleared": null
+   "cleared": 1797221415656
   },
   {
    "key": "gapower:33.8896,-83.1587",
@@ -805,21 +819,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797220826368,
+   "last_ok": 1797221415656,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "19 outage(s) in your counties",
-   "last_ok": 1797220826368,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797221415656,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797220826368,
+   "last_ok": 1797221415656,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -827,7 +841,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797220826368
+   "last_ok": 1797221415656
   }
  },
  "skipped": {
