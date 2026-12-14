@@ -1,6 +1,62 @@
 {
- "checked": 1797269423771,
+ "checked": 1797270018450,
  "outages": [
+  {
+   "key": "walton:C1211273",
+   "utility": "Walton EMC",
+   "lat": 33.81840432456723,
+   "lon": -83.89530750134745,
+   "county": "Walton",
+   "location": "Claude Brewer Road near Loganville (30052)",
+   "first_seen": 1797270018450,
+   "customers": 1,
+   "start": 1797270018450,
+   "cause": null,
+   "last_seen": 1797270018450,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211276",
+   "utility": "Walton EMC",
+   "lat": 33.81473689884867,
+   "lon": -83.89591165599751,
+   "county": "Walton",
+   "location": "Claude Brewer Road near Loganville (30052)",
+   "first_seen": 1797270018450,
+   "customers": 1,
+   "start": 1797270018450,
+   "cause": null,
+   "last_seen": 1797270018450,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211274",
+   "utility": "Walton EMC",
+   "lat": 33.81364097176864,
+   "lon": -83.8963180363341,
+   "county": "Walton",
+   "location": "Claude Brewer Road near Loganville (30052)",
+   "first_seen": 1797270018450,
+   "customers": 1,
+   "start": 1797270018450,
+   "cause": null,
+   "last_seen": 1797270018450,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608912",
+   "utility": "Jackson EMC",
+   "lat": 34.015682521133904,
+   "lon": -83.33034884715612,
+   "county": "Clarke",
+   "location": "near Athens (30646)",
+   "first_seen": 1797270018450,
+   "customers": 1,
+   "start": 1797269504491,
+   "cause": null,
+   "last_seen": 1797270018450,
+   "cleared": null
+  },
   {
    "key": "jackson:608911",
    "utility": "Jackson EMC",
@@ -12,7 +68,7 @@
    "customers": 1,
    "start": 1797269184544,
    "cause": null,
-   "last_seen": 1797269423771,
+   "last_seen": 1797270018450,
    "cleared": null
   },
   {
@@ -26,7 +82,7 @@
    "customers": 4,
    "start": 1797266428080,
    "cause": null,
-   "last_seen": 1797269423771,
+   "last_seen": 1797270018450,
    "cleared": null
   },
   {
@@ -40,7 +96,7 @@
    "customers": 1,
    "start": 1797266414000,
    "cause": null,
-   "last_seen": 1797269423771,
+   "last_seen": 1797270018450,
    "cleared": null
   },
   {
@@ -54,7 +110,7 @@
    "customers": 4,
    "start": 1797256217404,
    "cause": null,
-   "last_seen": 1797269423771,
+   "last_seen": 1797270018450,
    "cleared": null
   },
   {
@@ -1052,20 +1108,6 @@
    "cleared": 1797187216192
   },
   {
-   "key": "gapower:33.9250,-83.3408",
-   "utility": "Georgia Power",
-   "lat": 33.92496,
-   "lon": -83.34076,
-   "county": "Clarke",
-   "location": "Access Road near Athens (30605)",
-   "first_seen": 1797168021346,
-   "customers": 4,
-   "start": 1797168021346,
-   "cause": null,
-   "last_seen": 1797183020242,
-   "cleared": 1797183615728
-  },
-  {
    "key": "gapower:33.6555,-83.7130",
    "utility": "Georgia Power",
    "lat": 33.65549,
@@ -1098,22 +1140,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797269423771,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797270018450,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797269423771,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1797270018450,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797269423771,
+   "last_ok": 1797270018450,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1121,7 +1163,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797269423771
+   "last_ok": 1797270018450
   }
  },
  "skipped": {
