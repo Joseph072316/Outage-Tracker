@@ -1,5 +1,5 @@
 {
- "checked": 1797261016947,
+ "checked": 1797261620711,
  "outages": [
   {
    "key": "gapower:33.9685,-83.3807",
@@ -12,21 +12,7 @@
    "customers": 4,
    "start": 1797259217810,
    "cause": null,
-   "last_seen": 1797261016947,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608896",
-   "utility": "Jackson EMC",
-   "lat": 33.97481651172882,
-   "lon": -83.44020382326639,
-   "county": "Clarke",
-   "location": "Edgewood Drive near Athens (30606)",
-   "first_seen": 1797258020716,
-   "customers": 1,
-   "start": 1797257465000,
-   "cause": "Planned",
-   "last_seen": 1797261016947,
+   "last_seen": 1797261620711,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 4,
    "start": 1797256217404,
    "cause": null,
-   "last_seen": 1797261016947,
+   "last_seen": 1797261620711,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 4,
    "start": 1797256217404,
    "cause": null,
-   "last_seen": 1797261016947,
+   "last_seen": 1797261620711,
    "cleared": null
   },
   {
@@ -70,6 +56,20 @@
    "cause": null,
    "last_seen": 1797259217810,
    "cleared": 1797259816117
+  },
+  {
+   "key": "jackson:608896",
+   "utility": "Jackson EMC",
+   "lat": 33.97481651172882,
+   "lon": -83.44020382326639,
+   "county": "Clarke",
+   "location": "Edgewood Drive near Athens (30606)",
+   "first_seen": 1797258020716,
+   "customers": 1,
+   "start": 1797257465000,
+   "cause": "Planned",
+   "last_seen": 1797261016947,
+   "cleared": 1797261620711
   },
   {
    "key": "jackson:608894",
@@ -1010,20 +1010,6 @@
    "cleared": 1797177626146
   },
   {
-   "key": "gapower:33.6674,-83.7536",
-   "utility": "Georgia Power",
-   "lat": 33.66739,
-   "lon": -83.75359,
-   "county": "Walton",
-   "location": "County Line Road near Social Circle (30025)",
-   "first_seen": 1797169216288,
-   "customers": 4,
-   "start": 1797169216288,
-   "cause": null,
-   "last_seen": 1797174616086,
-   "cleared": 1797175214745
-  },
-  {
    "key": "gapower:33.9250,-83.3408",
    "utility": "Georgia Power",
    "lat": 33.92496,
@@ -1070,22 +1056,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797261016947,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797261620711,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797261016947,
+   "last_ok": 1797261620711,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797261016947,
+   "last_ok": 1797261620711,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1093,11 +1079,10 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797261016947
+   "last_ok": 1797261620711
   }
  },
  "skipped": {
-  "walton:C1211122": 1797175214745,
   "rayle:2026-12-13-0109": 1797177015630,
   "gapower:33.9275,-83.6848": 1797183020242,
   "walton:C1211207": 1797185416680,
@@ -1111,6 +1096,7 @@
   "gapower:34.2595,-83.5278": 1797243617062,
   "gapower:34.2972,-83.8390": 1797244816831,
   "gapower:34.2972,-83.8398": 1797255029772,
-  "gapower:33.5862,-83.4704": 1797261016947
+  "gapower:33.5862,-83.4704": 1797261016947,
+  "gapower:33.6206,-83.8185": 1797261620711
  }
 }
