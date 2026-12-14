@@ -1,5 +1,5 @@
 {
- "checked": 1797264617021,
+ "checked": 1797265223691,
  "outages": [
   {
    "key": "gapower:34.1223,-83.5858",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797264617021,
    "cause": null,
-   "last_seen": 1797264617021,
+   "last_seen": 1797265223691,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1797264617021,
    "cause": null,
-   "last_seen": 1797264617021,
+   "last_seen": 1797265223691,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1797262818617,
    "cause": null,
-   "last_seen": 1797264617021,
+   "last_seen": 1797265223691,
    "cleared": null
   },
   {
@@ -54,7 +54,63 @@
    "customers": 4,
    "start": 1797262818617,
    "cause": null,
-   "last_seen": 1797264617021,
+   "last_seen": 1797265223691,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608907",
+   "utility": "Jackson EMC",
+   "lat": 34.08622632765775,
+   "lon": -83.3962312901026,
+   "county": "Jackson",
+   "location": "Cooper Farm Road (30565)",
+   "first_seen": 1797265223691,
+   "customers": 2,
+   "start": 1797262525000,
+   "cause": null,
+   "last_seen": 1797265223691,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-14-0114",
+   "utility": "Rayle EMC",
+   "lat": 33.597099320276975,
+   "lon": -83.20461262209494,
+   "county": "Greene",
+   "location": "Lick Skillet Road (30642)",
+   "first_seen": 1797262453871,
+   "customers": 1,
+   "start": 1797262315000,
+   "cause": null,
+   "last_seen": 1797265223691,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9685,-83.3807",
+   "utility": "Georgia Power",
+   "lat": 33.96849,
+   "lon": -83.38074,
+   "county": "Clarke",
+   "location": "Cleveland Avenue near Athens (30601)",
+   "first_seen": 1797259217810,
+   "customers": 4,
+   "start": 1797259217810,
+   "cause": null,
+   "last_seen": 1797265223691,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1300,-83.5953",
+   "utility": "Georgia Power",
+   "lat": 34.13,
+   "lon": -83.59535,
+   "county": "Jackson",
+   "location": "Holders Siding Road near Jefferson (30549)",
+   "first_seen": 1797256217404,
+   "customers": 4,
+   "start": 1797256217404,
+   "cause": null,
+   "last_seen": 1797265223691,
    "cleared": null
   },
   {
@@ -69,49 +125,7 @@
    "start": 1797262525000,
    "cause": null,
    "last_seen": 1797264617021,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-14-0114",
-   "utility": "Rayle EMC",
-   "lat": 33.597099320276975,
-   "lon": -83.20461262209494,
-   "county": "Greene",
-   "location": "Lick Skillet Road (30642)",
-   "first_seen": 1797262453871,
-   "customers": 1,
-   "start": 1797262315000,
-   "cause": null,
-   "last_seen": 1797264617021,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9685,-83.3807",
-   "utility": "Georgia Power",
-   "lat": 33.96849,
-   "lon": -83.38074,
-   "county": "Clarke",
-   "location": "Cleveland Avenue near Athens (30601)",
-   "first_seen": 1797259217810,
-   "customers": 4,
-   "start": 1797259217810,
-   "cause": null,
-   "last_seen": 1797264617021,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1300,-83.5953",
-   "utility": "Georgia Power",
-   "lat": 34.13,
-   "lon": -83.59535,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1797256217404,
-   "customers": 4,
-   "start": 1797256217404,
-   "cause": null,
-   "last_seen": 1797264617021,
-   "cleared": null
+   "cleared": 1797265223691
   },
   {
    "key": "jackson:608898",
@@ -1113,21 +1127,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797264617021,
+   "last_ok": 1797265223691,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797264617021,
+   "last_ok": 1797265223691,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797264617021,
+   "last_ok": 1797265223691,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1135,7 +1149,7 @@
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797264617021
+   "last_ok": 1797265223691
   }
  },
  "skipped": {
