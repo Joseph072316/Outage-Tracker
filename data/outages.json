@@ -1,5 +1,5 @@
 {
- "checked": 1797238216804,
+ "checked": 1797238823864,
  "outages": [
   {
    "key": "gapower:34.0142,-83.1848",
@@ -12,7 +12,35 @@
    "customers": 4,
    "start": 1797238216804,
    "cause": null,
-   "last_seen": 1797238216804,
+   "last_seen": 1797238823864,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608869",
+   "utility": "Jackson EMC",
+   "lat": 34.144497113780126,
+   "lon": -83.75257499705674,
+   "county": "Jackson",
+   "location": "Pocket Road (30567)",
+   "first_seen": 1797238823864,
+   "customers": 4,
+   "start": 1797235867000,
+   "cause": null,
+   "last_seen": 1797238823864,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8982,-83.1083",
+   "utility": "Georgia Power",
+   "lat": 33.89825,
+   "lon": -83.1083,
+   "county": "Oglethorpe",
+   "location": "Buddy Faust Road (30630)",
+   "first_seen": 1797208220999,
+   "customers": 4,
+   "start": 1797208220999,
+   "cause": null,
+   "last_seen": 1797238823864,
    "cleared": null
   },
   {
@@ -27,21 +55,7 @@
    "start": 1797235867000,
    "cause": null,
    "last_seen": 1797238216804,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8982,-83.1083",
-   "utility": "Georgia Power",
-   "lat": 33.89825,
-   "lon": -83.1083,
-   "county": "Oglethorpe",
-   "location": "Buddy Faust Road (30630)",
-   "first_seen": 1797208220999,
-   "customers": 4,
-   "start": 1797208220999,
-   "cause": null,
-   "last_seen": 1797238216804,
-   "cleared": null
+   "cleared": 1797238823864
   },
   {
    "key": "gapower:33.9592,-83.3460",
@@ -847,21 +861,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797238216804,
+   "last_ok": 1797238823864,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797238216804,
+   "last_ok": 1797238823864,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797238216804,
+   "last_ok": 1797238823864,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -869,7 +883,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797238216804
+   "last_ok": 1797238823864
   }
  },
  "skipped": {
