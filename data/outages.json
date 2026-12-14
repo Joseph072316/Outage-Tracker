@@ -1,6 +1,20 @@
 {
- "checked": 1797257419519,
+ "checked": 1797258020716,
  "outages": [
+  {
+   "key": "jackson:608896",
+   "utility": "Jackson EMC",
+   "lat": 33.97481651172882,
+   "lon": -83.44020382326639,
+   "county": "Clarke",
+   "location": "Edgewood Drive near Athens (30606)",
+   "first_seen": 1797258020716,
+   "customers": 1,
+   "start": 1797257465000,
+   "cause": null,
+   "last_seen": 1797258020716,
+   "cleared": null
+  },
   {
    "key": "jackson:608894",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1797256273000,
    "cause": "Planned",
-   "last_seen": 1797257419519,
+   "last_seen": 1797258020716,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797256217404,
    "cause": null,
-   "last_seen": 1797257419519,
+   "last_seen": 1797258020716,
    "cleared": null
   },
   {
@@ -40,7 +54,21 @@
    "customers": 4,
    "start": 1797256217404,
    "cause": null,
-   "last_seen": 1797257419519,
+   "last_seen": 1797258020716,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1643,-83.6765",
+   "utility": "Georgia Power",
+   "lat": 34.16434,
+   "lon": -83.67651,
+   "county": "Jackson",
+   "location": "Academy Street near Pendergrass (30567)",
+   "first_seen": 1797252617564,
+   "customers": 8,
+   "start": 1797252617564,
+   "cause": null,
+   "last_seen": 1797258020716,
    "cleared": null
   },
   {
@@ -55,21 +83,7 @@
    "start": 1797255400000,
    "cause": null,
    "last_seen": 1797257419519,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1643,-83.6765",
-   "utility": "Georgia Power",
-   "lat": 34.16434,
-   "lon": -83.67651,
-   "county": "Jackson",
-   "location": "Academy Street near Pendergrass (30567)",
-   "first_seen": 1797252617564,
-   "customers": 8,
-   "start": 1797252617564,
-   "cause": null,
-   "last_seen": 1797257419519,
-   "cleared": null
+   "cleared": 1797258020716
   },
   {
    "key": "jackson:608883",
@@ -1029,21 +1043,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797257419519,
+   "last_ok": 1797258020716,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797257419519,
+   "last_ok": 1797258020716,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797257419519,
+   "last_ok": 1797258020716,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1051,7 +1065,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797257419519
+   "last_ok": 1797258020716
   }
  },
  "skipped": {
