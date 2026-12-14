@@ -1,5 +1,5 @@
 {
- "checked": 1797273021039,
+ "checked": 1797273619076,
  "outages": [
   {
    "key": "walton:D1211290",
@@ -12,7 +12,7 @@
    "customers": 62,
    "start": 1797273021039,
    "cause": null,
-   "last_seen": 1797273021039,
+   "last_seen": 1797273619076,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 33,
    "start": 1797273021039,
    "cause": null,
-   "last_seen": 1797273021039,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608912",
-   "utility": "Jackson EMC",
-   "lat": 34.015682521133904,
-   "lon": -83.33034884715612,
-   "county": "Clarke",
-   "location": "near Athens (30646)",
-   "first_seen": 1797270018450,
-   "customers": 1,
-   "start": 1797269504491,
-   "cause": null,
-   "last_seen": 1797273021039,
+   "last_seen": 1797273619076,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 1,
    "start": 1797269184544,
    "cause": null,
-   "last_seen": 1797273021039,
+   "last_seen": 1797273619076,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 4,
    "start": 1797266428080,
    "cause": null,
-   "last_seen": 1797273021039,
+   "last_seen": 1797273619076,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 4,
    "start": 1797256217404,
    "cause": null,
-   "last_seen": 1797273021039,
+   "last_seen": 1797273619076,
    "cleared": null
   },
   {
@@ -168,6 +154,20 @@
    "cause": null,
    "last_seen": 1797270619183,
    "cleared": 1797271225010
+  },
+  {
+   "key": "jackson:608912",
+   "utility": "Jackson EMC",
+   "lat": 34.015682521133904,
+   "lon": -83.33034884715612,
+   "county": "Clarke",
+   "location": "near Athens (30646)",
+   "first_seen": 1797270018450,
+   "customers": 1,
+   "start": 1797269504491,
+   "cause": null,
+   "last_seen": 1797273021039,
+   "cleared": 1797273619076
   },
   {
    "key": "rayle:2026-12-14-0115",
@@ -1134,42 +1134,28 @@
    "cause": null,
    "last_seen": 1797192022266,
    "cleared": 1797192615727
-  },
-  {
-   "key": "gapower:33.6774,-83.0855",
-   "utility": "Georgia Power",
-   "lat": 33.6774,
-   "lon": -83.08553,
-   "county": "Greene",
-   "location": "Woodville Road near Woodville (30669)",
-   "first_seen": 1797175819918,
-   "customers": 4,
-   "start": 1797175819918,
-   "cause": null,
-   "last_seen": 1797186627880,
-   "cleared": 1797187216192
   }
  ],
  "sources": {
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797273021039,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797273619076,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797273021039,
+   "last_ok": 1797273619076,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797273021039,
+   "last_ok": 1797273619076,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1177,7 +1163,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797273021039
+   "last_ok": 1797273619076
   }
  },
  "skipped": {
@@ -1198,6 +1184,7 @@
   "gapower:33.9825,-83.8745": 1797267625735,
   "gapower:33.9723,-83.9148": 1797267625735,
   "walton:C1211291": 1797273021039,
-  "walton:C1211289": 1797273021039
+  "walton:C1211289": 1797273021039,
+  "walton:D1211292": 1797273619076
  }
 }
