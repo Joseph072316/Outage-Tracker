@@ -1,74 +1,18 @@
 {
- "checked": 1797270619183,
+ "checked": 1797271225010,
  "outages": [
   {
-   "key": "walton:C1211278",
+   "key": "walton:D1211287",
    "utility": "Walton EMC",
-   "lat": 33.81791588388812,
-   "lon": -83.89612746658088,
-   "county": "Walton",
-   "location": "Towler Shoals Drive near Loganville (30052)",
-   "first_seen": 1797270619183,
-   "customers": 1,
-   "start": 1797270619183,
-   "cause": null,
-   "last_seen": 1797270619183,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211277",
-   "utility": "Walton EMC",
-   "lat": 33.81928215078405,
-   "lon": -83.89256255603644,
-   "county": "Walton",
-   "location": "Evergreen Way near Loganville (30052)",
-   "first_seen": 1797270619183,
-   "customers": 1,
-   "start": 1797270619183,
-   "cause": null,
-   "last_seen": 1797270619183,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211273",
-   "utility": "Walton EMC",
-   "lat": 33.81840432456723,
-   "lon": -83.89530750134745,
+   "lat": 33.80889257230867,
+   "lon": -83.8931291230143,
    "county": "Walton",
    "location": "Claude Brewer Road near Loganville (30052)",
-   "first_seen": 1797270018450,
-   "customers": 1,
-   "start": 1797270018450,
+   "first_seen": 1797271225010,
+   "customers": 35,
+   "start": 1797271225010,
    "cause": null,
-   "last_seen": 1797270619183,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211276",
-   "utility": "Walton EMC",
-   "lat": 33.81473689884867,
-   "lon": -83.89591165599751,
-   "county": "Walton",
-   "location": "Claude Brewer Road near Loganville (30052)",
-   "first_seen": 1797270018450,
-   "customers": 1,
-   "start": 1797270018450,
-   "cause": null,
-   "last_seen": 1797270619183,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211274",
-   "utility": "Walton EMC",
-   "lat": 33.81364097176864,
-   "lon": -83.8963180363341,
-   "county": "Walton",
-   "location": "Claude Brewer Road near Loganville (30052)",
-   "first_seen": 1797270018450,
-   "customers": 1,
-   "start": 1797270018450,
-   "cause": null,
-   "last_seen": 1797270619183,
+   "last_seen": 1797271225010,
    "cleared": null
   },
   {
@@ -82,7 +26,7 @@
    "customers": 1,
    "start": 1797269504491,
    "cause": null,
-   "last_seen": 1797270619183,
+   "last_seen": 1797271225010,
    "cleared": null
   },
   {
@@ -96,7 +40,7 @@
    "customers": 1,
    "start": 1797269184544,
    "cause": null,
-   "last_seen": 1797270619183,
+   "last_seen": 1797271225010,
    "cleared": null
   },
   {
@@ -110,7 +54,7 @@
    "customers": 4,
    "start": 1797266428080,
    "cause": null,
-   "last_seen": 1797270619183,
+   "last_seen": 1797271225010,
    "cleared": null
   },
   {
@@ -124,7 +68,7 @@
    "customers": 1,
    "start": 1797266414000,
    "cause": null,
-   "last_seen": 1797270619183,
+   "last_seen": 1797271225010,
    "cleared": null
   },
   {
@@ -138,8 +82,78 @@
    "customers": 4,
    "start": 1797256217404,
    "cause": null,
-   "last_seen": 1797270619183,
+   "last_seen": 1797271225010,
    "cleared": null
+  },
+  {
+   "key": "walton:C1211278",
+   "utility": "Walton EMC",
+   "lat": 33.81791588388812,
+   "lon": -83.89612746658088,
+   "county": "Walton",
+   "location": "Towler Shoals Drive near Loganville (30052)",
+   "first_seen": 1797270619183,
+   "customers": 1,
+   "start": 1797270619183,
+   "cause": null,
+   "last_seen": 1797270619183,
+   "cleared": 1797271225010
+  },
+  {
+   "key": "walton:C1211277",
+   "utility": "Walton EMC",
+   "lat": 33.81928215078405,
+   "lon": -83.89256255603644,
+   "county": "Walton",
+   "location": "Evergreen Way near Loganville (30052)",
+   "first_seen": 1797270619183,
+   "customers": 1,
+   "start": 1797270619183,
+   "cause": null,
+   "last_seen": 1797270619183,
+   "cleared": 1797271225010
+  },
+  {
+   "key": "walton:C1211273",
+   "utility": "Walton EMC",
+   "lat": 33.81840432456723,
+   "lon": -83.89530750134745,
+   "county": "Walton",
+   "location": "Claude Brewer Road near Loganville (30052)",
+   "first_seen": 1797270018450,
+   "customers": 1,
+   "start": 1797270018450,
+   "cause": null,
+   "last_seen": 1797270619183,
+   "cleared": 1797271225010
+  },
+  {
+   "key": "walton:C1211276",
+   "utility": "Walton EMC",
+   "lat": 33.81473689884867,
+   "lon": -83.89591165599751,
+   "county": "Walton",
+   "location": "Claude Brewer Road near Loganville (30052)",
+   "first_seen": 1797270018450,
+   "customers": 1,
+   "start": 1797270018450,
+   "cause": null,
+   "last_seen": 1797270619183,
+   "cleared": 1797271225010
+  },
+  {
+   "key": "walton:C1211274",
+   "utility": "Walton EMC",
+   "lat": 33.81364097176864,
+   "lon": -83.8963180363341,
+   "county": "Walton",
+   "location": "Claude Brewer Road near Loganville (30052)",
+   "first_seen": 1797270018450,
+   "customers": 1,
+   "start": 1797270018450,
+   "cause": null,
+   "last_seen": 1797270619183,
+   "cleared": 1797271225010
   },
   {
    "key": "gapower:34.0005,-83.4317",
@@ -1134,34 +1148,6 @@
    "cause": null,
    "last_seen": 1797186627880,
    "cleared": 1797187216192
-  },
-  {
-   "key": "gapower:33.6555,-83.7130",
-   "utility": "Georgia Power",
-   "lat": 33.65549,
-   "lon": -83.71304,
-   "county": "Walton",
-   "location": "Holly Street near Social Circle (30025)",
-   "first_seen": 1797096015121,
-   "customers": 6,
-   "start": 1797096015121,
-   "cause": null,
-   "last_seen": 1797184385352,
-   "cleared": 1797184824042
-  },
-  {
-   "key": "gapower:33.6553,-83.7126",
-   "utility": "Georgia Power",
-   "lat": 33.65528,
-   "lon": -83.71261,
-   "county": "Walton",
-   "location": "Holly Street near Social Circle (30025)",
-   "first_seen": 1797090021877,
-   "customers": 4,
-   "start": 1797090021877,
-   "cause": null,
-   "last_seen": 1797183615728,
-   "cleared": 1797184220776
   }
  ],
  "sources": {
@@ -1169,21 +1155,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797270619183,
+   "last_ok": 1797271225010,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
-   "last_ok": 1797270619183,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797271225010,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797270619183,
+   "last_ok": 1797271225010,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1191,7 +1177,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797270619183
+   "last_ok": 1797271225010
   }
  },
  "skipped": {
