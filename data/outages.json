@@ -1,5 +1,5 @@
 {
- "checked": 1797261620711,
+ "checked": 1797262222663,
  "outages": [
   {
    "key": "gapower:33.9685,-83.3807",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797259217810,
    "cause": null,
-   "last_seen": 1797261620711,
+   "last_seen": 1797262222663,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1797256217404,
    "cause": null,
-   "last_seen": 1797261620711,
+   "last_seen": 1797262222663,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1797256217404,
    "cause": null,
-   "last_seen": 1797261620711,
+   "last_seen": 1797262222663,
    "cleared": null
   },
   {
@@ -982,20 +982,6 @@
    "cleared": 1797187216192
   },
   {
-   "key": "jackson:608826",
-   "utility": "Jackson EMC",
-   "lat": 34.09165720968698,
-   "lon": -83.48781453333135,
-   "county": "Jackson",
-   "location": "Brockton Loop near Brockton (30549)",
-   "first_seen": 1797173734761,
-   "customers": 1,
-   "start": 1797173506000,
-   "cause": null,
-   "last_seen": 1797175214745,
-   "cleared": 1797175819918
-  },
-  {
    "key": "gapower:33.6537,-83.7210",
    "utility": "Georgia Power",
    "lat": 33.65373,
@@ -1057,21 +1043,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797261620711,
+   "last_ok": 1797262222663,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797261620711,
+   "last_ok": 1797262222663,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797261620711,
+   "last_ok": 1797262222663,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1079,7 +1065,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797261620711
+   "last_ok": 1797262222663
   }
  },
  "skipped": {
@@ -1097,6 +1083,7 @@
   "gapower:34.2972,-83.8390": 1797244816831,
   "gapower:34.2972,-83.8398": 1797255029772,
   "gapower:33.5862,-83.4704": 1797261016947,
-  "gapower:33.6206,-83.8185": 1797261620711
+  "gapower:33.6206,-83.8185": 1797261620711,
+  "gapower:33.5174,-83.7012": 1797262222663
  }
 }
