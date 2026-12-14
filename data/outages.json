@@ -1,5 +1,5 @@
 {
- "checked": 1797286817507,
+ "checked": 1797287420790,
  "outages": [
   {
    "key": "walton:C1211312",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1797285627477,
    "cause": null,
-   "last_seen": 1797286817507,
+   "last_seen": 1797287420790,
    "cleared": null
   },
   {
@@ -26,7 +26,63 @@
    "customers": 1,
    "start": 1797284466224,
    "cause": null,
-   "last_seen": 1797286817507,
+   "last_seen": 1797287420790,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608933",
+   "utility": "Jackson EMC",
+   "lat": 34.062467704463245,
+   "lon": -83.50971545996123,
+   "county": "Jackson",
+   "location": "Potter House Road near Red Stone (30549)",
+   "first_seen": 1797284416067,
+   "customers": 7,
+   "start": 1797283218000,
+   "cause": null,
+   "last_seen": 1797287420790,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211309",
+   "utility": "Walton EMC",
+   "lat": 33.8029422049166,
+   "lon": -83.40481981883765,
+   "county": "Oconee",
+   "location": "near Poplar Springs (30638)",
+   "first_seen": 1797283216645,
+   "customers": 1,
+   "start": 1797283216645,
+   "cause": null,
+   "last_seen": 1797287420790,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608927",
+   "utility": "Jackson EMC",
+   "lat": 34.115876188584316,
+   "lon": -83.46805159707796,
+   "county": "Jackson",
+   "location": "Brockton Road near Nicholson (30549)",
+   "first_seen": 1797281415505,
+   "customers": 1,
+   "start": 1797280872912,
+   "cause": null,
+   "last_seen": 1797287420790,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8353,-83.8919",
+   "utility": "Georgia Power",
+   "lat": 33.83532,
+   "lon": -83.89193,
+   "county": "Walton",
+   "location": "Clifford Street near Loganville (30052)",
+   "first_seen": 1797266428080,
+   "customers": 4,
+   "start": 1797266428080,
+   "cause": null,
+   "last_seen": 1797287420790,
    "cleared": null
   },
   {
@@ -41,63 +97,7 @@
    "start": 1797283820607,
    "cause": null,
    "last_seen": 1797286817507,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608933",
-   "utility": "Jackson EMC",
-   "lat": 34.062467704463245,
-   "lon": -83.50971545996123,
-   "county": "Jackson",
-   "location": "Potter House Road near Red Stone (30549)",
-   "first_seen": 1797284416067,
-   "customers": 7,
-   "start": 1797283218000,
-   "cause": null,
-   "last_seen": 1797286817507,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211309",
-   "utility": "Walton EMC",
-   "lat": 33.8029422049166,
-   "lon": -83.40481981883765,
-   "county": "Oconee",
-   "location": "near Poplar Springs (30638)",
-   "first_seen": 1797283216645,
-   "customers": 1,
-   "start": 1797283216645,
-   "cause": null,
-   "last_seen": 1797286817507,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608927",
-   "utility": "Jackson EMC",
-   "lat": 34.115876188584316,
-   "lon": -83.46805159707796,
-   "county": "Jackson",
-   "location": "Brockton Road near Nicholson (30549)",
-   "first_seen": 1797281415505,
-   "customers": 1,
-   "start": 1797280872912,
-   "cause": null,
-   "last_seen": 1797286817507,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8353,-83.8919",
-   "utility": "Georgia Power",
-   "lat": 33.83532,
-   "lon": -83.89193,
-   "county": "Walton",
-   "location": "Clifford Street near Loganville (30052)",
-   "first_seen": 1797266428080,
-   "customers": 4,
-   "start": 1797266428080,
-   "cause": null,
-   "last_seen": 1797286817507,
-   "cleared": null
+   "cleared": 1797287420790
   },
   {
    "key": "walton:C1211307",
@@ -1337,21 +1337,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797286817507,
+   "last_ok": 1797287420790,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1797286817507,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797287420790,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797286817507,
+   "last_ok": 1797287420790,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1359,7 +1359,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797286817507
+   "last_ok": 1797287420790
   }
  },
  "skipped": {
