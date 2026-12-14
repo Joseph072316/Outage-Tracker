@@ -1,6 +1,20 @@
 {
- "checked": 1797283216645,
+ "checked": 1797283820607,
  "outages": [
+  {
+   "key": "walton:C1211311",
+   "utility": "Walton EMC",
+   "lat": 33.91307833546717,
+   "lon": -83.5207875330467,
+   "county": "Oconee",
+   "location": "Clotfelter Road (30622)",
+   "first_seen": 1797283820607,
+   "customers": 1,
+   "start": 1797283820607,
+   "cause": null,
+   "last_seen": 1797283820607,
+   "cleared": null
+  },
   {
    "key": "walton:C1211309",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1797283216645,
    "cause": null,
-   "last_seen": 1797283216645,
+   "last_seen": 1797283820607,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1797282030175,
    "cause": null,
-   "last_seen": 1797283216645,
+   "last_seen": 1797283820607,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1797280872912,
    "cause": null,
-   "last_seen": 1797283216645,
+   "last_seen": 1797283820607,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1797280219627,
    "cause": null,
-   "last_seen": 1797283216645,
+   "last_seen": 1797283820607,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 1,
    "start": 1797280118128,
    "cause": null,
-   "last_seen": 1797283216645,
+   "last_seen": 1797283820607,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 4,
    "start": 1797277819691,
    "cause": null,
-   "last_seen": 1797283216645,
+   "last_seen": 1797283820607,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 4,
    "start": 1797275236000,
    "cause": null,
-   "last_seen": 1797283216645,
+   "last_seen": 1797283820607,
    "cleared": null
   },
   {
@@ -110,7 +124,7 @@
    "customers": 4,
    "start": 1797266428080,
    "cause": null,
-   "last_seen": 1797283216645,
+   "last_seen": 1797283820607,
    "cleared": null
   },
   {
@@ -1295,21 +1309,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797283216645,
+   "last_ok": 1797283820607,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797283216645,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1797283820607,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797283216645,
+   "last_ok": 1797283820607,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1317,7 +1331,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797283216645
+   "last_ok": 1797283820607
   }
  },
  "skipped": {
