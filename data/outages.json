@@ -1,5 +1,5 @@
 {
- "checked": 1797273619076,
+ "checked": 1797274220515,
  "outages": [
   {
    "key": "walton:D1211290",
@@ -12,7 +12,7 @@
    "customers": 62,
    "start": 1797273021039,
    "cause": null,
-   "last_seen": 1797273619076,
+   "last_seen": 1797274220515,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 33,
    "start": 1797273021039,
    "cause": null,
-   "last_seen": 1797273619076,
+   "last_seen": 1797274220515,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797269184544,
    "cause": null,
-   "last_seen": 1797273619076,
+   "last_seen": 1797274220515,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1797266428080,
    "cause": null,
-   "last_seen": 1797273619076,
+   "last_seen": 1797274220515,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1797256217404,
    "cause": null,
-   "last_seen": 1797273619076,
+   "last_seen": 1797274220515,
    "cleared": null
   },
   {
@@ -1141,21 +1141,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797273619076,
+   "last_ok": 1797274220515,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797273619076,
+   "last_ok": 1797274220515,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797273619076,
+   "last_ok": 1797274220515,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1163,7 +1163,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797273619076
+   "last_ok": 1797274220515
   }
  },
  "skipped": {
@@ -1185,6 +1185,7 @@
   "gapower:33.9723,-83.9148": 1797267625735,
   "walton:C1211291": 1797273021039,
   "walton:C1211289": 1797273021039,
-  "walton:D1211292": 1797273619076
+  "walton:D1211292": 1797273619076,
+  "walton:C1211295": 1797274220515
  }
 }
