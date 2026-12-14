@@ -1,6 +1,20 @@
 {
- "checked": 1797265823263,
+ "checked": 1797266428080,
  "outages": [
+  {
+   "key": "gapower:33.8353,-83.8919",
+   "utility": "Georgia Power",
+   "lat": 33.83532,
+   "lon": -83.89193,
+   "county": "Walton",
+   "location": "Clifford Street near Loganville (30052)",
+   "first_seen": 1797266428080,
+   "customers": 4,
+   "start": 1797266428080,
+   "cause": null,
+   "last_seen": 1797266428080,
+   "cleared": null
+  },
   {
    "key": "gapower:34.0005,-83.4317",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1797265823263,
    "cause": null,
-   "last_seen": 1797265823263,
+   "last_seen": 1797266428080,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797264617021,
    "cause": null,
-   "last_seen": 1797265823263,
+   "last_seen": 1797266428080,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1797264617021,
    "cause": null,
-   "last_seen": 1797265823263,
+   "last_seen": 1797266428080,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1797262818617,
    "cause": null,
-   "last_seen": 1797265823263,
+   "last_seen": 1797266428080,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 4,
    "start": 1797262818617,
    "cause": null,
-   "last_seen": 1797265823263,
+   "last_seen": 1797266428080,
    "cleared": null
   },
   {
@@ -82,21 +96,7 @@
    "customers": 2,
    "start": 1797262525000,
    "cause": null,
-   "last_seen": 1797265823263,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-14-0114",
-   "utility": "Rayle EMC",
-   "lat": 33.597099320276975,
-   "lon": -83.20461262209494,
-   "county": "Greene",
-   "location": "Lick Skillet Road (30642)",
-   "first_seen": 1797262453871,
-   "customers": 1,
-   "start": 1797262315000,
-   "cause": null,
-   "last_seen": 1797265823263,
+   "last_seen": 1797266428080,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1797259217810,
    "cause": null,
-   "last_seen": 1797265823263,
+   "last_seen": 1797266428080,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 4,
    "start": 1797256217404,
    "cause": null,
-   "last_seen": 1797265823263,
+   "last_seen": 1797266428080,
    "cleared": null
   },
   {
@@ -140,6 +140,20 @@
    "cause": null,
    "last_seen": 1797264617021,
    "cleared": 1797265223691
+  },
+  {
+   "key": "rayle:2026-12-14-0114",
+   "utility": "Rayle EMC",
+   "lat": 33.597099320276975,
+   "lon": -83.20461262209494,
+   "county": "Greene",
+   "location": "Lick Skillet Road (30642)",
+   "first_seen": 1797262453871,
+   "customers": 1,
+   "start": 1797262315000,
+   "cause": null,
+   "last_seen": 1797265823263,
+   "cleared": 1797266428080
   },
   {
    "key": "jackson:608898",
@@ -1141,29 +1155,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797265823263,
+   "last_ok": 1797266428080,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797265823263,
+   "last_ok": 1797266428080,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797265823263,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797266428080,
    "last_error": 1797069622398
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
+   "message": "8 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797265823263
+   "last_ok": 1797266428080
   }
  },
  "skipped": {
