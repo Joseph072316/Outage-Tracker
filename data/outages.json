@@ -1,6 +1,20 @@
 {
- "checked": 1797291022262,
+ "checked": 1797291616039,
  "outages": [
+  {
+   "key": "walton:C1211316",
+   "utility": "Walton EMC",
+   "lat": 33.89773962135987,
+   "lon": -83.71723254789,
+   "county": "Walton",
+   "location": "Emmett Doster Road Northwest (30656)",
+   "first_seen": 1797291616039,
+   "customers": 1,
+   "start": 1797291616039,
+   "cause": null,
+   "last_seen": 1797291616039,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9168,-83.3702",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 1368,
    "start": 1797288018553,
    "cause": null,
-   "last_seen": 1797291022262,
+   "last_seen": 1797291616039,
    "cleared": null
   },
   {
@@ -26,21 +40,7 @@
    "customers": 3,
    "start": 1797284466224,
    "cause": null,
-   "last_seen": 1797291022262,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608933",
-   "utility": "Jackson EMC",
-   "lat": 34.062467704463245,
-   "lon": -83.50971545996123,
-   "county": "Jackson",
-   "location": "Potter House Road near Red Stone (30549)",
-   "first_seen": 1797284416067,
-   "customers": 7,
-   "start": 1797283218000,
-   "cause": null,
-   "last_seen": 1797291022262,
+   "last_seen": 1797291616039,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1797280872912,
    "cause": null,
-   "last_seen": 1797291022262,
+   "last_seen": 1797291616039,
    "cleared": null
   },
   {
@@ -98,6 +98,20 @@
    "cause": null,
    "last_seen": 1797286817507,
    "cleared": 1797287420790
+  },
+  {
+   "key": "jackson:608933",
+   "utility": "Jackson EMC",
+   "lat": 34.062467704463245,
+   "lon": -83.50971545996123,
+   "county": "Jackson",
+   "location": "Potter House Road near Red Stone (30549)",
+   "first_seen": 1797284416067,
+   "customers": 7,
+   "start": 1797283218000,
+   "cause": null,
+   "last_seen": 1797291022262,
+   "cleared": 1797291616039
   },
   {
    "key": "walton:C1211309",
@@ -1224,22 +1238,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1797291022262,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797291616039,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797291022262,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797291616039,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797291022262,
+   "last_ok": 1797291616039,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1247,7 +1261,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797291022262
+   "last_ok": 1797291616039
   }
  },
  "skipped": {
