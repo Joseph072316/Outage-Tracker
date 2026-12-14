@@ -1,6 +1,20 @@
 {
- "checked": 1797237617016,
+ "checked": 1797238216804,
  "outages": [
+  {
+   "key": "gapower:34.0142,-83.1848",
+   "utility": "Georgia Power",
+   "lat": 34.0142,
+   "lon": -83.18476,
+   "county": "Oglethorpe",
+   "location": "Smithsonia Colbert Road near Smithsonia (30628)",
+   "first_seen": 1797238216804,
+   "customers": 4,
+   "start": 1797238216804,
+   "cause": null,
+   "last_seen": 1797238216804,
+   "cleared": null
+  },
   {
    "key": "jackson:608865",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1797235867000,
    "cause": null,
-   "last_seen": 1797237617016,
+   "last_seen": 1797238216804,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797208220999,
    "cause": null,
-   "last_seen": 1797237617016,
+   "last_seen": 1797238216804,
    "cleared": null
   },
   {
@@ -833,29 +847,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797237617016,
+   "last_ok": 1797238216804,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797237617016,
+   "last_ok": 1797238216804,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797237617016,
+   "last_ok": 1797238216804,
    "last_error": 1797069622398
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797237617016
+   "last_ok": 1797238216804
   }
  },
  "skipped": {
