@@ -1,5 +1,5 @@
 {
- "checked": 1797254417793,
+ "checked": 1797255029772,
  "outages": [
   {
    "key": "gapower:34.1643,-83.6765",
@@ -12,7 +12,7 @@
    "customers": 8,
    "start": 1797252617564,
    "cause": null,
-   "last_seen": 1797254417793,
+   "last_seen": 1797255029772,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 4,
    "start": 1797250820227,
    "cause": null,
-   "last_seen": 1797254417793,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608873",
-   "utility": "Jackson EMC",
-   "lat": 34.164858245175054,
-   "lon": -83.35832238510748,
-   "county": "Madison",
-   "location": "Minish Cemetery Road near Minish (30530)",
-   "first_seen": 1797250820227,
-   "customers": 1,
-   "start": 1797250092000,
-   "cause": null,
-   "last_seen": 1797254417793,
+   "last_seen": 1797255029772,
    "cleared": null
   },
   {
@@ -98,6 +84,20 @@
    "cause": null,
    "last_seen": 1797253816343,
    "cleared": 1797254417793
+  },
+  {
+   "key": "jackson:608873",
+   "utility": "Jackson EMC",
+   "lat": 34.164858245175054,
+   "lon": -83.35832238510748,
+   "county": "Madison",
+   "location": "Minish Cemetery Road near Minish (30530)",
+   "first_seen": 1797250820227,
+   "customers": 1,
+   "start": 1797250092000,
+   "cause": null,
+   "last_seen": 1797254417793,
+   "cleared": 1797255029772
   },
   {
    "key": "rayle:2026-12-14-0112",
@@ -986,22 +986,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797254417793,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797255029772,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797254417793,
+   "last_ok": 1797255029772,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797254417793,
+   "last_ok": 1797255029772,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1009,11 +1009,10 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797254417793
+   "last_ok": 1797255029772
   }
  },
  "skipped": {
-  "gapower:34.3451,-83.1158": 1797168021346,
   "gapower:33.5100,-83.6943": 1797170428903,
   "walton:C1211118": 1797173414828,
   "walton:C1211119": 1797173414828,
@@ -1033,6 +1032,7 @@
   "gapower:34.3131,-83.8247": 1797237023387,
   "gapower:34.0068,-83.7396": 1797240624278,
   "gapower:34.2595,-83.5278": 1797243617062,
-  "gapower:34.2972,-83.8390": 1797244816831
+  "gapower:34.2972,-83.8390": 1797244816831,
+  "gapower:34.2972,-83.8398": 1797255029772
  }
 }
