@@ -1,20 +1,6 @@
 {
- "checked": 1797213014823,
+ "checked": 1797213625187,
  "outages": [
-  {
-   "key": "walton:C1211235",
-   "utility": "Walton EMC",
-   "lat": 33.794135572219865,
-   "lon": -83.85648689671395,
-   "county": "Walton",
-   "location": "Spring Valley Drive near Youth (30052)",
-   "first_seen": 1797213014823,
-   "customers": 1,
-   "start": 1797213014823,
-   "cause": null,
-   "last_seen": 1797213014823,
-   "cleared": null
-  },
   {
    "key": "gapower:33.8982,-83.1083",
    "utility": "Georgia Power",
@@ -26,7 +12,7 @@
    "customers": 4,
    "start": 1797208220999,
    "cause": null,
-   "last_seen": 1797213014823,
+   "last_seen": 1797213625187,
    "cleared": null
   },
   {
@@ -40,8 +26,22 @@
    "customers": 4,
    "start": 1797202216626,
    "cause": null,
-   "last_seen": 1797213014823,
+   "last_seen": 1797213625187,
    "cleared": null
+  },
+  {
+   "key": "walton:C1211235",
+   "utility": "Walton EMC",
+   "lat": 33.794135572219865,
+   "lon": -83.85648689671395,
+   "county": "Walton",
+   "location": "Spring Valley Drive near Youth (30052)",
+   "first_seen": 1797213014823,
+   "customers": 1,
+   "start": 1797213014823,
+   "cause": null,
+   "last_seen": 1797213014823,
+   "cleared": 1797213625187
   },
   {
    "key": "walton:D1211231",
@@ -511,21 +511,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797213014823,
+   "last_ok": 1797213625187,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797213014823,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797213625187,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797213014823,
+   "last_ok": 1797213625187,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -533,7 +533,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797213014823
+   "last_ok": 1797213625187
   }
  },
  "skipped": {
