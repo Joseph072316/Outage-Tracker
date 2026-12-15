@@ -1,46 +1,18 @@
 {
- "checked": 1797376216340,
+ "checked": 1797376816887,
  "outages": [
   {
-   "key": "walton:C1211412",
+   "key": "walton:D1211415",
    "utility": "Walton EMC",
-   "lat": 33.897777093886184,
-   "lon": -83.672772196308,
+   "lat": 33.89673212337704,
+   "lon": -83.67294532264191,
    "county": "Walton",
    "location": "Jack Glass Road (30680)",
-   "first_seen": 1797375625930,
-   "customers": 1,
-   "start": 1797375625930,
+   "first_seen": 1797376816887,
+   "customers": 2,
+   "start": 1797376816887,
    "cause": null,
-   "last_seen": 1797376216340,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211414",
-   "utility": "Walton EMC",
-   "lat": 33.900517548358444,
-   "lon": -83.67037612196752,
-   "county": "Walton",
-   "location": "Jack Glass Road (30680)",
-   "first_seen": 1797375625930,
-   "customers": 1,
-   "start": 1797375625930,
-   "cause": null,
-   "last_seen": 1797376216340,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211413",
-   "utility": "Walton EMC",
-   "lat": 33.89967442125528,
-   "lon": -83.67167402392403,
-   "county": "Walton",
-   "location": "Jack Glass Road (30680)",
-   "first_seen": 1797375625930,
-   "customers": 1,
-   "start": 1797375625930,
-   "cause": null,
-   "last_seen": 1797376216340,
+   "last_seen": 1797376816887,
    "cleared": null
   },
   {
@@ -54,7 +26,7 @@
    "customers": 4,
    "start": 1797375625930,
    "cause": null,
-   "last_seen": 1797376216340,
+   "last_seen": 1797376816887,
    "cleared": null
   },
   {
@@ -68,7 +40,7 @@
    "customers": 1,
    "start": 1797374640000,
    "cause": null,
-   "last_seen": 1797376216340,
+   "last_seen": 1797376816887,
    "cleared": null
   },
   {
@@ -82,7 +54,7 @@
    "customers": 1,
    "start": 1797372783000,
    "cause": null,
-   "last_seen": 1797376216340,
+   "last_seen": 1797376816887,
    "cleared": null
   },
   {
@@ -96,8 +68,50 @@
    "customers": 4,
    "start": 1797363022216,
    "cause": null,
-   "last_seen": 1797376216340,
+   "last_seen": 1797376816887,
    "cleared": null
+  },
+  {
+   "key": "walton:C1211412",
+   "utility": "Walton EMC",
+   "lat": 33.897777093886184,
+   "lon": -83.672772196308,
+   "county": "Walton",
+   "location": "Jack Glass Road (30680)",
+   "first_seen": 1797375625930,
+   "customers": 1,
+   "start": 1797375625930,
+   "cause": null,
+   "last_seen": 1797376216340,
+   "cleared": 1797376816887
+  },
+  {
+   "key": "walton:C1211414",
+   "utility": "Walton EMC",
+   "lat": 33.900517548358444,
+   "lon": -83.67037612196752,
+   "county": "Walton",
+   "location": "Jack Glass Road (30680)",
+   "first_seen": 1797375625930,
+   "customers": 1,
+   "start": 1797375625930,
+   "cause": null,
+   "last_seen": 1797376216340,
+   "cleared": 1797376816887
+  },
+  {
+   "key": "walton:C1211413",
+   "utility": "Walton EMC",
+   "lat": 33.89967442125528,
+   "lon": -83.67167402392403,
+   "county": "Walton",
+   "location": "Jack Glass Road (30680)",
+   "first_seen": 1797375625930,
+   "customers": 1,
+   "start": 1797375625930,
+   "cause": null,
+   "last_seen": 1797376216340,
+   "cleared": 1797376816887
   },
   {
    "key": "jackson:609047",
@@ -1197,21 +1211,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797376216340,
+   "last_ok": 1797376816887,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1797376216340,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797376816887,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797376216340,
+   "last_ok": 1797376816887,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1219,7 +1233,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797376216340
+   "last_ok": 1797376816887
   }
  },
  "skipped": {
