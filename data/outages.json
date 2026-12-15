@@ -1,5 +1,5 @@
 {
- "checked": 1797361224249,
+ "checked": 1797361816877,
  "outages": [
   {
    "key": "gapower:33.9441,-83.5083",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797360020024,
    "cause": null,
-   "last_seen": 1797361224249,
+   "last_seen": 1797361816877,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 89,
    "start": 1797360020024,
    "cause": null,
-   "last_seen": 1797361224249,
+   "last_seen": 1797361816877,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 54,
    "start": 1797358816658,
    "cause": null,
-   "last_seen": 1797361224249,
+   "last_seen": 1797361816877,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1797357994885,
    "cause": null,
-   "last_seen": 1797361224249,
+   "last_seen": 1797361816877,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1797355523000,
    "cause": null,
-   "last_seen": 1797361224249,
+   "last_seen": 1797361816877,
    "cleared": null
   },
   {
@@ -82,21 +82,7 @@
    "customers": 1,
    "start": 1797354617413,
    "cause": null,
-   "last_seen": 1797361224249,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0397,-83.2152",
-   "utility": "Georgia Power",
-   "lat": 34.03975,
-   "lon": -83.21517,
-   "county": "Madison",
-   "location": "North Third Street near Colbert (30628)",
-   "first_seen": 1797354617413,
-   "customers": 4,
-   "start": 1797354617413,
-   "cause": null,
-   "last_seen": 1797361224249,
+   "last_seen": 1797361816877,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 4,
    "start": 1797350431166,
    "cause": null,
-   "last_seen": 1797361224249,
+   "last_seen": 1797361816877,
    "cleared": null
   },
   {
@@ -124,7 +110,7 @@
    "customers": 4,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797361224249,
+   "last_seen": 1797361816877,
    "cleared": null
   },
   {
@@ -138,7 +124,7 @@
    "customers": 96,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797361224249,
+   "last_seen": 1797361816877,
    "cleared": null
   },
   {
@@ -152,7 +138,7 @@
    "customers": 2,
    "start": 1797349047000,
    "cause": "Planned",
-   "last_seen": 1797361224249,
+   "last_seen": 1797361816877,
    "cleared": null
   },
   {
@@ -210,6 +196,20 @@
    "cause": null,
    "last_seen": 1797359420369,
    "cleared": 1797360020024
+  },
+  {
+   "key": "gapower:34.0397,-83.2152",
+   "utility": "Georgia Power",
+   "lat": 34.03975,
+   "lon": -83.21517,
+   "county": "Madison",
+   "location": "North Third Street near Colbert (30628)",
+   "first_seen": 1797354617413,
+   "customers": 4,
+   "start": 1797354617413,
+   "cause": null,
+   "last_seen": 1797361224249,
+   "cleared": 1797361816877
   },
   {
    "key": "walton:D1211351",
@@ -1141,29 +1141,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797361224249,
+   "last_ok": 1797361816877,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797361224249,
+   "last_ok": 1797361816877,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797361224249,
+   "last_ok": 1797361816877,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
+   "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797361224249
+   "last_ok": 1797361816877
   }
  },
  "skipped": {
