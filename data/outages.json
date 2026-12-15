@@ -1,5 +1,5 @@
 {
- "checked": 1797345021466,
+ "checked": 1797345619095,
  "outages": [
   {
    "key": "gapower:34.1299,-83.5938",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797345021466,
    "cause": null,
-   "last_seen": 1797345021466,
+   "last_seen": 1797345619095,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 7,
    "start": 1797344421128,
    "cause": null,
-   "last_seen": 1797345021466,
+   "last_seen": 1797345619095,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797344045000,
    "cause": "Planned",
-   "last_seen": 1797345021466,
+   "last_seen": 1797345619095,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1797340818187,
    "cause": null,
-   "last_seen": 1797345021466,
+   "last_seen": 1797345619095,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1797332427157,
    "cause": null,
-   "last_seen": 1797345021466,
+   "last_seen": 1797345619095,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 1,
    "start": 1797332427157,
    "cause": null,
-   "last_seen": 1797345021466,
+   "last_seen": 1797345619095,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 1,
    "start": 1797332427157,
    "cause": null,
-   "last_seen": 1797345021466,
+   "last_seen": 1797345619095,
    "cleared": null
   },
   {
@@ -842,20 +842,6 @@
    "cleared": 1797261620711
   },
   {
-   "key": "jackson:608894",
-   "utility": "Jackson EMC",
-   "lat": 34.161981669001364,
-   "lon": -83.22372780606914,
-   "county": "Madison",
-   "location": "Windy Ridge Drive near Velpoe (30633)",
-   "first_seen": 1797257419519,
-   "customers": 1,
-   "start": 1797256273000,
-   "cause": "Planned",
-   "last_seen": 1797258020716,
-   "cleared": 1797258623547
-  },
-  {
    "key": "gapower:34.1300,-83.5953",
    "utility": "Georgia Power",
    "lat": 34.13,
@@ -903,21 +889,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797345021466,
+   "last_ok": 1797345619095,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797345021466,
+   "last_ok": 1797345619095,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797345021466,
+   "last_ok": 1797345619095,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -925,7 +911,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797345021466
+   "last_ok": 1797345619095
   }
  },
  "skipped": {
