@@ -1,5 +1,5 @@
 {
- "checked": 1797339628292,
+ "checked": 1797340218360,
  "outages": [
   {
    "key": "walton:C1211331",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1797332427157,
    "cause": null,
-   "last_seen": 1797339628292,
+   "last_seen": 1797340218360,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1797332427157,
    "cause": null,
-   "last_seen": 1797339628292,
+   "last_seen": 1797340218360,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797332427157,
    "cause": null,
-   "last_seen": 1797339628292,
+   "last_seen": 1797340218360,
    "cleared": null
   },
   {
@@ -924,20 +924,6 @@
    "cause": null,
    "last_seen": 1797254417793,
    "cleared": 1797255029772
-  },
-  {
-   "key": "jackson:608871",
-   "utility": "Jackson EMC",
-   "lat": 34.144504548458805,
-   "lon": -83.75173058068955,
-   "county": "Jackson",
-   "location": "Pocket Road (30567)",
-   "first_seen": 1797244223240,
-   "customers": 2,
-   "start": 1797235885000,
-   "cause": null,
-   "last_seen": 1797252617564,
-   "cleared": 1797253229428
   }
  ],
  "sources": {
@@ -945,21 +931,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797339628292,
+   "last_ok": 1797340218360,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797339628292,
+   "last_ok": 1797340218360,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797339628292,
+   "last_ok": 1797340218360,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -967,7 +953,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797339628292
+   "last_ok": 1797340218360
   }
  },
  "skipped": {
