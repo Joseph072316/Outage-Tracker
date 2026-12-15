@@ -1,5 +1,5 @@
 {
- "checked": 1797341423117,
+ "checked": 1797342018687,
  "outages": [
   {
    "key": "gapower:33.9139,-83.3461",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797340818187,
    "cause": null,
-   "last_seen": 1797341423117,
+   "last_seen": 1797342018687,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1797332427157,
    "cause": null,
-   "last_seen": 1797341423117,
+   "last_seen": 1797342018687,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797332427157,
    "cause": null,
-   "last_seen": 1797341423117,
+   "last_seen": 1797342018687,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1797332427157,
    "cause": null,
-   "last_seen": 1797341423117,
+   "last_seen": 1797342018687,
    "cleared": null
   },
   {
@@ -896,20 +896,6 @@
    "cause": null,
    "last_seen": 1797255618466,
    "cleared": 1797256217404
-  },
-  {
-   "key": "jackson:608873",
-   "utility": "Jackson EMC",
-   "lat": 34.164858245175054,
-   "lon": -83.35832238510748,
-   "county": "Madison",
-   "location": "Minish Cemetery Road near Minish (30530)",
-   "first_seen": 1797250820227,
-   "customers": 1,
-   "start": 1797250092000,
-   "cause": null,
-   "last_seen": 1797254417793,
-   "cleared": 1797255029772
   }
  ],
  "sources": {
@@ -917,21 +903,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797341423117,
+   "last_ok": 1797342018687,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797341423117,
+   "last_ok": 1797342018687,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797341423117,
+   "last_ok": 1797342018687,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -939,11 +925,10 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797341423117
+   "last_ok": 1797342018687
   }
  },
  "skipped": {
-  "gapower:34.2972,-83.8398": 1797255029772,
   "gapower:33.5862,-83.4704": 1797261016947,
   "gapower:33.6206,-83.8185": 1797261620711,
   "gapower:33.5174,-83.7012": 1797262222663,
