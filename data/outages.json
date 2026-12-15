@@ -1,6 +1,20 @@
 {
- "checked": 1797370223658,
+ "checked": 1797370817108,
  "outages": [
+  {
+   "key": "jackson:609047",
+   "utility": "Jackson EMC",
+   "lat": 34.01417841661654,
+   "lon": -83.29004144035206,
+   "county": "Madison",
+   "location": "Charlie Bolton Road near Hull (30646)",
+   "first_seen": 1797370817108,
+   "customers": 1,
+   "start": 1797370601000,
+   "cause": null,
+   "last_seen": 1797370817108,
+   "cleared": null
+  },
   {
    "key": "walton:D1211395",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 71,
    "start": 1797369016282,
    "cause": null,
-   "last_seen": 1797370223658,
+   "last_seen": 1797370817108,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1797369016282,
    "cause": null,
-   "last_seen": 1797370223658,
+   "last_seen": 1797370817108,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1797369016282,
    "cause": null,
-   "last_seen": 1797370223658,
+   "last_seen": 1797370817108,
    "cleared": null
   },
   {
@@ -54,7 +68,63 @@
    "customers": 4,
    "start": 1797369016282,
    "cause": null,
-   "last_seen": 1797370223658,
+   "last_seen": 1797370817108,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609043",
+   "utility": "Jackson EMC",
+   "lat": 34.10905600420963,
+   "lon": -83.49369849844314,
+   "county": "Jackson",
+   "location": "McRee Road near Brockton (30549)",
+   "first_seen": 1797369622085,
+   "customers": 10,
+   "start": 1797368949000,
+   "cause": null,
+   "last_seen": 1797370817108,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.2480,-83.5598",
+   "utility": "Georgia Power",
+   "lat": 34.24798,
+   "lon": -83.55979,
+   "county": "Jackson",
+   "location": "Sims Street near Maysville (30558)",
+   "first_seen": 1797365417737,
+   "customers": 4,
+   "start": 1797365417737,
+   "cause": null,
+   "last_seen": 1797370817108,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8982,-83.1083",
+   "utility": "Georgia Power",
+   "lat": 33.89825,
+   "lon": -83.1083,
+   "county": "Oglethorpe",
+   "location": "Buddy Faust Road (30630)",
+   "first_seen": 1797364825859,
+   "customers": 4,
+   "start": 1797364825859,
+   "cause": null,
+   "last_seen": 1797370817108,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.0648,-83.1462",
+   "utility": "Georgia Power",
+   "lat": 34.06476,
+   "lon": -83.14622,
+   "county": "Madison",
+   "location": "GA 72 near Comer (30629)",
+   "first_seen": 1797363022216,
+   "customers": 4,
+   "start": 1797363022216,
+   "cause": null,
+   "last_seen": 1797370817108,
    "cleared": null
   },
   {
@@ -69,119 +139,7 @@
    "start": 1797369016282,
    "cause": null,
    "last_seen": 1797370223658,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609043",
-   "utility": "Jackson EMC",
-   "lat": 34.10905600420963,
-   "lon": -83.49369849844314,
-   "county": "Jackson",
-   "location": "McRee Road near Brockton (30549)",
-   "first_seen": 1797369622085,
-   "customers": 10,
-   "start": 1797368949000,
-   "cause": null,
-   "last_seen": 1797370223658,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2480,-83.5598",
-   "utility": "Georgia Power",
-   "lat": 34.24798,
-   "lon": -83.55979,
-   "county": "Jackson",
-   "location": "Sims Street near Maysville (30558)",
-   "first_seen": 1797365417737,
-   "customers": 4,
-   "start": 1797365417737,
-   "cause": null,
-   "last_seen": 1797370223658,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8814,-83.2740",
-   "utility": "Georgia Power",
-   "lat": 33.88137,
-   "lon": -83.27404,
-   "county": "Clarke",
-   "location": "Morton Farm Lane near Athens (30605)",
-   "first_seen": 1797364825859,
-   "customers": 4,
-   "start": 1797364825859,
-   "cause": null,
-   "last_seen": 1797370223658,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8982,-83.1083",
-   "utility": "Georgia Power",
-   "lat": 33.89825,
-   "lon": -83.1083,
-   "county": "Oglethorpe",
-   "location": "Buddy Faust Road (30630)",
-   "first_seen": 1797364825859,
-   "customers": 4,
-   "start": 1797364825859,
-   "cause": null,
-   "last_seen": 1797370223658,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0648,-83.1462",
-   "utility": "Georgia Power",
-   "lat": 34.06476,
-   "lon": -83.14622,
-   "county": "Madison",
-   "location": "GA 72 near Comer (30629)",
-   "first_seen": 1797363022216,
-   "customers": 4,
-   "start": 1797363022216,
-   "cause": null,
-   "last_seen": 1797370223658,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9451,-83.4228",
-   "utility": "Georgia Power",
-   "lat": 33.94506,
-   "lon": -83.42279,
-   "county": "Clarke",
-   "location": "Sycamore Drive near Athens (30606)",
-   "first_seen": 1797358816658,
-   "customers": 54,
-   "start": 1797358816658,
-   "cause": null,
-   "last_seen": 1797370223658,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2500,-83.5701",
-   "utility": "Georgia Power",
-   "lat": 34.24997,
-   "lon": -83.57008,
-   "county": "Jackson",
-   "location": "West Freeman Street near Maysville (30558)",
-   "first_seen": 1797349217008,
-   "customers": 96,
-   "start": 1797349217008,
-   "cause": null,
-   "last_seen": 1797370223658,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9627,-83.3597",
-   "utility": "Georgia Power",
-   "lat": 33.96271,
-   "lon": -83.35973,
-   "county": "Clarke",
-   "location": "West Carver Drive near Athens (30601)",
-   "first_seen": 1797349217008,
-   "customers": 9,
-   "start": 1797349217008,
-   "cause": null,
-   "last_seen": 1797370223658,
-   "cleared": null
+   "cleared": 1797370817108
   },
   {
    "key": "walton:C1211389",
@@ -210,6 +168,20 @@
    "cause": null,
    "last_seen": 1797368422700,
    "cleared": 1797369016282
+  },
+  {
+   "key": "gapower:33.8814,-83.2740",
+   "utility": "Georgia Power",
+   "lat": 33.88137,
+   "lon": -83.27404,
+   "county": "Clarke",
+   "location": "Morton Farm Lane near Athens (30605)",
+   "first_seen": 1797364825859,
+   "customers": 4,
+   "start": 1797364825859,
+   "cause": null,
+   "last_seen": 1797370223658,
+   "cleared": 1797370817108
   },
   {
    "key": "jackson:609030",
@@ -308,6 +280,20 @@
    "cause": null,
    "last_seen": 1797365417737,
    "cleared": 1797366023829
+  },
+  {
+   "key": "gapower:33.9451,-83.4228",
+   "utility": "Georgia Power",
+   "lat": 33.94506,
+   "lon": -83.42279,
+   "county": "Clarke",
+   "location": "Sycamore Drive near Athens (30606)",
+   "first_seen": 1797358816658,
+   "customers": 54,
+   "start": 1797358816658,
+   "cause": null,
+   "last_seen": 1797370223658,
+   "cleared": 1797370817108
   },
   {
    "key": "gapower:34.1793,-83.7019",
@@ -630,6 +616,34 @@
    "cause": null,
    "last_seen": 1797353418004,
    "cleared": 1797354029835
+  },
+  {
+   "key": "gapower:34.2500,-83.5701",
+   "utility": "Georgia Power",
+   "lat": 34.24997,
+   "lon": -83.57008,
+   "county": "Jackson",
+   "location": "West Freeman Street near Maysville (30558)",
+   "first_seen": 1797349217008,
+   "customers": 96,
+   "start": 1797349217008,
+   "cause": null,
+   "last_seen": 1797370223658,
+   "cleared": 1797370817108
+  },
+  {
+   "key": "gapower:33.9627,-83.3597",
+   "utility": "Georgia Power",
+   "lat": 33.96271,
+   "lon": -83.35973,
+   "county": "Clarke",
+   "location": "West Carver Drive near Athens (30601)",
+   "first_seen": 1797349217008,
+   "customers": 9,
+   "start": 1797349217008,
+   "cause": null,
+   "last_seen": 1797370223658,
+   "cleared": 1797370817108
   },
   {
    "key": "gapower:33.9206,-83.3197",
@@ -1136,20 +1150,6 @@
    "cleared": 1797301216936
   },
   {
-   "key": "gapower:34.1298,-83.5930",
-   "utility": "Georgia Power",
-   "lat": 34.12985,
-   "lon": -83.59298,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1797280219627,
-   "customers": 4,
-   "start": 1797280219627,
-   "cause": null,
-   "last_seen": 1797283820607,
-   "cleared": 1797284416067
-  },
-  {
    "key": "jackson:608924",
    "utility": "Jackson EMC",
    "lat": 34.159773997558844,
@@ -1178,20 +1178,6 @@
    "cleared": 1797285627477
   },
   {
-   "key": "rayle:2026-12-14-0117",
-   "utility": "Rayle EMC",
-   "lat": 33.6331396198667,
-   "lon": -83.35263627528781,
-   "county": "Greene",
-   "location": "Reid Duvall Road (30650)",
-   "first_seen": 1797276621990,
-   "customers": 4,
-   "start": 1797275236000,
-   "cause": null,
-   "last_seen": 1797283820607,
-   "cleared": 1797284416067
-  },
-  {
    "key": "gapower:33.8353,-83.8919",
    "utility": "Georgia Power",
    "lat": 33.83532,
@@ -1210,30 +1196,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797370223658,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797370817108,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797370223658,
+   "last_ok": 1797370817108,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797370223658,
+   "last_ok": 1797370817108,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "10 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797370223658
+   "last_ok": 1797370817108
   }
  },
  "skipped": {
@@ -1257,6 +1243,7 @@
   "gapower:33.6024,-83.4722": 1797366023829,
   "rayle:2026-12-15-0127": 1797366622149,
   "walton:D1211385": 1797367816976,
-  "walton:C1211397": 1797369016282
+  "walton:C1211397": 1797369016282,
+  "walton:D1211405": 1797370817108
  }
 }
