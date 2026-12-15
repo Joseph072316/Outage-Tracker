@@ -1,34 +1,6 @@
 {
- "checked": 1797292216131,
+ "checked": 1797292826322,
  "outages": [
-  {
-   "key": "walton:C1211316",
-   "utility": "Walton EMC",
-   "lat": 33.89773962135987,
-   "lon": -83.71723254789,
-   "county": "Walton",
-   "location": "Emmett Doster Road Northwest (30656)",
-   "first_seen": 1797291616039,
-   "customers": 1,
-   "start": 1797291616039,
-   "cause": null,
-   "last_seen": 1797292216131,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9168,-83.3702",
-   "utility": "Georgia Power",
-   "lat": 33.91682,
-   "lon": -83.37025,
-   "county": "Clarke",
-   "location": "Woodstone Drive near Athens (30605)",
-   "first_seen": 1797288018553,
-   "customers": 1368,
-   "start": 1797288018553,
-   "cause": null,
-   "last_seen": 1797292216131,
-   "cleared": null
-  },
   {
    "key": "jackson:608936",
    "utility": "Jackson EMC",
@@ -40,7 +12,7 @@
    "customers": 3,
    "start": 1797284466224,
    "cause": null,
-   "last_seen": 1797292216131,
+   "last_seen": 1797292826322,
    "cleared": null
   },
   {
@@ -54,8 +26,36 @@
    "customers": 1,
    "start": 1797280872912,
    "cause": null,
-   "last_seen": 1797292216131,
+   "last_seen": 1797292826322,
    "cleared": null
+  },
+  {
+   "key": "walton:C1211316",
+   "utility": "Walton EMC",
+   "lat": 33.89773962135987,
+   "lon": -83.71723254789,
+   "county": "Walton",
+   "location": "Emmett Doster Road Northwest (30656)",
+   "first_seen": 1797291616039,
+   "customers": 1,
+   "start": 1797291616039,
+   "cause": null,
+   "last_seen": 1797292216131,
+   "cleared": 1797292826322
+  },
+  {
+   "key": "gapower:33.9168,-83.3702",
+   "utility": "Georgia Power",
+   "lat": 33.91682,
+   "lon": -83.37025,
+   "county": "Clarke",
+   "location": "Woodstone Drive near Athens (30605)",
+   "first_seen": 1797288018553,
+   "customers": 1368,
+   "start": 1797288018553,
+   "cause": null,
+   "last_seen": 1797292216131,
+   "cleared": 1797292826322
   },
   {
    "key": "walton:C1211312",
@@ -1218,20 +1218,6 @@
    "cause": null,
    "last_seen": 1797216015498,
    "cleared": 1797216616513
-  },
-  {
-   "key": "walton:D1211231",
-   "utility": "Walton EMC",
-   "lat": 33.79637405554088,
-   "lon": -83.93658417034148,
-   "county": "Walton",
-   "location": "Mc Cullers Road (30052)",
-   "first_seen": 1797201616784,
-   "customers": 27,
-   "start": 1797201616784,
-   "cause": null,
-   "last_seen": 1797205215331,
-   "cleared": 1797205818317
   }
  ],
  "sources": {
@@ -1239,29 +1225,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797292216131,
+   "last_ok": 1797292826322,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797292216131,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797292826322,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797292216131,
+   "last_ok": 1797292826322,
    "last_error": 1797069622398
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797292216131
+   "last_ok": 1797292826322
   }
  },
  "skipped": {
