@@ -1,20 +1,6 @@
 {
- "checked": 1797358816658,
+ "checked": 1797359420369,
  "outages": [
-  {
-   "key": "gapower:34.1793,-83.7019",
-   "utility": "Georgia Power",
-   "lat": 34.17932,
-   "lon": -83.70188,
-   "county": "Jackson",
-   "location": "North Old Gainesville Highway near Pendergrass (30575)",
-   "first_seen": 1797358816658,
-   "customers": 4,
-   "start": 1797358816658,
-   "cause": null,
-   "last_seen": 1797358816658,
-   "cleared": null
-  },
   {
    "key": "gapower:33.9451,-83.4228",
    "utility": "Georgia Power",
@@ -26,7 +12,7 @@
    "customers": 54,
    "start": 1797358816658,
    "cause": null,
-   "last_seen": 1797358816658,
+   "last_seen": 1797359420369,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 1,
    "start": 1797357994885,
    "cause": null,
-   "last_seen": 1797358816658,
+   "last_seen": 1797359420369,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 4,
    "start": 1797356418548,
    "cause": null,
-   "last_seen": 1797358816658,
+   "last_seen": 1797359420369,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 90,
    "start": 1797355821953,
    "cause": null,
-   "last_seen": 1797358816658,
+   "last_seen": 1797359420369,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 4,
    "start": 1797355523000,
    "cause": null,
-   "last_seen": 1797358816658,
+   "last_seen": 1797359420369,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 1,
    "start": 1797354617413,
    "cause": null,
-   "last_seen": 1797358816658,
+   "last_seen": 1797359420369,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 4,
    "start": 1797354617413,
    "cause": null,
-   "last_seen": 1797358816658,
+   "last_seen": 1797359420369,
    "cleared": null
   },
   {
@@ -124,7 +110,7 @@
    "customers": 4,
    "start": 1797350431166,
    "cause": null,
-   "last_seen": 1797358816658,
+   "last_seen": 1797359420369,
    "cleared": null
   },
   {
@@ -138,7 +124,7 @@
    "customers": 4,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797358816658,
+   "last_seen": 1797359420369,
    "cleared": null
   },
   {
@@ -152,7 +138,7 @@
    "customers": 96,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797358816658,
+   "last_seen": 1797359420369,
    "cleared": null
   },
   {
@@ -166,22 +152,22 @@
    "customers": 2,
    "start": 1797349047000,
    "cause": "Planned",
-   "last_seen": 1797358816658,
+   "last_seen": 1797359420369,
    "cleared": null
   },
   {
-   "key": "walton:C1211337",
-   "utility": "Walton EMC",
-   "lat": 33.71780999374216,
-   "lon": -83.7840211441726,
-   "county": "Walton",
-   "location": "ZIP 30655",
-   "first_seen": 1797346218111,
-   "customers": 1,
-   "start": 1797346218111,
+   "key": "gapower:34.1793,-83.7019",
+   "utility": "Georgia Power",
+   "lat": 34.17932,
+   "lon": -83.70188,
+   "county": "Jackson",
+   "location": "North Old Gainesville Highway near Pendergrass (30575)",
+   "first_seen": 1797358816658,
+   "customers": 4,
+   "start": 1797358816658,
    "cause": null,
    "last_seen": 1797358816658,
-   "cleared": null
+   "cleared": 1797359420369
   },
   {
    "key": "walton:D1211351",
@@ -476,6 +462,20 @@
    "cause": "Planned",
    "last_seen": 1797350431166,
    "cleared": 1797351017697
+  },
+  {
+   "key": "walton:C1211337",
+   "utility": "Walton EMC",
+   "lat": 33.71780999374216,
+   "lon": -83.7840211441726,
+   "county": "Walton",
+   "location": "ZIP 30655",
+   "first_seen": 1797346218111,
+   "customers": 1,
+   "start": 1797346218111,
+   "cause": null,
+   "last_seen": 1797358816658,
+   "cleared": 1797359420369
   },
   {
    "key": "gapower:34.0871,-83.5596",
@@ -1127,29 +1127,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797358816658,
+   "last_ok": 1797359420369,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797358816658,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797359420369,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797358816658,
+   "last_ok": 1797359420369,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "8 outage(s) in your counties",
+   "message": "7 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797358816658
+   "last_ok": 1797359420369
   }
  },
  "skipped": {
