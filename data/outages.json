@@ -1,6 +1,48 @@
 {
- "checked": 1797331818821,
+ "checked": 1797332427157,
  "outages": [
+  {
+   "key": "walton:C1211331",
+   "utility": "Walton EMC",
+   "lat": 33.86691522953455,
+   "lon": -83.78884733449557,
+   "county": "Walton",
+   "location": "Stock Road (30656)",
+   "first_seen": 1797332427157,
+   "customers": 1,
+   "start": 1797332427157,
+   "cause": null,
+   "last_seen": 1797332427157,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211330",
+   "utility": "Walton EMC",
+   "lat": 33.866661850215436,
+   "lon": -83.78855199172904,
+   "county": "Walton",
+   "location": "Stock Road (30656)",
+   "first_seen": 1797332427157,
+   "customers": 1,
+   "start": 1797332427157,
+   "cause": null,
+   "last_seen": 1797332427157,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211329",
+   "utility": "Walton EMC",
+   "lat": 33.86528259174129,
+   "lon": -83.78632202512303,
+   "county": "Walton",
+   "location": "Stock Road (30656)",
+   "first_seen": 1797332427157,
+   "customers": 1,
+   "start": 1797332427157,
+   "cause": null,
+   "last_seen": 1797332427157,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-15-0119",
    "utility": "Rayle EMC",
@@ -959,21 +1001,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797331818821,
+   "last_ok": 1797332427157,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797331818821,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1797332427157,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797331818821,
+   "last_ok": 1797332427157,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -981,7 +1023,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797331818821
+   "last_ok": 1797332427157
   }
  },
  "skipped": {
