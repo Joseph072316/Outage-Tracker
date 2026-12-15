@@ -1,5 +1,5 @@
 {
- "checked": 1797299417305,
+ "checked": 1797300024281,
  "outages": [
   {
    "key": "jackson:608946",
@@ -12,7 +12,49 @@
    "customers": 1,
    "start": 1797298744424,
    "cause": null,
-   "last_seen": 1797299417305,
+   "last_seen": 1797300024281,
+   "cleared": null
+  },
+  {
+   "key": "walton:D1211321",
+   "utility": "Walton EMC",
+   "lat": 33.861355822036465,
+   "lon": -83.78122522970581,
+   "county": "Walton",
+   "location": "Dewey Hogan Road (30656)",
+   "first_seen": 1797297616703,
+   "customers": 11,
+   "start": 1797297616703,
+   "cause": null,
+   "last_seen": 1797300024281,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608944",
+   "utility": "Jackson EMC",
+   "lat": 34.12883822900902,
+   "lon": -83.68641407637213,
+   "county": "Jackson",
+   "location": "J D Brooks Road (30567)",
+   "first_seen": 1797297616703,
+   "customers": 12,
+   "start": 1797296680000,
+   "cause": null,
+   "last_seen": 1797300024281,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608927",
+   "utility": "Jackson EMC",
+   "lat": 34.115876188584316,
+   "lon": -83.46805159707796,
+   "county": "Jackson",
+   "location": "Brockton Road near Nicholson (30549)",
+   "first_seen": 1797281415505,
+   "customers": 1,
+   "start": 1797280872912,
+   "cause": null,
+   "last_seen": 1797300024281,
    "cleared": null
   },
   {
@@ -27,49 +69,7 @@
    "start": 1797297960000,
    "cause": null,
    "last_seen": 1797299417305,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1211321",
-   "utility": "Walton EMC",
-   "lat": 33.861355822036465,
-   "lon": -83.78122522970581,
-   "county": "Walton",
-   "location": "Dewey Hogan Road (30656)",
-   "first_seen": 1797297616703,
-   "customers": 11,
-   "start": 1797297616703,
-   "cause": null,
-   "last_seen": 1797299417305,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608944",
-   "utility": "Jackson EMC",
-   "lat": 34.12883822900902,
-   "lon": -83.68641407637213,
-   "county": "Jackson",
-   "location": "J D Brooks Road (30567)",
-   "first_seen": 1797297616703,
-   "customers": 12,
-   "start": 1797296680000,
-   "cause": null,
-   "last_seen": 1797299417305,
-   "cleared": null
-  },
-  {
-   "key": "jackson:608927",
-   "utility": "Jackson EMC",
-   "lat": 34.115876188584316,
-   "lon": -83.46805159707796,
-   "county": "Jackson",
-   "location": "Brockton Road near Nicholson (30549)",
-   "first_seen": 1797281415505,
-   "customers": 1,
-   "start": 1797280872912,
-   "cause": null,
-   "last_seen": 1797299417305,
-   "cleared": null
+   "cleared": 1797300024281
   },
   {
    "key": "walton:C1211316",
@@ -1281,21 +1281,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797299417305,
+   "last_ok": 1797300024281,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797299417305,
+   "last_ok": 1797300024281,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797299417305,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797300024281,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1303,7 +1303,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797299417305
+   "last_ok": 1797300024281
   }
  },
  "skipped": {
