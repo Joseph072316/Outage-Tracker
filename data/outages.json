@@ -1,5 +1,5 @@
 {
- "checked": 1797354617413,
+ "checked": 1797355216214,
  "outages": [
   {
    "key": "walton:D1211351",
@@ -12,7 +12,7 @@
    "customers": 33,
    "start": 1797354617413,
    "cause": null,
-   "last_seen": 1797354617413,
+   "last_seen": 1797355216214,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1797354617413,
    "cause": null,
-   "last_seen": 1797354617413,
+   "last_seen": 1797355216214,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1797354617413,
    "cause": null,
-   "last_seen": 1797354617413,
+   "last_seen": 1797355216214,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 2,
    "start": 1797353888000,
    "cause": null,
-   "last_seen": 1797354617413,
+   "last_seen": 1797355216214,
    "cleared": null
   },
   {
@@ -68,21 +68,7 @@
    "customers": 4,
    "start": 1797353418004,
    "cause": null,
-   "last_seen": 1797354617413,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609004",
-   "utility": "Jackson EMC",
-   "lat": 34.18284391457413,
-   "lon": -83.64927772252146,
-   "county": "Jackson",
-   "location": "Wayne Poultry Road (30567)",
-   "first_seen": 1797353418004,
-   "customers": 1,
-   "start": 1797352414000,
-   "cause": null,
-   "last_seen": 1797354617413,
+   "last_seen": 1797355216214,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 4,
    "start": 1797351017697,
    "cause": null,
-   "last_seen": 1797354617413,
+   "last_seen": 1797355216214,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 4,
    "start": 1797350431166,
    "cause": null,
-   "last_seen": 1797354617413,
+   "last_seen": 1797355216214,
    "cleared": null
   },
   {
@@ -124,7 +110,7 @@
    "customers": 4,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797354617413,
+   "last_seen": 1797355216214,
    "cleared": null
   },
   {
@@ -138,7 +124,7 @@
    "customers": 96,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797354617413,
+   "last_seen": 1797355216214,
    "cleared": null
   },
   {
@@ -152,7 +138,7 @@
    "customers": 4,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797354617413,
+   "last_seen": 1797355216214,
    "cleared": null
   },
   {
@@ -166,7 +152,7 @@
    "customers": 2,
    "start": 1797349047000,
    "cause": "Planned",
-   "last_seen": 1797354617413,
+   "last_seen": 1797355216214,
    "cleared": null
   },
   {
@@ -180,7 +166,7 @@
    "customers": 1,
    "start": 1797346218111,
    "cause": null,
-   "last_seen": 1797354617413,
+   "last_seen": 1797355216214,
    "cleared": null
   },
   {
@@ -194,7 +180,7 @@
    "customers": 4,
    "start": 1797346218111,
    "cause": null,
-   "last_seen": 1797354617413,
+   "last_seen": 1797355216214,
    "cleared": null
   },
   {
@@ -266,6 +252,20 @@
    "cause": null,
    "last_seen": 1797354029835,
    "cleared": 1797354617413
+  },
+  {
+   "key": "jackson:609004",
+   "utility": "Jackson EMC",
+   "lat": 34.18284391457413,
+   "lon": -83.64927772252146,
+   "county": "Jackson",
+   "location": "Wayne Poultry Road (30567)",
+   "first_seen": 1797353418004,
+   "customers": 1,
+   "start": 1797352414000,
+   "cause": null,
+   "last_seen": 1797354617413,
+   "cleared": 1797355216214
   },
   {
    "key": "gapower:33.9567,-83.3627",
@@ -1136,20 +1136,6 @@
    "cleared": 1797268818982
   },
   {
-   "key": "gapower:33.6518,-83.7320",
-   "utility": "Georgia Power",
-   "lat": 33.65182,
-   "lon": -83.73201,
-   "county": "Walton",
-   "location": "Lakewood Drive near Social Circle (30025)",
-   "first_seen": 1797262818617,
-   "customers": 4,
-   "start": 1797262818617,
-   "cause": null,
-   "last_seen": 1797267625735,
-   "cleared": 1797268219562
-  },
-  {
    "key": "gapower:34.1300,-83.5953",
    "utility": "Georgia Power",
    "lat": 34.13,
@@ -1168,22 +1154,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1797354617413,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797355216214,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797354617413,
+   "last_ok": 1797355216214,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797354617413,
+   "last_ok": 1797355216214,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1191,7 +1177,7 @@
    "state": "ok",
    "message": "8 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797354617413
+   "last_ok": 1797355216214
   }
  },
  "skipped": {
@@ -1214,6 +1200,9 @@
   "gapower:34.2642,-83.5704": 1797349217008,
   "gapower:34.3253,-83.8314": 1797349217008,
   "gapower:34.2838,-83.8555": 1797354617413,
-  "gapower:34.2832,-83.8553": 1797354617413
+  "gapower:34.2832,-83.8553": 1797354617413,
+  "rayle:2026-12-15-0122": 1797355216214,
+  "gapower:34.3020,-83.7475": 1797355216214,
+  "gapower:34.2837,-83.8555": 1797355216214
  }
 }
