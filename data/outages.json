@@ -1,5 +1,5 @@
 {
- "checked": 1797371416510,
+ "checked": 1797372024770,
  "outages": [
   {
    "key": "jackson:609047",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1797370601000,
    "cause": "Planned",
-   "last_seen": 1797371416510,
+   "last_seen": 1797372024770,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 71,
    "start": 1797369016282,
    "cause": null,
-   "last_seen": 1797371416510,
+   "last_seen": 1797372024770,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797369016282,
    "cause": null,
-   "last_seen": 1797371416510,
+   "last_seen": 1797372024770,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1797369016282,
    "cause": null,
-   "last_seen": 1797371416510,
+   "last_seen": 1797372024770,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1797369016282,
    "cause": null,
-   "last_seen": 1797371416510,
+   "last_seen": 1797372024770,
    "cleared": null
   },
   {
@@ -82,21 +82,7 @@
    "customers": 10,
    "start": 1797368949000,
    "cause": null,
-   "last_seen": 1797371416510,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2480,-83.5598",
-   "utility": "Georgia Power",
-   "lat": 34.24798,
-   "lon": -83.55979,
-   "county": "Jackson",
-   "location": "Sims Street near Maysville (30558)",
-   "first_seen": 1797365417737,
-   "customers": 4,
-   "start": 1797365417737,
-   "cause": null,
-   "last_seen": 1797371416510,
+   "last_seen": 1797372024770,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 4,
    "start": 1797364825859,
    "cause": null,
-   "last_seen": 1797371416510,
+   "last_seen": 1797372024770,
    "cleared": null
   },
   {
@@ -124,7 +110,7 @@
    "customers": 4,
    "start": 1797363022216,
    "cause": null,
-   "last_seen": 1797371416510,
+   "last_seen": 1797372024770,
    "cleared": null
   },
   {
@@ -168,6 +154,20 @@
    "cause": null,
    "last_seen": 1797368422700,
    "cleared": 1797369016282
+  },
+  {
+   "key": "gapower:34.2480,-83.5598",
+   "utility": "Georgia Power",
+   "lat": 34.24798,
+   "lon": -83.55979,
+   "county": "Jackson",
+   "location": "Sims Street near Maysville (30558)",
+   "first_seen": 1797365417737,
+   "customers": 4,
+   "start": 1797365417737,
+   "cause": null,
+   "last_seen": 1797371416510,
+   "cleared": 1797372024770
   },
   {
    "key": "gapower:33.8814,-83.2740",
@@ -1122,20 +1122,6 @@
    "cleared": 1797290416906
   },
   {
-   "key": "walton:C1211307",
-   "utility": "Walton EMC",
-   "lat": 33.90743336293919,
-   "lon": -83.49486521559612,
-   "county": "Oconee",
-   "location": "Oaklake Terrace (30622)",
-   "first_seen": 1797282030175,
-   "customers": 1,
-   "start": 1797282030175,
-   "cause": null,
-   "last_seen": 1797284416067,
-   "cleared": 1797285018896
-  },
-  {
    "key": "jackson:608927",
    "utility": "Jackson EMC",
    "lat": 34.115876188584316,
@@ -1197,29 +1183,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797371416510,
+   "last_ok": 1797372024770,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797371416510,
+   "last_ok": 1797372024770,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797371416510,
+   "last_ok": 1797372024770,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797371416510
+   "last_ok": 1797372024770
   }
  },
  "skipped": {
