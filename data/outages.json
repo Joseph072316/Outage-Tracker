@@ -1,5 +1,5 @@
 {
- "checked": 1797377421647,
+ "checked": 1797378016071,
  "outages": [
   {
    "key": "walton:D1211415",
@@ -12,7 +12,7 @@
    "customers": 2,
    "start": 1797376816887,
    "cause": null,
-   "last_seen": 1797377421647,
+   "last_seen": 1797378016071,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1797375625930,
    "cause": null,
-   "last_seen": 1797377421647,
+   "last_seen": 1797378016071,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797374640000,
    "cause": null,
-   "last_seen": 1797377421647,
+   "last_seen": 1797378016071,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1797372783000,
    "cause": null,
-   "last_seen": 1797377421647,
+   "last_seen": 1797378016071,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1797363022216,
    "cause": null,
-   "last_seen": 1797377421647,
+   "last_seen": 1797378016071,
    "cleared": null
   },
   {
@@ -1150,34 +1150,6 @@
    "cleared": 1797298223606
   },
   {
-   "key": "jackson:608935",
-   "utility": "Jackson EMC",
-   "lat": 34.125306028274906,
-   "lon": -83.43705971977153,
-   "county": "Jackson",
-   "location": "Cabin Creek Drive near Nicholson (30565)",
-   "first_seen": 1797285018896,
-   "customers": 1,
-   "start": 1797284466224,
-   "cause": null,
-   "last_seen": 1797290416906,
-   "cleared": 1797291022262
-  },
-  {
-   "key": "jackson:608933",
-   "utility": "Jackson EMC",
-   "lat": 34.062467704463245,
-   "lon": -83.50971545996123,
-   "county": "Jackson",
-   "location": "Potter House Road near Red Stone (30549)",
-   "first_seen": 1797284416067,
-   "customers": 7,
-   "start": 1797283218000,
-   "cause": null,
-   "last_seen": 1797291022262,
-   "cleared": 1797291616039
-  },
-  {
    "key": "jackson:608927",
    "utility": "Jackson EMC",
    "lat": 34.115876188584316,
@@ -1197,21 +1169,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797377421647,
+   "last_ok": 1797378016071,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797377421647,
+   "last_ok": 1797378016071,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797377421647,
+   "last_ok": 1797378016071,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1219,7 +1191,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797377421647
+   "last_ok": 1797378016071
   }
  },
  "skipped": {
