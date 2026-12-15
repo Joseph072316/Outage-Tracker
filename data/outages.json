@@ -1,32 +1,74 @@
 {
- "checked": 1797368422700,
+ "checked": 1797369016282,
  "outages": [
   {
-   "key": "walton:C1211389",
+   "key": "walton:D1211395",
    "utility": "Walton EMC",
-   "lat": 33.7995375851328,
-   "lon": -83.59820189864266,
+   "lat": 33.86724125087212,
+   "lon": -83.60557509186779,
    "county": "Walton",
-   "location": "Jim Edmondson Road (30641)",
-   "first_seen": 1797368422700,
-   "customers": 1,
-   "start": 1797368422700,
+   "location": "Cheek Road (30656)",
+   "first_seen": 1797369016282,
+   "customers": 71,
+   "start": 1797369016282,
    "cause": null,
-   "last_seen": 1797368422700,
+   "last_seen": 1797369016282,
    "cleared": null
   },
   {
-   "key": "gapower:34.1292,-83.5902",
-   "utility": "Georgia Power",
-   "lat": 34.12925,
-   "lon": -83.59018,
-   "county": "Jackson",
-   "location": "Monte Lane near Jefferson (30549)",
-   "first_seen": 1797366023829,
-   "customers": 4,
-   "start": 1797366023829,
+   "key": "walton:C1211394",
+   "utility": "Walton EMC",
+   "lat": 33.85421368472646,
+   "lon": -83.65648924621709,
+   "county": "Walton",
+   "location": "John W Breedlove Road near Mount Vernon (30656)",
+   "first_seen": 1797369016282,
+   "customers": 1,
+   "start": 1797369016282,
    "cause": null,
-   "last_seen": 1797368422700,
+   "last_seen": 1797369016282,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6707,-83.7658",
+   "utility": "Georgia Power",
+   "lat": 33.67066,
+   "lon": -83.76582,
+   "county": "Walton",
+   "location": "H D Atha Road (30655)",
+   "first_seen": 1797369016282,
+   "customers": 4,
+   "start": 1797369016282,
+   "cause": null,
+   "last_seen": 1797369016282,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6710,-83.7677",
+   "utility": "Georgia Power",
+   "lat": 33.67096,
+   "lon": -83.7677,
+   "county": "Walton",
+   "location": "H D Atha Road (30655)",
+   "first_seen": 1797369016282,
+   "customers": 4,
+   "start": 1797369016282,
+   "cause": null,
+   "last_seen": 1797369016282,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9634,-83.3587",
+   "utility": "Georgia Power",
+   "lat": 33.96341,
+   "lon": -83.35872,
+   "county": "Clarke",
+   "location": "West Carver Drive near Athens (30601)",
+   "first_seen": 1797369016282,
+   "customers": 4,
+   "start": 1797369016282,
+   "cause": null,
+   "last_seen": 1797369016282,
    "cleared": null
   },
   {
@@ -40,7 +82,7 @@
    "customers": 4,
    "start": 1797365417737,
    "cause": null,
-   "last_seen": 1797368422700,
+   "last_seen": 1797369016282,
    "cleared": null
   },
   {
@@ -54,7 +96,7 @@
    "customers": 4,
    "start": 1797364825859,
    "cause": null,
-   "last_seen": 1797368422700,
+   "last_seen": 1797369016282,
    "cleared": null
   },
   {
@@ -68,7 +110,7 @@
    "customers": 4,
    "start": 1797364825859,
    "cause": null,
-   "last_seen": 1797368422700,
+   "last_seen": 1797369016282,
    "cleared": null
   },
   {
@@ -82,7 +124,7 @@
    "customers": 4,
    "start": 1797363022216,
    "cause": null,
-   "last_seen": 1797368422700,
+   "last_seen": 1797369016282,
    "cleared": null
   },
   {
@@ -96,21 +138,7 @@
    "customers": 54,
    "start": 1797358816658,
    "cause": null,
-   "last_seen": 1797368422700,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.4682,-83.0313",
-   "utility": "Georgia Power",
-   "lat": 33.46818,
-   "lon": -83.03133,
-   "county": "Greene",
-   "location": "Jackson Avenue near White Plains (30678)",
-   "first_seen": 1797350431166,
-   "customers": 4,
-   "start": 1797350431166,
-   "cause": null,
-   "last_seen": 1797368422700,
+   "last_seen": 1797369016282,
    "cleared": null
   },
   {
@@ -124,7 +152,7 @@
    "customers": 96,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797368422700,
+   "last_seen": 1797369016282,
    "cleared": null
   },
   {
@@ -138,8 +166,36 @@
    "customers": 9,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797368422700,
+   "last_seen": 1797369016282,
    "cleared": null
+  },
+  {
+   "key": "walton:C1211389",
+   "utility": "Walton EMC",
+   "lat": 33.7995375851328,
+   "lon": -83.59820189864266,
+   "county": "Walton",
+   "location": "Jim Edmondson Road (30641)",
+   "first_seen": 1797368422700,
+   "customers": 1,
+   "start": 1797368422700,
+   "cause": null,
+   "last_seen": 1797368422700,
+   "cleared": 1797369016282
+  },
+  {
+   "key": "gapower:34.1292,-83.5902",
+   "utility": "Georgia Power",
+   "lat": 34.12925,
+   "lon": -83.59018,
+   "county": "Jackson",
+   "location": "Monte Lane near Jefferson (30549)",
+   "first_seen": 1797366023829,
+   "customers": 4,
+   "start": 1797366023829,
+   "cause": null,
+   "last_seen": 1797368422700,
+   "cleared": 1797369016282
   },
   {
    "key": "jackson:609030",
@@ -532,6 +588,20 @@
    "cause": null,
    "last_seen": 1797351017697,
    "cleared": 1797351618728
+  },
+  {
+   "key": "gapower:33.4682,-83.0313",
+   "utility": "Georgia Power",
+   "lat": 33.46818,
+   "lon": -83.03133,
+   "county": "Greene",
+   "location": "Jackson Avenue near White Plains (30678)",
+   "first_seen": 1797350431166,
+   "customers": 4,
+   "start": 1797350431166,
+   "cause": null,
+   "last_seen": 1797368422700,
+   "cleared": 1797369016282
   },
   {
    "key": "gapower:33.9628,-83.3596",
@@ -1127,29 +1197,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797368422700,
+   "last_ok": 1797369016282,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797368422700,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797369016282,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797368422700,
+   "last_ok": 1797369016282,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "9 outage(s) in your counties",
+   "message": "10 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797368422700
+   "last_ok": 1797369016282
   }
  },
  "skipped": {
@@ -1173,6 +1243,7 @@
   "rayle:2026-12-15-0123": 1797355821953,
   "gapower:33.6024,-83.4722": 1797366023829,
   "rayle:2026-12-15-0127": 1797366622149,
-  "walton:D1211385": 1797367816976
+  "walton:D1211385": 1797367816976,
+  "walton:C1211397": 1797369016282
  }
 }
