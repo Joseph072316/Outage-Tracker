@@ -1,74 +1,60 @@
 {
- "checked": 1797354029835,
+ "checked": 1797354617413,
  "outages": [
   {
-   "key": "walton:C1211345",
+   "key": "walton:D1211351",
    "utility": "Walton EMC",
-   "lat": 33.85990831419484,
-   "lon": -83.31591115527637,
+   "lat": 33.85646085557938,
+   "lon": -83.30912583085383,
    "county": "Clarke",
-   "location": "Felton Circle near Athens (30605)",
-   "first_seen": 1797354029835,
-   "customers": 1,
-   "start": 1797354029835,
+   "location": "Barnett Shoals Road near Athens (30605)",
+   "first_seen": 1797354617413,
+   "customers": 33,
+   "start": 1797354617413,
    "cause": null,
-   "last_seen": 1797354029835,
+   "last_seen": 1797354617413,
    "cleared": null
   },
   {
-   "key": "walton:C1211350",
+   "key": "walton:C1211353",
    "utility": "Walton EMC",
-   "lat": 33.85785656715668,
-   "lon": -83.31713654218692,
-   "county": "Clarke",
-   "location": "Green Hills Road near Athens (30605)",
-   "first_seen": 1797354029835,
+   "lat": 33.84067705456459,
+   "lon": -83.72987219111315,
+   "county": "Walton",
+   "location": "State Route 11 near Walker Park (30656)",
+   "first_seen": 1797354617413,
    "customers": 1,
-   "start": 1797354029835,
+   "start": 1797354617413,
    "cause": null,
-   "last_seen": 1797354029835,
+   "last_seen": 1797354617413,
    "cleared": null
   },
   {
-   "key": "walton:C1211349",
-   "utility": "Walton EMC",
-   "lat": 33.85704584353838,
-   "lon": -83.3197448273721,
-   "county": "Clarke",
-   "location": "Greyfriars Road near Athens (30605)",
-   "first_seen": 1797354029835,
-   "customers": 1,
-   "start": 1797354029835,
+   "key": "gapower:34.0397,-83.2152",
+   "utility": "Georgia Power",
+   "lat": 34.03975,
+   "lon": -83.21517,
+   "county": "Madison",
+   "location": "North Third Street near Colbert (30628)",
+   "first_seen": 1797354617413,
+   "customers": 4,
+   "start": 1797354617413,
    "cause": null,
-   "last_seen": 1797354029835,
+   "last_seen": 1797354617413,
    "cleared": null
   },
   {
-   "key": "walton:C1211348",
-   "utility": "Walton EMC",
-   "lat": 33.85931875150633,
-   "lon": -83.31730588561918,
-   "county": "Clarke",
-   "location": "Green Hills Road near Athens (30605)",
-   "first_seen": 1797354029835,
-   "customers": 1,
-   "start": 1797354029835,
+   "key": "jackson:609010",
+   "utility": "Jackson EMC",
+   "lat": 34.20918376921668,
+   "lon": -83.22079031508964,
+   "county": "Madison",
+   "location": "near Shiloh (30633)",
+   "first_seen": 1797354617413,
+   "customers": 2,
+   "start": 1797353888000,
    "cause": null,
-   "last_seen": 1797354029835,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211347",
-   "utility": "Walton EMC",
-   "lat": 33.85781297516862,
-   "lon": -83.31276585510858,
-   "county": "Unknown",
-   "location": null,
-   "first_seen": 1797354029835,
-   "customers": 1,
-   "start": 1797354029835,
-   "cause": null,
-   "last_seen": 1797354029835,
+   "last_seen": 1797354617413,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 4,
    "start": 1797353418004,
    "cause": null,
-   "last_seen": 1797354029835,
+   "last_seen": 1797354617413,
    "cleared": null
   },
   {
@@ -96,21 +82,7 @@
    "customers": 1,
    "start": 1797352414000,
    "cause": null,
-   "last_seen": 1797354029835,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9567,-83.3627",
-   "utility": "Georgia Power",
-   "lat": 33.95665,
-   "lon": -83.36272,
-   "county": "Clarke",
-   "location": "South Poplar Street near Athens (30601)",
-   "first_seen": 1797352225938,
-   "customers": 4,
-   "start": 1797352225938,
-   "cause": null,
-   "last_seen": 1797354029835,
+   "last_seen": 1797354617413,
    "cleared": null
   },
   {
@@ -124,7 +96,7 @@
    "customers": 4,
    "start": 1797351017697,
    "cause": null,
-   "last_seen": 1797354029835,
+   "last_seen": 1797354617413,
    "cleared": null
   },
   {
@@ -138,7 +110,7 @@
    "customers": 4,
    "start": 1797350431166,
    "cause": null,
-   "last_seen": 1797354029835,
+   "last_seen": 1797354617413,
    "cleared": null
   },
   {
@@ -152,7 +124,7 @@
    "customers": 4,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797354029835,
+   "last_seen": 1797354617413,
    "cleared": null
   },
   {
@@ -166,7 +138,21 @@
    "customers": 96,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797354029835,
+   "last_seen": 1797354617413,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9627,-83.3597",
+   "utility": "Georgia Power",
+   "lat": 33.96271,
+   "lon": -83.35973,
+   "county": "Clarke",
+   "location": "West Carver Drive near Athens (30601)",
+   "first_seen": 1797349217008,
+   "customers": 4,
+   "start": 1797349217008,
+   "cause": null,
+   "last_seen": 1797354617413,
    "cleared": null
   },
   {
@@ -180,21 +166,7 @@
    "customers": 2,
    "start": 1797349047000,
    "cause": "Planned",
-   "last_seen": 1797354029835,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211341",
-   "utility": "Walton EMC",
-   "lat": 33.80187824996858,
-   "lon": -83.94214958872773,
-   "county": "Walton",
-   "location": "Green Avenue (30052)",
-   "first_seen": 1797346218111,
-   "customers": 1,
-   "start": 1797346218111,
-   "cause": null,
-   "last_seen": 1797354029835,
+   "last_seen": 1797354617413,
    "cleared": null
   },
   {
@@ -208,7 +180,7 @@
    "customers": 1,
    "start": 1797346218111,
    "cause": null,
-   "last_seen": 1797354029835,
+   "last_seen": 1797354617413,
    "cleared": null
   },
   {
@@ -222,8 +194,92 @@
    "customers": 4,
    "start": 1797346218111,
    "cause": null,
-   "last_seen": 1797354029835,
+   "last_seen": 1797354617413,
    "cleared": null
+  },
+  {
+   "key": "walton:C1211345",
+   "utility": "Walton EMC",
+   "lat": 33.85990831419484,
+   "lon": -83.31591115527637,
+   "county": "Clarke",
+   "location": "Felton Circle near Athens (30605)",
+   "first_seen": 1797354029835,
+   "customers": 1,
+   "start": 1797354029835,
+   "cause": null,
+   "last_seen": 1797354029835,
+   "cleared": 1797354617413
+  },
+  {
+   "key": "walton:C1211350",
+   "utility": "Walton EMC",
+   "lat": 33.85785656715668,
+   "lon": -83.31713654218692,
+   "county": "Clarke",
+   "location": "Green Hills Road near Athens (30605)",
+   "first_seen": 1797354029835,
+   "customers": 1,
+   "start": 1797354029835,
+   "cause": null,
+   "last_seen": 1797354029835,
+   "cleared": 1797354617413
+  },
+  {
+   "key": "walton:C1211349",
+   "utility": "Walton EMC",
+   "lat": 33.85704584353838,
+   "lon": -83.3197448273721,
+   "county": "Clarke",
+   "location": "Greyfriars Road near Athens (30605)",
+   "first_seen": 1797354029835,
+   "customers": 1,
+   "start": 1797354029835,
+   "cause": null,
+   "last_seen": 1797354029835,
+   "cleared": 1797354617413
+  },
+  {
+   "key": "walton:C1211348",
+   "utility": "Walton EMC",
+   "lat": 33.85931875150633,
+   "lon": -83.31730588561918,
+   "county": "Clarke",
+   "location": "Green Hills Road near Athens (30605)",
+   "first_seen": 1797354029835,
+   "customers": 1,
+   "start": 1797354029835,
+   "cause": null,
+   "last_seen": 1797354029835,
+   "cleared": 1797354617413
+  },
+  {
+   "key": "walton:C1211347",
+   "utility": "Walton EMC",
+   "lat": 33.85781297516862,
+   "lon": -83.31276585510858,
+   "county": "Unknown",
+   "location": null,
+   "first_seen": 1797354029835,
+   "customers": 1,
+   "start": 1797354029835,
+   "cause": null,
+   "last_seen": 1797354029835,
+   "cleared": 1797354617413
+  },
+  {
+   "key": "gapower:33.9567,-83.3627",
+   "utility": "Georgia Power",
+   "lat": 33.95665,
+   "lon": -83.36272,
+   "county": "Clarke",
+   "location": "South Poplar Street near Athens (30601)",
+   "first_seen": 1797352225938,
+   "customers": 4,
+   "start": 1797352225938,
+   "cause": null,
+   "last_seen": 1797354029835,
+   "cleared": 1797354617413
   },
   {
    "key": "jackson:608997",
@@ -296,20 +352,6 @@
    "cleared": 1797354029835
   },
   {
-   "key": "gapower:33.9627,-83.3597",
-   "utility": "Georgia Power",
-   "lat": 33.96271,
-   "lon": -83.35973,
-   "county": "Clarke",
-   "location": "West Carver Drive near Athens (30601)",
-   "first_seen": 1797349217008,
-   "customers": 9,
-   "start": 1797349217008,
-   "cause": null,
-   "last_seen": 1797349817531,
-   "cleared": 1797350431166
-  },
-  {
    "key": "gapower:34.1256,-83.5790",
    "utility": "Georgia Power",
    "lat": 34.12563,
@@ -364,6 +406,20 @@
    "cause": "Planned",
    "last_seen": 1797350431166,
    "cleared": 1797351017697
+  },
+  {
+   "key": "walton:C1211341",
+   "utility": "Walton EMC",
+   "lat": 33.80187824996858,
+   "lon": -83.94214958872773,
+   "county": "Walton",
+   "location": "Green Avenue (30052)",
+   "first_seen": 1797346218111,
+   "customers": 1,
+   "start": 1797346218111,
+   "cause": null,
+   "last_seen": 1797354029835,
+   "cleared": 1797354617413
   },
   {
    "key": "gapower:34.1299,-83.5938",
@@ -1112,30 +1168,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797354029835,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1797354617413,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
-   "last_ok": 1797354029835,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1797354617413,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797354029835,
+   "last_ok": 1797354617413,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
+   "message": "8 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797354029835
+   "last_ok": 1797354617413
   }
  },
  "skipped": {
@@ -1156,6 +1212,8 @@
   "gapower:33.8670,-83.9375": 1797342622948,
   "gapower:34.3403,-83.7480": 1797343823967,
   "gapower:34.2642,-83.5704": 1797349217008,
-  "gapower:34.3253,-83.8314": 1797349217008
+  "gapower:34.3253,-83.8314": 1797349217008,
+  "gapower:34.2838,-83.8555": 1797354617413,
+  "gapower:34.2832,-83.8553": 1797354617413
  }
 }
