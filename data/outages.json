@@ -1,5 +1,5 @@
 {
- "checked": 1797343227611,
+ "checked": 1797343823967,
  "outages": [
   {
    "key": "gapower:33.9139,-83.3461",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797340818187,
    "cause": null,
-   "last_seen": 1797343227611,
+   "last_seen": 1797343823967,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1797332427157,
    "cause": null,
-   "last_seen": 1797343227611,
+   "last_seen": 1797343823967,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797332427157,
    "cause": null,
-   "last_seen": 1797343227611,
+   "last_seen": 1797343823967,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1797332427157,
    "cause": null,
-   "last_seen": 1797343227611,
+   "last_seen": 1797343823967,
    "cleared": null
   },
   {
@@ -856,20 +856,6 @@
    "cleared": 1797258020716
   },
   {
-   "key": "jackson:608883",
-   "utility": "Jackson EMC",
-   "lat": 34.04112912014874,
-   "lon": -83.30523195180864,
-   "county": "Madison",
-   "location": "Garnett Ward Road near Dogsboro (30646)",
-   "first_seen": 1797255459649,
-   "customers": 2,
-   "start": 1797254849000,
-   "cause": null,
-   "last_seen": 1797256217404,
-   "cleared": 1797256829289
-  },
-  {
    "key": "gapower:34.1643,-83.6765",
    "utility": "Georgia Power",
    "lat": 34.16434,
@@ -889,21 +875,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797343227611,
+   "last_ok": 1797343823967,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797343227611,
+   "last_ok": 1797343823967,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797343227611,
+   "last_ok": 1797343823967,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -911,7 +897,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797343227611
+   "last_ok": 1797343823967
   }
  },
  "skipped": {
@@ -936,6 +922,7 @@
   "gapower:34.2240,-83.8626": 1797319220951,
   "gapower:34.3002,-83.7513": 1797319819435,
   "gapower:34.0012,-83.7159": 1797331818821,
-  "gapower:33.8670,-83.9375": 1797342622948
+  "gapower:33.8670,-83.9375": 1797342622948,
+  "gapower:34.3403,-83.7480": 1797343823967
  }
 }
