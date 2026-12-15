@@ -1,6 +1,76 @@
 {
- "checked": 1797353418004,
+ "checked": 1797354029835,
  "outages": [
+  {
+   "key": "walton:C1211345",
+   "utility": "Walton EMC",
+   "lat": 33.85990831419484,
+   "lon": -83.31591115527637,
+   "county": "Clarke",
+   "location": "Felton Circle near Athens (30605)",
+   "first_seen": 1797354029835,
+   "customers": 1,
+   "start": 1797354029835,
+   "cause": null,
+   "last_seen": 1797354029835,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211350",
+   "utility": "Walton EMC",
+   "lat": 33.85785656715668,
+   "lon": -83.31713654218692,
+   "county": "Clarke",
+   "location": "Green Hills Road near Athens (30605)",
+   "first_seen": 1797354029835,
+   "customers": 1,
+   "start": 1797354029835,
+   "cause": null,
+   "last_seen": 1797354029835,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211349",
+   "utility": "Walton EMC",
+   "lat": 33.85704584353838,
+   "lon": -83.3197448273721,
+   "county": "Clarke",
+   "location": "Greyfriars Road near Athens (30605)",
+   "first_seen": 1797354029835,
+   "customers": 1,
+   "start": 1797354029835,
+   "cause": null,
+   "last_seen": 1797354029835,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211348",
+   "utility": "Walton EMC",
+   "lat": 33.85931875150633,
+   "lon": -83.31730588561918,
+   "county": "Clarke",
+   "location": "Green Hills Road near Athens (30605)",
+   "first_seen": 1797354029835,
+   "customers": 1,
+   "start": 1797354029835,
+   "cause": null,
+   "last_seen": 1797354029835,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211347",
+   "utility": "Walton EMC",
+   "lat": 33.85781297516862,
+   "lon": -83.31276585510858,
+   "county": "Unknown",
+   "location": null,
+   "first_seen": 1797354029835,
+   "customers": 1,
+   "start": 1797354029835,
+   "cause": null,
+   "last_seen": 1797354029835,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9982,-83.4220",
    "utility": "Georgia Power",
@@ -12,7 +82,7 @@
    "customers": 4,
    "start": 1797353418004,
    "cause": null,
-   "last_seen": 1797353418004,
+   "last_seen": 1797354029835,
    "cleared": null
   },
   {
@@ -26,7 +96,7 @@
    "customers": 1,
    "start": 1797352414000,
    "cause": null,
-   "last_seen": 1797353418004,
+   "last_seen": 1797354029835,
    "cleared": null
   },
   {
@@ -40,7 +110,7 @@
    "customers": 4,
    "start": 1797352225938,
    "cause": null,
-   "last_seen": 1797353418004,
+   "last_seen": 1797354029835,
    "cleared": null
   },
   {
@@ -54,7 +124,7 @@
    "customers": 4,
    "start": 1797351017697,
    "cause": null,
-   "last_seen": 1797353418004,
+   "last_seen": 1797354029835,
    "cleared": null
   },
   {
@@ -68,21 +138,7 @@
    "customers": 4,
    "start": 1797350431166,
    "cause": null,
-   "last_seen": 1797353418004,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9628,-83.3596",
-   "utility": "Georgia Power",
-   "lat": 33.96278,
-   "lon": -83.35963,
-   "county": "Clarke",
-   "location": "West Carver Drive near Athens (30601)",
-   "first_seen": 1797350431166,
-   "customers": 10,
-   "start": 1797350431166,
-   "cause": null,
-   "last_seen": 1797353418004,
+   "last_seen": 1797354029835,
    "cleared": null
   },
   {
@@ -96,21 +152,7 @@
    "customers": 4,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797353418004,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1255,-83.5790",
-   "utility": "Georgia Power",
-   "lat": 34.12554,
-   "lon": -83.57901,
-   "county": "Jackson",
-   "location": "Dickson Drive near Jefferson (30549)",
-   "first_seen": 1797349217008,
-   "customers": 7,
-   "start": 1797349217008,
-   "cause": null,
-   "last_seen": 1797353418004,
+   "last_seen": 1797354029835,
    "cleared": null
   },
   {
@@ -124,7 +166,7 @@
    "customers": 96,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797353418004,
+   "last_seen": 1797354029835,
    "cleared": null
   },
   {
@@ -138,7 +180,7 @@
    "customers": 2,
    "start": 1797349047000,
    "cause": "Planned",
-   "last_seen": 1797353418004,
+   "last_seen": 1797354029835,
    "cleared": null
   },
   {
@@ -152,7 +194,7 @@
    "customers": 1,
    "start": 1797346218111,
    "cause": null,
-   "last_seen": 1797353418004,
+   "last_seen": 1797354029835,
    "cleared": null
   },
   {
@@ -166,7 +208,7 @@
    "customers": 1,
    "start": 1797346218111,
    "cause": null,
-   "last_seen": 1797353418004,
+   "last_seen": 1797354029835,
    "cleared": null
   },
   {
@@ -180,7 +222,7 @@
    "customers": 4,
    "start": 1797346218111,
    "cause": null,
-   "last_seen": 1797353418004,
+   "last_seen": 1797354029835,
    "cleared": null
   },
   {
@@ -224,6 +266,34 @@
    "cause": null,
    "last_seen": 1797351017697,
    "cleared": 1797351618728
+  },
+  {
+   "key": "gapower:33.9628,-83.3596",
+   "utility": "Georgia Power",
+   "lat": 33.96278,
+   "lon": -83.35963,
+   "county": "Clarke",
+   "location": "West Carver Drive near Athens (30601)",
+   "first_seen": 1797350431166,
+   "customers": 10,
+   "start": 1797350431166,
+   "cause": null,
+   "last_seen": 1797353418004,
+   "cleared": 1797354029835
+  },
+  {
+   "key": "gapower:34.1255,-83.5790",
+   "utility": "Georgia Power",
+   "lat": 34.12554,
+   "lon": -83.57901,
+   "county": "Jackson",
+   "location": "Dickson Drive near Jefferson (30549)",
+   "first_seen": 1797349217008,
+   "customers": 7,
+   "start": 1797349217008,
+   "cause": null,
+   "last_seen": 1797353418004,
+   "cleared": 1797354029835
   },
   {
    "key": "gapower:33.9627,-83.3597",
@@ -996,34 +1066,6 @@
    "cleared": 1797269423771
   },
   {
-   "key": "gapower:34.1223,-83.5858",
-   "utility": "Georgia Power",
-   "lat": 34.12233,
-   "lon": -83.58581,
-   "county": "Jackson",
-   "location": "Old Pendergrass Road near Jefferson (30549)",
-   "first_seen": 1797264617021,
-   "customers": 4,
-   "start": 1797264617021,
-   "cause": null,
-   "last_seen": 1797267018485,
-   "cleared": 1797267625735
-  },
-  {
-   "key": "gapower:34.1309,-83.5968",
-   "utility": "Georgia Power",
-   "lat": 34.13094,
-   "lon": -83.59682,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1797264617021,
-   "customers": 4,
-   "start": 1797264617021,
-   "cause": null,
-   "last_seen": 1797267018485,
-   "cleared": 1797267625735
-  },
-  {
    "key": "gapower:33.9663,-83.3690",
    "utility": "Georgia Power",
    "lat": 33.96631,
@@ -1052,34 +1094,6 @@
    "cleared": 1797268219562
   },
   {
-   "key": "jackson:608907",
-   "utility": "Jackson EMC",
-   "lat": 34.08622632765775,
-   "lon": -83.3962312901026,
-   "county": "Jackson",
-   "location": "Cooper Farm Road (30565)",
-   "first_seen": 1797265223691,
-   "customers": 2,
-   "start": 1797262525000,
-   "cause": null,
-   "last_seen": 1797267018485,
-   "cleared": 1797267625735
-  },
-  {
-   "key": "gapower:33.9685,-83.3807",
-   "utility": "Georgia Power",
-   "lat": 33.96849,
-   "lon": -83.38074,
-   "county": "Clarke",
-   "location": "Cleveland Avenue near Athens (30601)",
-   "first_seen": 1797259217810,
-   "customers": 4,
-   "start": 1797259217810,
-   "cause": null,
-   "last_seen": 1797267018485,
-   "cleared": 1797267625735
-  },
-  {
    "key": "gapower:34.1300,-83.5953",
    "utility": "Georgia Power",
    "lat": 34.13,
@@ -1099,34 +1113,32 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797353418004,
+   "last_ok": 1797354029835,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797353418004,
+   "message": "7 outage(s) in your counties",
+   "last_ok": 1797354029835,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797353418004,
+   "last_ok": 1797354029835,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "9 outage(s) in your counties",
+   "message": "7 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797353418004
+   "last_ok": 1797354029835
   }
  },
  "skipped": {
-  "gapower:33.9825,-83.8745": 1797267625735,
-  "gapower:33.9723,-83.9148": 1797267625735,
   "walton:C1211291": 1797273021039,
   "walton:C1211289": 1797273021039,
   "walton:D1211292": 1797273619076,
