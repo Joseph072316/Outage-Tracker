@@ -1,18 +1,32 @@
 {
- "checked": 1797351017697,
+ "checked": 1797351618728,
  "outages": [
   {
-   "key": "walton:C1211343",
-   "utility": "Walton EMC",
-   "lat": 33.776939216472435,
-   "lon": -83.64977480414663,
-   "county": "Walton",
-   "location": "Peters Cemetery Road (30655)",
-   "first_seen": 1797351017697,
+   "key": "jackson:608997",
+   "utility": "Jackson EMC",
+   "lat": 34.14512162450818,
+   "lon": -83.28362746922255,
+   "county": "Madison",
+   "location": "Chandler Farm Road (30647)",
+   "first_seen": 1797351618728,
    "customers": 1,
-   "start": 1797351017697,
+   "start": 1797351266000,
    "cause": null,
-   "last_seen": 1797351017697,
+   "last_seen": 1797351618728,
+   "cleared": null
+  },
+  {
+   "key": "jackson:608996",
+   "utility": "Jackson EMC",
+   "lat": 34.145604873688995,
+   "lon": -83.28358255345834,
+   "county": "Madison",
+   "location": "Chandler Farm Road (30647)",
+   "first_seen": 1797351618728,
+   "customers": 1,
+   "start": 1797351246000,
+   "cause": "Planned",
+   "last_seen": 1797351618728,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797351017697,
    "cause": null,
-   "last_seen": 1797351017697,
+   "last_seen": 1797351618728,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1797350431166,
    "cause": null,
-   "last_seen": 1797351017697,
+   "last_seen": 1797351618728,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 10,
    "start": 1797350431166,
    "cause": null,
-   "last_seen": 1797351017697,
+   "last_seen": 1797351618728,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 4,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797351017697,
+   "last_seen": 1797351618728,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 7,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797351017697,
+   "last_seen": 1797351618728,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 96,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797351017697,
+   "last_seen": 1797351618728,
    "cleared": null
   },
   {
@@ -110,7 +124,7 @@
    "customers": 2,
    "start": 1797349047000,
    "cause": "Planned",
-   "last_seen": 1797351017697,
+   "last_seen": 1797351618728,
    "cleared": null
   },
   {
@@ -124,7 +138,7 @@
    "customers": 1,
    "start": 1797346218111,
    "cause": null,
-   "last_seen": 1797351017697,
+   "last_seen": 1797351618728,
    "cleared": null
   },
   {
@@ -138,7 +152,7 @@
    "customers": 1,
    "start": 1797346218111,
    "cause": null,
-   "last_seen": 1797351017697,
+   "last_seen": 1797351618728,
    "cleared": null
   },
   {
@@ -152,8 +166,22 @@
    "customers": 4,
    "start": 1797346218111,
    "cause": null,
-   "last_seen": 1797351017697,
+   "last_seen": 1797351618728,
    "cleared": null
+  },
+  {
+   "key": "walton:C1211343",
+   "utility": "Walton EMC",
+   "lat": 33.776939216472435,
+   "lon": -83.64977480414663,
+   "county": "Walton",
+   "location": "Peters Cemetery Road (30655)",
+   "first_seen": 1797351017697,
+   "customers": 1,
+   "start": 1797351017697,
+   "cause": null,
+   "last_seen": 1797351017697,
+   "cleared": 1797351618728
   },
   {
    "key": "gapower:33.9627,-83.3597",
@@ -1056,22 +1084,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797351017697,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1797351618728,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1797351017697,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797351618728,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797351017697,
+   "last_ok": 1797351618728,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1079,7 +1107,7 @@
    "state": "ok",
    "message": "7 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797351017697
+   "last_ok": 1797351618728
   }
  },
  "skipped": {
