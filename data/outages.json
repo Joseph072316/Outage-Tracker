@@ -1,5 +1,5 @@
 {
- "checked": 1797366023829,
+ "checked": 1797366622149,
  "outages": [
   {
    "key": "gapower:34.1292,-83.5902",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797366023829,
    "cause": null,
-   "last_seen": 1797366023829,
+   "last_seen": 1797366622149,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1797365417737,
    "cause": null,
-   "last_seen": 1797366023829,
+   "last_seen": 1797366622149,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1797364825859,
    "cause": null,
-   "last_seen": 1797366023829,
+   "last_seen": 1797366622149,
    "cleared": null
   },
   {
@@ -54,35 +54,7 @@
    "customers": 1,
    "start": 1797364486000,
    "cause": null,
-   "last_seen": 1797366023829,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609024",
-   "utility": "Jackson EMC",
-   "lat": 34.12075484892528,
-   "lon": -83.73079983456665,
-   "county": "Jackson",
-   "location": "Deer Ridge Circle (30567)",
-   "first_seen": 1797364825859,
-   "customers": 1,
-   "start": 1797364298000,
-   "cause": null,
-   "last_seen": 1797366023829,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609029",
-   "utility": "Jackson EMC",
-   "lat": 34.12056892952822,
-   "lon": -83.73106932915192,
-   "county": "Jackson",
-   "location": "Deer Ridge Circle (30567)",
-   "first_seen": 1797364825859,
-   "customers": 11,
-   "start": 1797364293000,
-   "cause": null,
-   "last_seen": 1797366023829,
+   "last_seen": 1797366622149,
    "cleared": null
   },
   {
@@ -96,7 +68,7 @@
    "customers": 1,
    "start": 1797364216683,
    "cause": null,
-   "last_seen": 1797366023829,
+   "last_seen": 1797366622149,
    "cleared": null
   },
   {
@@ -110,7 +82,7 @@
    "customers": 4,
    "start": 1797363022216,
    "cause": null,
-   "last_seen": 1797366023829,
+   "last_seen": 1797366622149,
    "cleared": null
   },
   {
@@ -124,7 +96,7 @@
    "customers": 89,
    "start": 1797360020024,
    "cause": null,
-   "last_seen": 1797366023829,
+   "last_seen": 1797366622149,
    "cleared": null
   },
   {
@@ -138,7 +110,7 @@
    "customers": 54,
    "start": 1797358816658,
    "cause": null,
-   "last_seen": 1797366023829,
+   "last_seen": 1797366622149,
    "cleared": null
   },
   {
@@ -152,7 +124,7 @@
    "customers": 4,
    "start": 1797350431166,
    "cause": null,
-   "last_seen": 1797366023829,
+   "last_seen": 1797366622149,
    "cleared": null
   },
   {
@@ -166,7 +138,7 @@
    "customers": 96,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797366023829,
+   "last_seen": 1797366622149,
    "cleared": null
   },
   {
@@ -180,7 +152,7 @@
    "customers": 9,
    "start": 1797349217008,
    "cause": null,
-   "last_seen": 1797366023829,
+   "last_seen": 1797366622149,
    "cleared": null
   },
   {
@@ -196,6 +168,34 @@
    "cause": null,
    "last_seen": 1797365417737,
    "cleared": 1797366023829
+  },
+  {
+   "key": "jackson:609024",
+   "utility": "Jackson EMC",
+   "lat": 34.12075484892528,
+   "lon": -83.73079983456665,
+   "county": "Jackson",
+   "location": "Deer Ridge Circle (30567)",
+   "first_seen": 1797364825859,
+   "customers": 1,
+   "start": 1797364298000,
+   "cause": null,
+   "last_seen": 1797366023829,
+   "cleared": 1797366622149
+  },
+  {
+   "key": "jackson:609029",
+   "utility": "Jackson EMC",
+   "lat": 34.12056892952822,
+   "lon": -83.73106932915192,
+   "county": "Jackson",
+   "location": "Deer Ridge Circle (30567)",
+   "first_seen": 1797364825859,
+   "customers": 11,
+   "start": 1797364293000,
+   "cause": null,
+   "last_seen": 1797366023829,
+   "cleared": 1797366622149
   },
   {
    "key": "walton:C1211359",
@@ -1126,22 +1126,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1797366023829,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797366622149,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797366023829,
+   "last_ok": 1797366622149,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797366023829,
+   "last_ok": 1797366622149,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1149,7 +1149,7 @@
    "state": "ok",
    "message": "9 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797366023829
+   "last_ok": 1797366622149
   }
  },
  "skipped": {
@@ -1172,6 +1172,7 @@
   "gapower:34.3020,-83.7475": 1797355216214,
   "gapower:34.2837,-83.8555": 1797355216214,
   "rayle:2026-12-15-0123": 1797355821953,
-  "gapower:33.6024,-83.4722": 1797366023829
+  "gapower:33.6024,-83.4722": 1797366023829,
+  "rayle:2026-12-15-0127": 1797366622149
  }
 }
