@@ -1,5 +1,5 @@
 {
- "checked": 1797308416094,
+ "checked": 1797309021946,
  "outages": [
   {
    "key": "walton:C1211328",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1797304216406,
    "cause": null,
-   "last_seen": 1797308416094,
+   "last_seen": 1797309021946,
    "cleared": null
   },
   {
@@ -982,20 +982,6 @@
    "cleared": 1797228616414
   },
   {
-   "key": "walton:D1211257",
-   "utility": "Walton EMC",
-   "lat": 33.800510634890884,
-   "lon": -83.74727955542103,
-   "county": "Walton",
-   "location": "GA 10 Business near Monroe (30655)",
-   "first_seen": 1797221415656,
-   "customers": 74,
-   "start": 1797221415656,
-   "cause": null,
-   "last_seen": 1797222015267,
-   "cleared": 1797222620365
-  },
-  {
    "key": "gapower:33.8982,-83.1083",
    "utility": "Georgia Power",
    "lat": 33.89825,
@@ -1015,21 +1001,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797308416094,
+   "last_ok": 1797309021946,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797308416094,
+   "last_ok": 1797309021946,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797308416094,
+   "last_ok": 1797309021946,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1037,7 +1023,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797308416094
+   "last_ok": 1797309021946
   }
  },
  "skipped": {
