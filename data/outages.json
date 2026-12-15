@@ -1,5 +1,5 @@
 {
- "checked": 1797375625930,
+ "checked": 1797376216340,
  "outages": [
   {
    "key": "walton:C1211412",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1797375625930,
    "cause": null,
-   "last_seen": 1797375625930,
+   "last_seen": 1797376216340,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1797375625930,
    "cause": null,
-   "last_seen": 1797375625930,
+   "last_seen": 1797376216340,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797375625930,
    "cause": null,
-   "last_seen": 1797375625930,
+   "last_seen": 1797376216340,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1797375625930,
    "cause": null,
-   "last_seen": 1797375625930,
+   "last_seen": 1797376216340,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1797374640000,
    "cause": null,
-   "last_seen": 1797375625930,
+   "last_seen": 1797376216340,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 1,
    "start": 1797372783000,
    "cause": null,
-   "last_seen": 1797375625930,
+   "last_seen": 1797376216340,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1797363022216,
    "cause": null,
-   "last_seen": 1797375625930,
+   "last_seen": 1797376216340,
    "cleared": null
   },
   {
@@ -1190,20 +1190,6 @@
    "cause": null,
    "last_seen": 1797300622980,
    "cleared": 1797301216936
-  },
-  {
-   "key": "gapower:33.8353,-83.8919",
-   "utility": "Georgia Power",
-   "lat": 33.83532,
-   "lon": -83.89193,
-   "county": "Walton",
-   "location": "Clifford Street near Loganville (30052)",
-   "first_seen": 1797266428080,
-   "customers": 4,
-   "start": 1797266428080,
-   "cause": null,
-   "last_seen": 1797289224808,
-   "cleared": 1797289816171
   }
  ],
  "sources": {
@@ -1211,21 +1197,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797375625930,
+   "last_ok": 1797376216340,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797375625930,
+   "last_ok": 1797376216340,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797375625930,
+   "last_ok": 1797376216340,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1233,7 +1219,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797375625930
+   "last_ok": 1797376216340
   }
  },
  "skipped": {
