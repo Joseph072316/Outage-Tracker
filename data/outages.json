@@ -1,6 +1,48 @@
 {
- "checked": 1797345619095,
+ "checked": 1797346218111,
  "outages": [
+  {
+   "key": "walton:C1211341",
+   "utility": "Walton EMC",
+   "lat": 33.80187824996858,
+   "lon": -83.94214958872773,
+   "county": "Walton",
+   "location": "Green Avenue (30052)",
+   "first_seen": 1797346218111,
+   "customers": 1,
+   "start": 1797346218111,
+   "cause": null,
+   "last_seen": 1797346218111,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211337",
+   "utility": "Walton EMC",
+   "lat": 33.71780999374216,
+   "lon": -83.7840211441726,
+   "county": "Walton",
+   "location": "ZIP 30655",
+   "first_seen": 1797346218111,
+   "customers": 1,
+   "start": 1797346218111,
+   "cause": null,
+   "last_seen": 1797346218111,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.0871,-83.5596",
+   "utility": "Georgia Power",
+   "lat": 34.08712,
+   "lon": -83.55963,
+   "county": "Jackson",
+   "location": "Ramblers Inn Road near Jefferson (30549)",
+   "first_seen": 1797346218111,
+   "customers": 4,
+   "start": 1797346218111,
+   "cause": null,
+   "last_seen": 1797346218111,
+   "cleared": null
+  },
   {
    "key": "gapower:34.1299,-83.5938",
    "utility": "Georgia Power",
@@ -12,7 +54,7 @@
    "customers": 4,
    "start": 1797345021466,
    "cause": null,
-   "last_seen": 1797345619095,
+   "last_seen": 1797346218111,
    "cleared": null
   },
   {
@@ -26,7 +68,7 @@
    "customers": 7,
    "start": 1797344421128,
    "cause": null,
-   "last_seen": 1797345619095,
+   "last_seen": 1797346218111,
    "cleared": null
   },
   {
@@ -40,7 +82,7 @@
    "customers": 1,
    "start": 1797344045000,
    "cause": "Planned",
-   "last_seen": 1797345619095,
+   "last_seen": 1797346218111,
    "cleared": null
   },
   {
@@ -54,7 +96,7 @@
    "customers": 4,
    "start": 1797340818187,
    "cause": null,
-   "last_seen": 1797345619095,
+   "last_seen": 1797346218111,
    "cleared": null
   },
   {
@@ -69,7 +111,7 @@
    "start": 1797332427157,
    "cause": null,
    "last_seen": 1797345619095,
-   "cleared": null
+   "cleared": 1797346218111
   },
   {
    "key": "walton:C1211330",
@@ -83,7 +125,7 @@
    "start": 1797332427157,
    "cause": null,
    "last_seen": 1797345619095,
-   "cleared": null
+   "cleared": 1797346218111
   },
   {
    "key": "walton:C1211329",
@@ -97,7 +139,7 @@
    "start": 1797332427157,
    "cause": null,
    "last_seen": 1797345619095,
-   "cleared": null
+   "cleared": 1797346218111
   },
   {
    "key": "rayle:2026-12-15-0119",
@@ -814,20 +856,6 @@
    "cleared": 1797267625735
   },
   {
-   "key": "jackson:608898",
-   "utility": "Jackson EMC",
-   "lat": 34.10590975781618,
-   "lon": -83.65169419063608,
-   "county": "Jackson",
-   "location": "Woods Creek Road",
-   "first_seen": 1797258623547,
-   "customers": 1,
-   "start": 1797258602073,
-   "cause": null,
-   "last_seen": 1797259217810,
-   "cleared": 1797259816117
-  },
-  {
    "key": "jackson:608896",
    "utility": "Jackson EMC",
    "lat": 33.97481651172882,
@@ -889,29 +917,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797345619095,
+   "last_ok": 1797346218111,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1797345619095,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797346218111,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797345619095,
+   "last_ok": 1797346218111,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797345619095
+   "last_ok": 1797346218111
   }
  },
  "skipped": {
