@@ -1,6 +1,20 @@
 {
- "checked": 1797303016489,
+ "checked": 1797303624197,
  "outages": [
+  {
+   "key": "walton:C1211327",
+   "utility": "Walton EMC",
+   "lat": 33.757236602585046,
+   "lon": -83.77306909901547,
+   "county": "Walton",
+   "location": "Liberty Hill Church Road (30655)",
+   "first_seen": 1797303624197,
+   "customers": 1,
+   "start": 1797303624197,
+   "cause": null,
+   "last_seen": 1797303624197,
+   "cleared": null
+  },
   {
    "key": "walton:C1211326",
    "utility": "Walton EMC",
@@ -12,21 +26,7 @@
    "customers": 1,
    "start": 1797303016489,
    "cause": null,
-   "last_seen": 1797303016489,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1211321",
-   "utility": "Walton EMC",
-   "lat": 33.861355822036465,
-   "lon": -83.78122522970581,
-   "county": "Walton",
-   "location": "Dewey Hogan Road (30656)",
-   "first_seen": 1797297616703,
-   "customers": 11,
-   "start": 1797297616703,
-   "cause": null,
-   "last_seen": 1797303016489,
+   "last_seen": 1797303624197,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 12,
    "start": 1797296680000,
    "cause": null,
-   "last_seen": 1797303016489,
+   "last_seen": 1797303624197,
    "cleared": null
   },
   {
@@ -70,6 +70,20 @@
    "cause": null,
    "last_seen": 1797299417305,
    "cleared": 1797300024281
+  },
+  {
+   "key": "walton:D1211321",
+   "utility": "Walton EMC",
+   "lat": 33.861355822036465,
+   "lon": -83.78122522970581,
+   "county": "Walton",
+   "location": "Dewey Hogan Road (30656)",
+   "first_seen": 1797297616703,
+   "customers": 11,
+   "start": 1797297616703,
+   "cause": null,
+   "last_seen": 1797303016489,
+   "cleared": 1797303624197
   },
   {
    "key": "walton:C1211316",
@@ -1220,20 +1234,6 @@
    "cleared": 1797221415656
   },
   {
-   "key": "jackson:608855",
-   "utility": "Jackson EMC",
-   "lat": 34.00002959484711,
-   "lon": -83.41690152479308,
-   "county": "Clarke",
-   "location": "Vineyard Drive near Athens (30607)",
-   "first_seen": 1797214218092,
-   "customers": 1,
-   "start": 1797213300000,
-   "cause": null,
-   "last_seen": 1797216015498,
-   "cleared": 1797216616513
-  },
-  {
    "key": "gapower:33.8982,-83.1083",
    "utility": "Georgia Power",
    "lat": 33.89825,
@@ -1246,20 +1246,6 @@
    "cause": null,
    "last_seen": 1797249430261,
    "cleared": 1797249626054
-  },
-  {
-   "key": "gapower:33.9266,-83.3316",
-   "utility": "Georgia Power",
-   "lat": 33.92659,
-   "lon": -83.33158,
-   "county": "Clarke",
-   "location": "Spring Lake Drive near Athens (30605)",
-   "first_seen": 1797202216626,
-   "customers": 4,
-   "start": 1797202216626,
-   "cause": null,
-   "last_seen": 1797216015498,
-   "cleared": 1797216616513
   }
  ],
  "sources": {
@@ -1267,21 +1253,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797303016489,
+   "last_ok": 1797303624197,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797303016489,
+   "last_ok": 1797303624197,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797303016489,
+   "last_ok": 1797303624197,
    "last_error": 1797069622398
   },
   "gapower": {
@@ -1289,7 +1275,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797303016489
+   "last_ok": 1797303624197
   }
  },
  "skipped": {
