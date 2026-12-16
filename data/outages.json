@@ -1,6 +1,48 @@
 {
- "checked": 1797429626473,
+ "checked": 1797430216405,
  "outages": [
+  {
+   "key": "gapower:33.8860,-83.1246",
+   "utility": "Georgia Power",
+   "lat": 33.886,
+   "lon": -83.1246,
+   "county": "Oglethorpe",
+   "location": "Athens Road near Crawford (30630)",
+   "first_seen": 1797430216405,
+   "customers": 4,
+   "start": 1797430216405,
+   "cause": null,
+   "last_seen": 1797430216405,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.0693,-83.5757",
+   "utility": "Georgia Power",
+   "lat": 34.0693,
+   "lon": -83.57569,
+   "county": "Jackson",
+   "location": "Woodland Drive near Arcade (30549)",
+   "first_seen": 1797430216405,
+   "customers": 4,
+   "start": 1797430216405,
+   "cause": null,
+   "last_seen": 1797430216405,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.0802,-83.7429",
+   "utility": "Georgia Power",
+   "lat": 34.08021,
+   "lon": -83.74285,
+   "county": "Jackson",
+   "location": "Salt Lake Lane near Hoschton (30517)",
+   "first_seen": 1797430216405,
+   "customers": 4,
+   "start": 1797430216405,
+   "cause": null,
+   "last_seen": 1797430216405,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9659,-83.3969",
    "utility": "Georgia Power",
@@ -12,7 +54,7 @@
    "customers": 4,
    "start": 1797429626473,
    "cause": null,
-   "last_seen": 1797429626473,
+   "last_seen": 1797430216405,
    "cleared": null
   },
   {
@@ -26,7 +68,7 @@
    "customers": 4,
    "start": 1797429022724,
    "cause": null,
-   "last_seen": 1797429626473,
+   "last_seen": 1797430216405,
    "cleared": null
   },
   {
@@ -40,7 +82,7 @@
    "customers": 4,
    "start": 1797429022724,
    "cause": null,
-   "last_seen": 1797429626473,
+   "last_seen": 1797430216405,
    "cleared": null
   },
   {
@@ -54,7 +96,7 @@
    "customers": 4,
    "start": 1797429022724,
    "cause": null,
-   "last_seen": 1797429626473,
+   "last_seen": 1797430216405,
    "cleared": null
   },
   {
@@ -68,7 +110,7 @@
    "customers": 4,
    "start": 1797429022724,
    "cause": null,
-   "last_seen": 1797429626473,
+   "last_seen": 1797430216405,
    "cleared": null
   },
   {
@@ -82,7 +124,7 @@
    "customers": 1,
    "start": 1797428496000,
    "cause": "Planned",
-   "last_seen": 1797429626473,
+   "last_seen": 1797430216405,
    "cleared": null
   },
   {
@@ -96,7 +138,7 @@
    "customers": 4,
    "start": 1797428419475,
    "cause": null,
-   "last_seen": 1797429626473,
+   "last_seen": 1797430216405,
    "cleared": null
   },
   {
@@ -110,7 +152,7 @@
    "customers": 4,
    "start": 1797428419475,
    "cause": null,
-   "last_seen": 1797429626473,
+   "last_seen": 1797430216405,
    "cleared": null
   },
   {
@@ -124,7 +166,7 @@
    "customers": 4,
    "start": 1797427216821,
    "cause": null,
-   "last_seen": 1797429626473,
+   "last_seen": 1797430216405,
    "cleared": null
   },
   {
@@ -138,7 +180,7 @@
    "customers": 1,
    "start": 1797424560000,
    "cause": null,
-   "last_seen": 1797429626473,
+   "last_seen": 1797430216405,
    "cleared": null
   },
   {
@@ -152,7 +194,7 @@
    "customers": 4,
    "start": 1797423616144,
    "cause": null,
-   "last_seen": 1797429626473,
+   "last_seen": 1797430216405,
    "cleared": null
   },
   {
@@ -1309,29 +1351,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797429626473,
+   "last_ok": 1797430216405,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797429626473,
+   "last_ok": 1797430216405,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797429626473,
+   "last_ok": 1797430216405,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "9 outage(s) in your counties",
+   "message": "12 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797429626473
+   "last_ok": 1797430216405
   }
  },
  "skipped": {
