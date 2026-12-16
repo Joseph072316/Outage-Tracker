@@ -1,6 +1,20 @@
 {
- "checked": 1797459616910,
+ "checked": 1797460221063,
  "outages": [
+  {
+   "key": "rayle:2026-12-16-0141",
+   "utility": "Rayle EMC",
+   "lat": 33.5389762086149,
+   "lon": -83.13072758760109,
+   "county": "Greene",
+   "location": "Parker Lane",
+   "first_seen": 1797454822574,
+   "customers": 2,
+   "start": 1797454236000,
+   "cause": null,
+   "last_seen": 1797460221063,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9356,-83.3196",
    "utility": "Georgia Power",
@@ -13,21 +27,7 @@
    "start": 1797459616910,
    "cause": null,
    "last_seen": 1797459616910,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-16-0141",
-   "utility": "Rayle EMC",
-   "lat": 33.5389762086149,
-   "lon": -83.13072758760109,
-   "county": "Greene",
-   "location": "Parker Lane",
-   "first_seen": 1797454822574,
-   "customers": 2,
-   "start": 1797454236000,
-   "cause": null,
-   "last_seen": 1797459616910,
-   "cleared": null
+   "cleared": 1797460221063
   },
   {
    "key": "gapower:33.9533,-83.3667",
@@ -1108,62 +1108,6 @@
    "cleared": 1797375625930
   },
   {
-   "key": "walton:D1211395",
-   "utility": "Walton EMC",
-   "lat": 33.86724125087212,
-   "lon": -83.60557509186779,
-   "county": "Walton",
-   "location": "Cheek Road (30656)",
-   "first_seen": 1797369016282,
-   "customers": 71,
-   "start": 1797369016282,
-   "cause": null,
-   "last_seen": 1797372616015,
-   "cleared": 1797373222021
-  },
-  {
-   "key": "walton:C1211394",
-   "utility": "Walton EMC",
-   "lat": 33.85421368472646,
-   "lon": -83.65648924621709,
-   "county": "Walton",
-   "location": "John W Breedlove Road near Mount Vernon (30656)",
-   "first_seen": 1797369016282,
-   "customers": 1,
-   "start": 1797369016282,
-   "cause": null,
-   "last_seen": 1797372616015,
-   "cleared": 1797373222021
-  },
-  {
-   "key": "jackson:609043",
-   "utility": "Jackson EMC",
-   "lat": 34.10905600420963,
-   "lon": -83.49369849844314,
-   "county": "Jackson",
-   "location": "McRee Road near Brockton (30549)",
-   "first_seen": 1797369622085,
-   "customers": 10,
-   "start": 1797368949000,
-   "cause": null,
-   "last_seen": 1797372616015,
-   "cleared": 1797373222021
-  },
-  {
-   "key": "gapower:33.8982,-83.1083",
-   "utility": "Georgia Power",
-   "lat": 33.89825,
-   "lon": -83.1083,
-   "county": "Oglethorpe",
-   "location": "Buddy Faust Road (30630)",
-   "first_seen": 1797364825859,
-   "customers": 4,
-   "start": 1797364825859,
-   "cause": null,
-   "last_seen": 1797372616015,
-   "cleared": 1797373222021
-  },
-  {
    "key": "gapower:34.0648,-83.1462",
    "utility": "Georgia Power",
    "lat": 34.06476,
@@ -1183,29 +1127,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797459616910,
+   "last_ok": 1797460221063,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797459616910,
+   "last_ok": 1797460221063,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797459616910,
+   "last_ok": 1797460221063,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797459616910
+   "last_ok": 1797460221063
   }
  },
  "skipped": {
