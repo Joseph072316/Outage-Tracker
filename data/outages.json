@@ -1,5 +1,5 @@
 {
- "checked": 1797390023529,
+ "checked": 1797390617631,
  "outages": [
   {
    "key": "walton:C1211422",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1797387015254,
    "cause": null,
-   "last_seen": 1797390023529,
+   "last_seen": 1797390617631,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 7,
    "start": 1797384916000,
    "cause": null,
-   "last_seen": 1797390023529,
+   "last_seen": 1797390617631,
    "cleared": null
   },
   {
@@ -1094,20 +1094,6 @@
    "cleared": 1797311417028
   },
   {
-   "key": "walton:C1211327",
-   "utility": "Walton EMC",
-   "lat": 33.757236602585046,
-   "lon": -83.77306909901547,
-   "county": "Walton",
-   "location": "Liberty Hill Church Road (30655)",
-   "first_seen": 1797303624197,
-   "customers": 1,
-   "start": 1797303624197,
-   "cause": null,
-   "last_seen": 1797303624197,
-   "cleared": 1797304216406
-  },
-  {
    "key": "walton:C1211326",
    "utility": "Walton EMC",
    "lat": 33.70980255413149,
@@ -1120,20 +1106,6 @@
    "cause": null,
    "last_seen": 1797307225037,
    "cleared": 1797307816569
-  },
-  {
-   "key": "walton:D1211321",
-   "utility": "Walton EMC",
-   "lat": 33.861355822036465,
-   "lon": -83.78122522970581,
-   "county": "Walton",
-   "location": "Dewey Hogan Road (30656)",
-   "first_seen": 1797297616703,
-   "customers": 11,
-   "start": 1797297616703,
-   "cause": null,
-   "last_seen": 1797303016489,
-   "cleared": 1797303624197
   },
   {
    "key": "jackson:608944",
@@ -1155,21 +1127,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797390023529,
+   "last_ok": 1797390617631,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797390023529,
+   "last_ok": 1797390617631,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797390023529,
+   "last_ok": 1797390617631,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1177,7 +1149,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797390023529
+   "last_ok": 1797390617631
   }
  },
  "skipped": {
