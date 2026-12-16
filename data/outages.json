@@ -1,6 +1,20 @@
 {
- "checked": 1797450638979,
+ "checked": 1797451225517,
  "outages": [
+  {
+   "key": "jackson:609128",
+   "utility": "Jackson EMC",
+   "lat": 34.054727785411394,
+   "lon": -83.4213931012143,
+   "county": "Jackson",
+   "location": "Abby Lane near Center (30565)",
+   "first_seen": 1797451225517,
+   "customers": 2,
+   "start": 1797450820000,
+   "cause": "Planned",
+   "last_seen": 1797451225517,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-16-0140",
    "utility": "Rayle EMC",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1797448933000,
    "cause": null,
-   "last_seen": 1797450638979,
+   "last_seen": 1797451225517,
    "cleared": null
   },
   {
@@ -26,35 +40,7 @@
    "customers": 1,
    "start": 1797448836711,
    "cause": null,
-   "last_seen": 1797450638979,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609120",
-   "utility": "Jackson EMC",
-   "lat": 34.20394617432775,
-   "lon": -83.19708377473843,
-   "county": "Madison",
-   "location": "Hoyt Fowler Road (30633)",
-   "first_seen": 1797444048781,
-   "customers": 1,
-   "start": 1797443592000,
-   "cause": "Planned",
-   "last_seen": 1797450638979,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609119",
-   "utility": "Jackson EMC",
-   "lat": 34.20372329073015,
-   "lon": -83.19621240891271,
-   "county": "Madison",
-   "location": "US 29;GA 8 near Bond (30633)",
-   "first_seen": 1797444048781,
-   "customers": 2,
-   "start": 1797443453228,
-   "cause": "Planned",
-   "last_seen": 1797450638979,
+   "last_seen": 1797451225517,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 4,
    "start": 1797436824737,
    "cause": null,
-   "last_seen": 1797450638979,
+   "last_seen": 1797451225517,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 1,
    "start": 1797433085000,
    "cause": "Planned",
-   "last_seen": 1797450638979,
+   "last_seen": 1797451225517,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 1,
    "start": 1797433084000,
    "cause": "Planned",
-   "last_seen": 1797450638979,
+   "last_seen": 1797451225517,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 1,
    "start": 1797432433000,
    "cause": "Planned",
-   "last_seen": 1797450638979,
+   "last_seen": 1797451225517,
    "cleared": null
   },
   {
@@ -124,7 +110,7 @@
    "customers": 1,
    "start": 1797430347652,
    "cause": "Planned",
-   "last_seen": 1797450638979,
+   "last_seen": 1797451225517,
    "cleared": null
   },
   {
@@ -154,6 +140,34 @@
    "cause": null,
    "last_seen": 1797449421450,
    "cleared": 1797450015418
+  },
+  {
+   "key": "jackson:609120",
+   "utility": "Jackson EMC",
+   "lat": 34.20394617432775,
+   "lon": -83.19708377473843,
+   "county": "Madison",
+   "location": "Hoyt Fowler Road (30633)",
+   "first_seen": 1797444048781,
+   "customers": 1,
+   "start": 1797443592000,
+   "cause": "Planned",
+   "last_seen": 1797450638979,
+   "cleared": 1797451225517
+  },
+  {
+   "key": "jackson:609119",
+   "utility": "Jackson EMC",
+   "lat": 34.20372329073015,
+   "lon": -83.19621240891271,
+   "county": "Madison",
+   "location": "US 29;GA 8 near Bond (30633)",
+   "first_seen": 1797444048781,
+   "customers": 2,
+   "start": 1797443453228,
+   "cause": "Planned",
+   "last_seen": 1797450638979,
+   "cleared": 1797451225517
   },
   {
    "key": "gapower:33.9431,-83.3097",
@@ -1308,22 +1322,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
-   "last_ok": 1797450638979,
+   "message": "6 outage(s) in your counties",
+   "last_ok": 1797451225517,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797450638979,
+   "last_ok": 1797451225517,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797450638979,
+   "last_ok": 1797451225517,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1331,7 +1345,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797450638979
+   "last_ok": 1797451225517
   }
  },
  "skipped": {
