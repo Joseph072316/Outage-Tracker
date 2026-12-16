@@ -1,34 +1,6 @@
 {
- "checked": 1797442816148,
+ "checked": 1797443423277,
  "outages": [
-  {
-   "key": "gapower:33.9431,-83.3097",
-   "utility": "Georgia Power",
-   "lat": 33.9431,
-   "lon": -83.30973,
-   "county": "Clarke",
-   "location": "Cherokee Road near Athens (30683)",
-   "first_seen": 1797442816148,
-   "customers": 4,
-   "start": 1797442816148,
-   "cause": null,
-   "last_seen": 1797442816148,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9327,-83.4175",
-   "utility": "Georgia Power",
-   "lat": 33.93274,
-   "lon": -83.41748,
-   "county": "Clarke",
-   "location": "Saint James Court near Athens (30606)",
-   "first_seen": 1797440425180,
-   "customers": 9,
-   "start": 1797440425180,
-   "cause": null,
-   "last_seen": 1797442816148,
-   "cleared": null
-  },
   {
    "key": "gapower:33.8505,-83.4185",
    "utility": "Georgia Power",
@@ -40,7 +12,7 @@
    "customers": 4,
    "start": 1797438017850,
    "cause": null,
-   "last_seen": 1797442816148,
+   "last_seen": 1797443423277,
    "cleared": null
   },
   {
@@ -54,7 +26,7 @@
    "customers": 4,
    "start": 1797436824737,
    "cause": null,
-   "last_seen": 1797442816148,
+   "last_seen": 1797443423277,
    "cleared": null
   },
   {
@@ -68,7 +40,7 @@
    "customers": 4,
    "start": 1797435022532,
    "cause": null,
-   "last_seen": 1797442816148,
+   "last_seen": 1797443423277,
    "cleared": null
   },
   {
@@ -82,7 +54,7 @@
    "customers": 4,
    "start": 1797435022532,
    "cause": null,
-   "last_seen": 1797442816148,
+   "last_seen": 1797443423277,
    "cleared": null
   },
   {
@@ -96,7 +68,7 @@
    "customers": 4,
    "start": 1797433227499,
    "cause": null,
-   "last_seen": 1797442816148,
+   "last_seen": 1797443423277,
    "cleared": null
   },
   {
@@ -110,7 +82,7 @@
    "customers": 1,
    "start": 1797433085000,
    "cause": "Planned",
-   "last_seen": 1797442816148,
+   "last_seen": 1797443423277,
    "cleared": null
   },
   {
@@ -124,7 +96,7 @@
    "customers": 1,
    "start": 1797433084000,
    "cause": "Planned",
-   "last_seen": 1797442816148,
+   "last_seen": 1797443423277,
    "cleared": null
   },
   {
@@ -138,7 +110,21 @@
    "customers": 1,
    "start": 1797432433000,
    "cause": "Planned",
-   "last_seen": 1797442816148,
+   "last_seen": 1797443423277,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9567,-83.3253",
+   "utility": "Georgia Power",
+   "lat": 33.95675,
+   "lon": -83.32531,
+   "county": "Clarke",
+   "location": "Skelton Road near Athens (30605)",
+   "first_seen": 1797430821821,
+   "customers": 4,
+   "start": 1797430821821,
+   "cause": null,
+   "last_seen": 1797443423277,
    "cleared": null
   },
   {
@@ -152,7 +138,7 @@
    "customers": 1,
    "start": 1797430347652,
    "cause": "Planned",
-   "last_seen": 1797442816148,
+   "last_seen": 1797443423277,
    "cleared": null
   },
   {
@@ -166,7 +152,7 @@
    "customers": 1,
    "start": 1797428496000,
    "cause": "Planned",
-   "last_seen": 1797442816148,
+   "last_seen": 1797443423277,
    "cleared": null
   },
   {
@@ -180,8 +166,22 @@
    "customers": 4,
    "start": 1797427216821,
    "cause": null,
-   "last_seen": 1797442816148,
+   "last_seen": 1797443423277,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.9431,-83.3097",
+   "utility": "Georgia Power",
+   "lat": 33.9431,
+   "lon": -83.30973,
+   "county": "Clarke",
+   "location": "Cherokee Road near Athens (30683)",
+   "first_seen": 1797442816148,
+   "customers": 4,
+   "start": 1797442816148,
+   "cause": null,
+   "last_seen": 1797442816148,
+   "cleared": 1797443423277
   },
   {
    "key": "gapower:34.1187,-83.5849",
@@ -196,6 +196,20 @@
    "cause": null,
    "last_seen": 1797442223028,
    "cleared": 1797442816148
+  },
+  {
+   "key": "gapower:33.9327,-83.4175",
+   "utility": "Georgia Power",
+   "lat": 33.93274,
+   "lon": -83.41748,
+   "county": "Clarke",
+   "location": "Saint James Court near Athens (30606)",
+   "first_seen": 1797440425180,
+   "customers": 9,
+   "start": 1797440425180,
+   "cause": null,
+   "last_seen": 1797442816148,
+   "cleared": 1797443423277
   },
   {
    "key": "gapower:33.5646,-83.1460",
@@ -406,20 +420,6 @@
    "cause": null,
    "last_seen": 1797439221837,
    "cleared": 1797439816022
-  },
-  {
-   "key": "gapower:33.9567,-83.3253",
-   "utility": "Georgia Power",
-   "lat": 33.95675,
-   "lon": -83.32531,
-   "county": "Clarke",
-   "location": "Skelton Road near Athens (30605)",
-   "first_seen": 1797430821821,
-   "customers": 4,
-   "start": 1797430821821,
-   "cause": null,
-   "last_seen": 1797442223028,
-   "cleared": 1797442816148
   },
   {
    "key": "gapower:34.0623,-83.1246",
@@ -1318,20 +1318,6 @@
    "cleared": 1797358219098
   },
   {
-   "key": "gapower:33.9982,-83.4220",
-   "utility": "Georgia Power",
-   "lat": 33.99818,
-   "lon": -83.42199,
-   "county": "Clarke",
-   "location": "Derricotte Road near Athens (30607)",
-   "first_seen": 1797353418004,
-   "customers": 4,
-   "start": 1797353418004,
-   "cause": null,
-   "last_seen": 1797355821953,
-   "cleared": 1797356418548
-  },
-  {
    "key": "gapower:34.1300,-83.5962",
    "utility": "Georgia Power",
    "lat": 34.13005,
@@ -1428,20 +1414,6 @@
    "cause": null,
    "last_seen": 1797358816658,
    "cleared": 1797359420369
-  },
-  {
-   "key": "gapower:34.0871,-83.5596",
-   "utility": "Georgia Power",
-   "lat": 34.08712,
-   "lon": -83.55963,
-   "county": "Jackson",
-   "location": "Ramblers Inn Road near Jefferson (30549)",
-   "first_seen": 1797346218111,
-   "customers": 4,
-   "start": 1797346218111,
-   "cause": null,
-   "last_seen": 1797356418548,
-   "cleared": 1797357019014
   }
  ],
  "sources": {
@@ -1449,29 +1421,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "5 outage(s) in your counties",
-   "last_ok": 1797442816148,
+   "last_ok": 1797443423277,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797442816148,
+   "last_ok": 1797443423277,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797442816148,
+   "last_ok": 1797443423277,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "8 outage(s) in your counties",
+   "message": "7 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797442816148
+   "last_ok": 1797443423277
   }
  },
  "skipped": {
