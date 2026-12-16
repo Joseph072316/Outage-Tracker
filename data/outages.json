@@ -1,5 +1,5 @@
 {
- "checked": 1797453021804,
+ "checked": 1797453618786,
  "outages": [
   {
    "key": "jackson:609129",
@@ -11,8 +11,8 @@
    "first_seen": 1797453021804,
    "customers": 1,
    "start": 1797452485117,
-   "cause": null,
-   "last_seen": 1797453021804,
+   "cause": "Planned",
+   "last_seen": 1797453618786,
    "cleared": null
   },
   {
@@ -26,7 +26,35 @@
    "customers": 4,
    "start": 1797451815783,
    "cause": null,
-   "last_seen": 1797453021804,
+   "last_seen": 1797453618786,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-16-0140",
+   "utility": "Rayle EMC",
+   "lat": 33.60673821104205,
+   "lon": -83.28884181280112,
+   "county": "Greene",
+   "location": "Indian Woods Drive (30650)",
+   "first_seen": 1797449421450,
+   "customers": 4,
+   "start": 1797448933000,
+   "cause": null,
+   "last_seen": 1797453618786,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1521,-83.6489",
+   "utility": "Georgia Power",
+   "lat": 34.15206,
+   "lon": -83.64886,
+   "county": "Jackson",
+   "location": "US 129;GA 11 near Jefferson (30567)",
+   "first_seen": 1797436824737,
+   "customers": 4,
+   "start": 1797436824737,
+   "cause": null,
+   "last_seen": 1797453618786,
    "cleared": null
   },
   {
@@ -41,21 +69,7 @@
    "start": 1797450820000,
    "cause": "Planned",
    "last_seen": 1797453021804,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-16-0140",
-   "utility": "Rayle EMC",
-   "lat": 33.60673821104205,
-   "lon": -83.28884181280112,
-   "county": "Greene",
-   "location": "Indian Woods Drive (30650)",
-   "first_seen": 1797449421450,
-   "customers": 4,
-   "start": 1797448933000,
-   "cause": null,
-   "last_seen": 1797453021804,
-   "cleared": null
+   "cleared": 1797453618786
   },
   {
    "key": "jackson:609125",
@@ -69,35 +83,7 @@
    "start": 1797448836711,
    "cause": null,
    "last_seen": 1797453021804,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1521,-83.6489",
-   "utility": "Georgia Power",
-   "lat": 34.15206,
-   "lon": -83.64886,
-   "county": "Jackson",
-   "location": "US 129;GA 11 near Jefferson (30567)",
-   "first_seen": 1797436824737,
-   "customers": 4,
-   "start": 1797436824737,
-   "cause": null,
-   "last_seen": 1797453021804,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609079",
-   "utility": "Jackson EMC",
-   "lat": 34.01224240128192,
-   "lon": -83.28586427428033,
-   "county": "Madison",
-   "location": "Charlie Bolton Road near Hull (30646)",
-   "first_seen": 1797431432166,
-   "customers": 1,
-   "start": 1797430347652,
-   "cause": "Planned",
-   "last_seen": 1797453021804,
-   "cleared": null
+   "cleared": 1797453618786
   },
   {
    "key": "gapower:34.2908,-83.6157",
@@ -560,6 +546,20 @@
    "cause": null,
    "last_seen": 1797436824737,
    "cleared": 1797437416977
+  },
+  {
+   "key": "jackson:609079",
+   "utility": "Jackson EMC",
+   "lat": 34.01224240128192,
+   "lon": -83.28586427428033,
+   "county": "Madison",
+   "location": "Charlie Bolton Road near Hull (30646)",
+   "first_seen": 1797431432166,
+   "customers": 1,
+   "start": 1797430347652,
+   "cause": "Planned",
+   "last_seen": 1797453021804,
+   "cleared": 1797453618786
   },
   {
    "key": "gapower:33.8860,-83.1246",
@@ -1206,34 +1206,6 @@
    "cleared": 1797367816976
   },
   {
-   "key": "jackson:609024",
-   "utility": "Jackson EMC",
-   "lat": 34.12075484892528,
-   "lon": -83.73079983456665,
-   "county": "Jackson",
-   "location": "Deer Ridge Circle (30567)",
-   "first_seen": 1797364825859,
-   "customers": 1,
-   "start": 1797364298000,
-   "cause": null,
-   "last_seen": 1797366023829,
-   "cleared": 1797366622149
-  },
-  {
-   "key": "jackson:609029",
-   "utility": "Jackson EMC",
-   "lat": 34.12056892952822,
-   "lon": -83.73106932915192,
-   "county": "Jackson",
-   "location": "Deer Ridge Circle (30567)",
-   "first_seen": 1797364825859,
-   "customers": 11,
-   "start": 1797364293000,
-   "cause": null,
-   "last_seen": 1797366023829,
-   "cleared": 1797366622149
-  },
-  {
    "key": "walton:C1211360",
    "utility": "Walton EMC",
    "lat": 33.77590997907264,
@@ -1260,20 +1232,6 @@
    "cause": null,
    "last_seen": 1797381022266,
    "cleared": 1797381619408
-  },
-  {
-   "key": "gapower:33.9532,-83.5217",
-   "utility": "Georgia Power",
-   "lat": 33.95319,
-   "lon": -83.5217,
-   "county": "Clarke",
-   "location": "Falcon Court near Athens (30622)",
-   "first_seen": 1797360020024,
-   "customers": 89,
-   "start": 1797360020024,
-   "cause": null,
-   "last_seen": 1797366622149,
-   "cleared": 1797367217788
   },
   {
    "key": "gapower:33.9451,-83.4228",
@@ -1336,22 +1294,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
-   "last_ok": 1797453021804,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797453618786,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797453021804,
+   "last_ok": 1797453618786,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797453021804,
+   "last_ok": 1797453618786,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1359,11 +1317,10 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797453021804
+   "last_ok": 1797453618786
   }
  },
  "skipped": {
-  "rayle:2026-12-15-0127": 1797366622149,
   "walton:D1211385": 1797367816976,
   "walton:C1211397": 1797369016282,
   "walton:D1211405": 1797370817108,
