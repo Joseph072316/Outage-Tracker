@@ -1,5 +1,5 @@
 {
- "checked": 1797387015254,
+ "checked": 1797387619700,
  "outages": [
   {
    "key": "walton:C1211422",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1797387015254,
    "cause": null,
-   "last_seen": 1797387015254,
+   "last_seen": 1797387619700,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 6,
    "start": 1797386423821,
    "cause": "Tree burning on primary tap",
-   "last_seen": 1797387015254,
+   "last_seen": 1797387619700,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 7,
    "start": 1797384916000,
    "cause": null,
-   "last_seen": 1797387015254,
+   "last_seen": 1797387619700,
    "cleared": null
   },
   {
@@ -1122,20 +1122,6 @@
    "cleared": 1797307816569
   },
   {
-   "key": "jackson:608946",
-   "utility": "Jackson EMC",
-   "lat": 34.201880763751674,
-   "lon": -83.61495309551047,
-   "county": "Jackson",
-   "location": "County Road 383 (30567)",
-   "first_seen": 1797299417305,
-   "customers": 1,
-   "start": 1797298744424,
-   "cause": null,
-   "last_seen": 1797300024281,
-   "cleared": 1797300622980
-  },
-  {
    "key": "walton:D1211321",
    "utility": "Walton EMC",
    "lat": 33.861355822036465,
@@ -1162,20 +1148,6 @@
    "cause": null,
    "last_seen": 1797305427080,
    "cleared": 1797306017182
-  },
-  {
-   "key": "jackson:608927",
-   "utility": "Jackson EMC",
-   "lat": 34.115876188584316,
-   "lon": -83.46805159707796,
-   "county": "Jackson",
-   "location": "Brockton Road near Nicholson (30549)",
-   "first_seen": 1797281415505,
-   "customers": 1,
-   "start": 1797280872912,
-   "cause": null,
-   "last_seen": 1797300622980,
-   "cleared": 1797301216936
   }
  ],
  "sources": {
@@ -1183,21 +1155,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797387015254,
+   "last_ok": 1797387619700,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797387015254,
+   "last_ok": 1797387619700,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797387015254,
+   "last_ok": 1797387619700,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1205,7 +1177,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797387015254
+   "last_ok": 1797387619700
   }
  },
  "skipped": {
