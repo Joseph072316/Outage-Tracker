@@ -1,5 +1,5 @@
 {
- "checked": 1797448221126,
+ "checked": 1797448817122,
  "outages": [
   {
    "key": "gapower:34.2908,-83.6157",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797447622132,
    "cause": null,
-   "last_seen": 1797448221126,
+   "last_seen": 1797448817122,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1797447017724,
    "cause": null,
-   "last_seen": 1797448221126,
+   "last_seen": 1797448817122,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797443592000,
    "cause": "Planned",
-   "last_seen": 1797448221126,
+   "last_seen": 1797448817122,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 2,
    "start": 1797443453228,
    "cause": "Planned",
-   "last_seen": 1797448221126,
+   "last_seen": 1797448817122,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1797436824737,
    "cause": null,
-   "last_seen": 1797448221126,
+   "last_seen": 1797448817122,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 1,
    "start": 1797433085000,
    "cause": "Planned",
-   "last_seen": 1797448221126,
+   "last_seen": 1797448817122,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 1,
    "start": 1797433084000,
    "cause": "Planned",
-   "last_seen": 1797448221126,
+   "last_seen": 1797448817122,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 1,
    "start": 1797432433000,
    "cause": "Planned",
-   "last_seen": 1797448221126,
+   "last_seen": 1797448817122,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 1,
    "start": 1797430347652,
    "cause": "Planned",
-   "last_seen": 1797448221126,
+   "last_seen": 1797448817122,
    "cleared": null
   },
   {
@@ -1351,21 +1351,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "6 outage(s) in your counties",
-   "last_ok": 1797448221126,
+   "last_ok": 1797448817122,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797448221126,
+   "last_ok": 1797448817122,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797448221126,
+   "last_ok": 1797448817122,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1373,7 +1373,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797448221126
+   "last_ok": 1797448817122
   }
  },
  "skipped": {
