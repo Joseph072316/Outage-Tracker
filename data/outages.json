@@ -1,6 +1,20 @@
 {
- "checked": 1797426620136,
+ "checked": 1797427216821,
  "outages": [
+  {
+   "key": "gapower:34.0935,-83.7578",
+   "utility": "Georgia Power",
+   "lat": 34.09352,
+   "lon": -83.75776,
+   "county": "Jackson",
+   "location": "Towne Center Parkway near Hoschton (30517)",
+   "first_seen": 1797427216821,
+   "customers": 4,
+   "start": 1797427216821,
+   "cause": null,
+   "last_seen": 1797427216821,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-16-0134",
    "utility": "Rayle EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1797424560000,
    "cause": null,
-   "last_seen": 1797426620136,
+   "last_seen": 1797427216821,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797423616144,
    "cause": null,
-   "last_seen": 1797426620136,
+   "last_seen": 1797427216821,
    "cleared": null
   },
   {
@@ -1183,29 +1197,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797426620136,
+   "last_ok": 1797427216821,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797426620136,
+   "last_ok": 1797427216821,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797426620136,
+   "last_ok": 1797427216821,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797426620136
+   "last_ok": 1797427216821
   }
  },
  "skipped": {
