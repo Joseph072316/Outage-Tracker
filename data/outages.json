@@ -1,6 +1,20 @@
 {
- "checked": 1797459017456,
+ "checked": 1797459616910,
  "outages": [
+  {
+   "key": "gapower:33.9356,-83.3196",
+   "utility": "Georgia Power",
+   "lat": 33.93562,
+   "lon": -83.31955,
+   "county": "Clarke",
+   "location": "Woodlake Place near Athens (30605)",
+   "first_seen": 1797459616910,
+   "customers": 4,
+   "start": 1797459616910,
+   "cause": null,
+   "last_seen": 1797459616910,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-16-0141",
    "utility": "Rayle EMC",
@@ -12,21 +26,7 @@
    "customers": 2,
    "start": 1797454236000,
    "cause": null,
-   "last_seen": 1797459017456,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1521,-83.6489",
-   "utility": "Georgia Power",
-   "lat": 34.15206,
-   "lon": -83.64886,
-   "county": "Jackson",
-   "location": "US 129;GA 11 near Jefferson (30567)",
-   "first_seen": 1797436824737,
-   "customers": 4,
-   "start": 1797436824737,
-   "cause": null,
-   "last_seen": 1797459017456,
+   "last_seen": 1797459616910,
    "cleared": null
   },
   {
@@ -266,6 +266,20 @@
    "cause": null,
    "last_seen": 1797442223028,
    "cleared": 1797442816148
+  },
+  {
+   "key": "gapower:34.1521,-83.6489",
+   "utility": "Georgia Power",
+   "lat": 34.15206,
+   "lon": -83.64886,
+   "county": "Jackson",
+   "location": "US 129;GA 11 near Jefferson (30567)",
+   "first_seen": 1797436824737,
+   "customers": 4,
+   "start": 1797436824737,
+   "cause": null,
+   "last_seen": 1797459017456,
+   "cleared": 1797459616910
   },
   {
    "key": "gapower:33.9663,-83.6742",
@@ -1169,21 +1183,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797459017456,
+   "last_ok": 1797459616910,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797459017456,
+   "last_ok": 1797459616910,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797459017456,
+   "last_ok": 1797459616910,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1191,7 +1205,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797459017456
+   "last_ok": 1797459616910
   }
  },
  "skipped": {
