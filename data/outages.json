@@ -1,5 +1,5 @@
 {
- "checked": 1797381619408,
+ "checked": 1797382217934,
  "outages": [
   {
    "key": "walton:D1211415",
@@ -12,21 +12,7 @@
    "customers": 2,
    "start": 1797376816887,
    "cause": null,
-   "last_seen": 1797381619408,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609058",
-   "utility": "Jackson EMC",
-   "lat": 34.05213028880642,
-   "lon": -83.4689499123622,
-   "county": "Jackson",
-   "location": "Jefferson River Road (30607)",
-   "first_seen": 1797381022266,
-   "customers": 5,
-   "start": 1797372783000,
-   "cause": null,
-   "last_seen": 1797381619408,
+   "last_seen": 1797382217934,
    "cleared": null
   },
   {
@@ -98,6 +84,20 @@
    "cause": null,
    "last_seen": 1797378016071,
    "cleared": 1797378615993
+  },
+  {
+   "key": "jackson:609058",
+   "utility": "Jackson EMC",
+   "lat": 34.05213028880642,
+   "lon": -83.4689499123622,
+   "county": "Jackson",
+   "location": "Jefferson River Road (30607)",
+   "first_seen": 1797381022266,
+   "customers": 5,
+   "start": 1797372783000,
+   "cause": null,
+   "last_seen": 1797381619408,
+   "cleared": 1797382217934
   },
   {
    "key": "jackson:609048",
@@ -1154,22 +1154,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797381619408,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797382217934,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797381619408,
+   "last_ok": 1797382217934,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797381619408,
+   "last_ok": 1797382217934,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1177,7 +1177,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797381619408
+   "last_ok": 1797382217934
   }
  },
  "skipped": {
@@ -1203,6 +1203,7 @@
   "gapower:34.3236,-83.8137": 1797371416510,
   "gapower:33.9252,-83.7051": 1797372616015,
   "gapower:33.9950,-83.8507": 1797373822106,
-  "gapower:34.3177,-83.8382": 1797374416109
+  "gapower:34.3177,-83.8382": 1797374416109,
+  "gapower:34.3028,-83.8049": 1797382217934
  }
 }
