@@ -1,6 +1,20 @@
 {
- "checked": 1797384620866,
+ "checked": 1797385221429,
  "outages": [
+  {
+   "key": "jackson:609063",
+   "utility": "Jackson EMC",
+   "lat": 34.03424335953759,
+   "lon": -83.25976821527301,
+   "county": "Madison",
+   "location": "Morrison Lane (30628)",
+   "first_seen": 1797385221429,
+   "customers": 7,
+   "start": 1797384916000,
+   "cause": null,
+   "last_seen": 1797385221429,
+   "cleared": null
+  },
   {
    "key": "walton:C1211419",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1797383422960,
    "cause": null,
-   "last_seen": 1797384620866,
+   "last_seen": 1797385221429,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 2,
    "start": 1797376816887,
    "cause": null,
-   "last_seen": 1797384620866,
+   "last_seen": 1797385221429,
    "cleared": null
   },
   {
@@ -1136,20 +1150,6 @@
    "cleared": 1797306017182
   },
   {
-   "key": "jackson:608936",
-   "utility": "Jackson EMC",
-   "lat": 34.124911899883,
-   "lon": -83.43735616381534,
-   "county": "Jackson",
-   "location": "Cabin Creek Drive near Nicholson (30565)",
-   "first_seen": 1797291022262,
-   "customers": 3,
-   "start": 1797284466224,
-   "cause": null,
-   "last_seen": 1797297616703,
-   "cleared": 1797298223606
-  },
-  {
    "key": "jackson:608927",
    "utility": "Jackson EMC",
    "lat": 34.115876188584316,
@@ -1168,22 +1168,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797384620866,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797385221429,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797384620866,
+   "last_ok": 1797385221429,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797384620866,
+   "last_ok": 1797385221429,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1191,11 +1191,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797384620866
+   "last_ok": 1797385221429
   }
  },
  "skipped": {
-  "gapower:34.0019,-83.8403": 1797298223606,
   "gapower:34.2240,-83.8626": 1797319220951,
   "gapower:34.3002,-83.7513": 1797319819435,
   "gapower:34.0012,-83.7159": 1797331818821,
