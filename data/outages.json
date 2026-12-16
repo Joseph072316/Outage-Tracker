@@ -1,6 +1,20 @@
 {
- "checked": 1797385816619,
+ "checked": 1797386423821,
  "outages": [
+  {
+   "key": "walton:D1211421",
+   "utility": "Walton EMC",
+   "lat": 33.84800752731832,
+   "lon": -83.50265614919425,
+   "county": "Oconee",
+   "location": "Rays Church Road near North High Shoals (30621)",
+   "first_seen": 1797386423821,
+   "customers": 6,
+   "start": 1797386423821,
+   "cause": null,
+   "last_seen": 1797386423821,
+   "cleared": null
+  },
   {
    "key": "jackson:609063",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 7,
    "start": 1797384916000,
    "cause": null,
-   "last_seen": 1797385816619,
+   "last_seen": 1797386423821,
    "cleared": null
   },
   {
@@ -27,7 +41,7 @@
    "start": 1797383422960,
    "cause": null,
    "last_seen": 1797385816619,
-   "cleared": null
+   "cleared": 1797386423821
   },
   {
    "key": "walton:D1211415",
@@ -41,7 +55,7 @@
    "start": 1797376816887,
    "cause": null,
    "last_seen": 1797385816619,
-   "cleared": null
+   "cleared": 1797386423821
   },
   {
    "key": "gapower:33.6708,-83.7665",
@@ -1169,21 +1183,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797385816619,
+   "last_ok": 1797386423821,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797385816619,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797386423821,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797385816619,
+   "last_ok": 1797386423821,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1191,7 +1205,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797385816619
+   "last_ok": 1797386423821
   }
  },
  "skipped": {
