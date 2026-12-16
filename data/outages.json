@@ -1,5 +1,5 @@
 {
- "checked": 1797439221837,
+ "checked": 1797439816022,
  "outages": [
   {
    "key": "gapower:33.8505,-83.4185",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797438017850,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1797437416977,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1797436824737,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1797436824737,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1797435617173,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1797435022532,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1797435022532,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1797435022532,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 4,
    "start": 1797434417339,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 4,
    "start": 1797434417339,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -152,7 +152,7 @@
    "customers": 4,
    "start": 1797434417339,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -166,7 +166,7 @@
    "customers": 4,
    "start": 1797434417339,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -180,7 +180,7 @@
    "customers": 4,
    "start": 1797434417339,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -194,7 +194,7 @@
    "customers": 4,
    "start": 1797433227499,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -208,7 +208,7 @@
    "customers": 4,
    "start": 1797433227499,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -222,7 +222,7 @@
    "customers": 1,
    "start": 1797433085000,
    "cause": "Planned",
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -236,7 +236,7 @@
    "customers": 1,
    "start": 1797433084000,
    "cause": "Planned",
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -250,21 +250,7 @@
    "customers": 1,
    "start": 1797432433000,
    "cause": "Planned",
-   "last_seen": 1797439221837,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-16-0138",
-   "utility": "Rayle EMC",
-   "lat": 33.55463872067614,
-   "lon": -83.16667031567276,
-   "county": "Greene",
-   "location": "Martin Luther King Jr Drive near Greensboro (30642)",
-   "first_seen": 1797431432166,
-   "customers": 21,
-   "start": 1797430870000,
-   "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -278,7 +264,7 @@
    "customers": 4,
    "start": 1797430821821,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -292,7 +278,7 @@
    "customers": 4,
    "start": 1797430821821,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -306,7 +292,7 @@
    "customers": 8,
    "start": 1797430821821,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -320,7 +306,7 @@
    "customers": 1,
    "start": 1797430347652,
    "cause": "Planned",
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -334,21 +320,7 @@
    "customers": 4,
    "start": 1797430216405,
    "cause": null,
-   "last_seen": 1797439221837,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0802,-83.7429",
-   "utility": "Georgia Power",
-   "lat": 34.08021,
-   "lon": -83.74285,
-   "county": "Jackson",
-   "location": "Salt Lake Lane near Hoschton (30517)",
-   "first_seen": 1797430216405,
-   "customers": 4,
-   "start": 1797430216405,
-   "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -362,7 +334,7 @@
    "customers": 1,
    "start": 1797428496000,
    "cause": "Planned",
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -376,7 +348,7 @@
    "customers": 4,
    "start": 1797427216821,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -390,7 +362,7 @@
    "customers": 4,
    "start": 1797423616144,
    "cause": null,
-   "last_seen": 1797439221837,
+   "last_seen": 1797439816022,
    "cleared": null
   },
   {
@@ -422,6 +394,20 @@
    "cleared": 1797437416977
   },
   {
+   "key": "rayle:2026-12-16-0138",
+   "utility": "Rayle EMC",
+   "lat": 33.55463872067614,
+   "lon": -83.16667031567276,
+   "county": "Greene",
+   "location": "Martin Luther King Jr Drive near Greensboro (30642)",
+   "first_seen": 1797431432166,
+   "customers": 21,
+   "start": 1797430870000,
+   "cause": null,
+   "last_seen": 1797439221837,
+   "cleared": 1797439816022
+  },
+  {
    "key": "gapower:33.9520,-83.5304",
    "utility": "Georgia Power",
    "lat": 33.95198,
@@ -434,6 +420,20 @@
    "cause": null,
    "last_seen": 1797436824737,
    "cleared": 1797437416977
+  },
+  {
+   "key": "gapower:34.0802,-83.7429",
+   "utility": "Georgia Power",
+   "lat": 34.08021,
+   "lon": -83.74285,
+   "county": "Jackson",
+   "location": "Salt Lake Lane near Hoschton (30517)",
+   "first_seen": 1797430216405,
+   "customers": 4,
+   "start": 1797430216405,
+   "cause": null,
+   "last_seen": 1797439221837,
+   "cleared": 1797439816022
   },
   {
    "key": "gapower:34.0693,-83.5757",
@@ -1519,29 +1519,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "5 outage(s) in your counties",
-   "last_ok": 1797439221837,
+   "last_ok": 1797439816022,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797439221837,
+   "last_ok": 1797439816022,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797439221837,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797439816022,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "22 outage(s) in your counties",
+   "message": "21 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797439221837
+   "last_ok": 1797439816022
   }
  },
  "skipped": {
@@ -1596,6 +1596,8 @@
   "gapower:33.9765,-83.6924": 1797437416977,
   "gapower:34.3383,-83.1175": 1797439221837,
   "gapower:34.3217,-83.1506": 1797439221837,
-  "gapower:34.3233,-83.1471": 1797439221837
+  "gapower:34.3233,-83.1471": 1797439221837,
+  "gapower:34.3317,-83.1404": 1797439816022,
+  "gapower:34.3268,-83.8322": 1797439816022
  }
 }
