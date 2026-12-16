@@ -1,5 +1,5 @@
 {
- "checked": 1797438017850,
+ "checked": 1797438620962,
  "outages": [
   {
    "key": "gapower:33.8505,-83.4185",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797438017850,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1797437416977,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1797436824737,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1797436824737,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 11,
    "start": 1797436219212,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1797435617173,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1797435022532,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1797435022532,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 4,
    "start": 1797435022532,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 4,
    "start": 1797434417339,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -152,7 +152,7 @@
    "customers": 4,
    "start": 1797434417339,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -166,7 +166,7 @@
    "customers": 4,
    "start": 1797434417339,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -180,7 +180,7 @@
    "customers": 4,
    "start": 1797434417339,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -194,7 +194,7 @@
    "customers": 4,
    "start": 1797434417339,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -208,7 +208,7 @@
    "customers": 4,
    "start": 1797433227499,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -222,7 +222,7 @@
    "customers": 4,
    "start": 1797433227499,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -236,7 +236,7 @@
    "customers": 1,
    "start": 1797433085000,
    "cause": "Planned",
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -250,7 +250,7 @@
    "customers": 1,
    "start": 1797433084000,
    "cause": "Planned",
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -264,7 +264,7 @@
    "customers": 1,
    "start": 1797432433000,
    "cause": "Planned",
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -278,7 +278,7 @@
    "customers": 21,
    "start": 1797430870000,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -292,7 +292,7 @@
    "customers": 4,
    "start": 1797430821821,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -306,7 +306,7 @@
    "customers": 4,
    "start": 1797430821821,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -320,7 +320,7 @@
    "customers": 8,
    "start": 1797430821821,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -334,7 +334,7 @@
    "customers": 1,
    "start": 1797430347652,
    "cause": "Planned",
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -348,7 +348,7 @@
    "customers": 4,
    "start": 1797430216405,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -362,21 +362,7 @@
    "customers": 4,
    "start": 1797430216405,
    "cause": null,
-   "last_seen": 1797438017850,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9328,-83.4254",
-   "utility": "Georgia Power",
-   "lat": 33.93277,
-   "lon": -83.42541,
-   "county": "Clarke",
-   "location": "Skyline Parkway near Athens (30606)",
-   "first_seen": 1797429022724,
-   "customers": 4,
-   "start": 1797429022724,
-   "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -390,7 +376,7 @@
    "customers": 1,
    "start": 1797428496000,
    "cause": "Planned",
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -404,7 +390,7 @@
    "customers": 4,
    "start": 1797427216821,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -418,7 +404,7 @@
    "customers": 4,
    "start": 1797423616144,
    "cause": null,
-   "last_seen": 1797438017850,
+   "last_seen": 1797438620962,
    "cleared": null
   },
   {
@@ -476,6 +462,20 @@
    "cause": null,
    "last_seen": 1797435617173,
    "cleared": 1797436219212
+  },
+  {
+   "key": "gapower:33.9328,-83.4254",
+   "utility": "Georgia Power",
+   "lat": 33.93277,
+   "lon": -83.42541,
+   "county": "Clarke",
+   "location": "Skyline Parkway near Athens (30606)",
+   "first_seen": 1797429022724,
+   "customers": 4,
+   "start": 1797429022724,
+   "cause": null,
+   "last_seen": 1797438017850,
+   "cleared": 1797438620962
   },
   {
    "key": "gapower:33.6636,-83.7204",
@@ -1402,20 +1402,6 @@
    "cleared": 1797358816658
   },
   {
-   "key": "walton:C1211343",
-   "utility": "Walton EMC",
-   "lat": 33.776939216472435,
-   "lon": -83.64977480414663,
-   "county": "Walton",
-   "location": "Peters Cemetery Road (30655)",
-   "first_seen": 1797351017697,
-   "customers": 1,
-   "start": 1797351017697,
-   "cause": null,
-   "last_seen": 1797351017697,
-   "cleared": 1797351618728
-  },
-  {
    "key": "gapower:33.4682,-83.0313",
    "utility": "Georgia Power",
    "lat": 33.46818,
@@ -1561,29 +1547,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "5 outage(s) in your counties",
-   "last_ok": 1797438017850,
+   "last_ok": 1797438620962,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797438017850,
+   "last_ok": 1797438620962,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797438017850,
+   "last_ok": 1797438620962,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "24 outage(s) in your counties",
+   "message": "23 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797438017850
+   "last_ok": 1797438620962
   }
  },
  "skipped": {
