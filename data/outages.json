@@ -1,5 +1,5 @@
 {
- "checked": 1797444616288,
+ "checked": 1797445217614,
  "outages": [
   {
    "key": "jackson:609120",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1797443592000,
    "cause": "Planned",
-   "last_seen": 1797444616288,
+   "last_seen": 1797445217614,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 2,
    "start": 1797443453228,
    "cause": "Planned",
-   "last_seen": 1797444616288,
+   "last_seen": 1797445217614,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1797438017850,
    "cause": null,
-   "last_seen": 1797444616288,
+   "last_seen": 1797445217614,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1797436824737,
    "cause": null,
-   "last_seen": 1797444616288,
+   "last_seen": 1797445217614,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1797433085000,
    "cause": "Planned",
-   "last_seen": 1797444616288,
+   "last_seen": 1797445217614,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 1,
    "start": 1797433084000,
    "cause": "Planned",
-   "last_seen": 1797444616288,
+   "last_seen": 1797445217614,
    "cleared": null
   },
   {
@@ -96,21 +96,7 @@
    "customers": 1,
    "start": 1797432433000,
    "cause": "Planned",
-   "last_seen": 1797444616288,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9567,-83.3253",
-   "utility": "Georgia Power",
-   "lat": 33.95675,
-   "lon": -83.32531,
-   "county": "Clarke",
-   "location": "Skelton Road near Athens (30605)",
-   "first_seen": 1797430821821,
-   "customers": 4,
-   "start": 1797430821821,
-   "cause": null,
-   "last_seen": 1797444616288,
+   "last_seen": 1797445217614,
    "cleared": null
   },
   {
@@ -124,21 +110,7 @@
    "customers": 1,
    "start": 1797430347652,
    "cause": "Planned",
-   "last_seen": 1797444616288,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609076",
-   "utility": "Jackson EMC",
-   "lat": 34.12313458110384,
-   "lon": -83.32514760166033,
-   "county": "Madison",
-   "location": "Planter Gunnell Road (30646)",
-   "first_seen": 1797429626473,
-   "customers": 1,
-   "start": 1797428496000,
-   "cause": "Planned",
-   "last_seen": 1797444616288,
+   "last_seen": 1797445217614,
    "cleared": null
   },
   {
@@ -436,6 +408,20 @@
    "cleared": 1797439816022
   },
   {
+   "key": "gapower:33.9567,-83.3253",
+   "utility": "Georgia Power",
+   "lat": 33.95675,
+   "lon": -83.32531,
+   "county": "Clarke",
+   "location": "Skelton Road near Athens (30605)",
+   "first_seen": 1797430821821,
+   "customers": 4,
+   "start": 1797430821821,
+   "cause": null,
+   "last_seen": 1797444616288,
+   "cleared": 1797445217614
+  },
+  {
    "key": "gapower:34.0623,-83.1246",
    "utility": "Georgia Power",
    "lat": 34.06234,
@@ -588,6 +574,20 @@
    "cause": null,
    "last_seen": 1797430821821,
    "cleared": 1797431432166
+  },
+  {
+   "key": "jackson:609076",
+   "utility": "Jackson EMC",
+   "lat": 34.12313458110384,
+   "lon": -83.32514760166033,
+   "county": "Madison",
+   "location": "Planter Gunnell Road (30646)",
+   "first_seen": 1797429626473,
+   "customers": 1,
+   "start": 1797428496000,
+   "cause": "Planned",
+   "last_seen": 1797444616288,
+   "cleared": 1797445217614
   },
   {
    "key": "gapower:33.9583,-83.3821",
@@ -1318,34 +1318,6 @@
    "cleared": 1797361816877
   },
   {
-   "key": "jackson:609010",
-   "utility": "Jackson EMC",
-   "lat": 34.20918376921668,
-   "lon": -83.22079031508964,
-   "county": "Madison",
-   "location": "near Shiloh (30633)",
-   "first_seen": 1797354617413,
-   "customers": 2,
-   "start": 1797353888000,
-   "cause": null,
-   "last_seen": 1797357626662,
-   "cleared": 1797358219098
-  },
-  {
-   "key": "gapower:34.1300,-83.5962",
-   "utility": "Georgia Power",
-   "lat": 34.13005,
-   "lon": -83.59617,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1797351017697,
-   "customers": 4,
-   "start": 1797351017697,
-   "cause": null,
-   "last_seen": 1797358219098,
-   "cleared": 1797358816658
-  },
-  {
    "key": "gapower:33.4682,-83.0313",
    "utility": "Georgia Power",
    "lat": 33.46818,
@@ -1434,30 +1406,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
-   "last_ok": 1797444616288,
+   "message": "6 outage(s) in your counties",
+   "last_ok": 1797445217614,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797444616288,
+   "last_ok": 1797445217614,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797444616288,
+   "last_ok": 1797445217614,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797444616288
+   "last_ok": 1797445217614
   }
  },
  "skipped": {
