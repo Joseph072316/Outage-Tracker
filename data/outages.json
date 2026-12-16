@@ -1,6 +1,20 @@
 {
- "checked": 1797386423821,
+ "checked": 1797387015254,
  "outages": [
+  {
+   "key": "walton:C1211422",
+   "utility": "Walton EMC",
+   "lat": 33.93508152617138,
+   "lon": -83.4954442011779,
+   "county": "Clarke",
+   "location": "Marlborough Downs Road near Athens (30622)",
+   "first_seen": 1797387015254,
+   "customers": 1,
+   "start": 1797387015254,
+   "cause": null,
+   "last_seen": 1797387015254,
+   "cleared": null
+  },
   {
    "key": "walton:D1211421",
    "utility": "Walton EMC",
@@ -11,8 +25,8 @@
    "first_seen": 1797386423821,
    "customers": 6,
    "start": 1797386423821,
-   "cause": null,
-   "last_seen": 1797386423821,
+   "cause": "Tree burning on primary tap",
+   "last_seen": 1797387015254,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 7,
    "start": 1797384916000,
    "cause": null,
-   "last_seen": 1797386423821,
+   "last_seen": 1797387015254,
    "cleared": null
   },
   {
@@ -1122,20 +1136,6 @@
    "cleared": 1797300622980
   },
   {
-   "key": "rayle:2026-12-14-0118",
-   "utility": "Rayle EMC",
-   "lat": 33.98688844222441,
-   "lon": -83.10032022077922,
-   "county": "Oglethorpe",
-   "location": "Comer Road near Lexington",
-   "first_seen": 1797298815776,
-   "customers": 1,
-   "start": 1797297960000,
-   "cause": null,
-   "last_seen": 1797299417305,
-   "cleared": 1797300024281
-  },
-  {
    "key": "walton:D1211321",
    "utility": "Walton EMC",
    "lat": 33.861355822036465,
@@ -1183,21 +1183,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797386423821,
+   "last_ok": 1797387015254,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797386423821,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797387015254,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797386423821,
+   "last_ok": 1797387015254,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1205,7 +1205,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797386423821
+   "last_ok": 1797387015254
   }
  },
  "skipped": {
