@@ -1,5 +1,5 @@
 {
- "checked": 1797445217614,
+ "checked": 1797445820703,
  "outages": [
   {
    "key": "jackson:609120",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1797443592000,
    "cause": "Planned",
-   "last_seen": 1797445217614,
+   "last_seen": 1797445820703,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 2,
    "start": 1797443453228,
    "cause": "Planned",
-   "last_seen": 1797445217614,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8505,-83.4185",
-   "utility": "Georgia Power",
-   "lat": 33.85052,
-   "lon": -83.41854,
-   "county": "Oconee",
-   "location": "New High Shoals Road near Watkinsville (30644)",
-   "first_seen": 1797438017850,
-   "customers": 4,
-   "start": 1797438017850,
-   "cause": null,
-   "last_seen": 1797445217614,
+   "last_seen": 1797445820703,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 4,
    "start": 1797436824737,
    "cause": null,
-   "last_seen": 1797445217614,
+   "last_seen": 1797445820703,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 1,
    "start": 1797433085000,
    "cause": "Planned",
-   "last_seen": 1797445217614,
+   "last_seen": 1797445820703,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 1,
    "start": 1797433084000,
    "cause": "Planned",
-   "last_seen": 1797445217614,
+   "last_seen": 1797445820703,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 1,
    "start": 1797432433000,
    "cause": "Planned",
-   "last_seen": 1797445217614,
+   "last_seen": 1797445820703,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 1,
    "start": 1797430347652,
    "cause": "Planned",
-   "last_seen": 1797445217614,
+   "last_seen": 1797445820703,
    "cleared": null
   },
   {
@@ -182,6 +168,20 @@
    "cause": null,
    "last_seen": 1797440425180,
    "cleared": 1797441018331
+  },
+  {
+   "key": "gapower:33.8505,-83.4185",
+   "utility": "Georgia Power",
+   "lat": 33.85052,
+   "lon": -83.41854,
+   "county": "Oconee",
+   "location": "New High Shoals Road near Watkinsville (30644)",
+   "first_seen": 1797438017850,
+   "customers": 4,
+   "start": 1797438017850,
+   "cause": null,
+   "last_seen": 1797445217614,
+   "cleared": 1797445820703
   },
   {
    "key": "gapower:33.9423,-83.3404",
@@ -1220,20 +1220,6 @@
    "cleared": 1797370817108
   },
   {
-   "key": "gapower:34.1793,-83.7019",
-   "utility": "Georgia Power",
-   "lat": 34.17932,
-   "lon": -83.70188,
-   "county": "Jackson",
-   "location": "North Old Gainesville Highway near Pendergrass (30575)",
-   "first_seen": 1797358816658,
-   "customers": 4,
-   "start": 1797358816658,
-   "cause": null,
-   "last_seen": 1797358816658,
-   "cleared": 1797359420369
-  },
-  {
    "key": "jackson:609015",
    "utility": "Jackson EMC",
    "lat": 34.12314945421934,
@@ -1386,20 +1372,6 @@
    "cause": "Planned",
    "last_seen": 1797361816877,
    "cleared": 1797362417321
-  },
-  {
-   "key": "walton:C1211337",
-   "utility": "Walton EMC",
-   "lat": 33.71780999374216,
-   "lon": -83.7840211441726,
-   "county": "Walton",
-   "location": "ZIP 30655",
-   "first_seen": 1797346218111,
-   "customers": 1,
-   "start": 1797346218111,
-   "cause": null,
-   "last_seen": 1797358816658,
-   "cleared": 1797359420369
   }
  ],
  "sources": {
@@ -1407,29 +1379,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "6 outage(s) in your counties",
-   "last_ok": 1797445217614,
+   "last_ok": 1797445820703,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797445217614,
+   "last_ok": 1797445820703,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797445217614,
+   "last_ok": 1797445820703,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797445217614
+   "last_ok": 1797445820703
   }
  },
  "skipped": {
