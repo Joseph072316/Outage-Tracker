@@ -1,5 +1,5 @@
 {
- "checked": 1797444048781,
+ "checked": 1797444616288,
  "outages": [
   {
    "key": "jackson:609120",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1797443592000,
    "cause": "Planned",
-   "last_seen": 1797444048781,
+   "last_seen": 1797444616288,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 2,
    "start": 1797443453228,
    "cause": "Planned",
-   "last_seen": 1797444048781,
+   "last_seen": 1797444616288,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1797438017850,
    "cause": null,
-   "last_seen": 1797444048781,
+   "last_seen": 1797444616288,
    "cleared": null
   },
   {
@@ -54,21 +54,7 @@
    "customers": 4,
    "start": 1797436824737,
    "cause": null,
-   "last_seen": 1797444048781,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6054,-83.0774",
-   "utility": "Georgia Power",
-   "lat": 33.60536,
-   "lon": -83.07743,
-   "county": "Greene",
-   "location": "Siloam Union Point Road (30669)",
-   "first_seen": 1797433227499,
-   "customers": 4,
-   "start": 1797433227499,
-   "cause": null,
-   "last_seen": 1797444048781,
+   "last_seen": 1797444616288,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 1,
    "start": 1797433085000,
    "cause": "Planned",
-   "last_seen": 1797444048781,
+   "last_seen": 1797444616288,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 1,
    "start": 1797433084000,
    "cause": "Planned",
-   "last_seen": 1797444048781,
+   "last_seen": 1797444616288,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 1,
    "start": 1797432433000,
    "cause": "Planned",
-   "last_seen": 1797444048781,
+   "last_seen": 1797444616288,
    "cleared": null
   },
   {
@@ -124,7 +110,7 @@
    "customers": 4,
    "start": 1797430821821,
    "cause": null,
-   "last_seen": 1797444048781,
+   "last_seen": 1797444616288,
    "cleared": null
   },
   {
@@ -138,7 +124,7 @@
    "customers": 1,
    "start": 1797430347652,
    "cause": "Planned",
-   "last_seen": 1797444048781,
+   "last_seen": 1797444616288,
    "cleared": null
   },
   {
@@ -152,21 +138,7 @@
    "customers": 1,
    "start": 1797428496000,
    "cause": "Planned",
-   "last_seen": 1797444048781,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0935,-83.7578",
-   "utility": "Georgia Power",
-   "lat": 34.09352,
-   "lon": -83.75776,
-   "county": "Jackson",
-   "location": "Towne Center Parkway near Hoschton (30517)",
-   "first_seen": 1797427216821,
-   "customers": 4,
-   "start": 1797427216821,
-   "cause": null,
-   "last_seen": 1797444048781,
+   "last_seen": 1797444616288,
    "cleared": null
   },
   {
@@ -422,6 +394,20 @@
    "cleared": 1797440425180
   },
   {
+   "key": "gapower:33.6054,-83.0774",
+   "utility": "Georgia Power",
+   "lat": 33.60536,
+   "lon": -83.07743,
+   "county": "Greene",
+   "location": "Siloam Union Point Road (30669)",
+   "first_seen": 1797433227499,
+   "customers": 4,
+   "start": 1797433227499,
+   "cause": null,
+   "last_seen": 1797444048781,
+   "cleared": 1797444616288
+  },
+  {
    "key": "gapower:33.9425,-83.3422",
    "utility": "Georgia Power",
    "lat": 33.94251,
@@ -630,6 +616,20 @@
    "cause": null,
    "last_seen": 1797432618190,
    "cleared": 1797433227499
+  },
+  {
+   "key": "gapower:34.0935,-83.7578",
+   "utility": "Georgia Power",
+   "lat": 34.09352,
+   "lon": -83.75776,
+   "county": "Jackson",
+   "location": "Towne Center Parkway near Hoschton (30517)",
+   "first_seen": 1797427216821,
+   "customers": 4,
+   "start": 1797427216821,
+   "cause": null,
+   "last_seen": 1797444048781,
+   "cleared": 1797444616288
   },
   {
    "key": "rayle:2026-12-16-0134",
@@ -1435,29 +1435,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "7 outage(s) in your counties",
-   "last_ok": 1797444048781,
+   "last_ok": 1797444616288,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797444048781,
+   "last_ok": 1797444616288,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797444048781,
+   "last_ok": 1797444616288,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797444048781
+   "last_ok": 1797444616288
   }
  },
  "skipped": {
@@ -1514,6 +1514,8 @@
   "gapower:33.9341,-83.7244": 1797442223028,
   "gapower:33.8484,-83.9088": 1797442816148,
   "gapower:34.1879,-83.9320": 1797442816148,
-  "gapower:33.6017,-83.3582": 1797444048781
+  "gapower:33.6017,-83.3582": 1797444048781,
+  "gapower:33.9325,-83.7243": 1797444616288,
+  "gapower:33.8896,-83.9152": 1797444616288
  }
 }
