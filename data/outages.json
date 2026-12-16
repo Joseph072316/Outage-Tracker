@@ -1,5 +1,5 @@
 {
- "checked": 1797447622132,
+ "checked": 1797448221126,
  "outages": [
   {
    "key": "gapower:34.2908,-83.6157",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797447622132,
    "cause": null,
-   "last_seen": 1797447622132,
+   "last_seen": 1797448221126,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1797447017724,
    "cause": null,
-   "last_seen": 1797447622132,
+   "last_seen": 1797448221126,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797443592000,
    "cause": "Planned",
-   "last_seen": 1797447622132,
+   "last_seen": 1797448221126,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 2,
    "start": 1797443453228,
    "cause": "Planned",
-   "last_seen": 1797447622132,
+   "last_seen": 1797448221126,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1797436824737,
    "cause": null,
-   "last_seen": 1797447622132,
+   "last_seen": 1797448221126,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 1,
    "start": 1797433085000,
    "cause": "Planned",
-   "last_seen": 1797447622132,
+   "last_seen": 1797448221126,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 1,
    "start": 1797433084000,
    "cause": "Planned",
-   "last_seen": 1797447622132,
+   "last_seen": 1797448221126,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 1,
    "start": 1797432433000,
    "cause": "Planned",
-   "last_seen": 1797447622132,
+   "last_seen": 1797448221126,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 1,
    "start": 1797430347652,
    "cause": "Planned",
-   "last_seen": 1797447622132,
+   "last_seen": 1797448221126,
    "cleared": null
   },
   {
@@ -1192,20 +1192,6 @@
    "cleared": 1797381619408
   },
   {
-   "key": "walton:C1211359",
-   "utility": "Walton EMC",
-   "lat": 33.92456679288534,
-   "lon": -83.48600986378909,
-   "county": "Oconee",
-   "location": "Orchard Circle (30622)",
-   "first_seen": 1797360619005,
-   "customers": 1,
-   "start": 1797360619005,
-   "cause": null,
-   "last_seen": 1797360619005,
-   "cleared": 1797361224249
-  },
-  {
    "key": "gapower:33.9532,-83.5217",
    "utility": "Georgia Power",
    "lat": 33.95319,
@@ -1262,20 +1248,6 @@
    "cleared": 1797363022216
   },
   {
-   "key": "gapower:34.1253,-83.5790",
-   "utility": "Georgia Power",
-   "lat": 34.12531,
-   "lon": -83.57895,
-   "county": "Jackson",
-   "location": "Dickson Drive near Jefferson (30549)",
-   "first_seen": 1797356418548,
-   "customers": 4,
-   "start": 1797356418548,
-   "cause": null,
-   "last_seen": 1797360619005,
-   "cleared": 1797361224249
-  },
-  {
    "key": "rayle:2026-12-15-0126",
    "utility": "Rayle EMC",
    "lat": 33.92770070623045,
@@ -1302,20 +1274,6 @@
    "cause": null,
    "last_seen": 1797363617570,
    "cleared": 1797364216683
-  },
-  {
-   "key": "gapower:34.0397,-83.2152",
-   "utility": "Georgia Power",
-   "lat": 34.03975,
-   "lon": -83.21517,
-   "county": "Madison",
-   "location": "North Third Street near Colbert (30628)",
-   "first_seen": 1797354617413,
-   "customers": 4,
-   "start": 1797354617413,
-   "cause": null,
-   "last_seen": 1797361224249,
-   "cleared": 1797361816877
   },
   {
    "key": "gapower:33.4682,-83.0313",
@@ -1393,21 +1351,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "6 outage(s) in your counties",
-   "last_ok": 1797447622132,
+   "last_ok": 1797448221126,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797447622132,
+   "last_ok": 1797448221126,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797447622132,
+   "last_ok": 1797448221126,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1415,7 +1373,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797447622132
+   "last_ok": 1797448221126
   }
  },
  "skipped": {
@@ -1474,6 +1432,8 @@
   "gapower:34.1879,-83.9320": 1797442816148,
   "gapower:33.6017,-83.3582": 1797444048781,
   "gapower:33.9325,-83.7243": 1797444616288,
-  "gapower:33.8896,-83.9152": 1797444616288
+  "gapower:33.8896,-83.9152": 1797444616288,
+  "gapower:34.2752,-83.7772": 1797448221126,
+  "gapower:34.2606,-83.5755": 1797448221126
  }
 }
