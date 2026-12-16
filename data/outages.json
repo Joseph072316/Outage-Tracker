@@ -1,6 +1,34 @@
 {
- "checked": 1797443423277,
+ "checked": 1797444048781,
  "outages": [
+  {
+   "key": "jackson:609120",
+   "utility": "Jackson EMC",
+   "lat": 34.20394617432775,
+   "lon": -83.19708377473843,
+   "county": "Madison",
+   "location": "Hoyt Fowler Road (30633)",
+   "first_seen": 1797444048781,
+   "customers": 1,
+   "start": 1797443592000,
+   "cause": "Planned",
+   "last_seen": 1797444048781,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609119",
+   "utility": "Jackson EMC",
+   "lat": 34.20372329073015,
+   "lon": -83.19621240891271,
+   "county": "Madison",
+   "location": "US 29;GA 8 near Bond (30633)",
+   "first_seen": 1797444048781,
+   "customers": 2,
+   "start": 1797443453228,
+   "cause": "Planned",
+   "last_seen": 1797444048781,
+   "cleared": null
+  },
   {
    "key": "gapower:33.8505,-83.4185",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 4,
    "start": 1797438017850,
    "cause": null,
-   "last_seen": 1797443423277,
+   "last_seen": 1797444048781,
    "cleared": null
   },
   {
@@ -26,35 +54,7 @@
    "customers": 4,
    "start": 1797436824737,
    "cause": null,
-   "last_seen": 1797443423277,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8831,-83.2823",
-   "utility": "Georgia Power",
-   "lat": 33.88311,
-   "lon": -83.28226,
-   "county": "Clarke",
-   "location": "Morton Farm Lane near Athens (30605)",
-   "first_seen": 1797435022532,
-   "customers": 4,
-   "start": 1797435022532,
-   "cause": null,
-   "last_seen": 1797443423277,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9203,-83.3215",
-   "utility": "Georgia Power",
-   "lat": 33.92034,
-   "lon": -83.3215,
-   "county": "Clarke",
-   "location": "Sandstone Drive near Athens (30605)",
-   "first_seen": 1797435022532,
-   "customers": 4,
-   "start": 1797435022532,
-   "cause": null,
-   "last_seen": 1797443423277,
+   "last_seen": 1797444048781,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1797433227499,
    "cause": null,
-   "last_seen": 1797443423277,
+   "last_seen": 1797444048781,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 1,
    "start": 1797433085000,
    "cause": "Planned",
-   "last_seen": 1797443423277,
+   "last_seen": 1797444048781,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 1,
    "start": 1797433084000,
    "cause": "Planned",
-   "last_seen": 1797443423277,
+   "last_seen": 1797444048781,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 1,
    "start": 1797432433000,
    "cause": "Planned",
-   "last_seen": 1797443423277,
+   "last_seen": 1797444048781,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 4,
    "start": 1797430821821,
    "cause": null,
-   "last_seen": 1797443423277,
+   "last_seen": 1797444048781,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 1,
    "start": 1797430347652,
    "cause": "Planned",
-   "last_seen": 1797443423277,
+   "last_seen": 1797444048781,
    "cleared": null
   },
   {
@@ -152,7 +152,7 @@
    "customers": 1,
    "start": 1797428496000,
    "cause": "Planned",
-   "last_seen": 1797443423277,
+   "last_seen": 1797444048781,
    "cleared": null
   },
   {
@@ -166,7 +166,7 @@
    "customers": 4,
    "start": 1797427216821,
    "cause": null,
-   "last_seen": 1797443423277,
+   "last_seen": 1797444048781,
    "cleared": null
   },
   {
@@ -308,6 +308,34 @@
    "cause": null,
    "last_seen": 1797436824737,
    "cleared": 1797437416977
+  },
+  {
+   "key": "gapower:33.8831,-83.2823",
+   "utility": "Georgia Power",
+   "lat": 33.88311,
+   "lon": -83.28226,
+   "county": "Clarke",
+   "location": "Morton Farm Lane near Athens (30605)",
+   "first_seen": 1797435022532,
+   "customers": 4,
+   "start": 1797435022532,
+   "cause": null,
+   "last_seen": 1797443423277,
+   "cleared": 1797444048781
+  },
+  {
+   "key": "gapower:33.9203,-83.3215",
+   "utility": "Georgia Power",
+   "lat": 33.92034,
+   "lon": -83.3215,
+   "county": "Clarke",
+   "location": "Sandstone Drive near Athens (30605)",
+   "first_seen": 1797435022532,
+   "customers": 4,
+   "start": 1797435022532,
+   "cause": null,
+   "last_seen": 1797443423277,
+   "cleared": 1797444048781
   },
   {
    "key": "gapower:34.1186,-83.5809",
@@ -1290,20 +1318,6 @@
    "cleared": 1797361816877
   },
   {
-   "key": "walton:D1211351",
-   "utility": "Walton EMC",
-   "lat": 33.85646085557938,
-   "lon": -83.30912583085383,
-   "county": "Clarke",
-   "location": "Barnett Shoals Road near Athens (30605)",
-   "first_seen": 1797354617413,
-   "customers": 33,
-   "start": 1797354617413,
-   "cause": null,
-   "last_seen": 1797357019014,
-   "cleared": 1797357626662
-  },
-  {
    "key": "jackson:609010",
    "utility": "Jackson EMC",
    "lat": 34.20918376921668,
@@ -1420,30 +1434,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
-   "last_ok": 1797443423277,
+   "message": "7 outage(s) in your counties",
+   "last_ok": 1797444048781,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797443423277,
+   "last_ok": 1797444048781,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797443423277,
+   "last_ok": 1797444048781,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797443423277
+   "last_ok": 1797444048781
   }
  },
  "skipped": {
@@ -1499,6 +1513,7 @@
   "gapower:34.3339,-83.1328": 1797441018331,
   "gapower:33.9341,-83.7244": 1797442223028,
   "gapower:33.8484,-83.9088": 1797442816148,
-  "gapower:34.1879,-83.9320": 1797442816148
+  "gapower:34.1879,-83.9320": 1797442816148,
+  "gapower:33.6017,-83.3582": 1797444048781
  }
 }
