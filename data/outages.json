@@ -1,5 +1,5 @@
 {
- "checked": 1797380416683,
+ "checked": 1797381022266,
  "outages": [
   {
    "key": "walton:D1211415",
@@ -12,21 +12,21 @@
    "customers": 2,
    "start": 1797376816887,
    "cause": null,
-   "last_seen": 1797380416683,
+   "last_seen": 1797381022266,
    "cleared": null
   },
   {
-   "key": "jackson:609048",
+   "key": "jackson:609058",
    "utility": "Jackson EMC",
-   "lat": 34.052413114647415,
-   "lon": -83.46903974389063,
+   "lat": 34.05213028880642,
+   "lon": -83.4689499123622,
    "county": "Jackson",
    "location": "Jefferson River Road (30607)",
-   "first_seen": 1797374416109,
-   "customers": 1,
+   "first_seen": 1797381022266,
+   "customers": 5,
    "start": 1797372783000,
    "cause": null,
-   "last_seen": 1797380416683,
+   "last_seen": 1797381022266,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1797363022216,
    "cause": null,
-   "last_seen": 1797380416683,
+   "last_seen": 1797381022266,
    "cleared": null
   },
   {
@@ -112,6 +112,20 @@
    "cause": null,
    "last_seen": 1797378016071,
    "cleared": 1797378615993
+  },
+  {
+   "key": "jackson:609048",
+   "utility": "Jackson EMC",
+   "lat": 34.052413114647415,
+   "lon": -83.46903974389063,
+   "county": "Jackson",
+   "location": "Jefferson River Road (30607)",
+   "first_seen": 1797374416109,
+   "customers": 1,
+   "start": 1797372783000,
+   "cause": null,
+   "last_seen": 1797380416683,
+   "cleared": 1797381022266
   },
   {
    "key": "jackson:609047",
@@ -1141,21 +1155,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797380416683,
+   "last_ok": 1797381022266,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797380416683,
+   "last_ok": 1797381022266,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797380416683,
+   "last_ok": 1797381022266,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1163,7 +1177,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797380416683
+   "last_ok": 1797381022266
   }
  },
  "skipped": {
