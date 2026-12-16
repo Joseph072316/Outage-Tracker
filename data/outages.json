@@ -1,6 +1,34 @@
 {
- "checked": 1797435022532,
+ "checked": 1797435617173,
  "outages": [
+  {
+   "key": "gapower:34.1186,-83.5816",
+   "utility": "Georgia Power",
+   "lat": 34.11864,
+   "lon": -83.58156,
+   "county": "Jackson",
+   "location": "Mahaffey Circle near Jefferson (30549)",
+   "first_seen": 1797435617173,
+   "customers": 4,
+   "start": 1797435617173,
+   "cause": null,
+   "last_seen": 1797435617173,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1268,-83.5894",
+   "utility": "Georgia Power",
+   "lat": 34.12679,
+   "lon": -83.58943,
+   "county": "Jackson",
+   "location": "Mill Road near Jefferson (30549)",
+   "first_seen": 1797435617173,
+   "customers": 11,
+   "start": 1797435617173,
+   "cause": null,
+   "last_seen": 1797435617173,
+   "cleared": null
+  },
   {
    "key": "gapower:33.8831,-83.2823",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 4,
    "start": 1797435022532,
    "cause": null,
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 4,
    "start": 1797435022532,
    "cause": null,
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -40,7 +68,7 @@
    "customers": 4,
    "start": 1797435022532,
    "cause": null,
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -54,7 +82,7 @@
    "customers": 4,
    "start": 1797434417339,
    "cause": null,
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -68,7 +96,7 @@
    "customers": 4,
    "start": 1797434417339,
    "cause": null,
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -82,7 +110,7 @@
    "customers": 4,
    "start": 1797434417339,
    "cause": null,
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -96,7 +124,7 @@
    "customers": 4,
    "start": 1797434417339,
    "cause": null,
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -110,7 +138,7 @@
    "customers": 4,
    "start": 1797434417339,
    "cause": null,
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -124,7 +152,7 @@
    "customers": 4,
    "start": 1797433227499,
    "cause": null,
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -138,7 +166,7 @@
    "customers": 4,
    "start": 1797433227499,
    "cause": null,
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -152,7 +180,7 @@
    "customers": 1,
    "start": 1797433085000,
    "cause": "Planned",
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -166,7 +194,7 @@
    "customers": 1,
    "start": 1797433084000,
    "cause": "Planned",
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -180,7 +208,7 @@
    "customers": 1,
    "start": 1797432433000,
    "cause": "Planned",
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -194,7 +222,7 @@
    "customers": 21,
    "start": 1797430870000,
    "cause": null,
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -208,7 +236,7 @@
    "customers": 4,
    "start": 1797430821821,
    "cause": null,
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -222,7 +250,7 @@
    "customers": 4,
    "start": 1797430821821,
    "cause": null,
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -236,7 +264,7 @@
    "customers": 4,
    "start": 1797430821821,
    "cause": null,
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -250,7 +278,7 @@
    "customers": 8,
    "start": 1797430821821,
    "cause": null,
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -264,7 +292,7 @@
    "customers": 1,
    "start": 1797430347652,
    "cause": "Planned",
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -278,7 +306,105 @@
    "customers": 4,
    "start": 1797430216405,
    "cause": null,
-   "last_seen": 1797435022532,
+   "last_seen": 1797435617173,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.0802,-83.7429",
+   "utility": "Georgia Power",
+   "lat": 34.08021,
+   "lon": -83.74285,
+   "county": "Jackson",
+   "location": "Salt Lake Lane near Hoschton (30517)",
+   "first_seen": 1797430216405,
+   "customers": 4,
+   "start": 1797430216405,
+   "cause": null,
+   "last_seen": 1797435617173,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9659,-83.3969",
+   "utility": "Georgia Power",
+   "lat": 33.96594,
+   "lon": -83.39687,
+   "county": "Clarke",
+   "location": "Hiawassee Avenue near Athens (30601)",
+   "first_seen": 1797429626473,
+   "customers": 4,
+   "start": 1797429626473,
+   "cause": null,
+   "last_seen": 1797435617173,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6636,-83.7204",
+   "utility": "Georgia Power",
+   "lat": 33.6636,
+   "lon": -83.72038,
+   "county": "Unknown",
+   "location": null,
+   "first_seen": 1797429022724,
+   "customers": 4,
+   "start": 1797429022724,
+   "cause": null,
+   "last_seen": 1797435617173,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9328,-83.4254",
+   "utility": "Georgia Power",
+   "lat": 33.93277,
+   "lon": -83.42541,
+   "county": "Clarke",
+   "location": "Skyline Parkway near Athens (30606)",
+   "first_seen": 1797429022724,
+   "customers": 4,
+   "start": 1797429022724,
+   "cause": null,
+   "last_seen": 1797435617173,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609076",
+   "utility": "Jackson EMC",
+   "lat": 34.12313458110384,
+   "lon": -83.32514760166033,
+   "county": "Madison",
+   "location": "Planter Gunnell Road (30646)",
+   "first_seen": 1797429626473,
+   "customers": 1,
+   "start": 1797428496000,
+   "cause": "Planned",
+   "last_seen": 1797435617173,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.0935,-83.7578",
+   "utility": "Georgia Power",
+   "lat": 34.09352,
+   "lon": -83.75776,
+   "county": "Jackson",
+   "location": "Towne Center Parkway near Hoschton (30517)",
+   "first_seen": 1797427216821,
+   "customers": 4,
+   "start": 1797427216821,
+   "cause": null,
+   "last_seen": 1797435617173,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9221,-83.3414",
+   "utility": "Georgia Power",
+   "lat": 33.92207,
+   "lon": -83.34143,
+   "county": "Clarke",
+   "location": "Barnett Shoals Road near Athens (30605)",
+   "first_seen": 1797423616144,
+   "customers": 4,
+   "start": 1797423616144,
+   "cause": null,
+   "last_seen": 1797435617173,
    "cleared": null
   },
   {
@@ -293,119 +419,7 @@
    "start": 1797430216405,
    "cause": null,
    "last_seen": 1797435022532,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0802,-83.7429",
-   "utility": "Georgia Power",
-   "lat": 34.08021,
-   "lon": -83.74285,
-   "county": "Jackson",
-   "location": "Salt Lake Lane near Hoschton (30517)",
-   "first_seen": 1797430216405,
-   "customers": 4,
-   "start": 1797430216405,
-   "cause": null,
-   "last_seen": 1797435022532,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9659,-83.3969",
-   "utility": "Georgia Power",
-   "lat": 33.96594,
-   "lon": -83.39687,
-   "county": "Clarke",
-   "location": "Hiawassee Avenue near Athens (30601)",
-   "first_seen": 1797429626473,
-   "customers": 4,
-   "start": 1797429626473,
-   "cause": null,
-   "last_seen": 1797435022532,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6636,-83.7204",
-   "utility": "Georgia Power",
-   "lat": 33.6636,
-   "lon": -83.72038,
-   "county": "Unknown",
-   "location": null,
-   "first_seen": 1797429022724,
-   "customers": 4,
-   "start": 1797429022724,
-   "cause": null,
-   "last_seen": 1797435022532,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9328,-83.4254",
-   "utility": "Georgia Power",
-   "lat": 33.93277,
-   "lon": -83.42541,
-   "county": "Clarke",
-   "location": "Skyline Parkway near Athens (30606)",
-   "first_seen": 1797429022724,
-   "customers": 4,
-   "start": 1797429022724,
-   "cause": null,
-   "last_seen": 1797435022532,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609076",
-   "utility": "Jackson EMC",
-   "lat": 34.12313458110384,
-   "lon": -83.32514760166033,
-   "county": "Madison",
-   "location": "Planter Gunnell Road (30646)",
-   "first_seen": 1797429626473,
-   "customers": 1,
-   "start": 1797428496000,
-   "cause": "Planned",
-   "last_seen": 1797435022532,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0935,-83.7578",
-   "utility": "Georgia Power",
-   "lat": 34.09352,
-   "lon": -83.75776,
-   "county": "Jackson",
-   "location": "Towne Center Parkway near Hoschton (30517)",
-   "first_seen": 1797427216821,
-   "customers": 4,
-   "start": 1797427216821,
-   "cause": null,
-   "last_seen": 1797435022532,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-16-0134",
-   "utility": "Rayle EMC",
-   "lat": 33.4971428899518,
-   "lon": -83.10643934479198,
-   "county": "Greene",
-   "location": "Syrup Mill Crossing near Siloam (30665)",
-   "first_seen": 1797425418232,
-   "customers": 1,
-   "start": 1797424560000,
-   "cause": null,
-   "last_seen": 1797435022532,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9221,-83.3414",
-   "utility": "Georgia Power",
-   "lat": 33.92207,
-   "lon": -83.34143,
-   "county": "Clarke",
-   "location": "Barnett Shoals Road near Athens (30605)",
-   "first_seen": 1797423616144,
-   "customers": 4,
-   "start": 1797423616144,
-   "cause": null,
-   "last_seen": 1797435022532,
-   "cleared": null
+   "cleared": 1797435617173
   },
   {
    "key": "gapower:33.9846,-83.3605",
@@ -462,6 +476,20 @@
    "cause": null,
    "last_seen": 1797432618190,
    "cleared": 1797433227499
+  },
+  {
+   "key": "rayle:2026-12-16-0134",
+   "utility": "Rayle EMC",
+   "lat": 33.4971428899518,
+   "lon": -83.10643934479198,
+   "county": "Greene",
+   "location": "Syrup Mill Crossing near Siloam (30665)",
+   "first_seen": 1797425418232,
+   "customers": 1,
+   "start": 1797424560000,
+   "cause": null,
+   "last_seen": 1797435022532,
+   "cleared": 1797435617173
   },
   {
    "key": "rayle:2026-12-16-0133",
@@ -1416,34 +1444,6 @@
    "cleared": 1797362417321
   },
   {
-   "key": "gapower:34.1256,-83.5790",
-   "utility": "Georgia Power",
-   "lat": 34.12563,
-   "lon": -83.57903,
-   "county": "Jackson",
-   "location": "Dickson Drive near Jefferson (30549)",
-   "first_seen": 1797348625903,
-   "customers": 5,
-   "start": 1797348625903,
-   "cause": null,
-   "last_seen": 1797348625903,
-   "cleared": 1797349217008
-  },
-  {
-   "key": "gapower:34.1308,-83.5980",
-   "utility": "Georgia Power",
-   "lat": 34.13082,
-   "lon": -83.59804,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1797348625903,
-   "customers": 28,
-   "start": 1797348625903,
-   "cause": null,
-   "last_seen": 1797348625903,
-   "cleared": 1797349217008
-  },
-  {
    "key": "gapower:34.0714,-83.7513",
    "utility": "Georgia Power",
    "lat": 34.07141,
@@ -1512,62 +1512,6 @@
    "cause": null,
    "last_seen": 1797354029835,
    "cleared": 1797354617413
-  },
-  {
-   "key": "gapower:34.1299,-83.5938",
-   "utility": "Georgia Power",
-   "lat": 34.12993,
-   "lon": -83.59381,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1797345021466,
-   "customers": 4,
-   "start": 1797345021466,
-   "cause": null,
-   "last_seen": 1797348020365,
-   "cleared": 1797348625903
-  },
-  {
-   "key": "gapower:34.1300,-83.5966",
-   "utility": "Georgia Power",
-   "lat": 34.13005,
-   "lon": -83.59656,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1797344421128,
-   "customers": 7,
-   "start": 1797344421128,
-   "cause": null,
-   "last_seen": 1797348625903,
-   "cleared": 1797349217008
-  },
-  {
-   "key": "jackson:608977",
-   "utility": "Jackson EMC",
-   "lat": 34.10413947791294,
-   "lon": -83.05901271555004,
-   "county": "Madison",
-   "location": "Osley Mill Road near Newtown (30629)",
-   "first_seen": 1797344421128,
-   "customers": 1,
-   "start": 1797344045000,
-   "cause": "Planned",
-   "last_seen": 1797348020365,
-   "cleared": 1797348625903
-  },
-  {
-   "key": "gapower:33.9139,-83.3461",
-   "utility": "Georgia Power",
-   "lat": 33.91392,
-   "lon": -83.3461,
-   "county": "Clarke",
-   "location": "Barnett Shoals Road near Athens (30605)",
-   "first_seen": 1797340818187,
-   "customers": 4,
-   "start": 1797340818187,
-   "cause": null,
-   "last_seen": 1797348625903,
-   "cleared": 1797349217008
   }
  ],
  "sources": {
@@ -1575,34 +1519,32 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "5 outage(s) in your counties",
-   "last_ok": 1797435022532,
+   "last_ok": 1797435617173,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797435022532,
+   "last_ok": 1797435617173,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797435022532,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797435617173,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "22 outage(s) in your counties",
+   "message": "23 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797435022532
+   "last_ok": 1797435617173
   }
  },
  "skipped": {
-  "gapower:34.2642,-83.5704": 1797349217008,
-  "gapower:34.3253,-83.8314": 1797349217008,
   "gapower:34.2838,-83.8555": 1797354617413,
   "gapower:34.2832,-83.8553": 1797354617413,
   "rayle:2026-12-15-0122": 1797355216214,
