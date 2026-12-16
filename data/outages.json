@@ -1,5 +1,5 @@
 {
- "checked": 1797462934652,
+ "checked": 1797463215308,
  "outages": [
   {
    "key": "rayle:2026-12-16-0141",
@@ -12,21 +12,7 @@
    "customers": 2,
    "start": 1797454236000,
    "cause": null,
-   "last_seen": 1797462934652,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9321,-83.4170",
-   "utility": "Georgia Power",
-   "lat": 33.9321,
-   "lon": -83.41697,
-   "county": "Clarke",
-   "location": "Saint James Drive near Athens (30606)",
-   "first_seen": 1797434417339,
-   "customers": 4,
-   "start": 1797434417339,
-   "cause": null,
-   "last_seen": 1797462934652,
+   "last_seen": 1797463215308,
    "cleared": null
   },
   {
@@ -392,6 +378,20 @@
    "cause": null,
    "last_seen": 1797439816022,
    "cleared": 1797440425180
+  },
+  {
+   "key": "gapower:33.9321,-83.4170",
+   "utility": "Georgia Power",
+   "lat": 33.9321,
+   "lon": -83.41697,
+   "county": "Clarke",
+   "location": "Saint James Drive near Athens (30606)",
+   "first_seen": 1797434417339,
+   "customers": 4,
+   "start": 1797434417339,
+   "cause": null,
+   "last_seen": 1797462934652,
+   "cleared": 1797463215308
   },
   {
    "key": "gapower:33.5645,-83.1458",
@@ -1085,29 +1085,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797462934652,
+   "last_ok": 1797463215308,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797462934652,
+   "last_ok": 1797463215308,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797462934652,
+   "last_ok": 1797463215308,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797462934652
+   "last_ok": 1797463215308
   }
  },
  "skipped": {
