@@ -1,6 +1,20 @@
 {
- "checked": 1797424816413,
+ "checked": 1797425418232,
  "outages": [
+  {
+   "key": "rayle:2026-12-16-0134",
+   "utility": "Rayle EMC",
+   "lat": 33.4971428899518,
+   "lon": -83.10643934479198,
+   "county": "Greene",
+   "location": "Syrup Mill Crossing near Siloam (30665)",
+   "first_seen": 1797425418232,
+   "customers": 1,
+   "start": 1797424560000,
+   "cause": null,
+   "last_seen": 1797425418232,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-16-0133",
    "utility": "Rayle EMC",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1797424260000,
    "cause": null,
-   "last_seen": 1797424816413,
+   "last_seen": 1797425418232,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797423616144,
    "cause": null,
-   "last_seen": 1797424816413,
+   "last_seen": 1797425418232,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1797422784151,
    "cause": null,
-   "last_seen": 1797424816413,
+   "last_seen": 1797425418232,
    "cleared": null
   },
   {
@@ -1169,21 +1183,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797424816413,
+   "last_ok": 1797425418232,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797424816413,
+   "last_ok": 1797425418232,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797424816413,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797425418232,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1191,7 +1205,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797424816413
+   "last_ok": 1797425418232
   }
  },
  "skipped": {
