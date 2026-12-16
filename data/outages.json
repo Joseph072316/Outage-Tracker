@@ -1,6 +1,20 @@
 {
- "checked": 1797393623859,
+ "checked": 1797394219391,
  "outages": [
+  {
+   "key": "jackson:609063",
+   "utility": "Jackson EMC",
+   "lat": 34.03424335953759,
+   "lon": -83.25976821527301,
+   "county": "Madison",
+   "location": "Morrison Lane (30628)",
+   "first_seen": 1797385221429,
+   "customers": 7,
+   "start": 1797384916000,
+   "cause": null,
+   "last_seen": 1797394219391,
+   "cleared": null
+  },
   {
    "key": "walton:C1211422",
    "utility": "Walton EMC",
@@ -13,21 +27,7 @@
    "start": 1797387015254,
    "cause": null,
    "last_seen": 1797393623859,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609063",
-   "utility": "Jackson EMC",
-   "lat": 34.03424335953759,
-   "lon": -83.25976821527301,
-   "county": "Madison",
-   "location": "Morrison Lane (30628)",
-   "first_seen": 1797385221429,
-   "customers": 7,
-   "start": 1797384916000,
-   "cause": null,
-   "last_seen": 1797393623859,
-   "cleared": null
+   "cleared": 1797394219391
   },
   {
    "key": "walton:D1211421",
@@ -1078,20 +1078,6 @@
    "cause": null,
    "last_seen": 1797310837754,
    "cleared": 1797311417028
-  },
-  {
-   "key": "walton:C1211326",
-   "utility": "Walton EMC",
-   "lat": 33.70980255413149,
-   "lon": -83.84107815620841,
-   "county": "Walton",
-   "location": "Red Oak Bend (30053)",
-   "first_seen": 1797303016489,
-   "customers": 1,
-   "start": 1797303016489,
-   "cause": null,
-   "last_seen": 1797307225037,
-   "cleared": 1797307816569
   }
  ],
  "sources": {
@@ -1099,21 +1085,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797393623859,
+   "last_ok": 1797394219391,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797393623859,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797394219391,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797393623859,
+   "last_ok": 1797394219391,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1121,7 +1107,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797393623859
+   "last_ok": 1797394219391
   }
  },
  "skipped": {
