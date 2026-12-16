@@ -1,6 +1,20 @@
 {
- "checked": 1797446422871,
+ "checked": 1797447017724,
  "outages": [
+  {
+   "key": "gapower:33.8215,-83.4639",
+   "utility": "Georgia Power",
+   "lat": 33.82151,
+   "lon": -83.46388,
+   "county": "Oconee",
+   "location": "GA 186 near North High Shoals (30621)",
+   "first_seen": 1797447017724,
+   "customers": 4,
+   "start": 1797447017724,
+   "cause": null,
+   "last_seen": 1797447017724,
+   "cleared": null
+  },
   {
    "key": "jackson:609120",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1797443592000,
    "cause": "Planned",
-   "last_seen": 1797446422871,
+   "last_seen": 1797447017724,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 2,
    "start": 1797443453228,
    "cause": "Planned",
-   "last_seen": 1797446422871,
+   "last_seen": 1797447017724,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1797436824737,
    "cause": null,
-   "last_seen": 1797446422871,
+   "last_seen": 1797447017724,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1797433085000,
    "cause": "Planned",
-   "last_seen": 1797446422871,
+   "last_seen": 1797447017724,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 1,
    "start": 1797433084000,
    "cause": "Planned",
-   "last_seen": 1797446422871,
+   "last_seen": 1797447017724,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 1,
    "start": 1797432433000,
    "cause": "Planned",
-   "last_seen": 1797446422871,
+   "last_seen": 1797447017724,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 1,
    "start": 1797430347652,
    "cause": "Planned",
-   "last_seen": 1797446422871,
+   "last_seen": 1797447017724,
    "cleared": null
   },
   {
@@ -1365,29 +1379,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "6 outage(s) in your counties",
-   "last_ok": 1797446422871,
+   "last_ok": 1797447017724,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797446422871,
+   "last_ok": 1797447017724,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797446422871,
+   "last_ok": 1797447017724,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797446422871
+   "last_ok": 1797447017724
   }
  },
  "skipped": {
