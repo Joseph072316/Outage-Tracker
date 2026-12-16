@@ -1,5 +1,5 @@
 {
- "checked": 1797387619700,
+ "checked": 1797388225832,
  "outages": [
   {
    "key": "walton:C1211422",
@@ -12,7 +12,21 @@
    "customers": 1,
    "start": 1797387015254,
    "cause": null,
-   "last_seen": 1797387619700,
+   "last_seen": 1797388225832,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609063",
+   "utility": "Jackson EMC",
+   "lat": 34.03424335953759,
+   "lon": -83.25976821527301,
+   "county": "Madison",
+   "location": "Morrison Lane (30628)",
+   "first_seen": 1797385221429,
+   "customers": 7,
+   "start": 1797384916000,
+   "cause": null,
+   "last_seen": 1797388225832,
    "cleared": null
   },
   {
@@ -27,21 +41,7 @@
    "start": 1797386423821,
    "cause": "Tree burning on primary tap",
    "last_seen": 1797387619700,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609063",
-   "utility": "Jackson EMC",
-   "lat": 34.03424335953759,
-   "lon": -83.25976821527301,
-   "county": "Madison",
-   "location": "Morrison Lane (30628)",
-   "first_seen": 1797385221429,
-   "customers": 7,
-   "start": 1797384916000,
-   "cause": null,
-   "last_seen": 1797387619700,
-   "cleared": null
+   "cleared": 1797388225832
   },
   {
    "key": "walton:C1211419",
@@ -1155,21 +1155,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797387619700,
+   "last_ok": 1797388225832,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797387619700,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797388225832,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797387619700,
+   "last_ok": 1797388225832,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1177,7 +1177,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797387619700
+   "last_ok": 1797388225832
   }
  },
  "skipped": {
