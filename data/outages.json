@@ -1,6 +1,20 @@
 {
- "checked": 1797398416830,
+ "checked": 1797399020106,
  "outages": [
+  {
+   "key": "walton:C1211426",
+   "utility": "Walton EMC",
+   "lat": 33.86668643450021,
+   "lon": -83.70970343395933,
+   "county": "Walton",
+   "location": "John Stowe Road near Campton (30656)",
+   "first_seen": 1797399020106,
+   "customers": 1,
+   "start": 1797399020106,
+   "cause": null,
+   "last_seen": 1797399020106,
+   "cleared": null
+  },
   {
    "key": "gapower:33.5827,-83.1867",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 5,
    "start": 1797396016373,
    "cause": null,
-   "last_seen": 1797398416830,
+   "last_seen": 1797399020106,
    "cleared": null
   },
   {
@@ -1085,21 +1099,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797398416830,
+   "last_ok": 1797399020106,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797398416830,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797399020106,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797398416830,
+   "last_ok": 1797399020106,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1107,7 +1121,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797398416830
+   "last_ok": 1797399020106
   }
  },
  "skipped": {
