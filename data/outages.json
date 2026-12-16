@@ -1,6 +1,20 @@
 {
- "checked": 1797432021041,
+ "checked": 1797432618190,
  "outages": [
+  {
+   "key": "jackson:609086",
+   "utility": "Jackson EMC",
+   "lat": 34.1980841396541,
+   "lon": -83.60716470199607,
+   "county": "Jackson",
+   "location": "Holly Springs Road near Holly Springs (30543)",
+   "first_seen": 1797432618190,
+   "customers": 1,
+   "start": 1797432433000,
+   "cause": null,
+   "last_seen": 1797432618190,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-16-0138",
    "utility": "Rayle EMC",
@@ -12,7 +26,7 @@
    "customers": 21,
    "start": 1797430870000,
    "cause": null,
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797430821821,
    "cause": null,
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1797430821821,
    "cause": null,
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1797430821821,
    "cause": null,
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 8,
    "start": 1797430821821,
    "cause": null,
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 1,
    "start": 1797430347652,
    "cause": "Planned",
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 4,
    "start": 1797430216405,
    "cause": null,
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -110,7 +124,7 @@
    "customers": 4,
    "start": 1797430216405,
    "cause": null,
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -124,7 +138,7 @@
    "customers": 4,
    "start": 1797430216405,
    "cause": null,
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -138,7 +152,7 @@
    "customers": 4,
    "start": 1797429626473,
    "cause": null,
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -152,7 +166,7 @@
    "customers": 4,
    "start": 1797429022724,
    "cause": null,
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -166,7 +180,7 @@
    "customers": 4,
    "start": 1797429022724,
    "cause": null,
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -180,7 +194,7 @@
    "customers": 4,
    "start": 1797429022724,
    "cause": null,
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -194,7 +208,7 @@
    "customers": 1,
    "start": 1797428496000,
    "cause": "Planned",
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -208,7 +222,7 @@
    "customers": 4,
    "start": 1797428419475,
    "cause": null,
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -222,7 +236,7 @@
    "customers": 4,
    "start": 1797428419475,
    "cause": null,
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -236,7 +250,7 @@
    "customers": 4,
    "start": 1797427216821,
    "cause": null,
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -250,7 +264,7 @@
    "customers": 1,
    "start": 1797424560000,
    "cause": null,
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -264,7 +278,7 @@
    "customers": 4,
    "start": 1797423616144,
    "cause": null,
-   "last_seen": 1797432021041,
+   "last_seen": 1797432618190,
    "cleared": null
   },
   {
@@ -1386,70 +1400,28 @@
    "cause": null,
    "last_seen": 1797348625903,
    "cleared": 1797349217008
-  },
-  {
-   "key": "walton:C1211331",
-   "utility": "Walton EMC",
-   "lat": 33.86691522953455,
-   "lon": -83.78884733449557,
-   "county": "Walton",
-   "location": "Stock Road (30656)",
-   "first_seen": 1797332427157,
-   "customers": 1,
-   "start": 1797332427157,
-   "cause": null,
-   "last_seen": 1797345619095,
-   "cleared": 1797346218111
-  },
-  {
-   "key": "walton:C1211330",
-   "utility": "Walton EMC",
-   "lat": 33.866661850215436,
-   "lon": -83.78855199172904,
-   "county": "Walton",
-   "location": "Stock Road (30656)",
-   "first_seen": 1797332427157,
-   "customers": 1,
-   "start": 1797332427157,
-   "cause": null,
-   "last_seen": 1797345619095,
-   "cleared": 1797346218111
-  },
-  {
-   "key": "walton:C1211329",
-   "utility": "Walton EMC",
-   "lat": 33.86528259174129,
-   "lon": -83.78632202512303,
-   "county": "Walton",
-   "location": "Stock Road (30656)",
-   "first_seen": 1797332427157,
-   "customers": 1,
-   "start": 1797332427157,
-   "cause": null,
-   "last_seen": 1797345619095,
-   "cleared": 1797346218111
   }
  ],
  "sources": {
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797432021041,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1797432618190,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797432021041,
+   "last_ok": 1797432618190,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797432021041,
+   "last_ok": 1797432618190,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1457,7 +1429,7 @@
    "state": "ok",
    "message": "15 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797432021041
+   "last_ok": 1797432618190
   }
  },
  "skipped": {
@@ -1492,6 +1464,8 @@
   "gapower:33.5755,-83.4818": 1797432021041,
   "gapower:34.0082,-83.7486": 1797432021041,
   "gapower:33.8876,-83.8779": 1797432021041,
-  "gapower:33.8724,-83.8778": 1797432021041
+  "gapower:33.8724,-83.8778": 1797432021041,
+  "gapower:34.2723,-83.5898": 1797432618190,
+  "gapower:34.2840,-83.8494": 1797432618190
  }
 }
