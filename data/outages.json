@@ -1,5 +1,5 @@
 {
- "checked": 1797441018331,
+ "checked": 1797441617526,
  "outages": [
   {
    "key": "gapower:34.1187,-83.5849",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797441018331,
    "cause": null,
-   "last_seen": 1797441018331,
+   "last_seen": 1797441617526,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 9,
    "start": 1797440425180,
    "cause": null,
-   "last_seen": 1797441018331,
+   "last_seen": 1797441617526,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1797438017850,
    "cause": null,
-   "last_seen": 1797441018331,
+   "last_seen": 1797441617526,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1797437416977,
    "cause": null,
-   "last_seen": 1797441018331,
+   "last_seen": 1797441617526,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1797436824737,
    "cause": null,
-   "last_seen": 1797441018331,
+   "last_seen": 1797441617526,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1797436824737,
    "cause": null,
-   "last_seen": 1797441018331,
+   "last_seen": 1797441617526,
    "cleared": null
   },
   {
@@ -96,7 +96,21 @@
    "customers": 4,
    "start": 1797435022532,
    "cause": null,
-   "last_seen": 1797441018331,
+   "last_seen": 1797441617526,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9203,-83.3215",
+   "utility": "Georgia Power",
+   "lat": 33.92034,
+   "lon": -83.3215,
+   "county": "Clarke",
+   "location": "Sandstone Drive near Athens (30605)",
+   "first_seen": 1797435022532,
+   "customers": 4,
+   "start": 1797435022532,
+   "cause": null,
+   "last_seen": 1797441617526,
    "cleared": null
   },
   {
@@ -110,21 +124,7 @@
    "customers": 4,
    "start": 1797433227499,
    "cause": null,
-   "last_seen": 1797441018331,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9425,-83.3422",
-   "utility": "Georgia Power",
-   "lat": 33.94251,
-   "lon": -83.3422,
-   "county": "Clarke",
-   "location": "Pamela Drive near Athens (30605)",
-   "first_seen": 1797433227499,
-   "customers": 4,
-   "start": 1797433227499,
-   "cause": null,
-   "last_seen": 1797441018331,
+   "last_seen": 1797441617526,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 1,
    "start": 1797433085000,
    "cause": "Planned",
-   "last_seen": 1797441018331,
+   "last_seen": 1797441617526,
    "cleared": null
   },
   {
@@ -152,7 +152,7 @@
    "customers": 1,
    "start": 1797433084000,
    "cause": "Planned",
-   "last_seen": 1797441018331,
+   "last_seen": 1797441617526,
    "cleared": null
   },
   {
@@ -166,7 +166,7 @@
    "customers": 1,
    "start": 1797432433000,
    "cause": "Planned",
-   "last_seen": 1797441018331,
+   "last_seen": 1797441617526,
    "cleared": null
   },
   {
@@ -180,7 +180,7 @@
    "customers": 4,
    "start": 1797430821821,
    "cause": null,
-   "last_seen": 1797441018331,
+   "last_seen": 1797441617526,
    "cleared": null
   },
   {
@@ -194,7 +194,7 @@
    "customers": 1,
    "start": 1797430347652,
    "cause": "Planned",
-   "last_seen": 1797441018331,
+   "last_seen": 1797441617526,
    "cleared": null
   },
   {
@@ -208,7 +208,7 @@
    "customers": 1,
    "start": 1797428496000,
    "cause": "Planned",
-   "last_seen": 1797441018331,
+   "last_seen": 1797441617526,
    "cleared": null
   },
   {
@@ -222,7 +222,7 @@
    "customers": 4,
    "start": 1797427216821,
    "cause": null,
-   "last_seen": 1797441018331,
+   "last_seen": 1797441617526,
    "cleared": null
   },
   {
@@ -294,20 +294,6 @@
    "cause": null,
    "last_seen": 1797436824737,
    "cleared": 1797437416977
-  },
-  {
-   "key": "gapower:33.9203,-83.3215",
-   "utility": "Georgia Power",
-   "lat": 33.92034,
-   "lon": -83.3215,
-   "county": "Clarke",
-   "location": "Sandstone Drive near Athens (30605)",
-   "first_seen": 1797435022532,
-   "customers": 4,
-   "start": 1797435022532,
-   "cause": null,
-   "last_seen": 1797440425180,
-   "cleared": 1797441018331
   },
   {
    "key": "gapower:34.1186,-83.5809",
@@ -392,6 +378,20 @@
    "cause": null,
    "last_seen": 1797439816022,
    "cleared": 1797440425180
+  },
+  {
+   "key": "gapower:33.9425,-83.3422",
+   "utility": "Georgia Power",
+   "lat": 33.94251,
+   "lon": -83.3422,
+   "county": "Clarke",
+   "location": "Pamela Drive near Athens (30605)",
+   "first_seen": 1797433227499,
+   "customers": 4,
+   "start": 1797433227499,
+   "cause": null,
+   "last_seen": 1797441018331,
+   "cleared": 1797441617526
   },
   {
    "key": "rayle:2026-12-16-0138",
@@ -1318,20 +1318,6 @@
    "cleared": 1797356418548
   },
   {
-   "key": "jackson:609004",
-   "utility": "Jackson EMC",
-   "lat": 34.18284391457413,
-   "lon": -83.64927772252146,
-   "county": "Jackson",
-   "location": "Wayne Poultry Road (30567)",
-   "first_seen": 1797353418004,
-   "customers": 1,
-   "start": 1797352414000,
-   "cause": null,
-   "last_seen": 1797354617413,
-   "cleared": 1797355216214
-  },
-  {
    "key": "gapower:34.1300,-83.5962",
    "utility": "Georgia Power",
    "lat": 34.13005,
@@ -1449,21 +1435,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "5 outage(s) in your counties",
-   "last_ok": 1797441018331,
+   "last_ok": 1797441617526,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797441018331,
+   "last_ok": 1797441617526,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797441018331,
+   "last_ok": 1797441617526,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1471,13 +1457,10 @@
    "state": "ok",
    "message": "11 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797441018331
+   "last_ok": 1797441617526
   }
  },
  "skipped": {
-  "rayle:2026-12-15-0122": 1797355216214,
-  "gapower:34.3020,-83.7475": 1797355216214,
-  "gapower:34.2837,-83.8555": 1797355216214,
   "rayle:2026-12-15-0123": 1797355821953,
   "gapower:33.6024,-83.4722": 1797366023829,
   "rayle:2026-12-15-0127": 1797366622149,
