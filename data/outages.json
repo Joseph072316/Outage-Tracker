@@ -1,5 +1,5 @@
 {
- "checked": 1797455416571,
+ "checked": 1797456021064,
  "outages": [
   {
    "key": "gapower:33.9533,-83.3667",
@@ -12,7 +12,7 @@
    "customers": 149,
    "start": 1797455416571,
    "cause": null,
-   "last_seen": 1797455416571,
+   "last_seen": 1797456021064,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 2,
    "start": 1797454236000,
    "cause": null,
-   "last_seen": 1797455416571,
+   "last_seen": 1797456021064,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797452485117,
    "cause": "Planned",
-   "last_seen": 1797455416571,
+   "last_seen": 1797456021064,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1797451815783,
    "cause": null,
-   "last_seen": 1797455416571,
+   "last_seen": 1797456021064,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1797436824737,
    "cause": null,
-   "last_seen": 1797455416571,
+   "last_seen": 1797456021064,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1797434417339,
    "cause": null,
-   "last_seen": 1797455416571,
+   "last_seen": 1797456021064,
    "cleared": null
   },
   {
@@ -1253,21 +1253,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797455416571,
+   "last_ok": 1797456021064,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797455416571,
+   "last_ok": 1797456021064,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797455416571,
+   "last_ok": 1797456021064,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1275,7 +1275,7 @@
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797455416571
+   "last_ok": 1797456021064
   }
  },
  "skipped": {
