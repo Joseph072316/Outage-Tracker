@@ -1,6 +1,20 @@
 {
- "checked": 1797417021195,
+ "checked": 1797417617940,
  "outages": [
+  {
+   "key": "gapower:34.2405,-83.5239",
+   "utility": "Georgia Power",
+   "lat": 34.24053,
+   "lon": -83.52394,
+   "county": "Jackson",
+   "location": "Maysville Road near Maysville (30558)",
+   "first_seen": 1797417617940,
+   "customers": 4,
+   "start": 1797417617940,
+   "cause": null,
+   "last_seen": 1797417617940,
+   "cleared": null
+  },
   {
    "key": "gapower:33.5821,-83.1871",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 13,
    "start": 1797402622000,
    "cause": null,
-   "last_seen": 1797417021195,
+   "last_seen": 1797417617940,
    "cleared": null
   },
   {
@@ -1113,29 +1127,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797417021195,
+   "last_ok": 1797417617940,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797417021195,
+   "last_ok": 1797417617940,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797417021195,
+   "last_ok": 1797417617940,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797417021195
+   "last_ok": 1797417617940
   }
  },
  "skipped": {
