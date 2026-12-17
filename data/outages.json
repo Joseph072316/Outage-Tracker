@@ -1,6 +1,20 @@
 {
- "checked": 1797517217625,
+ "checked": 1797517821602,
  "outages": [
+  {
+   "key": "gapower:33.6469,-83.6652",
+   "utility": "Georgia Power",
+   "lat": 33.64685,
+   "lon": -83.66524,
+   "county": "Walton",
+   "location": "Amber Stapp Studdard Road (30025)",
+   "first_seen": 1797517821602,
+   "customers": 4,
+   "start": 1797517821602,
+   "cause": null,
+   "last_seen": 1797517821602,
+   "cleared": null
+  },
   {
    "key": "jackson:609160",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1797516308000,
    "cause": "Planned",
-   "last_seen": 1797517217625,
+   "last_seen": 1797517821602,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797517217625,
+   "last_seen": 1797517821602,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1797486615399,
    "cause": null,
-   "last_seen": 1797517217625,
+   "last_seen": 1797517821602,
    "cleared": null
   },
   {
@@ -1001,35 +1015,32 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797517217625,
+   "last_ok": 1797517821602,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797517217625,
+   "last_ok": 1797517821602,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797517217625,
+   "last_ok": 1797517821602,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797517217625
+   "last_ok": 1797517821602
   }
  },
  "skipped": {
-  "gapower:33.9121,-83.9314": 1797430821821,
-  "gapower:34.3021,-83.7682": 1797430821821,
-  "gapower:34.3238,-83.7913": 1797430821821,
   "gapower:33.8682,-83.9275": 1797431432166,
   "gapower:34.3070,-83.8269": 1797431432166,
   "gapower:34.3234,-83.1510": 1797431432166,
@@ -1078,6 +1089,7 @@
   "gapower:33.6077,-83.8236": 1797455416571,
   "gapower:33.6069,-83.8168": 1797459017456,
   "gapower:34.1967,-83.0287": 1797462024712,
-  "gapower:33.9877,-83.7196": 1797515416008
+  "gapower:33.9877,-83.7196": 1797515416008,
+  "gapower:34.3281,-83.8338": 1797517821602
  }
 }
