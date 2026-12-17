@@ -1,5 +1,5 @@
 {
- "checked": 1797546626302,
+ "checked": 1797547221300,
  "outages": [
   {
    "key": "gapower:34.0287,-83.1779",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797545422760,
    "cause": null,
-   "last_seen": 1797546626302,
+   "last_seen": 1797547221300,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1797545030000,
    "cause": "Planned",
-   "last_seen": 1797546626302,
+   "last_seen": 1797547221300,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797544974339,
    "cause": null,
-   "last_seen": 1797546626302,
+   "last_seen": 1797547221300,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1797539863000,
    "cause": "Planned",
-   "last_seen": 1797546626302,
+   "last_seen": 1797547221300,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1797539468000,
    "cause": "Planned",
-   "last_seen": 1797546626302,
+   "last_seen": 1797547221300,
    "cleared": null
   },
   {
@@ -82,21 +82,7 @@
    "customers": 4,
    "start": 1797533419920,
    "cause": null,
-   "last_seen": 1797546626302,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0870,-83.5671",
-   "utility": "Georgia Power",
-   "lat": 34.08704,
-   "lon": -83.56712,
-   "county": "Jackson",
-   "location": "Athens Highway near Jefferson (30549)",
-   "first_seen": 1797530429563,
-   "customers": 4,
-   "start": 1797530429563,
-   "cause": null,
-   "last_seen": 1797546626302,
+   "last_seen": 1797547221300,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797546626302,
+   "last_seen": 1797547221300,
    "cleared": null
   },
   {
@@ -238,6 +224,20 @@
    "cause": null,
    "last_seen": 1797531616693,
    "cleared": 1797532224310
+  },
+  {
+   "key": "gapower:34.0870,-83.5671",
+   "utility": "Georgia Power",
+   "lat": 34.08704,
+   "lon": -83.56712,
+   "county": "Jackson",
+   "location": "Athens Highway near Jefferson (30549)",
+   "first_seen": 1797530429563,
+   "customers": 4,
+   "start": 1797530429563,
+   "cause": null,
+   "last_seen": 1797546626302,
+   "cleared": 1797547221300
   },
   {
    "key": "gapower:33.9363,-83.3781",
@@ -847,29 +847,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "4 outage(s) in your counties",
-   "last_ok": 1797546626302,
+   "last_ok": 1797547221300,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797546626302,
+   "last_ok": 1797547221300,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797546626302,
+   "last_ok": 1797547221300,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797546626302
+   "last_ok": 1797547221300
   }
  },
  "skipped": {
@@ -892,6 +892,7 @@
   "gapower:34.1871,-83.9329": 1797541231035,
   "gapower:33.9787,-83.8982": 1797545422760,
   "walton:D1211571": 1797546017778,
-  "gapower:33.9517,-83.7737": 1797546626302
+  "gapower:33.9517,-83.7737": 1797546626302,
+  "gapower:34.2955,-83.8355": 1797547221300
  }
 }
