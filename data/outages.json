@@ -1,5 +1,5 @@
 {
- "checked": 1797468017319,
+ "checked": 1797468615955,
  "outages": [
   {
    "key": "gapower:33.9356,-83.3196",
@@ -980,20 +980,6 @@
    "cause": null,
    "last_seen": 1797381619408,
    "cleared": 1797382217934
-  },
-  {
-   "key": "gapower:34.0648,-83.1462",
-   "utility": "Georgia Power",
-   "lat": 34.06476,
-   "lon": -83.14622,
-   "county": "Madison",
-   "location": "GA 72 near Comer (30629)",
-   "first_seen": 1797363022216,
-   "customers": 4,
-   "start": 1797363022216,
-   "cause": null,
-   "last_seen": 1797381022266,
-   "cleared": 1797381619408
   }
  ],
  "sources": {
@@ -1001,21 +987,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797468017319,
+   "last_ok": 1797468615955,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797468017319,
+   "last_ok": 1797468615955,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797468017319,
+   "last_ok": 1797468615955,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1023,7 +1009,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797468017319
+   "last_ok": 1797468615955
   }
  },
  "skipped": {
