@@ -1,5 +1,5 @@
 {
- "checked": 1797466216589,
+ "checked": 1797466815754,
  "outages": [
   {
    "key": "rayle:2026-12-16-0141",
@@ -12,7 +12,7 @@
    "customers": 2,
    "start": 1797454236000,
    "cause": null,
-   "last_seen": 1797466216589,
+   "last_seen": 1797466815754,
    "cleared": null
   },
   {
@@ -968,20 +968,6 @@
    "cleared": 1797386423821
   },
   {
-   "key": "gapower:33.6708,-83.7665",
-   "utility": "Georgia Power",
-   "lat": 33.67076,
-   "lon": -83.76645,
-   "county": "Walton",
-   "location": "H D Atha Road (30655)",
-   "first_seen": 1797375625930,
-   "customers": 4,
-   "start": 1797375625930,
-   "cause": null,
-   "last_seen": 1797379226885,
-   "cleared": 1797379825792
-  },
-  {
    "key": "jackson:609058",
    "utility": "Jackson EMC",
    "lat": 34.05213028880642,
@@ -1029,21 +1015,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797466216589,
+   "last_ok": 1797466815754,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797466216589,
+   "last_ok": 1797466815754,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797466216589,
+   "last_ok": 1797466815754,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1051,7 +1037,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797466216589
+   "last_ok": 1797466815754
   }
  },
  "skipped": {
