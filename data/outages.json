@@ -1,6 +1,20 @@
 {
- "checked": 1797523226310,
+ "checked": 1797523819709,
  "outages": [
+  {
+   "key": "gapower:33.9662,-83.2941",
+   "utility": "Georgia Power",
+   "lat": 33.96621,
+   "lon": -83.29414,
+   "county": "Clarke",
+   "location": "Sagewood Drive near Winterville (30683)",
+   "first_seen": 1797523819709,
+   "customers": 4,
+   "start": 1797523819709,
+   "cause": null,
+   "last_seen": 1797523819709,
+   "cleared": null
+  },
   {
    "key": "gapower:34.2530,-83.6509",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1797523226310,
    "cause": null,
-   "last_seen": 1797523226310,
+   "last_seen": 1797523819709,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797522616803,
    "cause": null,
-   "last_seen": 1797523226310,
+   "last_seen": 1797523819709,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1797522017331,
    "cause": null,
-   "last_seen": 1797523226310,
+   "last_seen": 1797523819709,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1797520817042,
    "cause": null,
-   "last_seen": 1797523226310,
+   "last_seen": 1797523819709,
    "cleared": null
   },
   {
@@ -68,35 +82,7 @@
    "customers": 4,
    "start": 1797519016054,
    "cause": null,
-   "last_seen": 1797523226310,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9685,-83.3856",
-   "utility": "Georgia Power",
-   "lat": 33.96854,
-   "lon": -83.38561,
-   "county": "Clarke",
-   "location": "Atlanta Avenue near Athens (30601)",
-   "first_seen": 1797518417159,
-   "customers": 10,
-   "start": 1797518417159,
-   "cause": null,
-   "last_seen": 1797523226310,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6469,-83.6652",
-   "utility": "Georgia Power",
-   "lat": 33.64685,
-   "lon": -83.66524,
-   "county": "Walton",
-   "location": "Amber Stapp Studdard Road (30025)",
-   "first_seen": 1797517821602,
-   "customers": 4,
-   "start": 1797517821602,
-   "cause": null,
-   "last_seen": 1797523226310,
+   "last_seen": 1797523819709,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797523226310,
+   "last_seen": 1797523819709,
    "cleared": null
   },
   {
@@ -184,6 +170,20 @@
    "cleared": 1797520218080
   },
   {
+   "key": "gapower:33.9685,-83.3856",
+   "utility": "Georgia Power",
+   "lat": 33.96854,
+   "lon": -83.38561,
+   "county": "Clarke",
+   "location": "Atlanta Avenue near Athens (30601)",
+   "first_seen": 1797518417159,
+   "customers": 10,
+   "start": 1797518417159,
+   "cause": null,
+   "last_seen": 1797523226310,
+   "cleared": 1797523819709
+  },
+  {
    "key": "jackson:609165",
    "utility": "Jackson EMC",
    "lat": 34.16383250057397,
@@ -196,6 +196,20 @@
    "cause": "Planned",
    "last_seen": 1797522616803,
    "cleared": 1797523226310
+  },
+  {
+   "key": "gapower:33.6469,-83.6652",
+   "utility": "Georgia Power",
+   "lat": 33.64685,
+   "lon": -83.66524,
+   "county": "Walton",
+   "location": "Amber Stapp Studdard Road (30025)",
+   "first_seen": 1797517821602,
+   "customers": 4,
+   "start": 1797517821602,
+   "cause": null,
+   "last_seen": 1797523226310,
+   "cleared": 1797523819709
   },
   {
    "key": "jackson:609160",
@@ -702,20 +716,6 @@
    "cleared": 1797440425180
   },
   {
-   "key": "gapower:34.1268,-83.5894",
-   "utility": "Georgia Power",
-   "lat": 34.12679,
-   "lon": -83.58943,
-   "county": "Jackson",
-   "location": "Mill Road near Jefferson (30549)",
-   "first_seen": 1797435617173,
-   "customers": 11,
-   "start": 1797435617173,
-   "cause": null,
-   "last_seen": 1797436824737,
-   "cleared": 1797437416977
-  },
-  {
    "key": "gapower:33.8831,-83.2823",
    "utility": "Georgia Power",
    "lat": 33.88311,
@@ -954,20 +954,6 @@
    "cleared": 1797441018331
   },
   {
-   "key": "gapower:33.9520,-83.5304",
-   "utility": "Georgia Power",
-   "lat": 33.95198,
-   "lon": -83.53041,
-   "county": "Oconee",
-   "location": "Michelle Lane near Bogart (30622)",
-   "first_seen": 1797430821821,
-   "customers": 4,
-   "start": 1797430821821,
-   "cause": null,
-   "last_seen": 1797436824737,
-   "cleared": 1797437416977
-  },
-  {
    "key": "jackson:609079",
    "utility": "Jackson EMC",
    "lat": 34.01224240128192,
@@ -1071,33 +1057,32 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797523226310,
+   "last_ok": 1797523819709,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797523226310,
+   "last_ok": 1797523819709,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797523226310,
+   "last_ok": 1797523819709,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "8 outage(s) in your counties",
+   "message": "7 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797523226310
+   "last_ok": 1797523819709
   }
  },
  "skipped": {
-  "gapower:33.9765,-83.6924": 1797437416977,
   "gapower:34.3383,-83.1175": 1797439221837,
   "gapower:34.3217,-83.1506": 1797439221837,
   "gapower:34.3233,-83.1471": 1797439221837,
