@@ -1,18 +1,32 @@
 {
- "checked": 1797540018097,
+ "checked": 1797540620551,
  "outages": [
   {
-   "key": "walton:C1211521",
-   "utility": "Walton EMC",
-   "lat": 33.76254885389923,
-   "lon": -83.6787227221668,
-   "county": "Walton",
-   "location": "Bushcreek Court near Pannell (30655)",
-   "first_seen": 1797540018097,
+   "key": "jackson:609199",
+   "utility": "Jackson EMC",
+   "lat": 34.00975530141727,
+   "lon": -83.27738417799705,
+   "county": "Madison",
+   "location": "James Holcomb Road (30645)",
+   "first_seen": 1797540620551,
    "customers": 1,
-   "start": 1797540018097,
-   "cause": null,
-   "last_seen": 1797540018097,
+   "start": 1797539863000,
+   "cause": "Planned",
+   "last_seen": 1797540620551,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609200",
+   "utility": "Jackson EMC",
+   "lat": 34.010604199979305,
+   "lon": -83.2790640275786,
+   "county": "Madison",
+   "location": "James Holcomb Road (30645)",
+   "first_seen": 1797540620551,
+   "customers": 1,
+   "start": 1797539468000,
+   "cause": "Planned",
+   "last_seen": 1797540620551,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797533419920,
    "cause": null,
-   "last_seen": 1797540018097,
+   "last_seen": 1797540620551,
    "cleared": null
   },
   {
@@ -40,8 +54,22 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797540018097,
+   "last_seen": 1797540620551,
    "cleared": null
+  },
+  {
+   "key": "walton:C1211521",
+   "utility": "Walton EMC",
+   "lat": 33.76254885389923,
+   "lon": -83.6787227221668,
+   "county": "Walton",
+   "location": "Bushcreek Court near Pannell (30655)",
+   "first_seen": 1797540018097,
+   "customers": 1,
+   "start": 1797540018097,
+   "cause": null,
+   "last_seen": 1797540018097,
+   "cleared": 1797540620551
   },
   {
    "key": "gapower:34.1289,-83.5895",
@@ -730,20 +758,6 @@
    "cleared": 1797459017456
   },
   {
-   "key": "jackson:609128",
-   "utility": "Jackson EMC",
-   "lat": 34.054727785411394,
-   "lon": -83.4213931012143,
-   "county": "Jackson",
-   "location": "Abby Lane near Center (30565)",
-   "first_seen": 1797451225517,
-   "customers": 2,
-   "start": 1797450820000,
-   "cause": "Planned",
-   "last_seen": 1797453021804,
-   "cleared": 1797453618786
-  },
-  {
    "key": "rayle:2026-12-16-0140",
    "utility": "Rayle EMC",
    "lat": 33.60673821104205,
@@ -756,20 +770,6 @@
    "cause": null,
    "last_seen": 1797454216259,
    "cleared": 1797454822574
-  },
-  {
-   "key": "jackson:609125",
-   "utility": "Jackson EMC",
-   "lat": 34.111235250493735,
-   "lon": -83.65708408234156,
-   "county": "Jackson",
-   "location": null,
-   "first_seen": 1797449421450,
-   "customers": 1,
-   "start": 1797448836711,
-   "cause": null,
-   "last_seen": 1797453021804,
-   "cleared": 1797453618786
   },
   {
    "key": "gapower:34.1521,-83.6489",
@@ -826,42 +826,28 @@
    "cause": null,
    "last_seen": 1797460815920,
    "cleared": 1797461415817
-  },
-  {
-   "key": "jackson:609079",
-   "utility": "Jackson EMC",
-   "lat": 34.01224240128192,
-   "lon": -83.28586427428033,
-   "county": "Madison",
-   "location": "Charlie Bolton Road near Hull (30646)",
-   "first_seen": 1797431432166,
-   "customers": 1,
-   "start": 1797430347652,
-   "cause": "Planned",
-   "last_seen": 1797453021804,
-   "cleared": 1797453618786
   }
  ],
  "sources": {
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797540018097,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797540620551,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797540018097,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797540620551,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797540018097,
+   "last_ok": 1797540620551,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -869,11 +855,10 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797540018097
+   "last_ok": 1797540620551
   }
  },
  "skipped": {
-  "gapower:34.3272,-83.8324": 1797454216259,
   "gapower:33.6077,-83.8236": 1797455416571,
   "gapower:33.6069,-83.8168": 1797459017456,
   "gapower:34.1967,-83.0287": 1797462024712,
@@ -890,6 +875,7 @@
   "gapower:33.9675,-83.6240": 1797535844264,
   "gapower:33.6312,-83.7844": 1797535844264,
   "walton:C1211519": 1797537647873,
-  "gapower:34.2853,-83.8552": 1797537647873
+  "gapower:34.2853,-83.8552": 1797537647873,
+  "walton:C1211523": 1797540620551
  }
 }
