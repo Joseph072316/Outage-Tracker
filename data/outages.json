@@ -1,6 +1,34 @@
 {
- "checked": 1797544828538,
+ "checked": 1797545422760,
  "outages": [
+  {
+   "key": "gapower:34.0287,-83.1779",
+   "utility": "Georgia Power",
+   "lat": 34.02874,
+   "lon": -83.17791,
+   "county": "Madison",
+   "location": "Waggoners Grove Church Road near Colbert (30628)",
+   "first_seen": 1797545422760,
+   "customers": 4,
+   "start": 1797545422760,
+   "cause": null,
+   "last_seen": 1797545422760,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609202",
+   "utility": "Jackson EMC",
+   "lat": 33.96459507583567,
+   "lon": -83.45105547190005,
+   "county": "Clarke",
+   "location": "Bristol Trace near Athens (30606)",
+   "first_seen": 1797545422760,
+   "customers": 1,
+   "start": 1797544775184,
+   "cause": null,
+   "last_seen": 1797545422760,
+   "cleared": null
+  },
   {
    "key": "jackson:609199",
    "utility": "Jackson EMC",
@@ -12,7 +40,7 @@
    "customers": 1,
    "start": 1797539863000,
    "cause": "Planned",
-   "last_seen": 1797544828538,
+   "last_seen": 1797545422760,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 1,
    "start": 1797539468000,
    "cause": "Planned",
-   "last_seen": 1797544828538,
+   "last_seen": 1797545422760,
    "cleared": null
   },
   {
@@ -40,7 +68,7 @@
    "customers": 4,
    "start": 1797533419920,
    "cause": null,
-   "last_seen": 1797544828538,
+   "last_seen": 1797545422760,
    "cleared": null
   },
   {
@@ -54,7 +82,7 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797544828538,
+   "last_seen": 1797545422760,
    "cleared": null
   },
   {
@@ -758,20 +786,6 @@
    "cleared": 1797460221063
   },
   {
-   "key": "gapower:33.9533,-83.3667",
-   "utility": "Georgia Power",
-   "lat": 33.95334,
-   "lon": -83.36674,
-   "county": "Clarke",
-   "location": "Oconee Street near Athens (30605)",
-   "first_seen": 1797455416571,
-   "customers": 149,
-   "start": 1797455416571,
-   "cause": null,
-   "last_seen": 1797457816699,
-   "cleared": 1797458429197
-  },
-  {
    "key": "rayle:2026-12-16-0141",
    "utility": "Rayle EMC",
    "lat": 33.5389762086149,
@@ -784,20 +798,6 @@
    "cause": null,
    "last_seen": 1797466815754,
    "cleared": 1797467419660
-  },
-  {
-   "key": "gapower:34.0637,-83.1290",
-   "utility": "Georgia Power",
-   "lat": 34.06368,
-   "lon": -83.12897,
-   "county": "Madison",
-   "location": "College Avenue near Comer (30629)",
-   "first_seen": 1797451815783,
-   "customers": 4,
-   "start": 1797451815783,
-   "cause": null,
-   "last_seen": 1797458429197,
-   "cleared": 1797459017456
   },
   {
    "key": "gapower:34.1521,-83.6489",
@@ -846,34 +846,33 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797544828538,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1797545422760,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797544828538,
+   "last_ok": 1797545422760,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797544828538,
+   "last_ok": 1797545422760,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797544828538
+   "last_ok": 1797545422760
   }
  },
  "skipped": {
-  "gapower:33.6069,-83.8168": 1797459017456,
   "gapower:34.1967,-83.0287": 1797462024712,
   "gapower:33.9877,-83.7196": 1797515416008,
   "gapower:34.3281,-83.8338": 1797517821602,
@@ -890,6 +889,7 @@
   "walton:C1211519": 1797537647873,
   "gapower:34.2853,-83.8552": 1797537647873,
   "walton:C1211523": 1797540620551,
-  "gapower:34.1871,-83.9329": 1797541231035
+  "gapower:34.1871,-83.9329": 1797541231035,
+  "gapower:33.9787,-83.8982": 1797545422760
  }
 }
