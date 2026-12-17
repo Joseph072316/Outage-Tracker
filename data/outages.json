@@ -1,18 +1,18 @@
 {
- "checked": 1797520218080,
+ "checked": 1797520817042,
  "outages": [
   {
-   "key": "walton:C1211477",
-   "utility": "Walton EMC",
-   "lat": 33.86220237078427,
-   "lon": -83.81969710255197,
-   "county": "Walton",
-   "location": "Briarfield Lane",
-   "first_seen": 1797519627102,
-   "customers": 1,
-   "start": 1797519627102,
+   "key": "gapower:34.0949,-83.5783",
+   "utility": "Georgia Power",
+   "lat": 34.09486,
+   "lon": -83.57832,
+   "county": "Jackson",
+   "location": "Wolf way near Jefferson (30549)",
+   "first_seen": 1797520817042,
+   "customers": 4,
+   "start": 1797520817042,
    "cause": null,
-   "last_seen": 1797520218080,
+   "last_seen": 1797520817042,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 10,
    "start": 1797518417159,
    "cause": null,
-   "last_seen": 1797520218080,
+   "last_seen": 1797520817042,
    "cleared": null
   },
   {
@@ -40,21 +40,7 @@
    "customers": 1,
    "start": 1797518364000,
    "cause": "Planned",
-   "last_seen": 1797520218080,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6469,-83.6652",
-   "utility": "Georgia Power",
-   "lat": 33.64685,
-   "lon": -83.66524,
-   "county": "Walton",
-   "location": "Amber Stapp Studdard Road (30025)",
-   "first_seen": 1797517821602,
-   "customers": 4,
-   "start": 1797517821602,
-   "cause": null,
-   "last_seen": 1797520218080,
+   "last_seen": 1797520817042,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797520218080,
+   "last_seen": 1797520817042,
    "cleared": null
   },
   {
@@ -82,8 +68,22 @@
    "customers": 8,
    "start": 1797486615399,
    "cause": null,
-   "last_seen": 1797520218080,
+   "last_seen": 1797520817042,
    "cleared": null
+  },
+  {
+   "key": "walton:C1211477",
+   "utility": "Walton EMC",
+   "lat": 33.86220237078427,
+   "lon": -83.81969710255197,
+   "county": "Walton",
+   "location": "Briarfield Lane",
+   "first_seen": 1797519627102,
+   "customers": 1,
+   "start": 1797519627102,
+   "cause": null,
+   "last_seen": 1797520218080,
+   "cleared": 1797520817042
   },
   {
    "key": "gapower:33.6140,-83.0875",
@@ -126,6 +126,20 @@
    "cause": null,
    "last_seen": 1797519016054,
    "cleared": 1797519627102
+  },
+  {
+   "key": "gapower:33.6469,-83.6652",
+   "utility": "Georgia Power",
+   "lat": 33.64685,
+   "lon": -83.66524,
+   "county": "Walton",
+   "location": "Amber Stapp Studdard Road (30025)",
+   "first_seen": 1797517821602,
+   "customers": 4,
+   "start": 1797517821602,
+   "cause": null,
+   "last_seen": 1797520218080,
+   "cleared": 1797520817042
   },
   {
    "key": "jackson:609160",
@@ -1043,21 +1057,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797520218080,
+   "last_ok": 1797520817042,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797520218080,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797520817042,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797520218080,
+   "last_ok": 1797520817042,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1065,7 +1079,7 @@
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797520218080
+   "last_ok": 1797520817042
   }
  },
  "skipped": {
