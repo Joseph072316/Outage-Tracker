@@ -1,5 +1,5 @@
 {
- "checked": 1797488415402,
+ "checked": 1797489024741,
  "outages": [
   {
    "key": "gapower:33.6482,-83.7084",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797486615399,
    "cause": null,
-   "last_seen": 1797488415402,
+   "last_seen": 1797489024741,
    "cleared": null
   },
   {
@@ -882,20 +882,6 @@
    "cause": null,
    "last_seen": 1797421217178,
    "cleared": 1797421821418
-  },
-  {
-   "key": "gapower:33.5827,-83.1868",
-   "utility": "Georgia Power",
-   "lat": 33.58271,
-   "lon": -83.18676,
-   "county": "Greene",
-   "location": "Richland Circle near Greensboro (30642)",
-   "first_seen": 1797401416490,
-   "customers": 47,
-   "start": 1797401416490,
-   "cause": null,
-   "last_seen": 1797402017040,
-   "cleared": 1797402622000
   }
  ],
  "sources": {
@@ -903,21 +889,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797488415402,
+   "last_ok": 1797489024741,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797488415402,
+   "last_ok": 1797489024741,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797488415402,
+   "last_ok": 1797489024741,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -925,7 +911,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797488415402
+   "last_ok": 1797489024741
   }
  },
  "skipped": {
