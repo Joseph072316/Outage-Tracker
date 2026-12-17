@@ -1,5 +1,5 @@
 {
- "checked": 1797545422760,
+ "checked": 1797546017778,
  "outages": [
   {
    "key": "gapower:34.0287,-83.1779",
@@ -12,7 +12,91 @@
    "customers": 4,
    "start": 1797545422760,
    "cause": null,
-   "last_seen": 1797545422760,
+   "last_seen": 1797546017778,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609204",
+   "utility": "Jackson EMC",
+   "lat": 34.106973395574954,
+   "lon": -83.5434471988846,
+   "county": "Jackson",
+   "location": "Jefferson River Road near Arcade (30607)",
+   "first_seen": 1797546017778,
+   "customers": 1,
+   "start": 1797545030000,
+   "cause": "Planned",
+   "last_seen": 1797546017778,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609203",
+   "utility": "Jackson EMC",
+   "lat": 34.08950721722868,
+   "lon": -83.04843056150165,
+   "county": "Madison",
+   "location": "Osley Mill Road near Newtown (30629)",
+   "first_seen": 1797546017778,
+   "customers": 1,
+   "start": 1797544974339,
+   "cause": null,
+   "last_seen": 1797546017778,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609199",
+   "utility": "Jackson EMC",
+   "lat": 34.00975530141727,
+   "lon": -83.27738417799705,
+   "county": "Madison",
+   "location": "James Holcomb Road (30645)",
+   "first_seen": 1797540620551,
+   "customers": 1,
+   "start": 1797539863000,
+   "cause": "Planned",
+   "last_seen": 1797546017778,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609200",
+   "utility": "Jackson EMC",
+   "lat": 34.010604199979305,
+   "lon": -83.2790640275786,
+   "county": "Madison",
+   "location": "James Holcomb Road (30645)",
+   "first_seen": 1797540620551,
+   "customers": 1,
+   "start": 1797539468000,
+   "cause": "Planned",
+   "last_seen": 1797546017778,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8471,-83.8884",
+   "utility": "Georgia Power",
+   "lat": 33.84712,
+   "lon": -83.88838,
+   "county": "Walton",
+   "location": "Lee Byrd Road near Loganville (30502)",
+   "first_seen": 1797533419920,
+   "customers": 4,
+   "start": 1797533419920,
+   "cause": null,
+   "last_seen": 1797546017778,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9438,-83.3434",
+   "utility": "Georgia Power",
+   "lat": 33.94378,
+   "lon": -83.34337,
+   "county": "Unknown",
+   "location": null,
+   "first_seen": 1797515416008,
+   "customers": 4,
+   "start": 1797515416008,
+   "cause": null,
+   "last_seen": 1797546017778,
    "cleared": null
   },
   {
@@ -27,63 +111,7 @@
    "start": 1797544775184,
    "cause": null,
    "last_seen": 1797545422760,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609199",
-   "utility": "Jackson EMC",
-   "lat": 34.00975530141727,
-   "lon": -83.27738417799705,
-   "county": "Madison",
-   "location": "James Holcomb Road (30645)",
-   "first_seen": 1797540620551,
-   "customers": 1,
-   "start": 1797539863000,
-   "cause": "Planned",
-   "last_seen": 1797545422760,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609200",
-   "utility": "Jackson EMC",
-   "lat": 34.010604199979305,
-   "lon": -83.2790640275786,
-   "county": "Madison",
-   "location": "James Holcomb Road (30645)",
-   "first_seen": 1797540620551,
-   "customers": 1,
-   "start": 1797539468000,
-   "cause": "Planned",
-   "last_seen": 1797545422760,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8471,-83.8884",
-   "utility": "Georgia Power",
-   "lat": 33.84712,
-   "lon": -83.88838,
-   "county": "Walton",
-   "location": "Lee Byrd Road near Loganville (30502)",
-   "first_seen": 1797533419920,
-   "customers": 4,
-   "start": 1797533419920,
-   "cause": null,
-   "last_seen": 1797545422760,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9438,-83.3434",
-   "utility": "Georgia Power",
-   "lat": 33.94378,
-   "lon": -83.34337,
-   "county": "Unknown",
-   "location": null,
-   "first_seen": 1797515416008,
-   "customers": 4,
-   "start": 1797515416008,
-   "cause": null,
-   "last_seen": 1797545422760,
-   "cleared": null
+   "cleared": 1797546017778
   },
   {
    "key": "gapower:33.4013,-83.1889",
@@ -800,20 +828,6 @@
    "cleared": 1797467419660
   },
   {
-   "key": "gapower:34.1521,-83.6489",
-   "utility": "Georgia Power",
-   "lat": 34.15206,
-   "lon": -83.64886,
-   "county": "Jackson",
-   "location": "US 129;GA 11 near Jefferson (30567)",
-   "first_seen": 1797436824737,
-   "customers": 4,
-   "start": 1797436824737,
-   "cause": null,
-   "last_seen": 1797459017456,
-   "cleared": 1797459616910
-  },
-  {
    "key": "gapower:33.9321,-83.4170",
    "utility": "Georgia Power",
    "lat": 33.9321,
@@ -846,22 +860,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1797545422760,
+   "message": "4 outage(s) in your counties",
+   "last_ok": 1797546017778,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797545422760,
+   "last_ok": 1797546017778,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797545422760,
+   "last_ok": 1797546017778,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -869,7 +883,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797545422760
+   "last_ok": 1797546017778
   }
  },
  "skipped": {
@@ -890,6 +904,7 @@
   "gapower:34.2853,-83.8552": 1797537647873,
   "walton:C1211523": 1797540620551,
   "gapower:34.1871,-83.9329": 1797541231035,
-  "gapower:33.9787,-83.8982": 1797545422760
+  "gapower:33.9787,-83.8982": 1797545422760,
+  "walton:D1211571": 1797546017778
  }
 }
