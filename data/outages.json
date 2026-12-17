@@ -1,6 +1,34 @@
 {
- "checked": 1797529219940,
+ "checked": 1797529821855,
  "outages": [
+  {
+   "key": "gapower:33.9363,-83.3781",
+   "utility": "Georgia Power",
+   "lat": 33.93635,
+   "lon": -83.37808,
+   "county": "Clarke",
+   "location": "Hampton Court near Athens (30605)",
+   "first_seen": 1797529821855,
+   "customers": 8,
+   "start": 1797529821855,
+   "cause": null,
+   "last_seen": 1797529821855,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609186",
+   "utility": "Jackson EMC",
+   "lat": 34.07912845808347,
+   "lon": -83.69987982248296,
+   "county": "Jackson",
+   "location": "eagle court",
+   "first_seen": 1797529821855,
+   "customers": 1,
+   "start": 1797528916012,
+   "cause": null,
+   "last_seen": 1797529821855,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9289,-83.3966",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 4,
    "start": 1797525617592,
    "cause": null,
-   "last_seen": 1797529219940,
+   "last_seen": 1797529821855,
    "cleared": null
   },
   {
@@ -26,21 +54,7 @@
    "customers": 4,
    "start": 1797525021046,
    "cause": null,
-   "last_seen": 1797529219940,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1594,-83.2710",
-   "utility": "Georgia Power",
-   "lat": 34.15944,
-   "lon": -83.27098,
-   "county": "Madison",
-   "location": "Floyd Road (30633)",
-   "first_seen": 1797525021046,
-   "customers": 4,
-   "start": 1797525021046,
-   "cause": null,
-   "last_seen": 1797529219940,
+   "last_seen": 1797529821855,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1797524876000,
    "cause": "Planned",
-   "last_seen": 1797529219940,
+   "last_seen": 1797529821855,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 3,
    "start": 1797524829000,
    "cause": "Planned",
-   "last_seen": 1797529219940,
+   "last_seen": 1797529821855,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 2,
    "start": 1797523903000,
    "cause": "Planned",
-   "last_seen": 1797529219940,
+   "last_seen": 1797529821855,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 4,
    "start": 1797522616803,
    "cause": null,
-   "last_seen": 1797529219940,
+   "last_seen": 1797529821855,
    "cleared": null
   },
   {
@@ -110,21 +124,7 @@
    "customers": 4,
    "start": 1797522017331,
    "cause": null,
-   "last_seen": 1797529219940,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0949,-83.5783",
-   "utility": "Georgia Power",
-   "lat": 34.09486,
-   "lon": -83.57832,
-   "county": "Jackson",
-   "location": "Wolf way near Jefferson (30549)",
-   "first_seen": 1797520817042,
-   "customers": 4,
-   "start": 1797520817042,
-   "cause": null,
-   "last_seen": 1797529219940,
+   "last_seen": 1797529821855,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797529219940,
+   "last_seen": 1797529821855,
    "cleared": null
   },
   {
@@ -182,6 +182,20 @@
    "cause": null,
    "last_seen": 1797528016638,
    "cleared": 1797528626506
+  },
+  {
+   "key": "gapower:34.1594,-83.2710",
+   "utility": "Georgia Power",
+   "lat": 34.15944,
+   "lon": -83.27098,
+   "county": "Madison",
+   "location": "Floyd Road (30633)",
+   "first_seen": 1797525021046,
+   "customers": 4,
+   "start": 1797525021046,
+   "cause": null,
+   "last_seen": 1797529219940,
+   "cleared": 1797529821855
   },
   {
    "key": "jackson:609177",
@@ -266,6 +280,20 @@
    "cause": null,
    "last_seen": 1797521425168,
    "cleared": 1797522017331
+  },
+  {
+   "key": "gapower:34.0949,-83.5783",
+   "utility": "Georgia Power",
+   "lat": 34.09486,
+   "lon": -83.57832,
+   "county": "Jackson",
+   "location": "Wolf way near Jefferson (30549)",
+   "first_seen": 1797520817042,
+   "customers": 4,
+   "start": 1797520817042,
+   "cause": null,
+   "last_seen": 1797529219940,
+   "cleared": 1797529821855
   },
   {
    "key": "walton:C1211477",
@@ -958,30 +986,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1797529219940,
+   "message": "4 outage(s) in your counties",
+   "last_ok": 1797529821855,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797529219940,
+   "last_ok": 1797529821855,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797529219940,
+   "last_ok": 1797529821855,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
+   "message": "6 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797529219940
+   "last_ok": 1797529821855
   }
  },
  "skipped": {
