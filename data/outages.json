@@ -1,6 +1,20 @@
 {
- "checked": 1797522616803,
+ "checked": 1797523226310,
  "outages": [
+  {
+   "key": "gapower:34.2530,-83.6509",
+   "utility": "Georgia Power",
+   "lat": 34.253,
+   "lon": -83.65091,
+   "county": "Jackson",
+   "location": "Diamond Hill Church Road near Constantine (30558)",
+   "first_seen": 1797523226310,
+   "customers": 4,
+   "start": 1797523226310,
+   "cause": null,
+   "last_seen": 1797523226310,
+   "cleared": null
+  },
   {
    "key": "gapower:34.1178,-83.4146",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1797522616803,
    "cause": null,
-   "last_seen": 1797522616803,
+   "last_seen": 1797523226310,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797522017331,
    "cause": null,
-   "last_seen": 1797522616803,
+   "last_seen": 1797523226310,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1797520817042,
    "cause": null,
-   "last_seen": 1797522616803,
+   "last_seen": 1797523226310,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1797519016054,
    "cause": null,
-   "last_seen": 1797522616803,
+   "last_seen": 1797523226310,
    "cleared": null
   },
   {
@@ -68,21 +82,7 @@
    "customers": 10,
    "start": 1797518417159,
    "cause": null,
-   "last_seen": 1797522616803,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609165",
-   "utility": "Jackson EMC",
-   "lat": 34.16383250057397,
-   "lon": -83.16860718022788,
-   "county": "Madison",
-   "location": "GA 191 near Bluestone (30633)",
-   "first_seen": 1797519016054,
-   "customers": 1,
-   "start": 1797518364000,
-   "cause": "Planned",
-   "last_seen": 1797522616803,
+   "last_seen": 1797523226310,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1797517821602,
    "cause": null,
-   "last_seen": 1797522616803,
+   "last_seen": 1797523226310,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797522616803,
+   "last_seen": 1797523226310,
    "cleared": null
   },
   {
@@ -182,6 +182,20 @@
    "cause": null,
    "last_seen": 1797519627102,
    "cleared": 1797520218080
+  },
+  {
+   "key": "jackson:609165",
+   "utility": "Jackson EMC",
+   "lat": 34.16383250057397,
+   "lon": -83.16860718022788,
+   "county": "Madison",
+   "location": "GA 191 near Bluestone (30633)",
+   "first_seen": 1797519016054,
+   "customers": 1,
+   "start": 1797518364000,
+   "cause": "Planned",
+   "last_seen": 1797522616803,
+   "cleared": 1797523226310
   },
   {
    "key": "jackson:609160",
@@ -996,20 +1010,6 @@
    "cleared": 1797439816022
   },
   {
-   "key": "gapower:33.9659,-83.3969",
-   "utility": "Georgia Power",
-   "lat": 33.96594,
-   "lon": -83.39687,
-   "county": "Clarke",
-   "location": "Hiawassee Avenue near Athens (30601)",
-   "first_seen": 1797429626473,
-   "customers": 4,
-   "start": 1797429626473,
-   "cause": null,
-   "last_seen": 1797435617173,
-   "cleared": 1797436219212
-  },
-  {
    "key": "gapower:33.9328,-83.4254",
    "utility": "Georgia Power",
    "lat": 33.93277,
@@ -1022,20 +1022,6 @@
    "cause": null,
    "last_seen": 1797438017850,
    "cleared": 1797438620962
-  },
-  {
-   "key": "gapower:33.6636,-83.7204",
-   "utility": "Georgia Power",
-   "lat": 33.6636,
-   "lon": -83.72038,
-   "county": "Unknown",
-   "location": null,
-   "first_seen": 1797429022724,
-   "customers": 4,
-   "start": 1797429022724,
-   "cause": null,
-   "last_seen": 1797435617173,
-   "cleared": 1797436219212
   },
   {
    "key": "jackson:609076",
@@ -1084,36 +1070,33 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797522616803,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797523226310,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797522616803,
+   "last_ok": 1797523226310,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797522616803,
+   "last_ok": 1797523226310,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
+   "message": "8 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797522616803
+   "last_ok": 1797523226310
   }
  },
  "skipped": {
-  "gapower:34.0031,-83.9019": 1797436219212,
-  "gapower:33.9781,-83.7498": 1797436219212,
-  "gapower:33.9601,-83.8967": 1797436824737,
   "gapower:33.9765,-83.6924": 1797437416977,
   "gapower:34.3383,-83.1175": 1797439221837,
   "gapower:34.3217,-83.1506": 1797439221837,
