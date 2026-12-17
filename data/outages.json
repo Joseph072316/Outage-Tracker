@@ -1,5 +1,5 @@
 {
- "checked": 1797487225211,
+ "checked": 1797487819724,
  "outages": [
   {
    "key": "gapower:33.6482,-83.7084",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797486615399,
    "cause": null,
-   "last_seen": 1797487225211,
+   "last_seen": 1797487819724,
    "cleared": null
   },
   {
@@ -896,34 +896,6 @@
    "cause": null,
    "last_seen": 1797402017040,
    "cleared": 1797402622000
-  },
-  {
-   "key": "walton:C1211426",
-   "utility": "Walton EMC",
-   "lat": 33.86668643450021,
-   "lon": -83.70970343395933,
-   "county": "Walton",
-   "location": "John Stowe Road near Campton (30656)",
-   "first_seen": 1797399020106,
-   "customers": 1,
-   "start": 1797399020106,
-   "cause": null,
-   "last_seen": 1797400826146,
-   "cleared": 1797401416490
-  },
-  {
-   "key": "gapower:33.5827,-83.1867",
-   "utility": "Georgia Power",
-   "lat": 33.5827,
-   "lon": -83.18671,
-   "county": "Greene",
-   "location": "Richland Circle near Greensboro (30642)",
-   "first_seen": 1797396016373,
-   "customers": 5,
-   "start": 1797396016373,
-   "cause": null,
-   "last_seen": 1797400826146,
-   "cleared": 1797401416490
   }
  ],
  "sources": {
@@ -931,21 +903,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797487225211,
+   "last_ok": 1797487819724,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797487225211,
+   "last_ok": 1797487819724,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797487225211,
+   "last_ok": 1797487819724,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -953,7 +925,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797487225211
+   "last_ok": 1797487819724
   }
  },
  "skipped": {
