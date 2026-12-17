@@ -1,5 +1,5 @@
 {
- "checked": 1797528016638,
+ "checked": 1797528626506,
  "outages": [
   {
    "key": "gapower:34.1349,-83.5951",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797527416337,
    "cause": null,
-   "last_seen": 1797528016638,
+   "last_seen": 1797528626506,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 4,
    "start": 1797525617592,
    "cause": null,
-   "last_seen": 1797528016638,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1271,-83.5864",
-   "utility": "Georgia Power",
-   "lat": 34.12711,
-   "lon": -83.58642,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1797525617592,
-   "customers": 4,
-   "start": 1797525617592,
-   "cause": null,
-   "last_seen": 1797528016638,
+   "last_seen": 1797528626506,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 4,
    "start": 1797525021046,
    "cause": null,
-   "last_seen": 1797528016638,
+   "last_seen": 1797528626506,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 4,
    "start": 1797525021046,
    "cause": null,
-   "last_seen": 1797528016638,
+   "last_seen": 1797528626506,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 1,
    "start": 1797524876000,
    "cause": "Planned",
-   "last_seen": 1797528016638,
+   "last_seen": 1797528626506,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 3,
    "start": 1797524829000,
    "cause": "Planned",
-   "last_seen": 1797528016638,
+   "last_seen": 1797528626506,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 2,
    "start": 1797523903000,
    "cause": "Planned",
-   "last_seen": 1797528016638,
+   "last_seen": 1797528626506,
    "cleared": null
   },
   {
@@ -124,7 +110,7 @@
    "customers": 4,
    "start": 1797522616803,
    "cause": null,
-   "last_seen": 1797528016638,
+   "last_seen": 1797528626506,
    "cleared": null
   },
   {
@@ -138,7 +124,7 @@
    "customers": 4,
    "start": 1797522017331,
    "cause": null,
-   "last_seen": 1797528016638,
+   "last_seen": 1797528626506,
    "cleared": null
   },
   {
@@ -152,7 +138,7 @@
    "customers": 4,
    "start": 1797520817042,
    "cause": null,
-   "last_seen": 1797528016638,
+   "last_seen": 1797528626506,
    "cleared": null
   },
   {
@@ -166,7 +152,7 @@
    "customers": 4,
    "start": 1797519016054,
    "cause": null,
-   "last_seen": 1797528016638,
+   "last_seen": 1797528626506,
    "cleared": null
   },
   {
@@ -180,7 +166,7 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797528016638,
+   "last_seen": 1797528626506,
    "cleared": null
   },
   {
@@ -196,6 +182,20 @@
    "cause": null,
    "last_seen": 1797526224287,
    "cleared": 1797526828574
+  },
+  {
+   "key": "gapower:34.1271,-83.5864",
+   "utility": "Georgia Power",
+   "lat": 34.12711,
+   "lon": -83.58642,
+   "county": "Jackson",
+   "location": "Holders Siding Road near Jefferson (30549)",
+   "first_seen": 1797525617592,
+   "customers": 4,
+   "start": 1797525617592,
+   "cause": null,
+   "last_seen": 1797528016638,
+   "cleared": 1797528626506
   },
   {
    "key": "jackson:609177",
@@ -884,20 +884,6 @@
    "cleared": 1797444616288
   },
   {
-   "key": "gapower:33.9425,-83.3422",
-   "utility": "Georgia Power",
-   "lat": 33.94251,
-   "lon": -83.3422,
-   "county": "Clarke",
-   "location": "Pamela Drive near Athens (30605)",
-   "first_seen": 1797433227499,
-   "customers": 4,
-   "start": 1797433227499,
-   "cause": null,
-   "last_seen": 1797441018331,
-   "cleared": 1797441617526
-  },
-  {
    "key": "jackson:609087",
    "utility": "Jackson EMC",
    "lat": 34.20342611168336,
@@ -1015,33 +1001,32 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797528016638,
+   "last_ok": 1797528626506,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797528016638,
+   "last_ok": 1797528626506,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797528016638,
+   "last_ok": 1797528626506,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "10 outage(s) in your counties",
+   "message": "9 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797528016638
+   "last_ok": 1797528626506
   }
  },
  "skipped": {
-  "gapower:33.9341,-83.7244": 1797442223028,
   "gapower:33.8484,-83.9088": 1797442816148,
   "gapower:34.1879,-83.9320": 1797442816148,
   "gapower:33.6017,-83.3582": 1797444048781,
