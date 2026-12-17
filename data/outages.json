@@ -1,18 +1,32 @@
 {
- "checked": 1797524423511,
+ "checked": 1797525021046,
  "outages": [
   {
-   "key": "jackson:609177",
-   "utility": "Jackson EMC",
-   "lat": 34.10108231070337,
-   "lon": -83.65960834829028,
-   "county": "Jackson",
-   "location": "State Route 124 (30548)",
-   "first_seen": 1797524423511,
-   "customers": 1,
-   "start": 1797524146533,
+   "key": "gapower:34.1594,-83.2710",
+   "utility": "Georgia Power",
+   "lat": 34.15944,
+   "lon": -83.27098,
+   "county": "Madison",
+   "location": "Floyd Road (30633)",
+   "first_seen": 1797525021046,
+   "customers": 4,
+   "start": 1797525021046,
    "cause": null,
-   "last_seen": 1797524423511,
+   "last_seen": 1797525021046,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1074,-83.7401",
+   "utility": "Georgia Power",
+   "lat": 34.10744,
+   "lon": -83.7401,
+   "county": "Jackson",
+   "location": "Maddox Road near Hoschton (30548)",
+   "first_seen": 1797525021046,
+   "customers": 4,
+   "start": 1797525021046,
+   "cause": null,
+   "last_seen": 1797525021046,
    "cleared": null
   },
   {
@@ -26,21 +40,7 @@
    "customers": 2,
    "start": 1797523903000,
    "cause": "Planned",
-   "last_seen": 1797524423511,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9662,-83.2941",
-   "utility": "Georgia Power",
-   "lat": 33.96621,
-   "lon": -83.29414,
-   "county": "Clarke",
-   "location": "Sagewood Drive near Winterville (30683)",
-   "first_seen": 1797523819709,
-   "customers": 4,
-   "start": 1797523819709,
-   "cause": null,
-   "last_seen": 1797524423511,
+   "last_seen": 1797525021046,
    "cleared": null
   },
   {
@@ -54,21 +54,7 @@
    "customers": 2,
    "start": 1797523769000,
    "cause": null,
-   "last_seen": 1797524423511,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2530,-83.6509",
-   "utility": "Georgia Power",
-   "lat": 34.253,
-   "lon": -83.65091,
-   "county": "Jackson",
-   "location": "Diamond Hill Church Road near Constantine (30558)",
-   "first_seen": 1797523226310,
-   "customers": 4,
-   "start": 1797523226310,
-   "cause": null,
-   "last_seen": 1797524423511,
+   "last_seen": 1797525021046,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 4,
    "start": 1797522616803,
    "cause": null,
-   "last_seen": 1797524423511,
+   "last_seen": 1797525021046,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 4,
    "start": 1797522017331,
    "cause": null,
-   "last_seen": 1797524423511,
+   "last_seen": 1797525021046,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 4,
    "start": 1797520817042,
    "cause": null,
-   "last_seen": 1797524423511,
+   "last_seen": 1797525021046,
    "cleared": null
   },
   {
@@ -124,7 +110,7 @@
    "customers": 4,
    "start": 1797519016054,
    "cause": null,
-   "last_seen": 1797524423511,
+   "last_seen": 1797525021046,
    "cleared": null
   },
   {
@@ -138,8 +124,50 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797524423511,
+   "last_seen": 1797525021046,
    "cleared": null
+  },
+  {
+   "key": "jackson:609177",
+   "utility": "Jackson EMC",
+   "lat": 34.10108231070337,
+   "lon": -83.65960834829028,
+   "county": "Jackson",
+   "location": "State Route 124 (30548)",
+   "first_seen": 1797524423511,
+   "customers": 1,
+   "start": 1797524146533,
+   "cause": null,
+   "last_seen": 1797524423511,
+   "cleared": 1797525021046
+  },
+  {
+   "key": "gapower:33.9662,-83.2941",
+   "utility": "Georgia Power",
+   "lat": 33.96621,
+   "lon": -83.29414,
+   "county": "Clarke",
+   "location": "Sagewood Drive near Winterville (30683)",
+   "first_seen": 1797523819709,
+   "customers": 4,
+   "start": 1797523819709,
+   "cause": null,
+   "last_seen": 1797524423511,
+   "cleared": 1797525021046
+  },
+  {
+   "key": "gapower:34.2530,-83.6509",
+   "utility": "Georgia Power",
+   "lat": 34.253,
+   "lon": -83.65091,
+   "county": "Jackson",
+   "location": "Diamond Hill Church Road near Constantine (30558)",
+   "first_seen": 1797523226310,
+   "customers": 4,
+   "start": 1797523226310,
+   "cause": null,
+   "last_seen": 1797524423511,
+   "cleared": 1797525021046
   },
   {
    "key": "walton:C1211489",
@@ -1038,20 +1066,6 @@
    "cleared": 1797439816022
   },
   {
-   "key": "gapower:33.9328,-83.4254",
-   "utility": "Georgia Power",
-   "lat": 33.93277,
-   "lon": -83.42541,
-   "county": "Clarke",
-   "location": "Skyline Parkway near Athens (30606)",
-   "first_seen": 1797429022724,
-   "customers": 4,
-   "start": 1797429022724,
-   "cause": null,
-   "last_seen": 1797438017850,
-   "cleared": 1797438620962
-  },
-  {
    "key": "jackson:609076",
    "utility": "Jackson EMC",
    "lat": 34.12313458110384,
@@ -1098,22 +1112,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1797524423511,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797525021046,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797524423511,
+   "last_ok": 1797525021046,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797524423511,
+   "last_ok": 1797525021046,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1121,7 +1135,7 @@
    "state": "ok",
    "message": "7 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797524423511
+   "last_ok": 1797525021046
   }
  },
  "skipped": {
