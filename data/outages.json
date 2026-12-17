@@ -1,18 +1,46 @@
 {
- "checked": 1797519016054,
+ "checked": 1797519627102,
  "outages": [
   {
-   "key": "gapower:33.5506,-83.2056",
-   "utility": "Georgia Power",
-   "lat": 33.5506,
-   "lon": -83.20556,
-   "county": "Greene",
-   "location": "Town Creek Circle near Greensboro (30642)",
-   "first_seen": 1797519016054,
-   "customers": 4,
-   "start": 1797519016054,
+   "key": "walton:C1211477",
+   "utility": "Walton EMC",
+   "lat": 33.86220237078427,
+   "lon": -83.81969710255197,
+   "county": "Walton",
+   "location": "Briarfield Lane",
+   "first_seen": 1797519627102,
+   "customers": 1,
+   "start": 1797519627102,
    "cause": null,
-   "last_seen": 1797519016054,
+   "last_seen": 1797519627102,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6140,-83.0875",
+   "utility": "Georgia Power",
+   "lat": 33.614,
+   "lon": -83.08755,
+   "county": "Greene",
+   "location": "South Rhodes Street near Union Point (30669)",
+   "first_seen": 1797519627102,
+   "customers": 4,
+   "start": 1797519627102,
+   "cause": null,
+   "last_seen": 1797519627102,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609166",
+   "utility": "Jackson EMC",
+   "lat": 34.148623259861,
+   "lon": -83.7323539200084,
+   "county": "Jackson",
+   "location": "State Road 60 near Thurmack (30507)",
+   "first_seen": 1797519627102,
+   "customers": 1,
+   "start": 1797519188402,
+   "cause": null,
+   "last_seen": 1797519627102,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 10,
    "start": 1797518417159,
    "cause": null,
-   "last_seen": 1797519016054,
+   "last_seen": 1797519627102,
    "cleared": null
   },
   {
@@ -40,7 +68,7 @@
    "customers": 1,
    "start": 1797518364000,
    "cause": "Planned",
-   "last_seen": 1797519016054,
+   "last_seen": 1797519627102,
    "cleared": null
   },
   {
@@ -54,7 +82,7 @@
    "customers": 4,
    "start": 1797517821602,
    "cause": null,
-   "last_seen": 1797519016054,
+   "last_seen": 1797519627102,
    "cleared": null
   },
   {
@@ -68,7 +96,7 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797519016054,
+   "last_seen": 1797519627102,
    "cleared": null
   },
   {
@@ -79,11 +107,25 @@
    "county": "Walton",
    "location": "near Social Circle (30025)",
    "first_seen": 1797486615399,
-   "customers": 4,
+   "customers": 8,
    "start": 1797486615399,
    "cause": null,
-   "last_seen": 1797519016054,
+   "last_seen": 1797519627102,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.5506,-83.2056",
+   "utility": "Georgia Power",
+   "lat": 33.5506,
+   "lon": -83.20556,
+   "county": "Greene",
+   "location": "Town Creek Circle near Greensboro (30642)",
+   "first_seen": 1797519016054,
+   "customers": 4,
+   "start": 1797519016054,
+   "cause": null,
+   "last_seen": 1797519016054,
+   "cleared": 1797519627102
   },
   {
    "key": "jackson:609160",
@@ -1042,22 +1084,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797519016054,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797519627102,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797519016054,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797519627102,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797519016054,
+   "last_ok": 1797519627102,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -1065,12 +1107,10 @@
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797519016054
+   "last_ok": 1797519627102
   }
  },
  "skipped": {
-  "gapower:34.2723,-83.5898": 1797432618190,
-  "gapower:34.2840,-83.8494": 1797432618190,
   "gapower:33.8679,-83.9200": 1797433227499,
   "gapower:34.1874,-83.0118": 1797433817355,
   "gapower:34.1605,-83.9479": 1797433817355,
