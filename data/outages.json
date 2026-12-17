@@ -1,20 +1,6 @@
 {
- "checked": 1797528626506,
+ "checked": 1797529219940,
  "outages": [
-  {
-   "key": "gapower:34.1349,-83.5951",
-   "utility": "Georgia Power",
-   "lat": 34.13491,
-   "lon": -83.59509,
-   "county": "Jackson",
-   "location": "Washington Street near Jefferson (30549)",
-   "first_seen": 1797527416337,
-   "customers": 4,
-   "start": 1797527416337,
-   "cause": null,
-   "last_seen": 1797528626506,
-   "cleared": null
-  },
   {
    "key": "gapower:33.9289,-83.3966",
    "utility": "Georgia Power",
@@ -26,7 +12,7 @@
    "customers": 4,
    "start": 1797525617592,
    "cause": null,
-   "last_seen": 1797528626506,
+   "last_seen": 1797529219940,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 4,
    "start": 1797525021046,
    "cause": null,
-   "last_seen": 1797528626506,
+   "last_seen": 1797529219940,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 4,
    "start": 1797525021046,
    "cause": null,
-   "last_seen": 1797528626506,
+   "last_seen": 1797529219940,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 1,
    "start": 1797524876000,
    "cause": "Planned",
-   "last_seen": 1797528626506,
+   "last_seen": 1797529219940,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 3,
    "start": 1797524829000,
    "cause": "Planned",
-   "last_seen": 1797528626506,
+   "last_seen": 1797529219940,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 2,
    "start": 1797523903000,
    "cause": "Planned",
-   "last_seen": 1797528626506,
+   "last_seen": 1797529219940,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 4,
    "start": 1797522616803,
    "cause": null,
-   "last_seen": 1797528626506,
+   "last_seen": 1797529219940,
    "cleared": null
   },
   {
@@ -124,7 +110,7 @@
    "customers": 4,
    "start": 1797522017331,
    "cause": null,
-   "last_seen": 1797528626506,
+   "last_seen": 1797529219940,
    "cleared": null
   },
   {
@@ -138,21 +124,7 @@
    "customers": 4,
    "start": 1797520817042,
    "cause": null,
-   "last_seen": 1797528626506,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.5506,-83.2056",
-   "utility": "Georgia Power",
-   "lat": 33.5506,
-   "lon": -83.20556,
-   "county": "Greene",
-   "location": "Town Creek Circle near Greensboro (30642)",
-   "first_seen": 1797519016054,
-   "customers": 4,
-   "start": 1797519016054,
-   "cause": null,
-   "last_seen": 1797528626506,
+   "last_seen": 1797529219940,
    "cleared": null
   },
   {
@@ -166,8 +138,22 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797528626506,
+   "last_seen": 1797529219940,
    "cleared": null
+  },
+  {
+   "key": "gapower:34.1349,-83.5951",
+   "utility": "Georgia Power",
+   "lat": 34.13491,
+   "lon": -83.59509,
+   "county": "Jackson",
+   "location": "Washington Street near Jefferson (30549)",
+   "first_seen": 1797527416337,
+   "customers": 4,
+   "start": 1797527416337,
+   "cause": null,
+   "last_seen": 1797528626506,
+   "cleared": 1797529219940
   },
   {
    "key": "gapower:34.1267,-83.5860",
@@ -322,6 +308,20 @@
    "cause": null,
    "last_seen": 1797519627102,
    "cleared": 1797520218080
+  },
+  {
+   "key": "gapower:33.5506,-83.2056",
+   "utility": "Georgia Power",
+   "lat": 33.5506,
+   "lon": -83.20556,
+   "county": "Greene",
+   "location": "Town Creek Circle near Greensboro (30642)",
+   "first_seen": 1797519016054,
+   "customers": 4,
+   "start": 1797519016054,
+   "cause": null,
+   "last_seen": 1797528626506,
+   "cleared": 1797529219940
   },
   {
    "key": "gapower:33.9685,-83.3856",
@@ -730,20 +730,6 @@
    "cleared": 1797443423277
   },
   {
-   "key": "gapower:34.1187,-83.5849",
-   "utility": "Georgia Power",
-   "lat": 34.11869,
-   "lon": -83.58485,
-   "county": "Jackson",
-   "location": "Skyline Drive near Jefferson (30549)",
-   "first_seen": 1797441018331,
-   "customers": 4,
-   "start": 1797441018331,
-   "cause": null,
-   "last_seen": 1797442223028,
-   "cleared": 1797442816148
-  },
-  {
    "key": "gapower:33.9327,-83.4175",
    "utility": "Georgia Power",
    "lat": 33.93274,
@@ -772,20 +758,6 @@
    "cleared": 1797445820703
   },
   {
-   "key": "gapower:33.9423,-83.3404",
-   "utility": "Georgia Power",
-   "lat": 33.94227,
-   "lon": -83.34044,
-   "county": "Clarke",
-   "location": "Lexington Heights near Athens (30605)",
-   "first_seen": 1797437416977,
-   "customers": 4,
-   "start": 1797437416977,
-   "cause": null,
-   "last_seen": 1797442223028,
-   "cleared": 1797442816148
-  },
-  {
    "key": "gapower:34.1521,-83.6489",
    "utility": "Georgia Power",
    "lat": 34.15206,
@@ -798,20 +770,6 @@
    "cause": null,
    "last_seen": 1797459017456,
    "cleared": 1797459616910
-  },
-  {
-   "key": "gapower:33.9663,-83.6742",
-   "utility": "Georgia Power",
-   "lat": 33.9663,
-   "lon": -83.67421,
-   "county": "Unknown",
-   "location": null,
-   "first_seen": 1797436824737,
-   "customers": 4,
-   "start": 1797436824737,
-   "cause": null,
-   "last_seen": 1797442223028,
-   "cleared": 1797442816148
   },
   {
    "key": "gapower:33.8831,-83.2823",
@@ -1001,34 +959,32 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797528626506,
+   "last_ok": 1797529219940,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797528626506,
+   "last_ok": 1797529219940,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797528626506,
+   "last_ok": 1797529219940,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "9 outage(s) in your counties",
+   "message": "7 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797528626506
+   "last_ok": 1797529219940
   }
  },
  "skipped": {
-  "gapower:33.8484,-83.9088": 1797442816148,
-  "gapower:34.1879,-83.9320": 1797442816148,
   "gapower:33.6017,-83.3582": 1797444048781,
   "gapower:33.9325,-83.7243": 1797444616288,
   "gapower:33.8896,-83.9152": 1797444616288,
