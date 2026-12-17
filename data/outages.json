@@ -1,6 +1,20 @@
 {
- "checked": 1797504618578,
+ "checked": 1797505223164,
  "outages": [
+  {
+   "key": "gapower:33.5711,-83.1103",
+   "utility": "Georgia Power",
+   "lat": 33.57106,
+   "lon": -83.11029,
+   "county": "Greene",
+   "location": "Sibley School Road (30642)",
+   "first_seen": 1797505223164,
+   "customers": 4,
+   "start": 1797505223164,
+   "cause": null,
+   "last_seen": 1797505223164,
+   "cleared": null
+  },
   {
    "key": "gapower:33.6482,-83.7084",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1797486615399,
    "cause": null,
-   "last_seen": 1797504618578,
+   "last_seen": 1797505223164,
    "cleared": null
   },
   {
@@ -889,29 +903,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797504618578,
+   "last_ok": 1797505223164,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797504618578,
+   "last_ok": 1797505223164,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797504618578,
+   "last_ok": 1797505223164,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797504618578
+   "last_ok": 1797505223164
   }
  },
  "skipped": {
