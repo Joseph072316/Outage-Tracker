@@ -1,5 +1,5 @@
 {
- "checked": 1797514224846,
+ "checked": 1797514821549,
  "outages": [
   {
    "key": "gapower:33.9402,-83.3849",
@@ -12,7 +12,21 @@
    "customers": 4,
    "start": 1797513016789,
    "cause": null,
-   "last_seen": 1797514224846,
+   "last_seen": 1797514821549,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6482,-83.7084",
+   "utility": "Georgia Power",
+   "lat": 33.6482,
+   "lon": -83.70837,
+   "county": "Walton",
+   "location": "near Social Circle (30025)",
+   "first_seen": 1797486615399,
+   "customers": 4,
+   "start": 1797486615399,
+   "cause": null,
+   "last_seen": 1797514821549,
    "cleared": null
   },
   {
@@ -27,21 +41,7 @@
    "start": 1797508221740,
    "cause": null,
    "last_seen": 1797514224846,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6482,-83.7084",
-   "utility": "Georgia Power",
-   "lat": 33.6482,
-   "lon": -83.70837,
-   "county": "Walton",
-   "location": "near Social Circle (30025)",
-   "first_seen": 1797486615399,
-   "customers": 4,
-   "start": 1797486615399,
-   "cause": null,
-   "last_seen": 1797514224846,
-   "cleared": null
+   "cleared": 1797514821549
   },
   {
    "key": "jackson:609156",
@@ -973,29 +973,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797514224846,
+   "last_ok": 1797514821549,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797514224846,
+   "last_ok": 1797514821549,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797514224846,
+   "last_ok": 1797514821549,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797514224846
+   "last_ok": 1797514821549
   }
  },
  "skipped": {
