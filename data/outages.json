@@ -1,20 +1,6 @@
 {
- "checked": 1797543615439,
+ "checked": 1797544215952,
  "outages": [
-  {
-   "key": "gapower:33.4013,-83.1889",
-   "utility": "Georgia Power",
-   "lat": 33.40133,
-   "lon": -83.18887,
-   "county": "Greene",
-   "location": null,
-   "first_seen": 1797543615439,
-   "customers": 6,
-   "start": 1797543615439,
-   "cause": null,
-   "last_seen": 1797543615439,
-   "cleared": null
-  },
   {
    "key": "jackson:609199",
    "utility": "Jackson EMC",
@@ -26,7 +12,7 @@
    "customers": 1,
    "start": 1797539863000,
    "cause": "Planned",
-   "last_seen": 1797543615439,
+   "last_seen": 1797544215952,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 1,
    "start": 1797539468000,
    "cause": "Planned",
-   "last_seen": 1797543615439,
+   "last_seen": 1797544215952,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 4,
    "start": 1797533419920,
    "cause": null,
-   "last_seen": 1797543615439,
+   "last_seen": 1797544215952,
    "cleared": null
   },
   {
@@ -68,8 +54,22 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797543615439,
+   "last_seen": 1797544215952,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.4013,-83.1889",
+   "utility": "Georgia Power",
+   "lat": 33.40133,
+   "lon": -83.18887,
+   "county": "Greene",
+   "location": null,
+   "first_seen": 1797543615439,
+   "customers": 6,
+   "start": 1797543615439,
+   "cause": null,
+   "last_seen": 1797543615439,
+   "cleared": 1797544215952
   },
   {
    "key": "gapower:33.8261,-83.5042",
@@ -828,20 +828,6 @@
    "cleared": 1797463215308
   },
   {
-   "key": "gapower:33.5645,-83.1458",
-   "utility": "Georgia Power",
-   "lat": 33.56446,
-   "lon": -83.14577,
-   "county": "Greene",
-   "location": "GA 15 near Greensboro",
-   "first_seen": 1797434417339,
-   "customers": 4,
-   "start": 1797434417339,
-   "cause": null,
-   "last_seen": 1797456628221,
-   "cleared": 1797457217716
-  },
-  {
    "key": "gapower:33.9113,-83.3385",
    "utility": "Georgia Power",
    "lat": 33.91128,
@@ -861,29 +847,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797543615439,
+   "last_ok": 1797544215952,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797543615439,
+   "last_ok": 1797544215952,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797543615439,
+   "last_ok": 1797544215952,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797543615439
+   "last_ok": 1797544215952
   }
  },
  "skipped": {
