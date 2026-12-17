@@ -1,5 +1,5 @@
 {
- "checked": 1797547823725,
+ "checked": 1797548441747,
  "outages": [
   {
    "key": "gapower:34.0287,-83.1779",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797545422760,
    "cause": null,
-   "last_seen": 1797547823725,
+   "last_seen": 1797548441747,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1797545030000,
    "cause": "Planned",
-   "last_seen": 1797547823725,
+   "last_seen": 1797548441747,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797544974339,
    "cause": null,
-   "last_seen": 1797547823725,
+   "last_seen": 1797548441747,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1797533419920,
    "cause": null,
-   "last_seen": 1797547823725,
+   "last_seen": 1797548441747,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797547823725,
+   "last_seen": 1797548441747,
    "cleared": null
   },
   {
@@ -833,21 +833,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797547823725,
+   "last_ok": 1797548441747,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797547823725,
+   "last_ok": 1797548441747,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797547823725,
+   "last_ok": 1797548441747,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -855,11 +855,10 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797547823725
+   "last_ok": 1797548441747
   }
  },
  "skipped": {
-  "gapower:34.1967,-83.0287": 1797462024712,
   "gapower:33.9877,-83.7196": 1797515416008,
   "gapower:34.3281,-83.8338": 1797517821602,
   "gapower:34.3207,-83.8302": 1797518417159,
