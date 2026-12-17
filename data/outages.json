@@ -1,46 +1,18 @@
 {
- "checked": 1797543022198,
+ "checked": 1797543615439,
  "outages": [
   {
-   "key": "gapower:33.8261,-83.5042",
+   "key": "gapower:33.4013,-83.1889",
    "utility": "Georgia Power",
-   "lat": 33.82611,
-   "lon": -83.50417,
-   "county": "Oconee",
-   "location": "Hillsboro Road near North High Shoals (30621)",
-   "first_seen": 1797542421914,
-   "customers": 4,
-   "start": 1797542421914,
+   "lat": 33.40133,
+   "lon": -83.18887,
+   "county": "Greene",
+   "location": null,
+   "first_seen": 1797543615439,
+   "customers": 6,
+   "start": 1797543615439,
    "cause": null,
-   "last_seen": 1797543022198,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8298,-83.5014",
-   "utility": "Georgia Power",
-   "lat": 33.82984,
-   "lon": -83.50143,
-   "county": "Oconee",
-   "location": "Hawks Nest Lane near North High Shoals (30621)",
-   "first_seen": 1797542421914,
-   "customers": 4,
-   "start": 1797542421914,
-   "cause": null,
-   "last_seen": 1797543022198,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8307,-83.5015",
-   "utility": "Georgia Power",
-   "lat": 33.83072,
-   "lon": -83.50146,
-   "county": "Oconee",
-   "location": "Hawks Nest Lane near North High Shoals (30621)",
-   "first_seen": 1797542421914,
-   "customers": 4,
-   "start": 1797542421914,
-   "cause": null,
-   "last_seen": 1797543022198,
+   "last_seen": 1797543615439,
    "cleared": null
   },
   {
@@ -54,7 +26,7 @@
    "customers": 1,
    "start": 1797539863000,
    "cause": "Planned",
-   "last_seen": 1797543022198,
+   "last_seen": 1797543615439,
    "cleared": null
   },
   {
@@ -68,7 +40,7 @@
    "customers": 1,
    "start": 1797539468000,
    "cause": "Planned",
-   "last_seen": 1797543022198,
+   "last_seen": 1797543615439,
    "cleared": null
   },
   {
@@ -82,7 +54,7 @@
    "customers": 4,
    "start": 1797533419920,
    "cause": null,
-   "last_seen": 1797543022198,
+   "last_seen": 1797543615439,
    "cleared": null
   },
   {
@@ -96,8 +68,50 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797543022198,
+   "last_seen": 1797543615439,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.8261,-83.5042",
+   "utility": "Georgia Power",
+   "lat": 33.82611,
+   "lon": -83.50417,
+   "county": "Oconee",
+   "location": "Hillsboro Road near North High Shoals (30621)",
+   "first_seen": 1797542421914,
+   "customers": 4,
+   "start": 1797542421914,
+   "cause": null,
+   "last_seen": 1797543022198,
+   "cleared": 1797543615439
+  },
+  {
+   "key": "gapower:33.8298,-83.5014",
+   "utility": "Georgia Power",
+   "lat": 33.82984,
+   "lon": -83.50143,
+   "county": "Oconee",
+   "location": "Hawks Nest Lane near North High Shoals (30621)",
+   "first_seen": 1797542421914,
+   "customers": 4,
+   "start": 1797542421914,
+   "cause": null,
+   "last_seen": 1797543022198,
+   "cleared": 1797543615439
+  },
+  {
+   "key": "gapower:33.8307,-83.5015",
+   "utility": "Georgia Power",
+   "lat": 33.83072,
+   "lon": -83.50146,
+   "county": "Oconee",
+   "location": "Hawks Nest Lane near North High Shoals (30621)",
+   "first_seen": 1797542421914,
+   "customers": 4,
+   "start": 1797542421914,
+   "cause": null,
+   "last_seen": 1797543022198,
+   "cleared": 1797543615439
   },
   {
    "key": "walton:C1211521",
@@ -772,20 +786,6 @@
    "cleared": 1797467419660
   },
   {
-   "key": "jackson:609129",
-   "utility": "Jackson EMC",
-   "lat": 34.12313458110384,
-   "lon": -83.32514760166033,
-   "county": "Madison",
-   "location": "Planter Gunnell Road (30646)",
-   "first_seen": 1797453021804,
-   "customers": 1,
-   "start": 1797452485117,
-   "cause": "Planned",
-   "last_seen": 1797456021064,
-   "cleared": 1797456628221
-  },
-  {
    "key": "gapower:34.0637,-83.1290",
    "utility": "Georgia Power",
    "lat": 34.06368,
@@ -861,29 +861,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797543022198,
+   "last_ok": 1797543615439,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797543022198,
+   "last_ok": 1797543615439,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797543022198,
+   "last_ok": 1797543615439,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797543022198
+   "last_ok": 1797543615439
   }
  },
  "skipped": {
