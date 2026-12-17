@@ -1,5 +1,5 @@
 {
- "checked": 1797547221300,
+ "checked": 1797547823725,
  "outages": [
   {
    "key": "gapower:34.0287,-83.1779",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797545422760,
    "cause": null,
-   "last_seen": 1797547221300,
+   "last_seen": 1797547823725,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1797545030000,
    "cause": "Planned",
-   "last_seen": 1797547221300,
+   "last_seen": 1797547823725,
    "cleared": null
   },
   {
@@ -40,35 +40,7 @@
    "customers": 1,
    "start": 1797544974339,
    "cause": null,
-   "last_seen": 1797547221300,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609199",
-   "utility": "Jackson EMC",
-   "lat": 34.00975530141727,
-   "lon": -83.27738417799705,
-   "county": "Madison",
-   "location": "James Holcomb Road (30645)",
-   "first_seen": 1797540620551,
-   "customers": 1,
-   "start": 1797539863000,
-   "cause": "Planned",
-   "last_seen": 1797547221300,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609200",
-   "utility": "Jackson EMC",
-   "lat": 34.010604199979305,
-   "lon": -83.2790640275786,
-   "county": "Madison",
-   "location": "James Holcomb Road (30645)",
-   "first_seen": 1797540620551,
-   "customers": 1,
-   "start": 1797539468000,
-   "cause": "Planned",
-   "last_seen": 1797547221300,
+   "last_seen": 1797547823725,
    "cleared": null
   },
   {
@@ -82,7 +54,7 @@
    "customers": 4,
    "start": 1797533419920,
    "cause": null,
-   "last_seen": 1797547221300,
+   "last_seen": 1797547823725,
    "cleared": null
   },
   {
@@ -96,7 +68,7 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797547221300,
+   "last_seen": 1797547823725,
    "cleared": null
   },
   {
@@ -182,6 +154,34 @@
    "cause": null,
    "last_seen": 1797540018097,
    "cleared": 1797540620551
+  },
+  {
+   "key": "jackson:609199",
+   "utility": "Jackson EMC",
+   "lat": 34.00975530141727,
+   "lon": -83.27738417799705,
+   "county": "Madison",
+   "location": "James Holcomb Road (30645)",
+   "first_seen": 1797540620551,
+   "customers": 1,
+   "start": 1797539863000,
+   "cause": "Planned",
+   "last_seen": 1797547221300,
+   "cleared": 1797547823725
+  },
+  {
+   "key": "jackson:609200",
+   "utility": "Jackson EMC",
+   "lat": 34.010604199979305,
+   "lon": -83.2790640275786,
+   "county": "Madison",
+   "location": "James Holcomb Road (30645)",
+   "first_seen": 1797540620551,
+   "customers": 1,
+   "start": 1797539468000,
+   "cause": "Planned",
+   "last_seen": 1797547221300,
+   "cleared": 1797547823725
   },
   {
    "key": "gapower:34.1289,-83.5895",
@@ -826,42 +826,28 @@
    "cause": null,
    "last_seen": 1797462934652,
    "cleared": 1797463215308
-  },
-  {
-   "key": "gapower:33.9113,-83.3385",
-   "utility": "Georgia Power",
-   "lat": 33.91128,
-   "lon": -83.33848,
-   "county": "Clarke",
-   "location": "Flatrock Court near Athens (30605)",
-   "first_seen": 1797430821821,
-   "customers": 8,
-   "start": 1797430821821,
-   "cause": null,
-   "last_seen": 1797460815920,
-   "cleared": 1797461415817
   }
  ],
  "sources": {
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
-   "last_ok": 1797547221300,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797547823725,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797547221300,
+   "last_ok": 1797547823725,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797547221300,
+   "last_ok": 1797547823725,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -869,7 +855,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797547221300
+   "last_ok": 1797547823725
   }
  },
  "skipped": {
