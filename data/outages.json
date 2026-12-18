@@ -1,5 +1,5 @@
 {
- "checked": 1797634829647,
+ "checked": 1797635418836,
  "outages": [
   {
    "key": "gapower:33.9680,-83.4152",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797634829647,
    "cause": null,
-   "last_seen": 1797634829647,
+   "last_seen": 1797635418836,
    "cleared": null
   },
   {
@@ -26,7 +26,35 @@
    "customers": 1,
    "start": 1797633025853,
    "cause": null,
-   "last_seen": 1797634829647,
+   "last_seen": 1797635418836,
+   "cleared": null
+  },
+  {
+   "key": "walton:D1211693",
+   "utility": "Walton EMC",
+   "lat": 33.84173105305933,
+   "lon": -83.64847852261754,
+   "county": "Walton",
+   "location": "John W Breedlove Road near Mount Vernon (30656)",
+   "first_seen": 1797632435419,
+   "customers": 15,
+   "start": 1797632435419,
+   "cause": null,
+   "last_seen": 1797635418836,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1211681",
+   "utility": "Walton EMC",
+   "lat": 33.674360959930716,
+   "lon": -83.63055332636915,
+   "county": "Walton",
+   "location": "Browning Shoals Road (30025)",
+   "first_seen": 1797630620285,
+   "customers": 1,
+   "start": 1797630620285,
+   "cause": null,
+   "last_seen": 1797635418836,
    "cleared": null
   },
   {
@@ -41,35 +69,7 @@
    "start": 1797633000000,
    "cause": null,
    "last_seen": 1797634829647,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1211693",
-   "utility": "Walton EMC",
-   "lat": 33.84173105305933,
-   "lon": -83.64847852261754,
-   "county": "Walton",
-   "location": "John W Breedlove Road near Mount Vernon (30656)",
-   "first_seen": 1797632435419,
-   "customers": 15,
-   "start": 1797632435419,
-   "cause": null,
-   "last_seen": 1797634829647,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211681",
-   "utility": "Walton EMC",
-   "lat": 33.674360959930716,
-   "lon": -83.63055332636915,
-   "county": "Walton",
-   "location": "Browning Shoals Road (30025)",
-   "first_seen": 1797630620285,
-   "customers": 1,
-   "start": 1797630620285,
-   "cause": null,
-   "last_seen": 1797634829647,
-   "cleared": null
+   "cleared": 1797635418836
   },
   {
    "key": "walton:D1211647",
@@ -469,21 +469,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797634829647,
+   "last_ok": 1797635418836,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797634829647,
+   "last_ok": 1797635418836,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797634829647,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797635418836,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -491,7 +491,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797634829647
+   "last_ok": 1797635418836
   }
  },
  "skipped": {
