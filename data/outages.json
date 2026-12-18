@@ -1,6 +1,20 @@
 {
- "checked": 1797586058041,
+ "checked": 1797586226503,
  "outages": [
+  {
+   "key": "walton:D1211603",
+   "utility": "Walton EMC",
+   "lat": 33.86764338371631,
+   "lon": -83.7011261852533,
+   "county": "Walton",
+   "location": "Clarence Odum Road Northwest (30656)",
+   "first_seen": 1797586226503,
+   "customers": 2,
+   "start": 1797586226503,
+   "cause": "WALTON CO 911 REPORTED POLE TOP FIRE",
+   "last_seen": 1797586226503,
+   "cleared": null
+  },
   {
    "key": "walton:D1211598",
    "utility": "Walton EMC",
@@ -13,7 +27,7 @@
    "start": 1797580221465,
    "cause": "PER WALTON CO 911 REPORTED POLE TOP FIRE",
    "last_seen": 1797586058041,
-   "cleared": null
+   "cleared": 1797586226503
   },
   {
    "key": "walton:C1211595",
@@ -861,21 +875,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797586058041,
+   "last_ok": 1797586226503,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797586058041,
+   "last_ok": 1797586226503,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797586058041,
+   "last_ok": 1797586226503,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -883,7 +897,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797586058041
+   "last_ok": 1797586226503
   }
  },
  "skipped": {
