@@ -1,6 +1,20 @@
 {
- "checked": 1797631821657,
+ "checked": 1797632435419,
  "outages": [
+  {
+   "key": "walton:D1211693",
+   "utility": "Walton EMC",
+   "lat": 33.84173105305933,
+   "lon": -83.64847852261754,
+   "county": "Walton",
+   "location": "John W Breedlove Road near Mount Vernon (30656)",
+   "first_seen": 1797632435419,
+   "customers": 15,
+   "start": 1797632435419,
+   "cause": null,
+   "last_seen": 1797632435419,
+   "cleared": null
+  },
   {
    "key": "walton:C1211681",
    "utility": "Walton EMC",
@@ -12,7 +26,21 @@
    "customers": 1,
    "start": 1797630620285,
    "cause": null,
-   "last_seen": 1797631821657,
+   "last_seen": 1797632435419,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.0870,-83.5671",
+   "utility": "Georgia Power",
+   "lat": 34.08704,
+   "lon": -83.56712,
+   "county": "Jackson",
+   "location": "Athens Highway near Jefferson (30549)",
+   "first_seen": 1797530429563,
+   "customers": 4,
+   "start": 1797530429563,
+   "cause": null,
+   "last_seen": 1797632435419,
    "cleared": null
   },
   {
@@ -366,20 +394,6 @@
    "cleared": 1797552027032
   },
   {
-   "key": "jackson:609202",
-   "utility": "Jackson EMC",
-   "lat": 33.96459507583567,
-   "lon": -83.45105547190005,
-   "county": "Clarke",
-   "location": "Bristol Trace near Athens (30606)",
-   "first_seen": 1797545422760,
-   "customers": 1,
-   "start": 1797544775184,
-   "cause": null,
-   "last_seen": 1797545422760,
-   "cleared": 1797546017778
-  },
-  {
    "key": "jackson:609199",
    "utility": "Jackson EMC",
    "lat": 34.00975530141727,
@@ -422,20 +436,6 @@
    "cleared": 1797549616428
   },
   {
-   "key": "gapower:34.0870,-83.5671",
-   "utility": "Georgia Power",
-   "lat": 34.08704,
-   "lon": -83.56712,
-   "county": "Jackson",
-   "location": "Athens Highway near Jefferson (30549)",
-   "first_seen": 1797530429563,
-   "customers": 4,
-   "start": 1797530429563,
-   "cause": null,
-   "last_seen": 1797546626302,
-   "cleared": 1797547221300
-  },
-  {
    "key": "gapower:33.9438,-83.3434",
    "utility": "Georgia Power",
    "lat": 33.94378,
@@ -455,34 +455,32 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797631821657,
+   "last_ok": 1797632435419,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797631821657,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797632435419,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797631821657,
+   "last_ok": 1797632435419,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797631821657
+   "last_ok": 1797632435419
   }
  },
  "skipped": {
-  "gapower:33.9787,-83.8982": 1797545422760,
-  "walton:D1211571": 1797546017778,
   "gapower:33.9517,-83.7737": 1797546626302,
   "gapower:34.2955,-83.8355": 1797547221300,
   "gapower:33.9395,-83.7093": 1797549022064,
