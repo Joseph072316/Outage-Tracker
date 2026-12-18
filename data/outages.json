@@ -1,5 +1,5 @@
 {
- "checked": 1797603019959,
+ "checked": 1797603624407,
  "outages": [
   {
    "key": "gapower:34.0926,-83.7541",
@@ -12,7 +12,7 @@
    "customers": 325,
    "start": 1797601820739,
    "cause": null,
-   "last_seen": 1797603019959,
+   "last_seen": 1797603624407,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1797601412000,
    "cause": "Planned",
-   "last_seen": 1797603019959,
+   "last_seen": 1797603624407,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1797601221040,
    "cause": null,
-   "last_seen": 1797603019959,
+   "last_seen": 1797603624407,
    "cleared": null
   },
   {
@@ -54,21 +54,7 @@
    "customers": 4,
    "start": 1797595820202,
    "cause": null,
-   "last_seen": 1797603019959,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1211603",
-   "utility": "Walton EMC",
-   "lat": 33.86764338371631,
-   "lon": -83.7011261852533,
-   "county": "Walton",
-   "location": "Clarence Odum Road Northwest (30656)",
-   "first_seen": 1797586226503,
-   "customers": 2,
-   "start": 1797586226503,
-   "cause": "WALTON CO 911 REPORTED POLE TOP FIRE",
-   "last_seen": 1797603019959,
+   "last_seen": 1797603624407,
    "cleared": null
   },
   {
@@ -84,6 +70,20 @@
    "cause": null,
    "last_seen": 1797601221040,
    "cleared": 1797601820739
+  },
+  {
+   "key": "walton:D1211603",
+   "utility": "Walton EMC",
+   "lat": 33.86764338371631,
+   "lon": -83.7011261852533,
+   "county": "Walton",
+   "location": "Clarence Odum Road Northwest (30656)",
+   "first_seen": 1797586226503,
+   "customers": 2,
+   "start": 1797586226503,
+   "cause": "WALTON CO 911 REPORTED POLE TOP FIRE",
+   "last_seen": 1797603019959,
+   "cleared": 1797603624407
   },
   {
    "key": "walton:D1211598",
@@ -786,20 +786,6 @@
    "cleared": 1797561634332
   },
   {
-   "key": "gapower:33.9402,-83.3849",
-   "utility": "Georgia Power",
-   "lat": 33.94024,
-   "lon": -83.38486,
-   "county": "Clarke",
-   "location": "Woodrow Street near Athens (30605)",
-   "first_seen": 1797513016789,
-   "customers": 4,
-   "start": 1797513016789,
-   "cause": null,
-   "last_seen": 1797516623248,
-   "cleared": 1797517217625
-  },
-  {
    "key": "gapower:33.6482,-83.7084",
    "utility": "Georgia Power",
    "lat": 33.6482,
@@ -819,21 +805,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797603019959,
+   "last_ok": 1797603624407,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797603019959,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797603624407,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797603019959,
+   "last_ok": 1797603624407,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -841,7 +827,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797603019959
+   "last_ok": 1797603624407
   }
  },
  "skipped": {
@@ -866,6 +852,7 @@
   "gapower:34.2955,-83.8355": 1797547221300,
   "gapower:33.9395,-83.7093": 1797549022064,
   "gapower:33.8661,-83.9111": 1797583221825,
-  "walton:C1211604": 1797589836674
+  "walton:C1211604": 1797589836674,
+  "walton:C1211610": 1797603624407
  }
 }
