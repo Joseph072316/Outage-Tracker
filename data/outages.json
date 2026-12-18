@@ -1,6 +1,20 @@
 {
- "checked": 1797595820202,
+ "checked": 1797596421893,
  "outages": [
+  {
+   "key": "walton:D1211603",
+   "utility": "Walton EMC",
+   "lat": 33.86764338371631,
+   "lon": -83.7011261852533,
+   "county": "Walton",
+   "location": "Clarence Odum Road Northwest (30656)",
+   "first_seen": 1797586226503,
+   "customers": 2,
+   "start": 1797586226503,
+   "cause": "WALTON CO 911 REPORTED POLE TOP FIRE",
+   "last_seen": 1797596421893,
+   "cleared": null
+  },
   {
    "key": "gapower:34.2405,-83.5239",
    "utility": "Georgia Power",
@@ -13,21 +27,7 @@
    "start": 1797595820202,
    "cause": null,
    "last_seen": 1797595820202,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1211603",
-   "utility": "Walton EMC",
-   "lat": 33.86764338371631,
-   "lon": -83.7011261852533,
-   "county": "Walton",
-   "location": "Clarence Odum Road Northwest (30656)",
-   "first_seen": 1797586226503,
-   "customers": 2,
-   "start": 1797586226503,
-   "cause": "WALTON CO 911 REPORTED POLE TOP FIRE",
-   "last_seen": 1797595820202,
-   "cleared": null
+   "cleared": 1797596421893
   },
   {
    "key": "walton:D1211598",
@@ -758,20 +758,6 @@
    "cleared": 1797514821549
   },
   {
-   "key": "jackson:609157",
-   "utility": "Jackson EMC",
-   "lat": 34.01196688781918,
-   "lon": -83.26765542346868,
-   "county": "Madison",
-   "location": "Oak Bend Drive near Hull (30646)",
-   "first_seen": 1797506420744,
-   "customers": 13,
-   "start": 1797505526000,
-   "cause": null,
-   "last_seen": 1797509421363,
-   "cleared": 1797510017485
-  },
-  {
    "key": "gapower:33.6482,-83.7084",
    "utility": "Georgia Power",
    "lat": 33.6482,
@@ -791,29 +777,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797595820202,
+   "last_ok": 1797596421893,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797595820202,
+   "last_ok": 1797596421893,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797595820202,
+   "last_ok": 1797596421893,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797595820202
+   "last_ok": 1797596421893
   }
  },
  "skipped": {
