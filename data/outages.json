@@ -1,5 +1,5 @@
 {
- "checked": 1797633025853,
+ "checked": 1797633623394,
  "outages": [
   {
    "key": "walton:C1211695",
@@ -12,7 +12,21 @@
    "customers": 1,
    "start": 1797633025853,
    "cause": null,
-   "last_seen": 1797633025853,
+   "last_seen": 1797633623394,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-18-0145",
+   "utility": "Rayle EMC",
+   "lat": 33.91521256774259,
+   "lon": -83.23358838869608,
+   "county": "Oglethorpe",
+   "location": "G W Bray Road near Arnoldsville (30619)",
+   "first_seen": 1797633623394,
+   "customers": 1,
+   "start": 1797633000000,
+   "cause": null,
+   "last_seen": 1797633623394,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 15,
    "start": 1797632435419,
    "cause": null,
-   "last_seen": 1797633025853,
+   "last_seen": 1797633623394,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1797630620285,
    "cause": null,
-   "last_seen": 1797633025853,
+   "last_seen": 1797633623394,
    "cleared": null
   },
   {
@@ -469,21 +483,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797633025853,
+   "last_ok": 1797633623394,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797633025853,
+   "last_ok": 1797633623394,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797633025853,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797633623394,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -491,12 +505,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797633025853
+   "last_ok": 1797633623394
   }
  },
  "skipped": {
-  "gapower:33.9517,-83.7737": 1797546626302,
-  "gapower:34.2955,-83.8355": 1797547221300,
   "gapower:33.9395,-83.7093": 1797549022064,
   "gapower:33.8661,-83.9111": 1797583221825,
   "walton:C1211604": 1797589836674,
@@ -511,6 +523,7 @@
   "gapower:33.5746,-83.4730": 1797620448965,
   "gapower:34.3113,-83.1548": 1797624620614,
   "gapower:34.3299,-83.4742": 1797625221592,
-  "gapower:34.1831,-82.9188": 1797627631031
+  "gapower:34.1831,-82.9188": 1797627631031,
+  "walton:C1211698": 1797633623394
  }
 }
