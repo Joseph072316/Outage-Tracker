@@ -1,5 +1,5 @@
 {
- "checked": 1797607826057,
+ "checked": 1797608423346,
  "outages": [
   {
    "key": "gapower:33.9507,-83.3546",
@@ -12,7 +12,7 @@
    "customers": 7,
    "start": 1797607234731,
    "cause": null,
-   "last_seen": 1797607826057,
+   "last_seen": 1797608423346,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 118,
    "start": 1797606050637,
    "cause": null,
-   "last_seen": 1797607826057,
+   "last_seen": 1797608423346,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797601412000,
    "cause": "Planned",
-   "last_seen": 1797607826057,
+   "last_seen": 1797608423346,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1797601221040,
    "cause": null,
-   "last_seen": 1797607826057,
+   "last_seen": 1797608423346,
    "cleared": null
   },
   {
@@ -646,34 +646,6 @@
    "cleared": 1797530429563
   },
   {
-   "key": "walton:C1211489",
-   "utility": "Walton EMC",
-   "lat": 33.86220237078427,
-   "lon": -83.81969710255197,
-   "county": "Walton",
-   "location": "Briarfield Lane",
-   "first_seen": 1797521425168,
-   "customers": 1,
-   "start": 1797521425168,
-   "cause": null,
-   "last_seen": 1797521425168,
-   "cleared": 1797522017331
-  },
-  {
-   "key": "jackson:609171",
-   "utility": "Jackson EMC",
-   "lat": 34.08026683571237,
-   "lon": -83.50838595334054,
-   "county": "Jackson",
-   "location": "Trotters Court near Arcade (30549)",
-   "first_seen": 1797521425168,
-   "customers": 1,
-   "start": 1797520864461,
-   "cause": null,
-   "last_seen": 1797521425168,
-   "cleared": 1797522017331
-  },
-  {
    "key": "gapower:34.0949,-83.5783",
    "utility": "Georgia Power",
    "lat": 34.09486,
@@ -763,21 +735,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797607826057,
+   "last_ok": 1797608423346,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797607826057,
+   "last_ok": 1797608423346,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797607826057,
+   "last_ok": 1797608423346,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -785,11 +757,10 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797607826057
+   "last_ok": 1797608423346
   }
  },
  "skipped": {
-  "gapower:33.9948,-83.8402": 1797522017331,
   "walton:C1211506": 1797525617592,
   "gapower:33.6590,-83.9141": 1797526224287,
   "walton:C1211514": 1797531015637,
@@ -810,6 +781,8 @@
   "walton:C1211604": 1797589836674,
   "walton:C1211610": 1797603624407,
   "gapower:34.2911,-83.6123": 1797607826057,
-  "gapower:34.2847,-83.6112": 1797607826057
+  "gapower:34.2847,-83.6112": 1797607826057,
+  "walton:D1211617": 1797608423346,
+  "gapower:34.2895,-83.6033": 1797608423346
  }
 }
