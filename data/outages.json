@@ -1,5 +1,5 @@
 {
- "checked": 1797629426456,
+ "checked": 1797630019307,
  "outages": [
   {
    "key": "walton:D1211647",
@@ -12,7 +12,7 @@
    "customers": 247,
    "start": 1797629426456,
    "cause": null,
-   "last_seen": 1797629426456,
+   "last_seen": 1797630019307,
    "cleared": null
   },
   {
@@ -380,48 +380,6 @@
    "cleared": 1797544215952
   },
   {
-   "key": "gapower:33.8261,-83.5042",
-   "utility": "Georgia Power",
-   "lat": 33.82611,
-   "lon": -83.50417,
-   "county": "Oconee",
-   "location": "Hillsboro Road near North High Shoals (30621)",
-   "first_seen": 1797542421914,
-   "customers": 4,
-   "start": 1797542421914,
-   "cause": null,
-   "last_seen": 1797543022198,
-   "cleared": 1797543615439
-  },
-  {
-   "key": "gapower:33.8298,-83.5014",
-   "utility": "Georgia Power",
-   "lat": 33.82984,
-   "lon": -83.50143,
-   "county": "Oconee",
-   "location": "Hawks Nest Lane near North High Shoals (30621)",
-   "first_seen": 1797542421914,
-   "customers": 4,
-   "start": 1797542421914,
-   "cause": null,
-   "last_seen": 1797543022198,
-   "cleared": 1797543615439
-  },
-  {
-   "key": "gapower:33.8307,-83.5015",
-   "utility": "Georgia Power",
-   "lat": 33.83072,
-   "lon": -83.50146,
-   "county": "Oconee",
-   "location": "Hawks Nest Lane near North High Shoals (30621)",
-   "first_seen": 1797542421914,
-   "customers": 4,
-   "start": 1797542421914,
-   "cause": null,
-   "last_seen": 1797543022198,
-   "cleared": 1797543615439
-  },
-  {
    "key": "jackson:609199",
    "utility": "Jackson EMC",
    "lat": 34.00975530141727,
@@ -497,21 +455,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797629426456,
+   "last_ok": 1797630019307,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797629426456,
+   "last_ok": 1797630019307,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797629426456,
+   "last_ok": 1797630019307,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -519,7 +477,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797629426456
+   "last_ok": 1797630019307
   }
  },
  "skipped": {
