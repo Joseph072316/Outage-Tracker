@@ -1,20 +1,6 @@
 {
- "checked": 1797626440314,
+ "checked": 1797627019390,
  "outages": [
-  {
-   "key": "walton:C1211622",
-   "utility": "Walton EMC",
-   "lat": 33.769240183067275,
-   "lon": -83.73575394871345,
-   "county": "Walton",
-   "location": "Wellington Drive near Monroe (30655)",
-   "first_seen": 1797621621272,
-   "customers": 1,
-   "start": 1797621621272,
-   "cause": null,
-   "last_seen": 1797626440314,
-   "cleared": null
-  },
   {
    "key": "walton:C1211624",
    "utility": "Walton EMC",
@@ -28,6 +14,20 @@
    "cause": null,
    "last_seen": 1797625846240,
    "cleared": 1797626440314
+  },
+  {
+   "key": "walton:C1211622",
+   "utility": "Walton EMC",
+   "lat": 33.769240183067275,
+   "lon": -83.73575394871345,
+   "county": "Walton",
+   "location": "Wellington Drive near Monroe (30655)",
+   "first_seen": 1797621621272,
+   "customers": 1,
+   "start": 1797621621272,
+   "cause": null,
+   "last_seen": 1797626440314,
+   "cleared": 1797627019390
   },
   {
    "key": "gapower:33.9836,-83.4035",
@@ -497,21 +497,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797626440314,
+   "last_ok": 1797627019390,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797626440314,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797627019390,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797626440314,
+   "last_ok": 1797627019390,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -519,7 +519,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797626440314
+   "last_ok": 1797627019390
   }
  },
  "skipped": {
