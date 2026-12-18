@@ -1,20 +1,6 @@
 {
- "checked": 1797597042925,
+ "checked": 1797597622402,
  "outages": [
-  {
-   "key": "walton:D1211603",
-   "utility": "Walton EMC",
-   "lat": 33.86764338371631,
-   "lon": -83.7011261852533,
-   "county": "Walton",
-   "location": "Clarence Odum Road Northwest (30656)",
-   "first_seen": 1797586226503,
-   "customers": 2,
-   "start": 1797586226503,
-   "cause": "WALTON CO 911 REPORTED POLE TOP FIRE",
-   "last_seen": 1797597042925,
-   "cleared": null
-  },
   {
    "key": "gapower:34.2405,-83.5239",
    "utility": "Georgia Power",
@@ -26,8 +12,22 @@
    "customers": 4,
    "start": 1797595820202,
    "cause": null,
-   "last_seen": 1797595820202,
-   "cleared": 1797596421893
+   "last_seen": 1797597622402,
+   "cleared": null
+  },
+  {
+   "key": "walton:D1211603",
+   "utility": "Walton EMC",
+   "lat": 33.86764338371631,
+   "lon": -83.7011261852533,
+   "county": "Walton",
+   "location": "Clarence Odum Road Northwest (30656)",
+   "first_seen": 1797586226503,
+   "customers": 2,
+   "start": 1797586226503,
+   "cause": "WALTON CO 911 REPORTED POLE TOP FIRE",
+   "last_seen": 1797597622402,
+   "cleared": null
   },
   {
    "key": "walton:D1211598",
@@ -777,29 +777,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797597042925,
+   "last_ok": 1797597622402,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797597042925,
+   "last_ok": 1797597622402,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797597042925,
+   "last_ok": 1797597622402,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797597042925
+   "last_ok": 1797597622402
   }
  },
  "skipped": {
