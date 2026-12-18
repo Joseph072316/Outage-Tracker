@@ -1,5 +1,5 @@
 {
- "checked": 1797592819078,
+ "checked": 1797593426727,
  "outages": [
   {
    "key": "walton:D1211603",
@@ -12,7 +12,7 @@
    "customers": 2,
    "start": 1797586226503,
    "cause": "WALTON CO 911 REPORTED POLE TOP FIRE",
-   "last_seen": 1797592819078,
+   "last_seen": 1797593426727,
    "cleared": null
   },
   {
@@ -744,90 +744,6 @@
    "cleared": 1797514821549
   },
   {
-   "key": "jackson:609156",
-   "utility": "Jackson EMC",
-   "lat": 34.01020209119203,
-   "lon": -83.26424182538857,
-   "county": "Madison",
-   "location": "South Hickory Point (30646)",
-   "first_seen": 1797505816089,
-   "customers": 1,
-   "start": 1797505674532,
-   "cause": null,
-   "last_seen": 1797505816089,
-   "cleared": 1797506420744
-  },
-  {
-   "key": "jackson:609153",
-   "utility": "Jackson EMC",
-   "lat": 34.0123987733901,
-   "lon": -83.2637208025237,
-   "county": "Madison",
-   "location": "South Hickory Point (30646)",
-   "first_seen": 1797505816089,
-   "customers": 2,
-   "start": 1797505541000,
-   "cause": null,
-   "last_seen": 1797505816089,
-   "cleared": 1797506420744
-  },
-  {
-   "key": "jackson:609154",
-   "utility": "Jackson EMC",
-   "lat": 34.013612509007984,
-   "lon": -83.26340639217422,
-   "county": "Madison",
-   "location": "North Hickory Point (30646)",
-   "first_seen": 1797505816089,
-   "customers": 1,
-   "start": 1797505540000,
-   "cause": null,
-   "last_seen": 1797505816089,
-   "cleared": 1797506420744
-  },
-  {
-   "key": "jackson:609149",
-   "utility": "Jackson EMC",
-   "lat": 34.01472198221512,
-   "lon": -83.2647987808648,
-   "county": "Madison",
-   "location": "North Hickory Point (30646)",
-   "first_seen": 1797505816089,
-   "customers": 1,
-   "start": 1797505539000,
-   "cause": null,
-   "last_seen": 1797505816089,
-   "cleared": 1797506420744
-  },
-  {
-   "key": "jackson:609150",
-   "utility": "Jackson EMC",
-   "lat": 34.01172115884139,
-   "lon": -83.26505030914437,
-   "county": "Madison",
-   "location": "South Hickory Point (30646)",
-   "first_seen": 1797505816089,
-   "customers": 1,
-   "start": 1797505538000,
-   "cause": null,
-   "last_seen": 1797505816089,
-   "cleared": 1797506420744
-  },
-  {
-   "key": "jackson:609155",
-   "utility": "Jackson EMC",
-   "lat": 34.01498259462399,
-   "lon": -83.26241824536153,
-   "county": "Madison",
-   "location": "North Hickory Point (30646)",
-   "first_seen": 1797505816089,
-   "customers": 2,
-   "start": 1797505535000,
-   "cause": null,
-   "last_seen": 1797505816089,
-   "cleared": 1797506420744
-  },
-  {
    "key": "jackson:609157",
    "utility": "Jackson EMC",
    "lat": 34.01196688781918,
@@ -840,20 +756,6 @@
    "cause": null,
    "last_seen": 1797509421363,
    "cleared": 1797510017485
-  },
-  {
-   "key": "gapower:33.5711,-83.1103",
-   "utility": "Georgia Power",
-   "lat": 33.57106,
-   "lon": -83.11029,
-   "county": "Greene",
-   "location": "Sibley School Road (30642)",
-   "first_seen": 1797505223164,
-   "customers": 4,
-   "start": 1797505223164,
-   "cause": null,
-   "last_seen": 1797506420744,
-   "cleared": 1797507026003
   },
   {
    "key": "gapower:33.6482,-83.7084",
@@ -875,21 +777,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797592819078,
+   "last_ok": 1797593426727,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797592819078,
+   "last_ok": 1797593426727,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797592819078,
+   "last_ok": 1797593426727,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -897,7 +799,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797592819078
+   "last_ok": 1797593426727
   }
  },
  "skipped": {
