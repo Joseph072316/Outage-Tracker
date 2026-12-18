@@ -1,5 +1,5 @@
 {
- "checked": 1797582624407,
+ "checked": 1797583221825,
  "outages": [
   {
    "key": "walton:D1211598",
@@ -11,8 +11,8 @@
    "first_seen": 1797580221465,
    "customers": 19,
    "start": 1797580221465,
-   "cause": null,
-   "last_seen": 1797582624407,
+   "cause": "PER WALTON CO 911 REPORTED POLE TOP FIRE",
+   "last_seen": 1797583221825,
    "cleared": null
   },
   {
@@ -861,21 +861,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797582624407,
+   "last_ok": 1797583221825,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797582624407,
+   "last_ok": 1797583221825,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797582624407,
+   "last_ok": 1797583221825,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -883,7 +883,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797582624407
+   "last_ok": 1797583221825
   }
  },
  "skipped": {
@@ -907,6 +907,7 @@
   "walton:D1211571": 1797546017778,
   "gapower:33.9517,-83.7737": 1797546626302,
   "gapower:34.2955,-83.8355": 1797547221300,
-  "gapower:33.9395,-83.7093": 1797549022064
+  "gapower:33.9395,-83.7093": 1797549022064,
+  "gapower:33.8661,-83.9111": 1797583221825
  }
 }
