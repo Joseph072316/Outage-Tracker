@@ -1,5 +1,5 @@
 {
- "checked": 1797551415760,
+ "checked": 1797552027032,
  "outages": [
   {
    "key": "gapower:33.5716,-83.1125",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797551415760,
    "cause": null,
-   "last_seen": 1797551415760,
+   "last_seen": 1797552027032,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 4,
    "start": 1797545422760,
    "cause": null,
-   "last_seen": 1797551415760,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609203",
-   "utility": "Jackson EMC",
-   "lat": 34.08950721722868,
-   "lon": -83.04843056150165,
-   "county": "Madison",
-   "location": "Osley Mill Road near Newtown (30629)",
-   "first_seen": 1797546017778,
-   "customers": 1,
-   "start": 1797544974339,
-   "cause": null,
-   "last_seen": 1797551415760,
+   "last_seen": 1797552027032,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797551415760,
+   "last_seen": 1797552027032,
    "cleared": null
   },
   {
@@ -70,6 +56,20 @@
    "cause": "Planned",
    "last_seen": 1797548441747,
    "cleared": 1797549022064
+  },
+  {
+   "key": "jackson:609203",
+   "utility": "Jackson EMC",
+   "lat": 34.08950721722868,
+   "lon": -83.04843056150165,
+   "county": "Madison",
+   "location": "Osley Mill Road near Newtown (30629)",
+   "first_seen": 1797546017778,
+   "customers": 1,
+   "start": 1797544974339,
+   "cause": null,
+   "last_seen": 1797551415760,
+   "cleared": 1797552027032
   },
   {
    "key": "jackson:609202",
@@ -832,22 +832,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797551415760,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797552027032,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797551415760,
+   "last_ok": 1797552027032,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797551415760,
+   "last_ok": 1797552027032,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -855,7 +855,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797551415760
+   "last_ok": 1797552027032
   }
  },
  "skipped": {
