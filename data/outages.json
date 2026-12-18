@@ -1,5 +1,5 @@
 {
- "checked": 1797618039975,
+ "checked": 1797618629753,
  "outages": [
   {
    "key": "gapower:33.9850,-83.4018",
@@ -13,7 +13,7 @@
    "start": 1797618039975,
    "cause": null,
    "last_seen": 1797618039975,
-   "cleared": null
+   "cleared": 1797618629753
   },
   {
    "key": "gapower:33.9064,-83.2109",
@@ -422,20 +422,6 @@
    "cleared": 1797537027425
   },
   {
-   "key": "gapower:33.9258,-83.3987",
-   "utility": "Georgia Power",
-   "lat": 33.92579,
-   "lon": -83.39872,
-   "county": "Clarke",
-   "location": "Duncan Springs Road near Athens (30606)",
-   "first_seen": 1797531015637,
-   "customers": 4,
-   "start": 1797531015637,
-   "cause": null,
-   "last_seen": 1797531616693,
-   "cleared": 1797532224310
-  },
-  {
    "key": "gapower:34.0870,-83.5671",
    "utility": "Georgia Power",
    "lat": 34.08704,
@@ -464,20 +450,6 @@
    "cleared": 1797540018097
   },
   {
-   "key": "jackson:609186",
-   "utility": "Jackson EMC",
-   "lat": 34.07912845808347,
-   "lon": -83.69987982248296,
-   "county": "Jackson",
-   "location": "eagle court",
-   "first_seen": 1797529821855,
-   "customers": 1,
-   "start": 1797528916012,
-   "cause": null,
-   "last_seen": 1797531616693,
-   "cleared": 1797532224310
-  },
-  {
    "key": "jackson:609179",
    "utility": "Jackson EMC",
    "lat": 34.011058431689236,
@@ -490,34 +462,6 @@
    "cause": "Planned",
    "last_seen": 1797532224310,
    "cleared": 1797532818144
-  },
-  {
-   "key": "gapower:34.1178,-83.4146",
-   "utility": "Georgia Power",
-   "lat": 34.11778,
-   "lon": -83.41456,
-   "county": "Jackson",
-   "location": "Woodpecker Lane near Nicholson (30565)",
-   "first_seen": 1797522616803,
-   "customers": 4,
-   "start": 1797522616803,
-   "cause": null,
-   "last_seen": 1797531616693,
-   "cleared": 1797532224310
-  },
-  {
-   "key": "gapower:33.9685,-83.3856",
-   "utility": "Georgia Power",
-   "lat": 33.96854,
-   "lon": -83.38561,
-   "county": "Clarke",
-   "location": "Atlanta Avenue near Athens (30601)",
-   "first_seen": 1797518417159,
-   "customers": 10,
-   "start": 1797518417159,
-   "cause": null,
-   "last_seen": 1797531616693,
-   "cleared": 1797532224310
   },
   {
    "key": "gapower:33.9438,-83.3434",
@@ -539,33 +483,32 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797618039975,
+   "last_ok": 1797618629753,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797618039975,
+   "last_ok": 1797618629753,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797618039975,
+   "last_ok": 1797618629753,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797618039975
+   "last_ok": 1797618629753
   }
  },
  "skipped": {
-  "gapower:34.1881,-83.9290": 1797532224310,
   "gapower:33.9675,-83.6240": 1797535844264,
   "gapower:33.6312,-83.7844": 1797535844264,
   "walton:C1211519": 1797537647873,
@@ -585,6 +528,7 @@
   "walton:D1211617": 1797608423346,
   "gapower:34.2895,-83.6033": 1797608423346,
   "gapower:34.3495,-83.1763": 1797612019610,
-  "gapower:33.9601,-83.5826": 1797616827245
+  "gapower:33.9601,-83.5826": 1797616827245,
+  "gapower:34.3229,-83.8281": 1797618629753
  }
 }
