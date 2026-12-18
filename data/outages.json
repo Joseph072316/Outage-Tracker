@@ -1,5 +1,5 @@
 {
- "checked": 1797601820739,
+ "checked": 1797602429101,
  "outages": [
   {
    "key": "gapower:34.0926,-83.7541",
@@ -12,7 +12,21 @@
    "customers": 325,
    "start": 1797601820739,
    "cause": null,
-   "last_seen": 1797601820739,
+   "last_seen": 1797602429101,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609210",
+   "utility": "Jackson EMC",
+   "lat": 34.20352269498849,
+   "lon": -83.19850311288754,
+   "county": "Madison",
+   "location": "Hoyt Fowler Road (30633)",
+   "first_seen": 1797602429101,
+   "customers": 1,
+   "start": 1797601412000,
+   "cause": "Planned",
+   "last_seen": 1797602429101,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797601221040,
    "cause": null,
-   "last_seen": 1797601820739,
+   "last_seen": 1797602429101,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1797595820202,
    "cause": null,
-   "last_seen": 1797601820739,
+   "last_seen": 1797602429101,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 2,
    "start": 1797586226503,
    "cause": "WALTON CO 911 REPORTED POLE TOP FIRE",
-   "last_seen": 1797601820739,
+   "last_seen": 1797602429101,
    "cleared": null
   },
   {
@@ -804,22 +818,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797601820739,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797602429101,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797601820739,
+   "last_ok": 1797602429101,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797601820739,
+   "last_ok": 1797602429101,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -827,7 +841,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797601820739
+   "last_ok": 1797602429101
   }
  },
  "skipped": {
