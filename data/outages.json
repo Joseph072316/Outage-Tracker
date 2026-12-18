@@ -1,6 +1,20 @@
 {
- "checked": 1797625846240,
+ "checked": 1797626440314,
  "outages": [
+  {
+   "key": "walton:C1211622",
+   "utility": "Walton EMC",
+   "lat": 33.769240183067275,
+   "lon": -83.73575394871345,
+   "county": "Walton",
+   "location": "Wellington Drive near Monroe (30655)",
+   "first_seen": 1797621621272,
+   "customers": 1,
+   "start": 1797621621272,
+   "cause": null,
+   "last_seen": 1797626440314,
+   "cleared": null
+  },
   {
    "key": "walton:C1211624",
    "utility": "Walton EMC",
@@ -13,35 +27,7 @@
    "start": 1797624620614,
    "cause": null,
    "last_seen": 1797625846240,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1211622",
-   "utility": "Walton EMC",
-   "lat": 33.769240183067275,
-   "lon": -83.73575394871345,
-   "county": "Walton",
-   "location": "Wellington Drive near Monroe (30655)",
-   "first_seen": 1797621621272,
-   "customers": 1,
-   "start": 1797621621272,
-   "cause": null,
-   "last_seen": 1797625846240,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9064,-83.2109",
-   "utility": "Georgia Power",
-   "lat": 33.90635,
-   "lon": -83.21095,
-   "county": "Oglethorpe",
-   "location": "near Arnoldsville (30619)",
-   "first_seen": 1797612019610,
-   "customers": 4,
-   "start": 1797612019610,
-   "cause": null,
-   "last_seen": 1797625846240,
-   "cleared": null
+   "cleared": 1797626440314
   },
   {
    "key": "gapower:33.9836,-83.4035",
@@ -98,6 +84,20 @@
    "cause": null,
    "last_seen": 1797618039975,
    "cleared": 1797618629753
+  },
+  {
+   "key": "gapower:33.9064,-83.2109",
+   "utility": "Georgia Power",
+   "lat": 33.90635,
+   "lon": -83.21095,
+   "county": "Oglethorpe",
+   "location": "near Arnoldsville (30619)",
+   "first_seen": 1797612019610,
+   "customers": 4,
+   "start": 1797612019610,
+   "cause": null,
+   "last_seen": 1797625846240,
+   "cleared": 1797626440314
   },
   {
    "key": "gapower:34.1793,-83.7019",
@@ -450,20 +450,6 @@
    "cleared": 1797547823725
   },
   {
-   "key": "gapower:34.1289,-83.5895",
-   "utility": "Georgia Power",
-   "lat": 34.12886,
-   "lon": -83.58951,
-   "county": "Jackson",
-   "location": "Holders Siding Road near Jefferson (30549)",
-   "first_seen": 1797537647873,
-   "customers": 4,
-   "start": 1797537647873,
-   "cause": null,
-   "last_seen": 1797539690145,
-   "cleared": 1797540018097
-  },
-  {
    "key": "gapower:33.8471,-83.8884",
    "utility": "Georgia Power",
    "lat": 33.84712,
@@ -492,20 +478,6 @@
    "cleared": 1797547221300
   },
   {
-   "key": "gapower:33.9363,-83.3781",
-   "utility": "Georgia Power",
-   "lat": 33.93635,
-   "lon": -83.37808,
-   "county": "Clarke",
-   "location": "Hampton Court near Athens (30605)",
-   "first_seen": 1797529821855,
-   "customers": 8,
-   "start": 1797529821855,
-   "cause": null,
-   "last_seen": 1797539690145,
-   "cleared": 1797540018097
-  },
-  {
    "key": "gapower:33.9438,-83.3434",
    "utility": "Georgia Power",
    "lat": 33.94378,
@@ -525,29 +497,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797625846240,
+   "last_ok": 1797626440314,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797625846240,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797626440314,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797625846240,
+   "last_ok": 1797626440314,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797625846240
+   "last_ok": 1797626440314
   }
  },
  "skipped": {
