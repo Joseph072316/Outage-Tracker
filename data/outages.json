@@ -1,5 +1,5 @@
 {
- "checked": 1797616827245,
+ "checked": 1797617421860,
  "outages": [
   {
    "key": "gapower:33.9064,-83.2109",
@@ -492,34 +492,6 @@
    "cleared": 1797531616693
   },
   {
-   "key": "gapower:34.1074,-83.7401",
-   "utility": "Georgia Power",
-   "lat": 34.10744,
-   "lon": -83.7401,
-   "county": "Jackson",
-   "location": "Maddox Road near Hoschton (30548)",
-   "first_seen": 1797525021046,
-   "customers": 4,
-   "start": 1797525021046,
-   "cause": null,
-   "last_seen": 1797529821855,
-   "cleared": 1797530429563
-  },
-  {
-   "key": "jackson:609180",
-   "utility": "Jackson EMC",
-   "lat": 34.01102119967328,
-   "lon": -83.2845886665767,
-   "county": "Madison",
-   "location": "Charlie Bolton Road near Hull (30646)",
-   "first_seen": 1797525617592,
-   "customers": 1,
-   "start": 1797524876000,
-   "cause": "Planned",
-   "last_seen": 1797529821855,
-   "cleared": 1797530429563
-  },
-  {
    "key": "jackson:609179",
    "utility": "Jackson EMC",
    "lat": 34.011058431689236,
@@ -534,20 +506,6 @@
    "cleared": 1797532818144
   },
   {
-   "key": "jackson:609176",
-   "utility": "Jackson EMC",
-   "lat": 34.174676517511365,
-   "lon": -83.6474451593416,
-   "county": "Jackson",
-   "location": "Toy Wright Road near Jefferson (30567)",
-   "first_seen": 1797524423511,
-   "customers": 2,
-   "start": 1797523903000,
-   "cause": "Planned",
-   "last_seen": 1797529821855,
-   "cleared": 1797530429563
-  },
-  {
    "key": "gapower:34.1178,-83.4146",
    "utility": "Georgia Power",
    "lat": 34.11778,
@@ -560,20 +518,6 @@
    "cause": null,
    "last_seen": 1797531616693,
    "cleared": 1797532224310
-  },
-  {
-   "key": "gapower:34.2617,-83.5778",
-   "utility": "Georgia Power",
-   "lat": 34.26175,
-   "lon": -83.57776,
-   "county": "Jackson",
-   "location": "Garland White Road (30558)",
-   "first_seen": 1797522017331,
-   "customers": 4,
-   "start": 1797522017331,
-   "cause": null,
-   "last_seen": 1797529821855,
-   "cleared": 1797530429563
   },
   {
    "key": "gapower:33.9685,-83.3856",
@@ -609,21 +553,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797616827245,
+   "last_ok": 1797617421860,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797616827245,
+   "last_ok": 1797617421860,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797616827245,
+   "last_ok": 1797617421860,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -631,12 +575,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797616827245
+   "last_ok": 1797617421860
   }
  },
  "skipped": {
-  "walton:C1211514": 1797531015637,
-  "gapower:33.6462,-83.9091": 1797531015637,
   "gapower:34.1881,-83.9290": 1797532224310,
   "gapower:33.9675,-83.6240": 1797535844264,
   "gapower:33.6312,-83.7844": 1797535844264,
