@@ -1,5 +1,5 @@
 {
- "checked": 1797585020597,
+ "checked": 1797585621159,
  "outages": [
   {
    "key": "walton:D1211598",
@@ -12,7 +12,7 @@
    "customers": 19,
    "start": 1797580221465,
    "cause": "PER WALTON CO 911 REPORTED POLE TOP FIRE",
-   "last_seen": 1797585020597,
+   "last_seen": 1797585621159,
    "cleared": null
   },
   {
@@ -861,21 +861,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797585020597,
+   "last_ok": 1797585621159,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797585020597,
+   "last_ok": 1797585621159,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797585020597,
+   "last_ok": 1797585621159,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -883,7 +883,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797585020597
+   "last_ok": 1797585621159
   }
  },
  "skipped": {
