@@ -1,5 +1,5 @@
 {
- "checked": 1797627019390,
+ "checked": 1797627631031,
  "outages": [
   {
    "key": "walton:C1211624",
@@ -408,20 +408,6 @@
    "cleared": 1797543615439
   },
   {
-   "key": "walton:C1211521",
-   "utility": "Walton EMC",
-   "lat": 33.76254885389923,
-   "lon": -83.6787227221668,
-   "county": "Walton",
-   "location": "Bushcreek Court near Pannell (30655)",
-   "first_seen": 1797540018097,
-   "customers": 1,
-   "start": 1797540018097,
-   "cause": null,
-   "last_seen": 1797540018097,
-   "cleared": 1797540620551
-  },
-  {
    "key": "jackson:609199",
    "utility": "Jackson EMC",
    "lat": 34.00975530141727,
@@ -497,21 +483,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797627019390,
+   "last_ok": 1797627631031,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797627019390,
+   "last_ok": 1797627631031,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797627019390,
+   "last_ok": 1797627631031,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -519,11 +505,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797627019390
+   "last_ok": 1797627631031
   }
  },
  "skipped": {
-  "walton:C1211523": 1797540620551,
   "gapower:34.1871,-83.9329": 1797541231035,
   "gapower:33.9787,-83.8982": 1797545422760,
   "walton:D1211571": 1797546017778,
@@ -542,6 +527,7 @@
   "gapower:34.3229,-83.8281": 1797618629753,
   "gapower:33.5746,-83.4730": 1797620448965,
   "gapower:34.3113,-83.1548": 1797624620614,
-  "gapower:34.3299,-83.4742": 1797625221592
+  "gapower:34.3299,-83.4742": 1797625221592,
+  "gapower:34.1831,-82.9188": 1797627631031
  }
 }
