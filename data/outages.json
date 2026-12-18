@@ -1,5 +1,5 @@
 {
- "checked": 1797615038595,
+ "checked": 1797615622705,
  "outages": [
   {
    "key": "gapower:33.9064,-83.2109",
@@ -464,20 +464,6 @@
    "cleared": 1797532224310
   },
   {
-   "key": "gapower:34.1349,-83.5951",
-   "utility": "Georgia Power",
-   "lat": 34.13491,
-   "lon": -83.59509,
-   "county": "Jackson",
-   "location": "Washington Street near Jefferson (30549)",
-   "first_seen": 1797527416337,
-   "customers": 4,
-   "start": 1797527416337,
-   "cause": null,
-   "last_seen": 1797528626506,
-   "cleared": 1797529219940
-  },
-  {
    "key": "gapower:33.9289,-83.3966",
    "utility": "Georgia Power",
    "lat": 33.9289,
@@ -604,20 +590,6 @@
    "cleared": 1797529821855
   },
   {
-   "key": "gapower:33.5506,-83.2056",
-   "utility": "Georgia Power",
-   "lat": 33.5506,
-   "lon": -83.20556,
-   "county": "Greene",
-   "location": "Town Creek Circle near Greensboro (30642)",
-   "first_seen": 1797519016054,
-   "customers": 4,
-   "start": 1797519016054,
-   "cause": null,
-   "last_seen": 1797528626506,
-   "cleared": 1797529219940
-  },
-  {
    "key": "gapower:33.9685,-83.3856",
    "utility": "Georgia Power",
    "lat": 33.96854,
@@ -651,21 +623,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797615038595,
+   "last_ok": 1797615622705,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797615038595,
+   "last_ok": 1797615622705,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797615038595,
+   "last_ok": 1797615622705,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -673,7 +645,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797615038595
+   "last_ok": 1797615622705
   }
  },
  "skipped": {
