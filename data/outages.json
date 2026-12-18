@@ -1,18 +1,18 @@
 {
- "checked": 1797605420688,
+ "checked": 1797606050637,
  "outages": [
   {
-   "key": "gapower:34.0926,-83.7541",
+   "key": "gapower:34.0935,-83.7562",
    "utility": "Georgia Power",
-   "lat": 34.09257,
-   "lon": -83.75409,
+   "lat": 34.09348,
+   "lon": -83.75616,
    "county": "Jackson",
    "location": "Buckingham Lane near Hoschton (30517)",
-   "first_seen": 1797601820739,
-   "customers": 325,
-   "start": 1797601820739,
+   "first_seen": 1797606050637,
+   "customers": 118,
+   "start": 1797606050637,
    "cause": null,
-   "last_seen": 1797605420688,
+   "last_seen": 1797606050637,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1797601412000,
    "cause": "Planned",
-   "last_seen": 1797605420688,
+   "last_seen": 1797606050637,
    "cleared": null
   },
   {
@@ -40,8 +40,22 @@
    "customers": 4,
    "start": 1797601221040,
    "cause": null,
-   "last_seen": 1797605420688,
+   "last_seen": 1797606050637,
    "cleared": null
+  },
+  {
+   "key": "gapower:34.0926,-83.7541",
+   "utility": "Georgia Power",
+   "lat": 34.09257,
+   "lon": -83.75409,
+   "county": "Jackson",
+   "location": "Buckingham Lane near Hoschton (30517)",
+   "first_seen": 1797601820739,
+   "customers": 325,
+   "start": 1797601820739,
+   "cause": null,
+   "last_seen": 1797605420688,
+   "cleared": 1797606050637
   },
   {
    "key": "gapower:33.9928,-83.3416",
@@ -791,21 +805,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797605420688,
+   "last_ok": 1797606050637,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797605420688,
+   "last_ok": 1797606050637,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797605420688,
+   "last_ok": 1797606050637,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -813,7 +827,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797605420688
+   "last_ok": 1797606050637
   }
  },
  "skipped": {
