@@ -1,6 +1,20 @@
 {
- "checked": 1797628821279,
+ "checked": 1797629426456,
  "outages": [
+  {
+   "key": "walton:D1211647",
+   "utility": "Walton EMC",
+   "lat": 33.83342710973319,
+   "lon": -83.64145538874618,
+   "county": "Walton",
+   "location": "Mount Vernon Road Northwest near Mount Vernon (30656)",
+   "first_seen": 1797629426456,
+   "customers": 247,
+   "start": 1797629426456,
+   "cause": null,
+   "last_seen": 1797629426456,
+   "cleared": null
+  },
   {
    "key": "walton:C1211624",
    "utility": "Walton EMC",
@@ -483,21 +497,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797628821279,
+   "last_ok": 1797629426456,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797628821279,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797629426456,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797628821279,
+   "last_ok": 1797629426456,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -505,7 +519,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797628821279
+   "last_ok": 1797629426456
   }
  },
  "skipped": {
