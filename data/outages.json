@@ -1,5 +1,5 @@
 {
- "checked": 1797598849223,
+ "checked": 1797599421062,
  "outages": [
   {
    "key": "gapower:33.9928,-83.3416",
@@ -12,21 +12,7 @@
    "customers": 4,
    "start": 1797598849223,
    "cause": null,
-   "last_seen": 1797598849223,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1211603",
-   "utility": "Walton EMC",
-   "lat": 33.86764338371631,
-   "lon": -83.7011261852533,
-   "county": "Walton",
-   "location": "Clarence Odum Road Northwest (30656)",
-   "first_seen": 1797586226503,
-   "customers": 2,
-   "start": 1797586226503,
-   "cause": "WALTON CO 911 REPORTED POLE TOP FIRE",
-   "last_seen": 1797598849223,
+   "last_seen": 1797599421062,
    "cleared": null
   },
   {
@@ -40,8 +26,22 @@
    "customers": 4,
    "start": 1797595820202,
    "cause": null,
-   "last_seen": 1797598221474,
-   "cleared": 1797598849223
+   "last_seen": 1797599421062,
+   "cleared": null
+  },
+  {
+   "key": "walton:D1211603",
+   "utility": "Walton EMC",
+   "lat": 33.86764338371631,
+   "lon": -83.7011261852533,
+   "county": "Walton",
+   "location": "Clarence Odum Road Northwest (30656)",
+   "first_seen": 1797586226503,
+   "customers": 2,
+   "start": 1797586226503,
+   "cause": "WALTON CO 911 REPORTED POLE TOP FIRE",
+   "last_seen": 1797599421062,
+   "cleared": null
   },
   {
    "key": "walton:D1211598",
@@ -791,29 +791,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797598849223,
+   "last_ok": 1797599421062,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797598849223,
+   "last_ok": 1797599421062,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797598849223,
+   "last_ok": 1797599421062,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797598849223
+   "last_ok": 1797599421062
   }
  },
  "skipped": {
