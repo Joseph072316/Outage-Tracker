@@ -1,5 +1,5 @@
 {
- "checked": 1797615622705,
+ "checked": 1797616226692,
  "outages": [
   {
    "key": "gapower:33.9064,-83.2109",
@@ -576,20 +576,6 @@
    "cleared": 1797530429563
   },
   {
-   "key": "gapower:34.0949,-83.5783",
-   "utility": "Georgia Power",
-   "lat": 34.09486,
-   "lon": -83.57832,
-   "county": "Jackson",
-   "location": "Wolf way near Jefferson (30549)",
-   "first_seen": 1797520817042,
-   "customers": 4,
-   "start": 1797520817042,
-   "cause": null,
-   "last_seen": 1797529219940,
-   "cleared": 1797529821855
-  },
-  {
    "key": "gapower:33.9685,-83.3856",
    "utility": "Georgia Power",
    "lat": 33.96854,
@@ -623,21 +609,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797615622705,
+   "last_ok": 1797616226692,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797615622705,
+   "last_ok": 1797616226692,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797615622705,
+   "last_ok": 1797616226692,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -645,7 +631,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797615622705
+   "last_ok": 1797616226692
   }
  },
  "skipped": {
