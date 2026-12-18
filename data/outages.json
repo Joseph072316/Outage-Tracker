@@ -1,6 +1,20 @@
 {
- "checked": 1797601221040,
+ "checked": 1797601820739,
  "outages": [
+  {
+   "key": "gapower:34.0926,-83.7541",
+   "utility": "Georgia Power",
+   "lat": 34.09257,
+   "lon": -83.75409,
+   "county": "Jackson",
+   "location": "Buckingham Lane near Hoschton (30517)",
+   "first_seen": 1797601820739,
+   "customers": 325,
+   "start": 1797601820739,
+   "cause": null,
+   "last_seen": 1797601820739,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9143,-83.3457",
    "utility": "Georgia Power",
@@ -12,7 +26,35 @@
    "customers": 4,
    "start": 1797601221040,
    "cause": null,
-   "last_seen": 1797601221040,
+   "last_seen": 1797601820739,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.2405,-83.5239",
+   "utility": "Georgia Power",
+   "lat": 34.24053,
+   "lon": -83.52394,
+   "county": "Jackson",
+   "location": "Maysville Road near Maysville (30558)",
+   "first_seen": 1797595820202,
+   "customers": 4,
+   "start": 1797595820202,
+   "cause": null,
+   "last_seen": 1797601820739,
+   "cleared": null
+  },
+  {
+   "key": "walton:D1211603",
+   "utility": "Walton EMC",
+   "lat": 33.86764338371631,
+   "lon": -83.7011261852533,
+   "county": "Walton",
+   "location": "Clarence Odum Road Northwest (30656)",
+   "first_seen": 1797586226503,
+   "customers": 2,
+   "start": 1797586226503,
+   "cause": "WALTON CO 911 REPORTED POLE TOP FIRE",
+   "last_seen": 1797601820739,
    "cleared": null
   },
   {
@@ -27,35 +69,7 @@
    "start": 1797598849223,
    "cause": null,
    "last_seen": 1797601221040,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2405,-83.5239",
-   "utility": "Georgia Power",
-   "lat": 34.24053,
-   "lon": -83.52394,
-   "county": "Jackson",
-   "location": "Maysville Road near Maysville (30558)",
-   "first_seen": 1797595820202,
-   "customers": 4,
-   "start": 1797595820202,
-   "cause": null,
-   "last_seen": 1797601221040,
-   "cleared": null
-  },
-  {
-   "key": "walton:D1211603",
-   "utility": "Walton EMC",
-   "lat": 33.86764338371631,
-   "lon": -83.7011261852533,
-   "county": "Walton",
-   "location": "Clarence Odum Road Northwest (30656)",
-   "first_seen": 1797586226503,
-   "customers": 2,
-   "start": 1797586226503,
-   "cause": "WALTON CO 911 REPORTED POLE TOP FIRE",
-   "last_seen": 1797601221040,
-   "cleared": null
+   "cleared": 1797601820739
   },
   {
    "key": "walton:D1211598",
@@ -772,20 +786,6 @@
    "cleared": 1797517217625
   },
   {
-   "key": "gapower:33.4909,-83.0340",
-   "utility": "Georgia Power",
-   "lat": 33.49091,
-   "lon": -83.03403,
-   "county": "Greene",
-   "location": "Thompson Road near White Plains (30678)",
-   "first_seen": 1797508221740,
-   "customers": 4,
-   "start": 1797508221740,
-   "cause": null,
-   "last_seen": 1797514224846,
-   "cleared": 1797514821549
-  },
-  {
    "key": "gapower:33.6482,-83.7084",
    "utility": "Georgia Power",
    "lat": 33.6482,
@@ -805,21 +805,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797601221040,
+   "last_ok": 1797601820739,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797601221040,
+   "last_ok": 1797601820739,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797601221040,
+   "last_ok": 1797601820739,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -827,11 +827,10 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797601221040
+   "last_ok": 1797601820739
   }
  },
  "skipped": {
-  "gapower:33.9877,-83.7196": 1797515416008,
   "gapower:34.3281,-83.8338": 1797517821602,
   "gapower:34.3207,-83.8302": 1797518417159,
   "gapower:34.3238,-83.8293": 1797519016054,
