@@ -1,6 +1,20 @@
 {
- "checked": 1797560420154,
+ "checked": 1797561023628,
  "outages": [
+  {
+   "key": "walton:C1211592",
+   "utility": "Walton EMC",
+   "lat": 33.746010552319,
+   "lon": -83.87555745868762,
+   "county": "Walton",
+   "location": "Brookstone Estates Drive (30053)",
+   "first_seen": 1797561023628,
+   "customers": 1,
+   "start": 1797561023628,
+   "cause": null,
+   "last_seen": 1797561023628,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9438,-83.3434",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1797515416008,
    "cause": null,
-   "last_seen": 1797560420154,
+   "last_seen": 1797561023628,
    "cleared": null
   },
   {
@@ -819,21 +833,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797560420154,
+   "last_ok": 1797561023628,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797560420154,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797561023628,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797560420154,
+   "last_ok": 1797561023628,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -841,7 +855,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797560420154
+   "last_ok": 1797561023628
   }
  },
  "skipped": {
