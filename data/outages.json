@@ -1,6 +1,20 @@
 {
- "checked": 1797721230755,
+ "checked": 1797721819370,
  "outages": [
+  {
+   "key": "gapower:33.4030,-83.1869",
+   "utility": "Georgia Power",
+   "lat": 33.40299,
+   "lon": -83.18692,
+   "county": "Greene",
+   "location": "Longview Commons",
+   "first_seen": 1797721819370,
+   "customers": 4,
+   "start": 1797721819370,
+   "cause": null,
+   "last_seen": 1797721819370,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9510,-83.4405",
    "utility": "Georgia Power",
@@ -240,20 +254,6 @@
    "cleared": 1797650417748
   },
   {
-   "key": "rayle:2026-12-18-0145",
-   "utility": "Rayle EMC",
-   "lat": 33.91521256774259,
-   "lon": -83.23358838869608,
-   "county": "Oglethorpe",
-   "location": "G W Bray Road near Arnoldsville (30619)",
-   "first_seen": 1797633623394,
-   "customers": 1,
-   "start": 1797633000000,
-   "cause": null,
-   "last_seen": 1797634829647,
-   "cleared": 1797635418836
-  },
-  {
    "key": "walton:D1211693",
    "utility": "Walton EMC",
    "lat": 33.84173105305933,
@@ -287,29 +287,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797721230755,
+   "last_ok": 1797721819370,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797721230755,
+   "last_ok": 1797721819370,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797721230755,
+   "last_ok": 1797721819370,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1797712820740,
-   "last_ok": 1797721230755
+   "last_ok": 1797721819370
   }
  },
  "skipped": {
