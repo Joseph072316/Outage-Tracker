@@ -1,5 +1,5 @@
 {
- "checked": 1797690020512,
+ "checked": 1797690623784,
  "outages": [
   {
    "key": "gapower:33.8486,-83.0808",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797689420052,
    "cause": null,
-   "last_seen": 1797690020512,
+   "last_seen": 1797690623784,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1797685161000,
    "cause": "Planned",
-   "last_seen": 1797690020512,
+   "last_seen": 1797690623784,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797685152000,
    "cause": "Planned",
-   "last_seen": 1797690020512,
+   "last_seen": 1797690623784,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 2,
    "start": 1797684094000,
    "cause": "Planned",
-   "last_seen": 1797690020512,
+   "last_seen": 1797690623784,
    "cleared": null
   },
   {
@@ -408,20 +408,6 @@
    "cleared": 1797604234986
   },
   {
-   "key": "walton:D1211603",
-   "utility": "Walton EMC",
-   "lat": 33.86764338371631,
-   "lon": -83.7011261852533,
-   "county": "Walton",
-   "location": "Clarence Odum Road Northwest (30656)",
-   "first_seen": 1797586226503,
-   "customers": 2,
-   "start": 1797586226503,
-   "cause": "WALTON CO 911 REPORTED POLE TOP FIRE",
-   "last_seen": 1797603019959,
-   "cleared": 1797603624407
-  },
-  {
    "key": "gapower:34.0870,-83.5671",
    "utility": "Georgia Power",
    "lat": 34.08704,
@@ -441,21 +427,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797690020512,
+   "last_ok": 1797690623784,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797690020512,
+   "last_ok": 1797690623784,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797690020512,
+   "last_ok": 1797690623784,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -463,11 +449,10 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797690020512
+   "last_ok": 1797690623784
   }
  },
  "skipped": {
-  "walton:C1211610": 1797603624407,
   "gapower:34.2911,-83.6123": 1797607826057,
   "gapower:34.2847,-83.6112": 1797607826057,
   "walton:D1211617": 1797608423346,
