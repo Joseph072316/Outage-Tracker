@@ -1,6 +1,20 @@
 {
- "checked": 1797684020347,
+ "checked": 1797684620535,
  "outages": [
+  {
+   "key": "jackson:609241",
+   "utility": "Jackson EMC",
+   "lat": 34.174676517511365,
+   "lon": -83.6474451593416,
+   "county": "Jackson",
+   "location": "Toy Wright Road near Jefferson (30567)",
+   "first_seen": 1797684620535,
+   "customers": 2,
+   "start": 1797684094000,
+   "cause": "Planned",
+   "last_seen": 1797684620535,
+   "cleared": null
+  },
   {
    "key": "gapower:34.1370,-83.2125",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1797684020347,
    "cause": null,
-   "last_seen": 1797684020347,
+   "last_seen": 1797684620535,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 7,
    "start": 1797683414000,
    "cause": null,
-   "last_seen": 1797684020347,
+   "last_seen": 1797684620535,
    "cleared": null
   },
   {
@@ -398,22 +412,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797684020347,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797684620535,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797684020347,
+   "last_ok": 1797684620535,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797684020347,
+   "last_ok": 1797684620535,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -421,7 +435,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797684020347
+   "last_ok": 1797684620535
   }
  },
  "skipped": {
