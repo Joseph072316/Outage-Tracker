@@ -1,5 +1,5 @@
 {
- "checked": 1797718820186,
+ "checked": 1797719432253,
  "outages": [
   {
    "key": "gapower:33.9510,-83.4405",
@@ -280,20 +280,6 @@
    "cause": null,
    "last_seen": 1797647424054,
    "cleared": 1797648021171
-  },
-  {
-   "key": "gapower:34.0870,-83.5671",
-   "utility": "Georgia Power",
-   "lat": 34.08704,
-   "lon": -83.56712,
-   "county": "Jackson",
-   "location": "Athens Highway near Jefferson (30549)",
-   "first_seen": 1797530429563,
-   "customers": 4,
-   "start": 1797530429563,
-   "cause": null,
-   "last_seen": 1797632435419,
-   "cleared": 1797633025853
   }
  ],
  "sources": {
@@ -301,21 +287,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797718820186,
+   "last_ok": 1797719432253,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797718820186,
+   "last_ok": 1797719432253,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797718820186,
+   "last_ok": 1797719432253,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -323,7 +309,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1797712820740,
-   "last_ok": 1797718820186
+   "last_ok": 1797719432253
   }
  },
  "skipped": {
