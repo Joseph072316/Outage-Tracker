@@ -1,6 +1,20 @@
 {
- "checked": 1797698419080,
+ "checked": 1797699020504,
  "outages": [
+  {
+   "key": "gapower:33.6187,-83.0767",
+   "utility": "Georgia Power",
+   "lat": 33.6187,
+   "lon": -83.07673,
+   "county": "Greene",
+   "location": "North Rhodes Street near Union Point (30669)",
+   "first_seen": 1797699020504,
+   "customers": 4,
+   "start": 1797699020504,
+   "cause": null,
+   "last_seen": 1797699020504,
+   "cleared": null
+  },
   {
    "key": "jackson:609253",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1797696114000,
    "cause": null,
-   "last_seen": 1797698419080,
+   "last_seen": 1797699020504,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797694223687,
    "cause": null,
-   "last_seen": 1797698419080,
+   "last_seen": 1797699020504,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1797685161000,
    "cause": "Planned",
-   "last_seen": 1797698419080,
+   "last_seen": 1797699020504,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1797685152000,
    "cause": "Planned",
-   "last_seen": 1797698419080,
+   "last_seen": 1797699020504,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 2,
    "start": 1797684094000,
    "cause": "Planned",
-   "last_seen": 1797698419080,
+   "last_seen": 1797699020504,
    "cleared": null
   },
   {
@@ -366,20 +380,6 @@
    "cleared": 1797613820694
   },
   {
-   "key": "gapower:34.0935,-83.7562",
-   "utility": "Georgia Power",
-   "lat": 34.09348,
-   "lon": -83.75616,
-   "county": "Jackson",
-   "location": "Buckingham Lane near Hoschton (30517)",
-   "first_seen": 1797606050637,
-   "customers": 118,
-   "start": 1797606050637,
-   "cause": null,
-   "last_seen": 1797611426628,
-   "cleared": 1797612019610
-  },
-  {
    "key": "jackson:609210",
    "utility": "Jackson EMC",
    "lat": 34.20352269498849,
@@ -413,33 +413,32 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "4 outage(s) in your counties",
-   "last_ok": 1797698419080,
+   "last_ok": 1797699020504,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797698419080,
+   "last_ok": 1797699020504,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797698419080,
+   "last_ok": 1797699020504,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797698419080
+   "last_ok": 1797699020504
   }
  },
  "skipped": {
-  "gapower:34.3495,-83.1763": 1797612019610,
   "gapower:33.9601,-83.5826": 1797616827245,
   "gapower:34.3229,-83.8281": 1797618629753,
   "gapower:33.5746,-83.4730": 1797620448965,
@@ -452,6 +451,7 @@
   "gapower:34.3222,-83.8242": 1797663020863,
   "gapower:34.2578,-83.2719": 1797691221587,
   "gapower:34.2576,-83.2733": 1797692428587,
-  "gapower:34.2859,-83.1319": 1797698419080
+  "gapower:34.2859,-83.1319": 1797698419080,
+  "gapower:34.3344,-83.4976": 1797699020504
  }
 }
