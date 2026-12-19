@@ -1,5 +1,5 @@
 {
- "checked": 1797712820740,
+ "checked": 1797713418225,
  "outages": [
   {
    "key": "jackson:609259",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1797711600000,
    "cause": null,
-   "last_seen": 1797712820740,
+   "last_seen": 1797713418225,
    "cleared": null
   },
   {
@@ -282,20 +282,6 @@
    "cleared": 1797631821657
   },
   {
-   "key": "walton:C1211624",
-   "utility": "Walton EMC",
-   "lat": 33.86729118344565,
-   "lon": -83.69954191129558,
-   "county": "Walton",
-   "location": "Clarence Odum Road Northwest (30656)",
-   "first_seen": 1797624620614,
-   "customers": 1,
-   "start": 1797624620614,
-   "cause": null,
-   "last_seen": 1797625846240,
-   "cleared": 1797626440314
-  },
-  {
    "key": "walton:C1211622",
    "utility": "Walton EMC",
    "lat": 33.769240183067275,
@@ -308,20 +294,6 @@
    "cause": null,
    "last_seen": 1797626440314,
    "cleared": 1797627019390
-  },
-  {
-   "key": "gapower:33.9064,-83.2109",
-   "utility": "Georgia Power",
-   "lat": 33.90635,
-   "lon": -83.21095,
-   "county": "Oglethorpe",
-   "location": "near Arnoldsville (30619)",
-   "first_seen": 1797612019610,
-   "customers": 4,
-   "start": 1797612019610,
-   "cause": null,
-   "last_seen": 1797625846240,
-   "cleared": 1797626440314
   },
   {
    "key": "gapower:34.0870,-83.5671",
@@ -343,29 +315,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797712820740,
+   "last_ok": 1797713418225,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797712820740,
+   "last_ok": 1797713418225,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797712820740,
+   "last_ok": 1797713418225,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
-   "state": "error",
-   "message": "HTTP Error 403: Forbidden",
+   "state": "ok",
+   "message": "0 outage(s) in your counties",
    "last_error": 1797712820740,
-   "last_ok": 1797712223891
+   "last_ok": 1797713418225
   }
  },
  "skipped": {
@@ -380,6 +352,7 @@
   "gapower:34.3344,-83.4976": 1797699020504,
   "gapower:34.3340,-83.4970": 1797699628907,
   "gapower:33.9791,-83.8916": 1797701425667,
-  "gapower:33.9946,-83.7220": 1797702622413
+  "gapower:33.9946,-83.7220": 1797702622413,
+  "gapower:33.9984,-83.7107": 1797713418225
  }
 }
