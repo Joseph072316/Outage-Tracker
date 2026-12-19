@@ -1,5 +1,5 @@
 {
- "checked": 1797642619549,
+ "checked": 1797643220933,
  "outages": [
   {
    "key": "walton:C1211702",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1797642619549,
    "cause": null,
-   "last_seen": 1797642619549,
+   "last_seen": 1797643220933,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1797633025853,
    "cause": null,
-   "last_seen": 1797642619549,
+   "last_seen": 1797643220933,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797630620285,
    "cause": null,
-   "last_seen": 1797642619549,
+   "last_seen": 1797643220933,
    "cleared": null
   },
   {
@@ -380,20 +380,6 @@
    "cleared": 1797564624844
   },
   {
-   "key": "gapower:33.5716,-83.1125",
-   "utility": "Georgia Power",
-   "lat": 33.57155,
-   "lon": -83.11252,
-   "county": "Greene",
-   "location": "Wesley Chapel Road (30642)",
-   "first_seen": 1797551415760,
-   "customers": 4,
-   "start": 1797551415760,
-   "cause": null,
-   "last_seen": 1797556215196,
-   "cleared": 1797556815997
-  },
-  {
    "key": "gapower:34.0870,-83.5671",
    "utility": "Georgia Power",
    "lat": 34.08704,
@@ -427,21 +413,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797642619549,
+   "last_ok": 1797643220933,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797642619549,
+   "last_ok": 1797643220933,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797642619549,
+   "last_ok": 1797643220933,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -449,7 +435,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797642619549
+   "last_ok": 1797643220933
   }
  },
  "skipped": {
