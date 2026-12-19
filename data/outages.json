@@ -1,5 +1,5 @@
 {
- "checked": 1797639618981,
+ "checked": 1797640243666,
  "outages": [
   {
    "key": "walton:C1211695",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1797633025853,
    "cause": null,
-   "last_seen": 1797639618981,
+   "last_seen": 1797640243666,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 15,
    "start": 1797632435419,
    "cause": null,
-   "last_seen": 1797639618981,
+   "last_seen": 1797640243666,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797630620285,
    "cause": null,
-   "last_seen": 1797639618981,
+   "last_seen": 1797640243666,
    "cleared": null
   },
   {
@@ -380,20 +380,6 @@
    "cleared": 1797556815997
   },
   {
-   "key": "gapower:34.0287,-83.1779",
-   "utility": "Georgia Power",
-   "lat": 34.02874,
-   "lon": -83.17791,
-   "county": "Madison",
-   "location": "Waggoners Grove Church Road near Colbert (30628)",
-   "first_seen": 1797545422760,
-   "customers": 4,
-   "start": 1797545422760,
-   "cause": null,
-   "last_seen": 1797552615059,
-   "cleared": 1797553238390
-  },
-  {
    "key": "gapower:34.0870,-83.5671",
    "utility": "Georgia Power",
    "lat": 34.08704,
@@ -427,21 +413,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797639618981,
+   "last_ok": 1797640243666,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797639618981,
+   "last_ok": 1797640243666,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797639618981,
+   "last_ok": 1797640243666,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -449,7 +435,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797639618981
+   "last_ok": 1797640243666
   }
  },
  "skipped": {
