@@ -1,18 +1,18 @@
 {
- "checked": 1797645020720,
+ "checked": 1797645627870,
  "outages": [
   {
-   "key": "walton:C1211702",
+   "key": "walton:D1211706",
    "utility": "Walton EMC",
-   "lat": 33.839629736847044,
-   "lon": -83.54296574111771,
+   "lat": 33.84629001864977,
+   "lon": -83.53042366370666,
    "county": "Oconee",
-   "location": "Deer Trail",
-   "first_seen": 1797642619549,
-   "customers": 1,
-   "start": 1797642619549,
+   "location": "Cole Springs Road near North High Shoals (30622)",
+   "first_seen": 1797645627870,
+   "customers": 25,
+   "start": 1797645627870,
    "cause": null,
-   "last_seen": 1797645020720,
+   "last_seen": 1797645627870,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1797633025853,
    "cause": null,
-   "last_seen": 1797645020720,
+   "last_seen": 1797645627870,
    "cleared": null
   },
   {
@@ -40,8 +40,22 @@
    "customers": 1,
    "start": 1797630620285,
    "cause": null,
-   "last_seen": 1797645020720,
+   "last_seen": 1797645627870,
    "cleared": null
+  },
+  {
+   "key": "walton:C1211702",
+   "utility": "Walton EMC",
+   "lat": 33.839629736847044,
+   "lon": -83.54296574111771,
+   "county": "Oconee",
+   "location": "Deer Trail",
+   "first_seen": 1797642619549,
+   "customers": 1,
+   "start": 1797642619549,
+   "cause": null,
+   "last_seen": 1797645020720,
+   "cleared": 1797645627870
   },
   {
    "key": "gapower:33.9680,-83.4152",
@@ -413,21 +427,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797645020720,
+   "last_ok": 1797645627870,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797645020720,
+   "last_ok": 1797645627870,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797645020720,
+   "last_ok": 1797645627870,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -435,7 +449,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797645020720
+   "last_ok": 1797645627870
   }
  },
  "skipped": {
