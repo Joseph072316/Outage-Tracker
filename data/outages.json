@@ -1,5 +1,5 @@
 {
- "checked": 1797666620295,
+ "checked": 1797667229152,
  "outages": [
   {
    "key": "walton:D1211705",
@@ -366,34 +366,6 @@
    "cleared": 1797586226503
   },
   {
-   "key": "walton:C1211595",
-   "utility": "Walton EMC",
-   "lat": 33.86729118344565,
-   "lon": -83.69954191129558,
-   "county": "Walton",
-   "location": "Clarence Odum Road Northwest (30656)",
-   "first_seen": 1797579033232,
-   "customers": 1,
-   "start": 1797579033232,
-   "cause": null,
-   "last_seen": 1797579621472,
-   "cleared": 1797580221465
-  },
-  {
-   "key": "walton:C1211597",
-   "utility": "Walton EMC",
-   "lat": 33.8682161086958,
-   "lon": -83.69291159295686,
-   "county": "Walton",
-   "location": "Clarence Odum Road Northwest (30656)",
-   "first_seen": 1797579033232,
-   "customers": 1,
-   "start": 1797579033232,
-   "cause": null,
-   "last_seen": 1797579621472,
-   "cleared": 1797580221465
-  },
-  {
    "key": "gapower:34.0870,-83.5671",
    "utility": "Georgia Power",
    "lat": 34.08704,
@@ -413,21 +385,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797666620295,
+   "last_ok": 1797667229152,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797666620295,
+   "last_ok": 1797667229152,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797666620295,
+   "last_ok": 1797667229152,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -435,7 +407,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797666620295
+   "last_ok": 1797667229152
   }
  },
  "skipped": {
