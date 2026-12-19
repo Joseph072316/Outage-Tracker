@@ -1,18 +1,18 @@
 {
- "checked": 1797648130056,
+ "checked": 1797648621156,
  "outages": [
   {
-   "key": "walton:D1211706",
+   "key": "walton:D1211705",
    "utility": "Walton EMC",
-   "lat": 33.84629001864977,
-   "lon": -83.53042366370666,
+   "lat": 33.839776954956015,
+   "lon": -83.54336814011153,
    "county": "Oconee",
-   "location": "Cole Springs Road near North High Shoals (30622)",
-   "first_seen": 1797645627870,
-   "customers": 25,
-   "start": 1797645627870,
+   "location": "Deer Trail",
+   "first_seen": 1797648621156,
+   "customers": 3,
+   "start": 1797648621156,
    "cause": null,
-   "last_seen": 1797648130056,
+   "last_seen": 1797648621156,
    "cleared": null
   },
   {
@@ -26,8 +26,22 @@
    "customers": 1,
    "start": 1797633025853,
    "cause": null,
-   "last_seen": 1797648130056,
+   "last_seen": 1797648621156,
    "cleared": null
+  },
+  {
+   "key": "walton:D1211706",
+   "utility": "Walton EMC",
+   "lat": 33.84629001864977,
+   "lon": -83.53042366370666,
+   "county": "Oconee",
+   "location": "Cole Springs Road near North High Shoals (30622)",
+   "first_seen": 1797645627870,
+   "customers": 25,
+   "start": 1797645627870,
+   "cause": null,
+   "last_seen": 1797648130056,
+   "cleared": 1797648621156
   },
   {
    "key": "walton:C1211702",
@@ -413,21 +427,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797648130056,
+   "last_ok": 1797648621156,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797648130056,
+   "last_ok": 1797648621156,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797648130056,
+   "last_ok": 1797648621156,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -435,7 +449,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1794749259522,
-   "last_ok": 1797648130056
+   "last_ok": 1797648621156
   }
  },
  "skipped": {
