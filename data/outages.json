@@ -1,5 +1,5 @@
 {
- "checked": 1797807627124,
+ "checked": 1797808219004,
  "outages": [
   {
    "key": "gapower:33.9492,-83.3632",
@@ -12,21 +12,7 @@
    "customers": 5,
    "start": 1797807019431,
    "cause": null,
-   "last_seen": 1797807627124,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1330,-83.2228",
-   "utility": "Georgia Power",
-   "lat": 34.13297,
-   "lon": -83.22277,
-   "county": "Madison",
-   "location": "GA 98 near Danielsville (30633)",
-   "first_seen": 1797804618026,
-   "customers": 4,
-   "start": 1797804618026,
-   "cause": null,
-   "last_seen": 1797807627124,
+   "last_seen": 1797808219004,
    "cleared": null
   },
   {
@@ -42,6 +28,20 @@
    "cause": null,
    "last_seen": 1797807019431,
    "cleared": 1797807627124
+  },
+  {
+   "key": "gapower:34.1330,-83.2228",
+   "utility": "Georgia Power",
+   "lat": 34.13297,
+   "lon": -83.22277,
+   "county": "Madison",
+   "location": "GA 98 near Danielsville (30633)",
+   "first_seen": 1797804618026,
+   "customers": 4,
+   "start": 1797804618026,
+   "cause": null,
+   "last_seen": 1797807627124,
+   "cleared": 1797808219004
   },
   {
    "key": "rayle:2026-12-20-0149",
@@ -147,29 +147,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797807627124,
+   "last_ok": 1797808219004,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797807627124,
+   "last_ok": 1797808219004,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797807627124,
+   "last_ok": 1797808219004,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1797779428983,
-   "last_ok": 1797807627124
+   "last_ok": 1797808219004
   }
  },
  "skipped": {
