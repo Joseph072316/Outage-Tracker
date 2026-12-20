@@ -1,5 +1,5 @@
 {
- "checked": 1797773422637,
+ "checked": 1797774021017,
  "outages": [
   {
    "key": "gapower:33.4030,-83.1869",
@@ -154,34 +154,6 @@
    "cause": "Planned",
    "last_seen": 1797702622413,
    "cleared": 1797703230461
-  },
-  {
-   "key": "gapower:34.1370,-83.2125",
-   "utility": "Georgia Power",
-   "lat": 34.13702,
-   "lon": -83.21246,
-   "county": "Madison",
-   "location": "General Daniels Avenue North near Danielsville",
-   "first_seen": 1797684020347,
-   "customers": 4,
-   "start": 1797684020347,
-   "cause": null,
-   "last_seen": 1797686419133,
-   "cleared": 1797687024000
-  },
-  {
-   "key": "jackson:609238",
-   "utility": "Jackson EMC",
-   "lat": 34.07910613680051,
-   "lon": -83.42230938280423,
-   "county": "Jackson",
-   "location": "Jennings Lane (30565)",
-   "first_seen": 1797684020347,
-   "customers": 7,
-   "start": 1797683414000,
-   "cause": null,
-   "last_seen": 1797686419133,
-   "cleared": 1797687024000
   }
  ],
  "sources": {
@@ -189,21 +161,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797773422637,
+   "last_ok": 1797774021017,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797773422637,
+   "last_ok": 1797774021017,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797773422637,
+   "last_ok": 1797774021017,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -211,7 +183,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1797712820740,
-   "last_ok": 1797773422637
+   "last_ok": 1797774021017
   }
  },
  "skipped": {
