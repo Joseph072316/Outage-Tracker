@@ -1,5 +1,5 @@
 {
- "checked": 1797789018177,
+ "checked": 1797789642192,
  "outages": [
   {
    "key": "gapower:33.5769,-83.1809",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797778164350,
    "cause": null,
-   "last_seen": 1797789018177,
+   "last_seen": 1797789642192,
    "cleared": null
   },
   {
@@ -140,48 +140,6 @@
    "cause": null,
    "last_seen": 1797708020625,
    "cleared": 1797708624253
-  },
-  {
-   "key": "jackson:609243",
-   "utility": "Jackson EMC",
-   "lat": 34.179261950592746,
-   "lon": -83.65143367920365,
-   "county": "Jackson",
-   "location": "Toy Wright Road (30567)",
-   "first_seen": 1797685821186,
-   "customers": 1,
-   "start": 1797685161000,
-   "cause": "Planned",
-   "last_seen": 1797702622413,
-   "cleared": 1797703230461
-  },
-  {
-   "key": "jackson:609242",
-   "utility": "Jackson EMC",
-   "lat": 34.17913561298711,
-   "lon": -83.65147859496786,
-   "county": "Jackson",
-   "location": "Toy Wright Road (30567)",
-   "first_seen": 1797685821186,
-   "customers": 1,
-   "start": 1797685152000,
-   "cause": "Planned",
-   "last_seen": 1797702622413,
-   "cleared": 1797703230461
-  },
-  {
-   "key": "jackson:609241",
-   "utility": "Jackson EMC",
-   "lat": 34.174676517511365,
-   "lon": -83.6474451593416,
-   "county": "Jackson",
-   "location": "Toy Wright Road near Jefferson (30567)",
-   "first_seen": 1797684620535,
-   "customers": 2,
-   "start": 1797684094000,
-   "cause": "Planned",
-   "last_seen": 1797702622413,
-   "cleared": 1797703230461
   }
  ],
  "sources": {
@@ -189,21 +147,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797789018177,
+   "last_ok": 1797789642192,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797789018177,
+   "last_ok": 1797789642192,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797789018177,
+   "last_ok": 1797789642192,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -211,11 +169,10 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1797779428983,
-   "last_ok": 1797789018177
+   "last_ok": 1797789642192
   }
  },
  "skipped": {
-  "gapower:33.9946,-83.7220": 1797702622413,
   "gapower:33.9984,-83.7107": 1797713418225,
   "gapower:34.3334,-83.4959": 1797714028769,
   "gapower:33.6276,-83.4328": 1797723024270,
