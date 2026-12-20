@@ -1,5 +1,5 @@
 {
- "checked": 1797735018672,
+ "checked": 1797735624668,
  "outages": [
   {
    "key": "gapower:33.4030,-83.1869",
@@ -198,20 +198,6 @@
    "cleared": 1797654623065
   },
   {
-   "key": "walton:D1211706",
-   "utility": "Walton EMC",
-   "lat": 33.84629001864977,
-   "lon": -83.53042366370666,
-   "county": "Oconee",
-   "location": "Cole Springs Road near North High Shoals (30622)",
-   "first_seen": 1797645627870,
-   "customers": 25,
-   "start": 1797645627870,
-   "cause": null,
-   "last_seen": 1797648130056,
-   "cleared": 1797648621156
-  },
-  {
    "key": "walton:C1211695",
    "utility": "Walton EMC",
    "lat": 33.81118837143781,
@@ -231,21 +217,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797735018672,
+   "last_ok": 1797735624668,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797735018672,
+   "last_ok": 1797735624668,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797735018672,
+   "last_ok": 1797735624668,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -253,7 +239,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1797712820740,
-   "last_ok": 1797735018672
+   "last_ok": 1797735624668
   }
  },
  "skipped": {
