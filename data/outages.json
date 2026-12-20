@@ -1,6 +1,34 @@
 {
- "checked": 1797806729723,
+ "checked": 1797807019431,
  "outages": [
+  {
+   "key": "gapower:34.0467,-83.0243",
+   "utility": "Georgia Power",
+   "lat": 34.04672,
+   "lon": -83.02434,
+   "county": "Madison",
+   "location": "River Road near Carlton (30629)",
+   "first_seen": 1797807019431,
+   "customers": 4,
+   "start": 1797807019431,
+   "cause": null,
+   "last_seen": 1797807019431,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9492,-83.3632",
+   "utility": "Georgia Power",
+   "lat": 33.94915,
+   "lon": -83.36322,
+   "county": "Clarke",
+   "location": "Carr Street near Athens (30605)",
+   "first_seen": 1797807019431,
+   "customers": 5,
+   "start": 1797807019431,
+   "cause": null,
+   "last_seen": 1797807019431,
+   "cleared": null
+  },
   {
    "key": "gapower:34.1330,-83.2228",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 4,
    "start": 1797804618026,
    "cause": null,
-   "last_seen": 1797806729723,
+   "last_seen": 1797807019431,
    "cleared": null
   },
   {
@@ -119,29 +147,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797806729723,
+   "last_ok": 1797807019431,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797806729723,
+   "last_ok": 1797807019431,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797806729723,
+   "last_ok": 1797807019431,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1797779428983,
-   "last_ok": 1797806729723
+   "last_ok": 1797807019431
   }
  },
  "skipped": {
