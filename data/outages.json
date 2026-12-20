@@ -1,20 +1,6 @@
 {
- "checked": 1797781485941,
+ "checked": 1797781820607,
  "outages": [
-  {
-   "key": "gapower:33.9713,-83.2792",
-   "utility": "Georgia Power",
-   "lat": 33.97127,
-   "lon": -83.27916,
-   "county": "Clarke",
-   "location": "Smokey Road near Winterville (30683)",
-   "first_seen": 1797778164350,
-   "customers": 4,
-   "start": 1797778164350,
-   "cause": null,
-   "last_seen": 1797781485941,
-   "cleared": null
-  },
   {
    "key": "gapower:33.5769,-83.1809",
    "utility": "Georgia Power",
@@ -26,7 +12,7 @@
    "customers": 4,
    "start": 1797778164350,
    "cause": null,
-   "last_seen": 1797781485941,
+   "last_seen": 1797781820607,
    "cleared": null
   },
   {
@@ -40,8 +26,22 @@
    "customers": 1,
    "start": 1797777120000,
    "cause": null,
-   "last_seen": 1797781485941,
+   "last_seen": 1797781820607,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.9713,-83.2792",
+   "utility": "Georgia Power",
+   "lat": 33.97127,
+   "lon": -83.27916,
+   "county": "Clarke",
+   "location": "Smokey Road near Winterville (30683)",
+   "first_seen": 1797778164350,
+   "customers": 4,
+   "start": 1797778164350,
+   "cause": null,
+   "last_seen": 1797781485941,
+   "cleared": 1797781820607
   },
   {
    "key": "gapower:34.1743,-83.2910",
@@ -203,29 +203,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797781485941,
+   "last_ok": 1797781820607,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797781485941,
+   "last_ok": 1797781820607,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797781485941,
+   "last_ok": 1797781820607,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1797779428983,
-   "last_ok": 1797781485941
+   "last_ok": 1797781820607
   }
  },
  "skipped": {
