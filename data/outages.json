@@ -1,5 +1,5 @@
 {
- "checked": 1797790818582,
+ "checked": 1797791424250,
  "outages": [
   {
    "key": "gapower:33.5769,-83.1809",
@@ -12,8 +12,8 @@
    "customers": 4,
    "start": 1797778164350,
    "cause": null,
-   "last_seen": 1797790219322,
-   "cleared": 1797790818582
+   "last_seen": 1797791424250,
+   "cleared": null
   },
   {
    "key": "gapower:33.9713,-83.2792",
@@ -100,20 +100,6 @@
    "cleared": 1797714620691
   },
   {
-   "key": "rayle:2026-12-19-0146",
-   "utility": "Rayle EMC",
-   "lat": 33.84249068968526,
-   "lon": -83.17411538840543,
-   "county": "Oglethorpe",
-   "location": "Hutchins Wolfskin Road near Hutchins (30630)",
-   "first_seen": 1797702032829,
-   "customers": 1,
-   "start": 1797701460000,
-   "cause": null,
-   "last_seen": 1797703820800,
-   "cleared": 1797704420384
-  },
-  {
    "key": "gapower:33.6637,-83.7401",
    "utility": "Georgia Power",
    "lat": 33.66374,
@@ -133,29 +119,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797790818582,
+   "last_ok": 1797791424250,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797790818582,
+   "last_ok": 1797791424250,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797790818582,
+   "last_ok": 1797791424250,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1797779428983,
-   "last_ok": 1797790818582
+   "last_ok": 1797791424250
   }
  },
  "skipped": {
