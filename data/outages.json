@@ -1,5 +1,5 @@
 {
- "checked": 1797731419469,
+ "checked": 1797732040472,
  "outages": [
   {
    "key": "gapower:33.4030,-83.1869",
@@ -212,20 +212,6 @@
    "cleared": 1797648621156
   },
   {
-   "key": "walton:C1211702",
-   "utility": "Walton EMC",
-   "lat": 33.839629736847044,
-   "lon": -83.54296574111771,
-   "county": "Oconee",
-   "location": "Deer Trail",
-   "first_seen": 1797642619549,
-   "customers": 1,
-   "start": 1797642619549,
-   "cause": null,
-   "last_seen": 1797645020720,
-   "cleared": 1797645627870
-  },
-  {
    "key": "walton:C1211695",
    "utility": "Walton EMC",
    "lat": 33.81118837143781,
@@ -259,21 +245,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797731419469,
+   "last_ok": 1797732040472,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797731419469,
+   "last_ok": 1797732040472,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797731419469,
+   "last_ok": 1797732040472,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -281,7 +267,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1797712820740,
-   "last_ok": 1797731419469
+   "last_ok": 1797732040472
   }
  },
  "skipped": {
