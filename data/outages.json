@@ -1,5 +1,5 @@
 {
- "checked": 1797804618026,
+ "checked": 1797805217335,
  "outages": [
   {
    "key": "gapower:34.1330,-83.2228",
@@ -12,21 +12,7 @@
    "customers": 4,
    "start": 1797804618026,
    "cause": null,
-   "last_seen": 1797804618026,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.5769,-83.1809",
-   "utility": "Georgia Power",
-   "lat": 33.57687,
-   "lon": -83.18092,
-   "county": "Greene",
-   "location": "East Greene Street near Greensboro",
-   "first_seen": 1797778164350,
-   "customers": 10,
-   "start": 1797778164350,
-   "cause": null,
-   "last_seen": 1797804618026,
+   "last_seen": 1797805217335,
    "cleared": null
   },
   {
@@ -56,6 +42,20 @@
    "cause": null,
    "last_seen": 1797797420467,
    "cleared": 1797798029706
+  },
+  {
+   "key": "gapower:33.5769,-83.1809",
+   "utility": "Georgia Power",
+   "lat": 33.57687,
+   "lon": -83.18092,
+   "county": "Greene",
+   "location": "East Greene Street near Greensboro",
+   "first_seen": 1797778164350,
+   "customers": 10,
+   "start": 1797778164350,
+   "cause": null,
+   "last_seen": 1797804618026,
+   "cleared": 1797805217335
   },
   {
    "key": "gapower:33.9713,-83.2792",
@@ -133,29 +133,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797804618026,
+   "last_ok": 1797805217335,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797804618026,
+   "last_ok": 1797805217335,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797804618026,
+   "last_ok": 1797805217335,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1797779428983,
-   "last_ok": 1797804618026
+   "last_ok": 1797805217335
   }
  },
  "skipped": {
