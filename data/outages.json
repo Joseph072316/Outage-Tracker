@@ -1,6 +1,20 @@
 {
- "checked": 1797774021017,
+ "checked": 1797774620395,
  "outages": [
+  {
+   "key": "gapower:34.1743,-83.2910",
+   "utility": "Georgia Power",
+   "lat": 34.17425,
+   "lon": -83.29096,
+   "county": "Madison",
+   "location": "Main Street near Ila (30647)",
+   "first_seen": 1797774620395,
+   "customers": 4,
+   "start": 1797774620395,
+   "cause": null,
+   "last_seen": 1797774620395,
+   "cleared": null
+  },
   {
    "key": "gapower:33.4030,-83.1869",
    "utility": "Georgia Power",
@@ -161,29 +175,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797774021017,
+   "last_ok": 1797774620395,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797774021017,
+   "last_ok": 1797774620395,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797774021017,
+   "last_ok": 1797774620395,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1797712820740,
-   "last_ok": 1797774021017
+   "last_ok": 1797774620395
   }
  },
  "skipped": {
