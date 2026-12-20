@@ -1,5 +1,5 @@
 {
- "checked": 1797778841268,
+ "checked": 1797779428983,
  "outages": [
   {
    "key": "gapower:33.9713,-83.2792",
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797777120000,
    "cause": null,
-   "last_seen": 1797778841268,
+   "last_seen": 1797779428983,
    "cleared": null
   },
   {
@@ -203,28 +203,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797778841268,
+   "last_ok": 1797779428983,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797778841268,
+   "last_ok": 1797779428983,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797778841268,
+   "last_ok": 1797779428983,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
-   "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_error": 1797712820740,
+   "state": "error",
+   "message": "The read operation timed out",
+   "last_error": 1797779428983,
    "last_ok": 1797778841268
   }
  },
