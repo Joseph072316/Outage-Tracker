@@ -1,5 +1,5 @@
 {
- "checked": 1797790219322,
+ "checked": 1797790818582,
  "outages": [
   {
    "key": "gapower:33.5769,-83.1809",
@@ -13,7 +13,7 @@
    "start": 1797778164350,
    "cause": null,
    "last_seen": 1797790219322,
-   "cleared": null
+   "cleared": 1797790818582
   },
   {
    "key": "gapower:33.9713,-83.2792",
@@ -114,20 +114,6 @@
    "cleared": 1797704420384
   },
   {
-   "key": "jackson:609253",
-   "utility": "Jackson EMC",
-   "lat": 34.175456876229696,
-   "lon": -83.74878410655724,
-   "county": "Jackson",
-   "location": "State Road 60 near Thurmack (30507)",
-   "first_seen": 1797696623740,
-   "customers": 1,
-   "start": 1797696114000,
-   "cause": null,
-   "last_seen": 1797703230461,
-   "cleared": 1797703820800
-  },
-  {
    "key": "gapower:33.6637,-83.7401",
    "utility": "Georgia Power",
    "lat": 33.66374,
@@ -147,29 +133,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797790219322,
+   "last_ok": 1797790818582,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797790219322,
+   "last_ok": 1797790818582,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797790219322,
+   "last_ok": 1797790818582,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1797779428983,
-   "last_ok": 1797790219322
+   "last_ok": 1797790818582
   }
  },
  "skipped": {
