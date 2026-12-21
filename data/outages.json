@@ -1,6 +1,20 @@
 {
- "checked": 1797874242433,
+ "checked": 1797874819071,
  "outages": [
+  {
+   "key": "gapower:34.2580,-83.6571",
+   "utility": "Georgia Power",
+   "lat": 34.25801,
+   "lon": -83.65714,
+   "county": "Jackson",
+   "location": "near Constantine (30543)",
+   "first_seen": 1797867026976,
+   "customers": 4,
+   "start": 1797867026976,
+   "cause": null,
+   "last_seen": 1797874819071,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9065,-83.3384",
    "utility": "Georgia Power",
@@ -13,49 +27,7 @@
    "start": 1797871221395,
    "cause": null,
    "last_seen": 1797874242433,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8618,-83.8802",
-   "utility": "Georgia Power",
-   "lat": 33.86176,
-   "lon": -83.88019,
-   "county": "Walton",
-   "location": "Watson Mill Court (30655)",
-   "first_seen": 1797870022800,
-   "customers": 4,
-   "start": 1797870022800,
-   "cause": null,
-   "last_seen": 1797874242433,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0927,-83.5774",
-   "utility": "Georgia Power",
-   "lat": 34.09272,
-   "lon": -83.57744,
-   "county": "Jackson",
-   "location": "Galilee Church Road near Jefferson (30549)",
-   "first_seen": 1797868219874,
-   "customers": 4,
-   "start": 1797868219874,
-   "cause": null,
-   "last_seen": 1797874242433,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2580,-83.6571",
-   "utility": "Georgia Power",
-   "lat": 34.25801,
-   "lon": -83.65714,
-   "county": "Jackson",
-   "location": "near Constantine (30543)",
-   "first_seen": 1797867026976,
-   "customers": 4,
-   "start": 1797867026976,
-   "cause": null,
-   "last_seen": 1797874242433,
-   "cleared": null
+   "cleared": 1797874819071
   },
   {
    "key": "gapower:34.0433,-83.0306",
@@ -86,6 +58,20 @@
    "cleared": 1797872430620
   },
   {
+   "key": "gapower:33.8618,-83.8802",
+   "utility": "Georgia Power",
+   "lat": 33.86176,
+   "lon": -83.88019,
+   "county": "Walton",
+   "location": "Watson Mill Court (30655)",
+   "first_seen": 1797870022800,
+   "customers": 4,
+   "start": 1797870022800,
+   "cause": null,
+   "last_seen": 1797874242433,
+   "cleared": 1797874819071
+  },
+  {
    "key": "gapower:34.0754,-83.5781",
    "utility": "Georgia Power",
    "lat": 34.07544,
@@ -98,6 +84,20 @@
    "cause": null,
    "last_seen": 1797871819625,
    "cleared": 1797872430620
+  },
+  {
+   "key": "gapower:34.0927,-83.5774",
+   "utility": "Georgia Power",
+   "lat": 34.09272,
+   "lon": -83.57744,
+   "county": "Jackson",
+   "location": "Galilee Church Road near Jefferson (30549)",
+   "first_seen": 1797868219874,
+   "customers": 4,
+   "start": 1797868219874,
+   "cause": null,
+   "last_seen": 1797874242433,
+   "cleared": 1797874819071
   },
   {
    "key": "jackson:609328",
@@ -301,29 +301,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797874242433,
+   "last_ok": 1797874819071,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797874242433,
+   "last_ok": 1797874819071,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797874242433,
+   "last_ok": 1797874819071,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1797817833234,
-   "last_ok": 1797874242433
+   "last_ok": 1797874819071
   }
  },
  "skipped": {
@@ -341,6 +341,7 @@
   "gapower:34.2977,-83.6219": 1797868829187,
   "gapower:33.9911,-83.7168": 1797872430620,
   "gapower:33.9812,-83.7024": 1797873021770,
-  "gapower:34.3320,-83.7991": 1797873623148
+  "gapower:34.3320,-83.7991": 1797873623148,
+  "gapower:33.8661,-83.9111": 1797874819071
  }
 }
