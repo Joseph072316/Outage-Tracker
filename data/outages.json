@@ -1,5 +1,5 @@
 {
- "checked": 1797883227710,
+ "checked": 1797883839186,
  "outages": [
   {
    "key": "jackson:609346",
@@ -12,7 +12,35 @@
    "customers": 1,
    "start": 1797882018000,
    "cause": "Planned",
-   "last_seen": 1797883227710,
+   "last_seen": 1797883839186,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609335",
+   "utility": "Jackson EMC",
+   "lat": 34.0101871982374,
+   "lon": -83.28319627788612,
+   "county": "Madison",
+   "location": "Charlie Bolton Road near Hull (30646)",
+   "first_seen": 1797876032083,
+   "customers": 1,
+   "start": 1797875607000,
+   "cause": "Planned",
+   "last_seen": 1797883839186,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.2580,-83.6571",
+   "utility": "Georgia Power",
+   "lat": 34.25801,
+   "lon": -83.65714,
+   "county": "Jackson",
+   "location": "near Constantine (30543)",
+   "first_seen": 1797867026976,
+   "customers": 4,
+   "start": 1797867026976,
+   "cause": null,
+   "last_seen": 1797883839186,
    "cleared": null
   },
   {
@@ -27,35 +55,7 @@
    "start": 1797880999408,
    "cause": null,
    "last_seen": 1797883227710,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609335",
-   "utility": "Jackson EMC",
-   "lat": 34.0101871982374,
-   "lon": -83.28319627788612,
-   "county": "Madison",
-   "location": "Charlie Bolton Road near Hull (30646)",
-   "first_seen": 1797876032083,
-   "customers": 1,
-   "start": 1797875607000,
-   "cause": "Planned",
-   "last_seen": 1797883227710,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2580,-83.6571",
-   "utility": "Georgia Power",
-   "lat": 34.25801,
-   "lon": -83.65714,
-   "county": "Jackson",
-   "location": "near Constantine (30543)",
-   "first_seen": 1797867026976,
-   "customers": 4,
-   "start": 1797867026976,
-   "cause": null,
-   "last_seen": 1797883227710,
-   "cleared": null
+   "cleared": 1797883839186
   },
   {
    "key": "jackson:609341",
@@ -426,22 +426,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1797883227710,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797883839186,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797883227710,
+   "last_ok": 1797883839186,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797883227710,
+   "last_ok": 1797883839186,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -449,7 +449,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1797817833234,
-   "last_ok": 1797883227710
+   "last_ok": 1797883839186
   }
  },
  "skipped": {
@@ -471,6 +471,7 @@
   "gapower:33.8661,-83.9111": 1797874819071,
   "gapower:33.6254,-83.9210": 1797875420357,
   "gapower:34.3210,-83.8269": 1797878420620,
-  "gapower:34.3268,-83.8322": 1797883227710
+  "gapower:34.3268,-83.8322": 1797883227710,
+  "gapower:34.3258,-83.8312": 1797883839186
  }
 }
