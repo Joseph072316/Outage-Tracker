@@ -1,6 +1,20 @@
 {
- "checked": 1797868219874,
+ "checked": 1797868829187,
  "outages": [
+  {
+   "key": "gapower:34.0754,-83.5781",
+   "utility": "Georgia Power",
+   "lat": 34.07544,
+   "lon": -83.57809,
+   "county": "Jackson",
+   "location": "Arcade Park Street near Arcade (30549)",
+   "first_seen": 1797868829187,
+   "customers": 4,
+   "start": 1797868829187,
+   "cause": null,
+   "last_seen": 1797868829187,
+   "cleared": null
+  },
   {
    "key": "gapower:34.0927,-83.5774",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1797868219874,
    "cause": null,
-   "last_seen": 1797868219874,
+   "last_seen": 1797868829187,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1797867480000,
    "cause": null,
-   "last_seen": 1797868219874,
+   "last_seen": 1797868829187,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1797867026976,
    "cause": null,
-   "last_seen": 1797868219874,
+   "last_seen": 1797868829187,
    "cleared": null
   },
   {
@@ -55,7 +69,7 @@
    "start": 1797865487000,
    "cause": null,
    "last_seen": 1797868219874,
-   "cleared": null
+   "cleared": 1797868829187
   },
   {
    "key": "gapower:33.5670,-83.1861",
@@ -224,34 +238,6 @@
    "cause": null,
    "last_seen": 1797804618026,
    "cleared": 1797805217335
-  },
-  {
-   "key": "gapower:33.9713,-83.2792",
-   "utility": "Georgia Power",
-   "lat": 33.97127,
-   "lon": -83.27916,
-   "county": "Clarke",
-   "location": "Smokey Road near Winterville (30683)",
-   "first_seen": 1797778164350,
-   "customers": 4,
-   "start": 1797778164350,
-   "cause": null,
-   "last_seen": 1797781485941,
-   "cleared": 1797781820607
-  },
-  {
-   "key": "rayle:2026-12-20-0147",
-   "utility": "Rayle EMC",
-   "lat": 33.92150428457856,
-   "lon": -83.03496326971107,
-   "county": "Oglethorpe",
-   "location": "Noell Cemetery Rd (30648)",
-   "first_seen": 1797778164350,
-   "customers": 1,
-   "start": 1797777120000,
-   "cause": null,
-   "last_seen": 1797781820607,
-   "cleared": 1797782427530
   }
  ],
  "sources": {
@@ -259,29 +245,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797868219874,
+   "last_ok": 1797868829187,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797868219874,
+   "last_ok": 1797868829187,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797868219874,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797868829187,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1797817833234,
-   "last_ok": 1797868219874
+   "last_ok": 1797868829187
   }
  },
  "skipped": {
@@ -294,6 +280,8 @@
   "gapower:33.8909,-83.9150": 1797861629887,
   "gapower:34.3474,-82.9279": 1797866422676,
   "gapower:34.2862,-83.5913": 1797866422676,
-  "gapower:34.2902,-83.8241": 1797867026976
+  "gapower:34.2902,-83.8241": 1797867026976,
+  "gapower:33.5582,-82.9091": 1797868829187,
+  "gapower:34.2977,-83.6219": 1797868829187
  }
 }
