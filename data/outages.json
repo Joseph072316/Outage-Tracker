@@ -1,6 +1,20 @@
 {
- "checked": 1797866422676,
+ "checked": 1797867026976,
  "outages": [
+  {
+   "key": "gapower:34.2580,-83.6571",
+   "utility": "Georgia Power",
+   "lat": 34.25801,
+   "lon": -83.65714,
+   "county": "Jackson",
+   "location": "near Constantine (30543)",
+   "first_seen": 1797867026976,
+   "customers": 4,
+   "start": 1797867026976,
+   "cause": null,
+   "last_seen": 1797867026976,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-21-0153",
    "utility": "Rayle EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1797865487000,
    "cause": null,
-   "last_seen": 1797866422676,
+   "last_seen": 1797867026976,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797864031029,
    "cause": null,
-   "last_seen": 1797866422676,
+   "last_seen": 1797867026976,
    "cleared": null
   },
   {
@@ -217,29 +231,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797866422676,
+   "last_ok": 1797867026976,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797866422676,
+   "last_ok": 1797867026976,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797866422676,
+   "last_ok": 1797867026976,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1797817833234,
-   "last_ok": 1797866422676
+   "last_ok": 1797867026976
   }
  },
  "skipped": {
@@ -251,6 +265,7 @@
   "gapower:34.3060,-83.8052": 1797861020963,
   "gapower:33.8909,-83.9150": 1797861629887,
   "gapower:34.3474,-82.9279": 1797866422676,
-  "gapower:34.2862,-83.5913": 1797866422676
+  "gapower:34.2862,-83.5913": 1797866422676,
+  "gapower:34.2902,-83.8241": 1797867026976
  }
 }
