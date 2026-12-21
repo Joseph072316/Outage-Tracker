@@ -1,6 +1,20 @@
 {
- "checked": 1797889825706,
+ "checked": 1797890428173,
  "outages": [
+  {
+   "key": "jackson:609366",
+   "utility": "Jackson EMC",
+   "lat": 34.09478166885945,
+   "lon": -83.69019598371881,
+   "county": "Jackson",
+   "location": null,
+   "first_seen": 1797890428173,
+   "customers": 1,
+   "start": 1797890016000,
+   "cause": null,
+   "last_seen": 1797890428173,
+   "cleared": null
+  },
   {
    "key": "jackson:609359",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 89,
    "start": 1797884723000,
    "cause": null,
-   "last_seen": 1797889825706,
+   "last_seen": 1797890428173,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1797883753114,
    "cause": null,
-   "last_seen": 1797889825706,
+   "last_seen": 1797890428173,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1797807019431,
    "cause": null,
-   "last_seen": 1797889825706,
+   "last_seen": 1797890428173,
    "cleared": null
   },
   {
@@ -464,20 +478,6 @@
    "cleared": 1797808219004
   },
   {
-   "key": "rayle:2026-12-20-0149",
-   "utility": "Rayle EMC",
-   "lat": 33.86631862349198,
-   "lon": -83.05050696641524,
-   "county": "Oglethorpe",
-   "location": "ZIP 30648",
-   "first_seen": 1797800428027,
-   "customers": 2,
-   "start": 1797799740000,
-   "cause": null,
-   "last_seen": 1797803418954,
-   "cleared": 1797804024683
-  },
-  {
    "key": "gapower:33.5769,-83.1809",
    "utility": "Georgia Power",
    "lat": 33.57687,
@@ -496,22 +496,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797889825706,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1797890428173,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797889825706,
+   "last_ok": 1797890428173,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797889825706,
+   "last_ok": 1797890428173,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -519,7 +519,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1797817833234,
-   "last_ok": 1797889825706
+   "last_ok": 1797890428173
   }
  },
  "skipped": {
