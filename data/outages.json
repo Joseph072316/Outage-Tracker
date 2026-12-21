@@ -1,20 +1,6 @@
 {
- "checked": 1797891620026,
+ "checked": 1797892226029,
  "outages": [
-  {
-   "key": "gapower:33.9327,-83.3247",
-   "utility": "Georgia Power",
-   "lat": 33.93273,
-   "lon": -83.32475,
-   "county": "Clarke",
-   "location": "Ponderosa Drive near Athens (30605)",
-   "first_seen": 1797891620026,
-   "customers": 4,
-   "start": 1797891620026,
-   "cause": null,
-   "last_seen": 1797891620026,
-   "cleared": null
-  },
   {
    "key": "gapower:33.9453,-83.3431",
    "utility": "Georgia Power",
@@ -26,7 +12,7 @@
    "customers": 7,
    "start": 1797891620026,
    "cause": null,
-   "last_seen": 1797891620026,
+   "last_seen": 1797892226029,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 1,
    "start": 1797890546515,
    "cause": null,
-   "last_seen": 1797891620026,
+   "last_seen": 1797892226029,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 1,
    "start": 1797890016000,
    "cause": null,
-   "last_seen": 1797891620026,
+   "last_seen": 1797892226029,
    "cleared": null
   },
   {
@@ -68,8 +54,22 @@
    "customers": 4,
    "start": 1797807019431,
    "cause": null,
-   "last_seen": 1797891620026,
+   "last_seen": 1797892226029,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.9327,-83.3247",
+   "utility": "Georgia Power",
+   "lat": 33.93273,
+   "lon": -83.32475,
+   "county": "Clarke",
+   "location": "Ponderosa Drive near Athens (30605)",
+   "first_seen": 1797891620026,
+   "customers": 4,
+   "start": 1797891620026,
+   "cause": null,
+   "last_seen": 1797891620026,
+   "cleared": 1797892226029
   },
   {
    "key": "gapower:33.9310,-83.3292",
@@ -525,29 +525,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797891620026,
+   "last_ok": 1797892226029,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797891620026,
+   "last_ok": 1797892226029,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797891620026,
+   "last_ok": 1797892226029,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1797817833234,
-   "last_ok": 1797891620026
+   "last_ok": 1797892226029
   }
  },
  "skipped": {
@@ -576,6 +576,7 @@
   "gapower:34.3245,-83.8299": 1797885043601,
   "gapower:34.3242,-83.8296": 1797886220075,
   "gapower:33.5642,-82.9114": 1797889219431,
-  "gapower:34.3224,-83.8277": 1797889219431
+  "gapower:34.3224,-83.8277": 1797889219431,
+  "gapower:33.8852,-83.9481": 1797892226029
  }
 }
