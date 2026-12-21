@@ -1,5 +1,5 @@
 {
- "checked": 1797814827069,
+ "checked": 1797815419050,
  "outages": [
   {
    "key": "gapower:33.9492,-83.3632",
@@ -126,20 +126,6 @@
    "cause": null,
    "last_seen": 1797777025496,
    "cleared": 1797778164350
-  },
-  {
-   "key": "gapower:33.4030,-83.1869",
-   "utility": "Georgia Power",
-   "lat": 33.40299,
-   "lon": -83.18692,
-   "county": "Greene",
-   "location": "Longview Commons",
-   "first_seen": 1797721819370,
-   "customers": 4,
-   "start": 1797721819370,
-   "cause": null,
-   "last_seen": 1797727819232,
-   "cleared": 1797728427485
   }
  ],
  "sources": {
@@ -147,21 +133,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797814827069,
+   "last_ok": 1797815419050,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797814827069,
+   "last_ok": 1797815419050,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797814827069,
+   "last_ok": 1797815419050,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -169,11 +155,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1797779428983,
-   "last_ok": 1797814827069
+   "last_ok": 1797815419050
   }
  },
  "skipped": {
-  "gapower:34.3229,-83.8281": 1797728427485,
   "gapower:33.8641,-83.8904": 1797765018763
  }
 }
