@@ -1,6 +1,20 @@
 {
- "checked": 1797859831328,
+ "checked": 1797860423260,
  "outages": [
+  {
+   "key": "jackson:609313",
+   "utility": "Jackson EMC",
+   "lat": 34.00824364524716,
+   "lon": -83.35127959327902,
+   "county": "Clarke",
+   "location": "Lombardy Drive near Athens (30601)",
+   "first_seen": 1797860423260,
+   "customers": 1,
+   "start": 1797860331984,
+   "cause": null,
+   "last_seen": 1797860423260,
+   "cleared": null
+  },
   {
    "key": "walton:C1211858",
    "utility": "Walton EMC",
@@ -160,22 +174,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797859831328,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797860423260,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797859831328,
+   "last_ok": 1797860423260,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797859831328,
+   "last_ok": 1797860423260,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -183,12 +197,14 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1797817833234,
-   "last_ok": 1797859831328
+   "last_ok": 1797860423260
   }
  },
  "skipped": {
   "gapower:34.2987,-83.8190": 1797836425508,
   "gapower:34.3280,-83.1711": 1797858618793,
-  "gapower:33.6139,-83.5082": 1797859831328
+  "gapower:33.6139,-83.5082": 1797859831328,
+  "gapower:34.2827,-83.8167": 1797860423260,
+  "gapower:34.2830,-83.8169": 1797860423260
  }
 }
