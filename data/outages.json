@@ -1,6 +1,20 @@
 {
- "checked": 1797849042132,
+ "checked": 1797849623440,
  "outages": [
+  {
+   "key": "gapower:34.0385,-83.2187",
+   "utility": "Georgia Power",
+   "lat": 34.03848,
+   "lon": -83.21866,
+   "county": "Madison",
+   "location": "West Second Avenue near Colbert (30628)",
+   "first_seen": 1797844221263,
+   "customers": 4,
+   "start": 1797844221263,
+   "cause": null,
+   "last_seen": 1797849623440,
+   "cleared": null
+  },
   {
    "key": "walton:C1211858",
    "utility": "Walton EMC",
@@ -13,21 +27,7 @@
    "start": 1797849042132,
    "cause": null,
    "last_seen": 1797849042132,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0385,-83.2187",
-   "utility": "Georgia Power",
-   "lat": 34.03848,
-   "lon": -83.21866,
-   "county": "Madison",
-   "location": "West Second Avenue near Colbert (30628)",
-   "first_seen": 1797844221263,
-   "customers": 4,
-   "start": 1797844221263,
-   "cause": null,
-   "last_seen": 1797849042132,
-   "cleared": null
+   "cleared": 1797849623440
   },
   {
    "key": "gapower:33.9492,-83.3632",
@@ -161,21 +161,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797849042132,
+   "last_ok": 1797849623440,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797849042132,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797849623440,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797849042132,
+   "last_ok": 1797849623440,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -183,7 +183,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1797817833234,
-   "last_ok": 1797849042132
+   "last_ok": 1797849623440
   }
  },
  "skipped": {
