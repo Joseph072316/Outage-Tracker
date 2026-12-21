@@ -1,6 +1,20 @@
 {
- "checked": 1797882019394,
+ "checked": 1797882639029,
  "outages": [
+  {
+   "key": "jackson:609346",
+   "utility": "Jackson EMC",
+   "lat": 34.17972270966908,
+   "lon": -83.40607682561793,
+   "county": "Jackson",
+   "location": "Sandy Creek Road (30530)",
+   "first_seen": 1797882639029,
+   "customers": 1,
+   "start": 1797882018000,
+   "cause": "Planned",
+   "last_seen": 1797882639029,
+   "cleared": null
+  },
   {
    "key": "jackson:609345",
    "utility": "Jackson EMC",
@@ -12,7 +26,49 @@
    "customers": 1,
    "start": 1797880999408,
    "cause": null,
-   "last_seen": 1797882019394,
+   "last_seen": 1797882639029,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609335",
+   "utility": "Jackson EMC",
+   "lat": 34.0101871982374,
+   "lon": -83.28319627788612,
+   "county": "Madison",
+   "location": "Charlie Bolton Road near Hull (30646)",
+   "first_seen": 1797876032083,
+   "customers": 1,
+   "start": 1797875607000,
+   "cause": "Planned",
+   "last_seen": 1797882639029,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.0636,-83.1306",
+   "utility": "Georgia Power",
+   "lat": 34.06361,
+   "lon": -83.13064,
+   "county": "Madison",
+   "location": "West South Avenue near Comer (30629)",
+   "first_seen": 1797875420357,
+   "customers": 4,
+   "start": 1797875420357,
+   "cause": null,
+   "last_seen": 1797882639029,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.2580,-83.6571",
+   "utility": "Georgia Power",
+   "lat": 34.25801,
+   "lon": -83.65714,
+   "county": "Jackson",
+   "location": "near Constantine (30543)",
+   "first_seen": 1797867026976,
+   "customers": 4,
+   "start": 1797867026976,
+   "cause": null,
+   "last_seen": 1797882639029,
    "cleared": null
   },
   {
@@ -27,49 +83,7 @@
    "start": 1797878102000,
    "cause": "Planned",
    "last_seen": 1797882019394,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609335",
-   "utility": "Jackson EMC",
-   "lat": 34.0101871982374,
-   "lon": -83.28319627788612,
-   "county": "Madison",
-   "location": "Charlie Bolton Road near Hull (30646)",
-   "first_seen": 1797876032083,
-   "customers": 1,
-   "start": 1797875607000,
-   "cause": "Planned",
-   "last_seen": 1797882019394,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0636,-83.1306",
-   "utility": "Georgia Power",
-   "lat": 34.06361,
-   "lon": -83.13064,
-   "county": "Madison",
-   "location": "West South Avenue near Comer (30629)",
-   "first_seen": 1797875420357,
-   "customers": 4,
-   "start": 1797875420357,
-   "cause": null,
-   "last_seen": 1797882019394,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2580,-83.6571",
-   "utility": "Georgia Power",
-   "lat": 34.25801,
-   "lon": -83.65714,
-   "county": "Jackson",
-   "location": "near Constantine (30543)",
-   "first_seen": 1797867026976,
-   "customers": 4,
-   "start": 1797867026976,
-   "cause": null,
-   "last_seen": 1797882019394,
-   "cleared": null
+   "cleared": 1797882639029
   },
   {
    "key": "jackson:609340",
@@ -413,21 +427,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797882019394,
+   "last_ok": 1797882639029,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797882019394,
+   "last_ok": 1797882639029,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797882019394,
+   "last_ok": 1797882639029,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -435,7 +449,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1797817833234,
-   "last_ok": 1797882019394
+   "last_ok": 1797882639029
   }
  },
  "skipped": {
