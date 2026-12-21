@@ -1,6 +1,34 @@
 {
- "checked": 1797891029209,
+ "checked": 1797891620026,
  "outages": [
+  {
+   "key": "gapower:33.9327,-83.3247",
+   "utility": "Georgia Power",
+   "lat": 33.93273,
+   "lon": -83.32475,
+   "county": "Clarke",
+   "location": "Ponderosa Drive near Athens (30605)",
+   "first_seen": 1797891620026,
+   "customers": 4,
+   "start": 1797891620026,
+   "cause": null,
+   "last_seen": 1797891620026,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9453,-83.3431",
+   "utility": "Georgia Power",
+   "lat": 33.94532,
+   "lon": -83.3431,
+   "county": "Clarke",
+   "location": "Mabry Road near Athens (30605)",
+   "first_seen": 1797891620026,
+   "customers": 7,
+   "start": 1797891620026,
+   "cause": null,
+   "last_seen": 1797891620026,
+   "cleared": null
+  },
   {
    "key": "jackson:609367",
    "utility": "Jackson EMC",
@@ -12,7 +40,7 @@
    "customers": 1,
    "start": 1797890546515,
    "cause": null,
-   "last_seen": 1797891029209,
+   "last_seen": 1797891620026,
    "cleared": null
   },
   {
@@ -26,35 +54,7 @@
    "customers": 1,
    "start": 1797890016000,
    "cause": null,
-   "last_seen": 1797891029209,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609359",
-   "utility": "Jackson EMC",
-   "lat": 34.02974684231282,
-   "lon": -83.30672315518048,
-   "county": "Madison",
-   "location": "Wooddale Street near Dogsboro (30646)",
-   "first_seen": 1797885619977,
-   "customers": 89,
-   "start": 1797884723000,
-   "cause": null,
-   "last_seen": 1797891029209,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609349",
-   "utility": "Jackson EMC",
-   "lat": 34.01248812875118,
-   "lon": -83.29444318524486,
-   "county": "Madison",
-   "location": "Easy Street near Hull (30645)",
-   "first_seen": 1797884421389,
-   "customers": 1,
-   "start": 1797883753114,
-   "cause": null,
-   "last_seen": 1797891029209,
+   "last_seen": 1797891620026,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1797807019431,
    "cause": null,
-   "last_seen": 1797891029209,
+   "last_seen": 1797891620026,
    "cleared": null
   },
   {
@@ -126,6 +126,34 @@
    "cause": null,
    "last_seen": 1797885619977,
    "cleared": 1797886220075
+  },
+  {
+   "key": "jackson:609359",
+   "utility": "Jackson EMC",
+   "lat": 34.02974684231282,
+   "lon": -83.30672315518048,
+   "county": "Madison",
+   "location": "Wooddale Street near Dogsboro (30646)",
+   "first_seen": 1797885619977,
+   "customers": 89,
+   "start": 1797884723000,
+   "cause": null,
+   "last_seen": 1797891029209,
+   "cleared": 1797891620026
+  },
+  {
+   "key": "jackson:609349",
+   "utility": "Jackson EMC",
+   "lat": 34.01248812875118,
+   "lon": -83.29444318524486,
+   "county": "Madison",
+   "location": "Easy Street near Hull (30645)",
+   "first_seen": 1797884421389,
+   "customers": 1,
+   "start": 1797883753114,
+   "cause": null,
+   "last_seen": 1797891029209,
+   "cleared": 1797891620026
   },
   {
    "key": "jackson:609346",
@@ -490,50 +518,36 @@
    "cause": null,
    "last_seen": 1797807627124,
    "cleared": 1797808219004
-  },
-  {
-   "key": "gapower:33.5769,-83.1809",
-   "utility": "Georgia Power",
-   "lat": 33.57687,
-   "lon": -83.18092,
-   "county": "Greene",
-   "location": "East Greene Street near Greensboro",
-   "first_seen": 1797778164350,
-   "customers": 10,
-   "start": 1797778164350,
-   "cause": null,
-   "last_seen": 1797804618026,
-   "cleared": 1797805217335
   }
  ],
  "sources": {
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
-   "last_ok": 1797891029209,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797891620026,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797891029209,
+   "last_ok": 1797891620026,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797891029209,
+   "last_ok": 1797891620026,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1797817833234,
-   "last_ok": 1797891029209
+   "last_ok": 1797891620026
   }
  },
  "skipped": {
