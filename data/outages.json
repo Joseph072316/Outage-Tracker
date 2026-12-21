@@ -1,5 +1,5 @@
 {
- "checked": 1797871819625,
+ "checked": 1797872430620,
  "outages": [
   {
    "key": "gapower:33.9065,-83.3384",
@@ -12,7 +12,49 @@
    "customers": 4,
    "start": 1797871221395,
    "cause": null,
-   "last_seen": 1797871819625,
+   "last_seen": 1797872430620,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8618,-83.8802",
+   "utility": "Georgia Power",
+   "lat": 33.86176,
+   "lon": -83.88019,
+   "county": "Walton",
+   "location": "Watson Mill Court (30655)",
+   "first_seen": 1797870022800,
+   "customers": 4,
+   "start": 1797870022800,
+   "cause": null,
+   "last_seen": 1797872430620,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.0927,-83.5774",
+   "utility": "Georgia Power",
+   "lat": 34.09272,
+   "lon": -83.57744,
+   "county": "Jackson",
+   "location": "Galilee Church Road near Jefferson (30549)",
+   "first_seen": 1797868219874,
+   "customers": 4,
+   "start": 1797868219874,
+   "cause": null,
+   "last_seen": 1797872430620,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.2580,-83.6571",
+   "utility": "Georgia Power",
+   "lat": 34.25801,
+   "lon": -83.65714,
+   "county": "Jackson",
+   "location": "near Constantine (30543)",
+   "first_seen": 1797867026976,
+   "customers": 4,
+   "start": 1797867026976,
+   "cause": null,
+   "last_seen": 1797872430620,
    "cleared": null
   },
   {
@@ -27,7 +69,7 @@
    "start": 1797871221395,
    "cause": null,
    "last_seen": 1797871819625,
-   "cleared": null
+   "cleared": 1797872430620
   },
   {
    "key": "jackson:609330",
@@ -41,21 +83,7 @@
    "start": 1797870692000,
    "cause": "Planned",
    "last_seen": 1797871819625,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8618,-83.8802",
-   "utility": "Georgia Power",
-   "lat": 33.86176,
-   "lon": -83.88019,
-   "county": "Walton",
-   "location": "Watson Mill Court (30655)",
-   "first_seen": 1797870022800,
-   "customers": 4,
-   "start": 1797870022800,
-   "cause": null,
-   "last_seen": 1797871819625,
-   "cleared": null
+   "cleared": 1797872430620
   },
   {
    "key": "gapower:34.0754,-83.5781",
@@ -69,35 +97,7 @@
    "start": 1797868829187,
    "cause": null,
    "last_seen": 1797871819625,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0927,-83.5774",
-   "utility": "Georgia Power",
-   "lat": 34.09272,
-   "lon": -83.57744,
-   "county": "Jackson",
-   "location": "Galilee Church Road near Jefferson (30549)",
-   "first_seen": 1797868219874,
-   "customers": 4,
-   "start": 1797868219874,
-   "cause": null,
-   "last_seen": 1797871819625,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2580,-83.6571",
-   "utility": "Georgia Power",
-   "lat": 34.25801,
-   "lon": -83.65714,
-   "county": "Jackson",
-   "location": "near Constantine (30543)",
-   "first_seen": 1797867026976,
-   "customers": 4,
-   "start": 1797867026976,
-   "cause": null,
-   "last_seen": 1797871819625,
-   "cleared": null
+   "cleared": 1797872430620
   },
   {
    "key": "jackson:609328",
@@ -300,30 +300,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797871819625,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797872430620,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797871819625,
+   "last_ok": 1797872430620,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797871819625,
+   "last_ok": 1797872430620,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
+   "message": "4 outage(s) in your counties",
    "last_error": 1797817833234,
-   "last_ok": 1797871819625
+   "last_ok": 1797872430620
   }
  },
  "skipped": {
@@ -338,6 +338,7 @@
   "gapower:34.2862,-83.5913": 1797866422676,
   "gapower:34.2902,-83.8241": 1797867026976,
   "gapower:33.5582,-82.9091": 1797868829187,
-  "gapower:34.2977,-83.6219": 1797868829187
+  "gapower:34.2977,-83.6219": 1797868829187,
+  "gapower:33.9911,-83.7168": 1797872430620
  }
 }
