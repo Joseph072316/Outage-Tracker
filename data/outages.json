@@ -1,6 +1,20 @@
 {
- "checked": 1797848419950,
+ "checked": 1797849042132,
  "outages": [
+  {
+   "key": "walton:C1211858",
+   "utility": "Walton EMC",
+   "lat": 33.80887539744769,
+   "lon": -83.94577283624672,
+   "county": "Walton",
+   "location": "GA 20 near Loganville (30052)",
+   "first_seen": 1797849042132,
+   "customers": 1,
+   "start": 1797849042132,
+   "cause": null,
+   "last_seen": 1797849042132,
+   "cleared": null
+  },
   {
    "key": "gapower:34.0385,-83.2187",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1797844221263,
    "cause": null,
-   "last_seen": 1797848419950,
+   "last_seen": 1797849042132,
    "cleared": null
   },
   {
@@ -147,21 +161,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797848419950,
+   "last_ok": 1797849042132,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797848419950,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797849042132,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797848419950,
+   "last_ok": 1797849042132,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -169,7 +183,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1797817833234,
-   "last_ok": 1797848419950
+   "last_ok": 1797849042132
   }
  },
  "skipped": {
