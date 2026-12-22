@@ -1,20 +1,6 @@
 {
- "checked": 1797970820838,
+ "checked": 1797971425819,
  "outages": [
-  {
-   "key": "gapower:34.0759,-83.7696",
-   "utility": "Georgia Power",
-   "lat": 34.07586,
-   "lon": -83.76957,
-   "county": "Jackson",
-   "location": "near Hoschton (30548)",
-   "first_seen": 1797969020108,
-   "customers": 4,
-   "start": 1797969020108,
-   "cause": null,
-   "last_seen": 1797970820838,
-   "cleared": null
-  },
   {
    "key": "jackson:609434",
    "utility": "Jackson EMC",
@@ -26,21 +12,7 @@
    "customers": 2,
    "start": 1797967407064,
    "cause": "Planned",
-   "last_seen": 1797970820838,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609430",
-   "utility": "Jackson EMC",
-   "lat": 34.166813071752685,
-   "lon": -83.4627245874424,
-   "county": "Jackson",
-   "location": "Old Hoods Mill Road (30549)",
-   "first_seen": 1797965422213,
-   "customers": 2,
-   "start": 1797964868000,
-   "cause": "Planned",
-   "last_seen": 1797970820838,
+   "last_seen": 1797971425819,
    "cleared": null
   },
   {
@@ -54,7 +26,7 @@
    "customers": 4,
    "start": 1797954622797,
    "cause": null,
-   "last_seen": 1797970820838,
+   "last_seen": 1797971425819,
    "cleared": null
   },
   {
@@ -68,8 +40,22 @@
    "customers": 22,
    "start": 1797949826210,
    "cause": null,
-   "last_seen": 1797970820838,
+   "last_seen": 1797971425819,
    "cleared": null
+  },
+  {
+   "key": "gapower:34.0759,-83.7696",
+   "utility": "Georgia Power",
+   "lat": 34.07586,
+   "lon": -83.76957,
+   "county": "Jackson",
+   "location": "near Hoschton (30548)",
+   "first_seen": 1797969020108,
+   "customers": 4,
+   "start": 1797969020108,
+   "cause": null,
+   "last_seen": 1797970820838,
+   "cleared": 1797971425819
   },
   {
    "key": "gapower:34.0759,-83.1223",
@@ -98,6 +84,20 @@
    "cause": "Planned",
    "last_seen": 1797969628122,
    "cleared": 1797970221461
+  },
+  {
+   "key": "jackson:609430",
+   "utility": "Jackson EMC",
+   "lat": 34.166813071752685,
+   "lon": -83.4627245874424,
+   "county": "Jackson",
+   "location": "Old Hoods Mill Road (30549)",
+   "first_seen": 1797965422213,
+   "customers": 2,
+   "start": 1797964868000,
+   "cause": "Planned",
+   "last_seen": 1797970820838,
+   "cleared": 1797971425819
   },
   {
    "key": "gapower:34.0620,-83.2153",
@@ -646,20 +646,6 @@
    "cleared": 1797885043601
   },
   {
-   "key": "gapower:34.2580,-83.6571",
-   "utility": "Georgia Power",
-   "lat": 34.25801,
-   "lon": -83.65714,
-   "county": "Jackson",
-   "location": "near Constantine (30543)",
-   "first_seen": 1797867026976,
-   "customers": 4,
-   "start": 1797867026976,
-   "cause": null,
-   "last_seen": 1797883839186,
-   "cleared": 1797884421389
-  },
-  {
    "key": "gapower:34.0467,-83.0243",
    "utility": "Georgia Power",
    "lat": 34.04672,
@@ -678,35 +664,33 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797970820838,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797971425819,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797970820838,
+   "last_ok": 1797971425819,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797970820838,
+   "last_ok": 1797971425819,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797970820838
+   "last_ok": 1797971425819
   }
  },
  "skipped": {
-  "gapower:34.3229,-83.8281": 1797884421389,
-  "gapower:34.3238,-83.8293": 1797884421389,
   "gapower:34.3245,-83.8299": 1797885043601,
   "gapower:34.3242,-83.8296": 1797886220075,
   "gapower:33.5642,-82.9114": 1797889219431,
