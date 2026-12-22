@@ -1,5 +1,5 @@
 {
- "checked": 1797958219917,
+ "checked": 1797958830899,
  "outages": [
   {
    "key": "gapower:34.0627,-83.1175",
@@ -12,7 +12,91 @@
    "customers": 4,
    "start": 1797954622797,
    "cause": null,
-   "last_seen": 1797958219917,
+   "last_seen": 1797958830899,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609408",
+   "utility": "Jackson EMC",
+   "lat": 34.00834045162118,
+   "lon": -83.27856995417226,
+   "county": "Madison",
+   "location": "Charlie Bolton Road near Hull (30646)",
+   "first_seen": 1797953439087,
+   "customers": 3,
+   "start": 1797952354000,
+   "cause": "Planned",
+   "last_seen": 1797958830899,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609404",
+   "utility": "Jackson EMC",
+   "lat": 34.00866065653362,
+   "lon": -83.27839927426824,
+   "county": "Madison",
+   "location": "Charlie Bolton Road near Hull (30646)",
+   "first_seen": 1797952818846,
+   "customers": 1,
+   "start": 1797951858000,
+   "cause": "Planned",
+   "last_seen": 1797958830899,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1248,-83.5874",
+   "utility": "Georgia Power",
+   "lat": 34.12481,
+   "lon": -83.58737,
+   "county": "Jackson",
+   "location": "Horrace Jackson Road near Jefferson (30549)",
+   "first_seen": 1797951629742,
+   "customers": 4,
+   "start": 1797951629742,
+   "cause": null,
+   "last_seen": 1797958830899,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9768,-83.3782",
+   "utility": "Georgia Power",
+   "lat": 33.97683,
+   "lon": -83.3782,
+   "county": "Clarke",
+   "location": "Doctor Martin Luther King Junior Parkway near Athens (30607)",
+   "first_seen": 1797950421566,
+   "customers": 191,
+   "start": 1797950421566,
+   "cause": null,
+   "last_seen": 1797958830899,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.2531,-83.5606",
+   "utility": "Georgia Power",
+   "lat": 34.25311,
+   "lon": -83.56055,
+   "county": "Unknown",
+   "location": null,
+   "first_seen": 1797949826210,
+   "customers": 22,
+   "start": 1797949826210,
+   "cause": null,
+   "last_seen": 1797958830899,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1045,-83.7369",
+   "utility": "Georgia Power",
+   "lat": 34.10454,
+   "lon": -83.73685,
+   "county": "Jackson",
+   "location": "Winding Rose Drive (30517)",
+   "first_seen": 1797949238667,
+   "customers": 4,
+   "start": 1797949238667,
+   "cause": null,
+   "last_seen": 1797958830899,
    "cleared": null
   },
   {
@@ -27,91 +111,7 @@
    "start": 1797953307000,
    "cause": "Planned",
    "last_seen": 1797958219917,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609408",
-   "utility": "Jackson EMC",
-   "lat": 34.00834045162118,
-   "lon": -83.27856995417226,
-   "county": "Madison",
-   "location": "Charlie Bolton Road near Hull (30646)",
-   "first_seen": 1797953439087,
-   "customers": 3,
-   "start": 1797952354000,
-   "cause": "Planned",
-   "last_seen": 1797958219917,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609404",
-   "utility": "Jackson EMC",
-   "lat": 34.00866065653362,
-   "lon": -83.27839927426824,
-   "county": "Madison",
-   "location": "Charlie Bolton Road near Hull (30646)",
-   "first_seen": 1797952818846,
-   "customers": 1,
-   "start": 1797951858000,
-   "cause": "Planned",
-   "last_seen": 1797958219917,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1248,-83.5874",
-   "utility": "Georgia Power",
-   "lat": 34.12481,
-   "lon": -83.58737,
-   "county": "Jackson",
-   "location": "Horrace Jackson Road near Jefferson (30549)",
-   "first_seen": 1797951629742,
-   "customers": 4,
-   "start": 1797951629742,
-   "cause": null,
-   "last_seen": 1797958219917,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9768,-83.3782",
-   "utility": "Georgia Power",
-   "lat": 33.97683,
-   "lon": -83.3782,
-   "county": "Clarke",
-   "location": "Doctor Martin Luther King Junior Parkway near Athens (30607)",
-   "first_seen": 1797950421566,
-   "customers": 191,
-   "start": 1797950421566,
-   "cause": null,
-   "last_seen": 1797958219917,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2531,-83.5606",
-   "utility": "Georgia Power",
-   "lat": 34.25311,
-   "lon": -83.56055,
-   "county": "Unknown",
-   "location": null,
-   "first_seen": 1797949826210,
-   "customers": 22,
-   "start": 1797949826210,
-   "cause": null,
-   "last_seen": 1797958219917,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1045,-83.7369",
-   "utility": "Georgia Power",
-   "lat": 34.10454,
-   "lon": -83.73685,
-   "county": "Jackson",
-   "location": "Winding Rose Drive (30517)",
-   "first_seen": 1797949238667,
-   "customers": 4,
-   "start": 1797949238667,
-   "cause": null,
-   "last_seen": 1797958219917,
-   "cleared": null
+   "cleared": 1797958830899
   },
   {
    "key": "jackson:609411",
@@ -646,34 +646,6 @@
    "cleared": 1797874819071
   },
   {
-   "key": "gapower:34.0433,-83.0306",
-   "utility": "Georgia Power",
-   "lat": 34.04329,
-   "lon": -83.03063,
-   "county": "Madison",
-   "location": "near Carlton (30629)",
-   "first_seen": 1797871221395,
-   "customers": 4,
-   "start": 1797871221395,
-   "cause": null,
-   "last_seen": 1797871819625,
-   "cleared": 1797872430620
-  },
-  {
-   "key": "jackson:609330",
-   "utility": "Jackson EMC",
-   "lat": 34.12397490802816,
-   "lon": -83.26443047159825,
-   "county": "Madison",
-   "location": "Coley Davis Road (30633)",
-   "first_seen": 1797871221395,
-   "customers": 1,
-   "start": 1797870692000,
-   "cause": "Planned",
-   "last_seen": 1797871819625,
-   "cleared": 1797872430620
-  },
-  {
    "key": "gapower:33.8618,-83.8802",
    "utility": "Georgia Power",
    "lat": 33.86176,
@@ -686,20 +658,6 @@
    "cause": null,
    "last_seen": 1797874242433,
    "cleared": 1797874819071
-  },
-  {
-   "key": "gapower:34.0754,-83.5781",
-   "utility": "Georgia Power",
-   "lat": 34.07544,
-   "lon": -83.57809,
-   "county": "Jackson",
-   "location": "Arcade Park Street near Arcade (30549)",
-   "first_seen": 1797868829187,
-   "customers": 4,
-   "start": 1797868829187,
-   "cause": null,
-   "last_seen": 1797871819625,
-   "cleared": 1797872430620
   },
   {
    "key": "gapower:34.0927,-83.5774",
@@ -748,22 +706,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1797958219917,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797958830899,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797958219917,
+   "last_ok": 1797958830899,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797958219917,
+   "last_ok": 1797958830899,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -771,11 +729,10 @@
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797958219917
+   "last_ok": 1797958830899
   }
  },
  "skipped": {
-  "gapower:33.9911,-83.7168": 1797872430620,
   "gapower:33.9812,-83.7024": 1797873021770,
   "gapower:34.3320,-83.7991": 1797873623148,
   "gapower:33.8661,-83.9111": 1797874819071,
