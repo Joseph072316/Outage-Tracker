@@ -1,5 +1,5 @@
 {
- "checked": 1797957619481,
+ "checked": 1797958219917,
  "outages": [
   {
    "key": "gapower:34.0627,-83.1175",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797954622797,
    "cause": null,
-   "last_seen": 1797957619481,
+   "last_seen": 1797958219917,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1797953307000,
    "cause": "Planned",
-   "last_seen": 1797957619481,
+   "last_seen": 1797958219917,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 3,
    "start": 1797952354000,
    "cause": "Planned",
-   "last_seen": 1797957619481,
+   "last_seen": 1797958219917,
    "cleared": null
   },
   {
@@ -54,21 +54,7 @@
    "customers": 1,
    "start": 1797951858000,
    "cause": "Planned",
-   "last_seen": 1797957619481,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1688,-82.9517",
-   "utility": "Georgia Power",
-   "lat": 34.16876,
-   "lon": -82.95168,
-   "county": "Unknown",
-   "location": null,
-   "first_seen": 1797951629742,
-   "customers": 4,
-   "start": 1797951629742,
-   "cause": null,
-   "last_seen": 1797957619481,
+   "last_seen": 1797958219917,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 4,
    "start": 1797951629742,
    "cause": null,
-   "last_seen": 1797957619481,
+   "last_seen": 1797958219917,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 191,
    "start": 1797950421566,
    "cause": null,
-   "last_seen": 1797957619481,
+   "last_seen": 1797958219917,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 22,
    "start": 1797949826210,
    "cause": null,
-   "last_seen": 1797957619481,
+   "last_seen": 1797958219917,
    "cleared": null
   },
   {
@@ -124,7 +110,7 @@
    "customers": 4,
    "start": 1797949238667,
    "cause": null,
-   "last_seen": 1797957619481,
+   "last_seen": 1797958219917,
    "cleared": null
   },
   {
@@ -168,6 +154,20 @@
    "cause": "Planned",
    "last_seen": 1797952818846,
    "cleared": 1797953439087
+  },
+  {
+   "key": "gapower:34.1688,-82.9517",
+   "utility": "Georgia Power",
+   "lat": 34.16876,
+   "lon": -82.95168,
+   "county": "Unknown",
+   "location": null,
+   "first_seen": 1797951629742,
+   "customers": 4,
+   "start": 1797951629742,
+   "cause": null,
+   "last_seen": 1797957619481,
+   "cleared": 1797958219917
   },
   {
    "key": "gapower:33.9218,-83.4164",
@@ -716,20 +716,6 @@
    "cleared": 1797874819071
   },
   {
-   "key": "jackson:609328",
-   "utility": "Jackson EMC",
-   "lat": 33.97481651172882,
-   "lon": -83.44020382326639,
-   "county": "Clarke",
-   "location": "Edgewood Drive near Athens (30606)",
-   "first_seen": 1797868219874,
-   "customers": 1,
-   "start": 1797867480000,
-   "cause": null,
-   "last_seen": 1797871221395,
-   "cleared": 1797871819625
-  },
-  {
    "key": "gapower:34.2580,-83.6571",
    "utility": "Georgia Power",
    "lat": 34.25801,
@@ -763,29 +749,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797957619481,
+   "last_ok": 1797958219917,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797957619481,
+   "last_ok": 1797958219917,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797957619481,
+   "last_ok": 1797958219917,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797957619481
+   "last_ok": 1797958219917
   }
  },
  "skipped": {
@@ -815,6 +801,7 @@
   "gapower:33.6000,-83.3576": 1797957025520,
   "gapower:34.2974,-83.6207": 1797957025520,
   "gapower:34.2971,-83.6204": 1797957025520,
-  "gapower:34.2778,-83.5728": 1797957619481
+  "gapower:34.2778,-83.5728": 1797957619481,
+  "gapower:34.2814,-83.6439": 1797958219917
  }
 }
