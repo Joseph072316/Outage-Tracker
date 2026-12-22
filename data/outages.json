@@ -1,6 +1,20 @@
 {
- "checked": 1797980427888,
+ "checked": 1797981036013,
  "outages": [
+  {
+   "key": "jackson:609446",
+   "utility": "Jackson EMC",
+   "lat": 34.163059467421796,
+   "lon": -83.16805022475164,
+   "county": "Madison",
+   "location": "near Dalton (30633)",
+   "first_seen": 1797981036013,
+   "customers": 1,
+   "start": 1797980175277,
+   "cause": null,
+   "last_seen": 1797981036013,
+   "cleared": null
+  },
   {
    "key": "gapower:34.0757,-83.7722",
    "utility": "Georgia Power",
@@ -534,20 +548,6 @@
    "cleared": 1797903635930
   },
   {
-   "key": "jackson:609370",
-   "utility": "Jackson EMC",
-   "lat": 34.006724515385805,
-   "lon": -83.3703059109993,
-   "county": "Clarke",
-   "location": "Featherwood Hollow near Athens (30601)",
-   "first_seen": 1797894027157,
-   "customers": 1,
-   "start": 1797893421186,
-   "cause": null,
-   "last_seen": 1797894027157,
-   "cleared": 1797894629617
-  },
-  {
    "key": "gapower:33.9453,-83.3431",
    "utility": "Georgia Power",
    "lat": 33.94532,
@@ -580,22 +580,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797980427888,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797981036013,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797980427888,
+   "last_ok": 1797981036013,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797980427888,
+   "last_ok": 1797981036013,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -603,11 +603,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797980427888
+   "last_ok": 1797981036013
   }
  },
  "skipped": {
-  "gapower:33.8937,-83.9103": 1797894629617,
   "gapower:33.5700,-83.3212": 1797947436353,
   "gapower:33.8876,-83.9142": 1797947436353,
   "gapower:33.9976,-83.8296": 1797947436353,
