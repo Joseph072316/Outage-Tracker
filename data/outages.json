@@ -1,6 +1,20 @@
 {
- "checked": 1797948621614,
+ "checked": 1797949238667,
  "outages": [
+  {
+   "key": "gapower:34.1045,-83.7369",
+   "utility": "Georgia Power",
+   "lat": 34.10454,
+   "lon": -83.73685,
+   "county": "Jackson",
+   "location": "Winding Rose Drive (30517)",
+   "first_seen": 1797949238667,
+   "customers": 4,
+   "start": 1797949238667,
+   "cause": null,
+   "last_seen": 1797949238667,
+   "cleared": null
+  },
   {
    "key": "jackson:609396",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1797947971000,
    "cause": "Planned",
-   "last_seen": 1797948621614,
+   "last_seen": 1797949238667,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 10,
    "start": 1797943220584,
    "cause": null,
-   "last_seen": 1797948621614,
+   "last_seen": 1797949238667,
    "cleared": null
   },
   {
@@ -651,29 +665,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797948621614,
+   "last_ok": 1797949238667,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797948621614,
+   "last_ok": 1797949238667,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797948621614,
+   "last_ok": 1797949238667,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797948621614
+   "last_ok": 1797949238667
   }
  },
  "skipped": {
