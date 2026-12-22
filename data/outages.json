@@ -1,6 +1,20 @@
 {
- "checked": 1797964222735,
+ "checked": 1797964819483,
  "outages": [
+  {
+   "key": "gapower:34.0620,-83.2153",
+   "utility": "Georgia Power",
+   "lat": 34.06199,
+   "lon": -83.21528,
+   "county": "Madison",
+   "location": "Sourwood Trail (30628)",
+   "first_seen": 1797964819483,
+   "customers": 4,
+   "start": 1797964819483,
+   "cause": null,
+   "last_seen": 1797964819483,
+   "cleared": null
+  },
   {
    "key": "gapower:33.8104,-83.4343",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 5,
    "start": 1797963619364,
    "cause": null,
-   "last_seen": 1797964222735,
+   "last_seen": 1797964819483,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797961820744,
    "cause": null,
-   "last_seen": 1797964222735,
+   "last_seen": 1797964819483,
    "cleared": null
   },
   {
@@ -40,21 +54,7 @@
    "customers": 4,
    "start": 1797954622797,
    "cause": null,
-   "last_seen": 1797964222735,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1248,-83.5874",
-   "utility": "Georgia Power",
-   "lat": 34.12481,
-   "lon": -83.58737,
-   "county": "Jackson",
-   "location": "Horrace Jackson Road near Jefferson (30549)",
-   "first_seen": 1797951629742,
-   "customers": 4,
-   "start": 1797951629742,
-   "cause": null,
-   "last_seen": 1797964222735,
+   "last_seen": 1797964819483,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 191,
    "start": 1797950421566,
    "cause": null,
-   "last_seen": 1797964222735,
+   "last_seen": 1797964819483,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 22,
    "start": 1797949826210,
    "cause": null,
-   "last_seen": 1797964222735,
+   "last_seen": 1797964819483,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1797949238667,
    "cause": null,
-   "last_seen": 1797964222735,
+   "last_seen": 1797964819483,
    "cleared": null
   },
   {
@@ -182,6 +182,20 @@
    "cause": "Planned",
    "last_seen": 1797960623715,
    "cleared": 1797961221172
+  },
+  {
+   "key": "gapower:34.1248,-83.5874",
+   "utility": "Georgia Power",
+   "lat": 34.12481,
+   "lon": -83.58737,
+   "county": "Jackson",
+   "location": "Horrace Jackson Road near Jefferson (30549)",
+   "first_seen": 1797951629742,
+   "customers": 4,
+   "start": 1797951629742,
+   "cause": null,
+   "last_seen": 1797964222735,
+   "cleared": 1797964819483
   },
   {
    "key": "gapower:34.1688,-82.9517",
@@ -693,21 +707,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797964222735,
+   "last_ok": 1797964819483,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797964222735,
+   "last_ok": 1797964819483,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797964222735,
+   "last_ok": 1797964819483,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -715,7 +729,7 @@
    "state": "ok",
    "message": "7 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797964222735
+   "last_ok": 1797964819483
   }
  },
  "skipped": {
