@@ -1,6 +1,20 @@
 {
- "checked": 1797971425819,
+ "checked": 1797972033103,
  "outages": [
+  {
+   "key": "jackson:609438",
+   "utility": "Jackson EMC",
+   "lat": 34.0392830467406,
+   "lon": -83.50151384141607,
+   "county": "Jackson",
+   "location": "Brock Road near Clarksboro (30607)",
+   "first_seen": 1797972033103,
+   "customers": 1,
+   "start": 1797971620000,
+   "cause": "Planned",
+   "last_seen": 1797972033103,
+   "cleared": null
+  },
   {
    "key": "jackson:609434",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 2,
    "start": 1797967407064,
    "cause": "Planned",
-   "last_seen": 1797971425819,
+   "last_seen": 1797972033103,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797954622797,
    "cause": null,
-   "last_seen": 1797971425819,
+   "last_seen": 1797972033103,
    "cleared": null
   },
   {
@@ -40,7 +54,21 @@
    "customers": 22,
    "start": 1797949826210,
    "cause": null,
-   "last_seen": 1797971425819,
+   "last_seen": 1797972033103,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9218,-83.4164",
+   "utility": "Georgia Power",
+   "lat": 33.9218,
+   "lon": -83.41644,
+   "county": "Clarke",
+   "location": "Township Lane near Athens (30606)",
+   "first_seen": 1797949826210,
+   "customers": 7,
+   "start": 1797949826210,
+   "cause": null,
+   "last_seen": 1797972033103,
    "cleared": null
   },
   {
@@ -266,20 +294,6 @@
    "cause": null,
    "last_seen": 1797964819483,
    "cleared": 1797965422213
-  },
-  {
-   "key": "gapower:33.9218,-83.4164",
-   "utility": "Georgia Power",
-   "lat": 33.9218,
-   "lon": -83.41644,
-   "county": "Clarke",
-   "location": "Township Lane near Athens (30606)",
-   "first_seen": 1797949826210,
-   "customers": 7,
-   "start": 1797949826210,
-   "cause": null,
-   "last_seen": 1797954622797,
-   "cleared": 1797955226470
   },
   {
    "key": "gapower:34.1045,-83.7369",
@@ -632,20 +646,6 @@
    "cleared": 1797888020798
   },
   {
-   "key": "jackson:609335",
-   "utility": "Jackson EMC",
-   "lat": 34.0101871982374,
-   "lon": -83.28319627788612,
-   "county": "Madison",
-   "location": "Charlie Bolton Road near Hull (30646)",
-   "first_seen": 1797876032083,
-   "customers": 1,
-   "start": 1797875607000,
-   "cause": "Planned",
-   "last_seen": 1797884421389,
-   "cleared": 1797885043601
-  },
-  {
    "key": "gapower:34.0467,-83.0243",
    "utility": "Georgia Power",
    "lat": 34.04672,
@@ -664,34 +664,33 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797971425819,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797972033103,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797971425819,
+   "last_ok": 1797972033103,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797971425819,
+   "last_ok": 1797972033103,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797971425819
+   "last_ok": 1797972033103
   }
  },
  "skipped": {
-  "gapower:34.3245,-83.8299": 1797885043601,
   "gapower:34.3242,-83.8296": 1797886220075,
   "gapower:33.5642,-82.9114": 1797889219431,
   "gapower:34.3224,-83.8277": 1797889219431,
