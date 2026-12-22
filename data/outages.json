@@ -1,5 +1,5 @@
 {
- "checked": 1797955226470,
+ "checked": 1797955819628,
  "outages": [
   {
    "key": "gapower:34.0627,-83.1175",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797954622797,
    "cause": null,
-   "last_seen": 1797955226470,
+   "last_seen": 1797955819628,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1797953307000,
    "cause": "Planned",
-   "last_seen": 1797955226470,
+   "last_seen": 1797955819628,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 13,
    "start": 1797952689000,
    "cause": null,
-   "last_seen": 1797955226470,
+   "last_seen": 1797955819628,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 3,
    "start": 1797952354000,
    "cause": "Planned",
-   "last_seen": 1797955226470,
+   "last_seen": 1797955819628,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1797951858000,
    "cause": "Planned",
-   "last_seen": 1797955226470,
+   "last_seen": 1797955819628,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1797951629742,
    "cause": null,
-   "last_seen": 1797955226470,
+   "last_seen": 1797955819628,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1797951629742,
    "cause": null,
-   "last_seen": 1797955226470,
+   "last_seen": 1797955819628,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 191,
    "start": 1797950421566,
    "cause": null,
-   "last_seen": 1797955226470,
+   "last_seen": 1797955819628,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 22,
    "start": 1797949826210,
    "cause": null,
-   "last_seen": 1797955226470,
+   "last_seen": 1797955819628,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 4,
    "start": 1797949238667,
    "cause": null,
-   "last_seen": 1797955226470,
+   "last_seen": 1797955819628,
    "cleared": null
   },
   {
@@ -744,20 +744,6 @@
    "cleared": 1797884421389
   },
   {
-   "key": "rayle:2026-12-21-0153",
-   "utility": "Rayle EMC",
-   "lat": 33.88910488323226,
-   "lon": -83.1012403087611,
-   "county": "Oglethorpe",
-   "location": "Fairground Road (30648)",
-   "first_seen": 1797865820734,
-   "customers": 1,
-   "start": 1797865487000,
-   "cause": null,
-   "last_seen": 1797868219874,
-   "cleared": 1797868829187
-  },
-  {
    "key": "gapower:34.0467,-83.0243",
    "utility": "Georgia Power",
    "lat": 34.04672,
@@ -777,21 +763,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "4 outage(s) in your counties",
-   "last_ok": 1797955226470,
+   "last_ok": 1797955819628,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797955226470,
+   "last_ok": 1797955819628,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797955226470,
+   "last_ok": 1797955819628,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -799,12 +785,10 @@
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797955226470
+   "last_ok": 1797955819628
   }
  },
  "skipped": {
-  "gapower:33.5582,-82.9091": 1797868829187,
-  "gapower:34.2977,-83.6219": 1797868829187,
   "gapower:33.9911,-83.7168": 1797872430620,
   "gapower:33.9812,-83.7024": 1797873021770,
   "gapower:34.3320,-83.7991": 1797873623148,
