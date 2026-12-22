@@ -1,5 +1,5 @@
 {
- "checked": 1797978018562,
+ "checked": 1797978626044,
  "outages": [
   {
    "key": "jackson:609438",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1797971620000,
    "cause": "Planned",
-   "last_seen": 1797978018562,
+   "last_seen": 1797978626044,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1797954622797,
    "cause": null,
-   "last_seen": 1797978018562,
+   "last_seen": 1797978626044,
    "cleared": null
   },
   {
@@ -562,20 +562,6 @@
    "cleared": 1797903635930
   },
   {
-   "key": "gapower:33.9327,-83.3247",
-   "utility": "Georgia Power",
-   "lat": 33.93273,
-   "lon": -83.32475,
-   "county": "Clarke",
-   "location": "Ponderosa Drive near Athens (30605)",
-   "first_seen": 1797891620026,
-   "customers": 4,
-   "start": 1797891620026,
-   "cause": null,
-   "last_seen": 1797891620026,
-   "cleared": 1797892226029
-  },
-  {
    "key": "jackson:609367",
    "utility": "Jackson EMC",
    "lat": 34.00002959484711,
@@ -604,34 +590,6 @@
    "cleared": 1797895824258
   },
   {
-   "key": "jackson:609359",
-   "utility": "Jackson EMC",
-   "lat": 34.02974684231282,
-   "lon": -83.30672315518048,
-   "county": "Madison",
-   "location": "Wooddale Street near Dogsboro (30646)",
-   "first_seen": 1797885619977,
-   "customers": 89,
-   "start": 1797884723000,
-   "cause": null,
-   "last_seen": 1797891029209,
-   "cleared": 1797891620026
-  },
-  {
-   "key": "jackson:609349",
-   "utility": "Jackson EMC",
-   "lat": 34.01248812875118,
-   "lon": -83.29444318524486,
-   "county": "Madison",
-   "location": "Easy Street near Hull (30645)",
-   "first_seen": 1797884421389,
-   "customers": 1,
-   "start": 1797883753114,
-   "cause": null,
-   "last_seen": 1797891029209,
-   "cleared": 1797891620026
-  },
-  {
    "key": "gapower:34.0467,-83.0243",
    "utility": "Georgia Power",
    "lat": 34.04672,
@@ -651,21 +609,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797978018562,
+   "last_ok": 1797978626044,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797978018562,
+   "last_ok": 1797978626044,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797978018562,
+   "last_ok": 1797978626044,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -673,11 +631,10 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797978018562
+   "last_ok": 1797978626044
   }
  },
  "skipped": {
-  "gapower:33.8852,-83.9481": 1797892226029,
   "gapower:33.8937,-83.9103": 1797894629617,
   "gapower:33.5700,-83.3212": 1797947436353,
   "gapower:33.8876,-83.9142": 1797947436353,
