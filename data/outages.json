@@ -1,5 +1,5 @@
 {
- "checked": 1797967823644,
+ "checked": 1797968420505,
  "outages": [
   {
    "key": "jackson:609434",
@@ -12,7 +12,7 @@
    "customers": 2,
    "start": 1797967407064,
    "cause": "Planned",
-   "last_seen": 1797967823644,
+   "last_seen": 1797968420505,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 2,
    "start": 1797964868000,
    "cause": "Planned",
-   "last_seen": 1797967823644,
+   "last_seen": 1797968420505,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1797954622797,
    "cause": null,
-   "last_seen": 1797967823644,
+   "last_seen": 1797968420505,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 22,
    "start": 1797949826210,
    "cause": null,
-   "last_seen": 1797967823644,
+   "last_seen": 1797968420505,
    "cleared": null
   },
   {
@@ -618,34 +618,6 @@
    "cleared": 1797882639029
   },
   {
-   "key": "jackson:609344",
-   "utility": "Jackson EMC",
-   "lat": 34.16427104508075,
-   "lon": -83.16887667481315,
-   "county": "Madison",
-   "location": "GA 191 near Bluestone (30633)",
-   "first_seen": 1797881423837,
-   "customers": 2,
-   "start": 1797877855502,
-   "cause": null,
-   "last_seen": 1797881423837,
-   "cleared": 1797882019394
-  },
-  {
-   "key": "jackson:609339",
-   "utility": "Jackson EMC",
-   "lat": 34.16383250057397,
-   "lon": -83.16860718022788,
-   "county": "Madison",
-   "location": "GA 191 near Bluestone (30633)",
-   "first_seen": 1797878420620,
-   "customers": 1,
-   "start": 1797877855502,
-   "cause": null,
-   "last_seen": 1797880821841,
-   "cleared": 1797881423837
-  },
-  {
    "key": "jackson:609335",
    "utility": "Jackson EMC",
    "lat": 34.0101871982374,
@@ -707,21 +679,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797967823644,
+   "last_ok": 1797968420505,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797967823644,
+   "last_ok": 1797968420505,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797967823644,
+   "last_ok": 1797968420505,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -729,7 +701,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797967823644
+   "last_ok": 1797968420505
   }
  },
  "skipped": {
