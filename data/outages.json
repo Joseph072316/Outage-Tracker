@@ -1,6 +1,48 @@
 {
- "checked": 1797972622096,
+ "checked": 1797973231971,
  "outages": [
+  {
+   "key": "walton:D1211941",
+   "utility": "Walton EMC",
+   "lat": 33.804807721247435,
+   "lon": -83.88579369629299,
+   "county": "Walton",
+   "location": "Milton Bryan Drive (30052)",
+   "first_seen": 1797973231971,
+   "customers": 4,
+   "start": 1797973231971,
+   "cause": null,
+   "last_seen": 1797973231971,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.4761,-83.2085",
+   "utility": "Georgia Power",
+   "lat": 33.4761,
+   "lon": -83.20849,
+   "county": "Greene",
+   "location": "Carnoustie Drive (30650)",
+   "first_seen": 1797973231971,
+   "customers": 5,
+   "start": 1797973231971,
+   "cause": null,
+   "last_seen": 1797973231971,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9291,-83.3255",
+   "utility": "Georgia Power",
+   "lat": 33.92914,
+   "lon": -83.32552,
+   "county": "Clarke",
+   "location": "Broomsedge Trail near Athens (30605)",
+   "first_seen": 1797973231971,
+   "customers": 4,
+   "start": 1797973231971,
+   "cause": null,
+   "last_seen": 1797973231971,
+   "cleared": null
+  },
   {
    "key": "jackson:609438",
    "utility": "Jackson EMC",
@@ -12,7 +54,7 @@
    "customers": 1,
    "start": 1797971620000,
    "cause": "Planned",
-   "last_seen": 1797972622096,
+   "last_seen": 1797973231971,
    "cleared": null
   },
   {
@@ -26,7 +68,7 @@
    "customers": 2,
    "start": 1797967407064,
    "cause": "Planned",
-   "last_seen": 1797972622096,
+   "last_seen": 1797973231971,
    "cleared": null
   },
   {
@@ -40,7 +82,7 @@
    "customers": 4,
    "start": 1797954622797,
    "cause": null,
-   "last_seen": 1797972622096,
+   "last_seen": 1797973231971,
    "cleared": null
   },
   {
@@ -54,7 +96,7 @@
    "customers": 22,
    "start": 1797949826210,
    "cause": null,
-   "last_seen": 1797972622096,
+   "last_seen": 1797973231971,
    "cleared": null
   },
   {
@@ -68,7 +110,7 @@
    "customers": 7,
    "start": 1797949826210,
    "cause": null,
-   "last_seen": 1797972622096,
+   "last_seen": 1797973231971,
    "cleared": null
   },
   {
@@ -651,29 +693,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797972622096,
+   "last_ok": 1797973231971,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1797972622096,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1797973231971,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797972622096,
+   "last_ok": 1797973231971,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797972622096
+   "last_ok": 1797973231971
   }
  },
  "skipped": {
@@ -693,6 +735,7 @@
   "gapower:34.2971,-83.6204": 1797957025520,
   "gapower:34.2778,-83.5728": 1797957619481,
   "gapower:34.2814,-83.6439": 1797958219917,
-  "gapower:34.3230,-83.8132": 1797969628122
+  "gapower:34.3230,-83.8132": 1797969628122,
+  "walton:C1211878": 1797973231971
  }
 }
