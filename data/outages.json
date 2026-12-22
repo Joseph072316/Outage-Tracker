@@ -1,5 +1,5 @@
 {
- "checked": 1797960623715,
+ "checked": 1797961221172,
  "outages": [
   {
    "key": "gapower:34.0627,-83.1175",
@@ -12,35 +12,7 @@
    "customers": 4,
    "start": 1797954622797,
    "cause": null,
-   "last_seen": 1797960623715,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609408",
-   "utility": "Jackson EMC",
-   "lat": 34.00834045162118,
-   "lon": -83.27856995417226,
-   "county": "Madison",
-   "location": "Charlie Bolton Road near Hull (30646)",
-   "first_seen": 1797953439087,
-   "customers": 3,
-   "start": 1797952354000,
-   "cause": "Planned",
-   "last_seen": 1797960623715,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609404",
-   "utility": "Jackson EMC",
-   "lat": 34.00866065653362,
-   "lon": -83.27839927426824,
-   "county": "Madison",
-   "location": "Charlie Bolton Road near Hull (30646)",
-   "first_seen": 1797952818846,
-   "customers": 1,
-   "start": 1797951858000,
-   "cause": "Planned",
-   "last_seen": 1797960623715,
+   "last_seen": 1797961221172,
    "cleared": null
   },
   {
@@ -54,7 +26,7 @@
    "customers": 4,
    "start": 1797951629742,
    "cause": null,
-   "last_seen": 1797960623715,
+   "last_seen": 1797961221172,
    "cleared": null
   },
   {
@@ -68,7 +40,7 @@
    "customers": 191,
    "start": 1797950421566,
    "cause": null,
-   "last_seen": 1797960623715,
+   "last_seen": 1797961221172,
    "cleared": null
   },
   {
@@ -82,7 +54,7 @@
    "customers": 22,
    "start": 1797949826210,
    "cause": null,
-   "last_seen": 1797960623715,
+   "last_seen": 1797961221172,
    "cleared": null
   },
   {
@@ -96,7 +68,7 @@
    "customers": 4,
    "start": 1797949238667,
    "cause": null,
-   "last_seen": 1797960623715,
+   "last_seen": 1797961221172,
    "cleared": null
   },
   {
@@ -142,6 +114,20 @@
    "cleared": 1797953439087
   },
   {
+   "key": "jackson:609408",
+   "utility": "Jackson EMC",
+   "lat": 34.00834045162118,
+   "lon": -83.27856995417226,
+   "county": "Madison",
+   "location": "Charlie Bolton Road near Hull (30646)",
+   "first_seen": 1797953439087,
+   "customers": 3,
+   "start": 1797952354000,
+   "cause": "Planned",
+   "last_seen": 1797960623715,
+   "cleared": 1797961221172
+  },
+  {
    "key": "jackson:609406",
    "utility": "Jackson EMC",
    "lat": 34.00789365205112,
@@ -154,6 +140,20 @@
    "cause": "Planned",
    "last_seen": 1797952818846,
    "cleared": 1797953439087
+  },
+  {
+   "key": "jackson:609404",
+   "utility": "Jackson EMC",
+   "lat": 34.00866065653362,
+   "lon": -83.27839927426824,
+   "county": "Madison",
+   "location": "Charlie Bolton Road near Hull (30646)",
+   "first_seen": 1797952818846,
+   "customers": 1,
+   "start": 1797951858000,
+   "cause": "Planned",
+   "last_seen": 1797960623715,
+   "cleared": 1797961221172
   },
   {
    "key": "gapower:34.1688,-82.9517",
@@ -632,48 +632,6 @@
    "cleared": 1797883227710
   },
   {
-   "key": "gapower:33.9065,-83.3384",
-   "utility": "Georgia Power",
-   "lat": 33.90654,
-   "lon": -83.33835,
-   "county": "Clarke",
-   "location": "Barnett Shoals Road near Athens (30605)",
-   "first_seen": 1797871221395,
-   "customers": 4,
-   "start": 1797871221395,
-   "cause": null,
-   "last_seen": 1797874242433,
-   "cleared": 1797874819071
-  },
-  {
-   "key": "gapower:33.8618,-83.8802",
-   "utility": "Georgia Power",
-   "lat": 33.86176,
-   "lon": -83.88019,
-   "county": "Walton",
-   "location": "Watson Mill Court (30655)",
-   "first_seen": 1797870022800,
-   "customers": 4,
-   "start": 1797870022800,
-   "cause": null,
-   "last_seen": 1797874242433,
-   "cleared": 1797874819071
-  },
-  {
-   "key": "gapower:34.0927,-83.5774",
-   "utility": "Georgia Power",
-   "lat": 34.09272,
-   "lon": -83.57744,
-   "county": "Jackson",
-   "location": "Galilee Church Road near Jefferson (30549)",
-   "first_seen": 1797868219874,
-   "customers": 4,
-   "start": 1797868219874,
-   "cause": null,
-   "last_seen": 1797874242433,
-   "cleared": 1797874819071
-  },
-  {
    "key": "gapower:34.2580,-83.6571",
    "utility": "Georgia Power",
    "lat": 34.25801,
@@ -706,22 +664,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1797960623715,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797961221172,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797960623715,
+   "last_ok": 1797961221172,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797960623715,
+   "last_ok": 1797961221172,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -729,11 +687,10 @@
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797960623715
+   "last_ok": 1797961221172
   }
  },
  "skipped": {
-  "gapower:33.8661,-83.9111": 1797874819071,
   "gapower:33.6254,-83.9210": 1797875420357,
   "gapower:34.3210,-83.8269": 1797878420620,
   "gapower:34.3268,-83.8322": 1797883227710,
