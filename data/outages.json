@@ -1,5 +1,5 @@
 {
- "checked": 1797966027965,
+ "checked": 1797966619440,
  "outages": [
   {
    "key": "jackson:609430",
@@ -12,7 +12,49 @@
    "customers": 2,
    "start": 1797964868000,
    "cause": "Planned",
-   "last_seen": 1797966027965,
+   "last_seen": 1797966619440,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8839,-83.1251",
+   "utility": "Georgia Power",
+   "lat": 33.88389,
+   "lon": -83.12509,
+   "county": "Oglethorpe",
+   "location": "New Fairground Road (30630)",
+   "first_seen": 1797961820744,
+   "customers": 4,
+   "start": 1797961820744,
+   "cause": null,
+   "last_seen": 1797966619440,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.0627,-83.1175",
+   "utility": "Georgia Power",
+   "lat": 34.06273,
+   "lon": -83.11755,
+   "county": "Madison",
+   "location": "East Sunset Avenue near Comer (30629)",
+   "first_seen": 1797954622797,
+   "customers": 4,
+   "start": 1797954622797,
+   "cause": null,
+   "last_seen": 1797966619440,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.2531,-83.5606",
+   "utility": "Georgia Power",
+   "lat": 34.25311,
+   "lon": -83.56055,
+   "county": "Unknown",
+   "location": null,
+   "first_seen": 1797949826210,
+   "customers": 22,
+   "start": 1797949826210,
+   "cause": null,
+   "last_seen": 1797966619440,
    "cleared": null
   },
   {
@@ -27,7 +69,7 @@
    "start": 1797964819483,
    "cause": null,
    "last_seen": 1797966027965,
-   "cleared": null
+   "cleared": 1797966619440
   },
   {
    "key": "gapower:33.8104,-83.4343",
@@ -41,49 +83,7 @@
    "start": 1797963619364,
    "cause": null,
    "last_seen": 1797966027965,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8839,-83.1251",
-   "utility": "Georgia Power",
-   "lat": 33.88389,
-   "lon": -83.12509,
-   "county": "Oglethorpe",
-   "location": "New Fairground Road (30630)",
-   "first_seen": 1797961820744,
-   "customers": 4,
-   "start": 1797961820744,
-   "cause": null,
-   "last_seen": 1797966027965,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0627,-83.1175",
-   "utility": "Georgia Power",
-   "lat": 34.06273,
-   "lon": -83.11755,
-   "county": "Madison",
-   "location": "East Sunset Avenue near Comer (30629)",
-   "first_seen": 1797954622797,
-   "customers": 4,
-   "start": 1797954622797,
-   "cause": null,
-   "last_seen": 1797966027965,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2531,-83.5606",
-   "utility": "Georgia Power",
-   "lat": 34.25311,
-   "lon": -83.56055,
-   "county": "Unknown",
-   "location": null,
-   "first_seen": 1797949826210,
-   "customers": 22,
-   "start": 1797949826210,
-   "cause": null,
-   "last_seen": 1797966027965,
-   "cleared": null
+   "cleared": 1797966619440
   },
   {
    "key": "jackson:609419",
@@ -707,29 +707,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797966027965,
+   "last_ok": 1797966619440,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797966027965,
+   "last_ok": 1797966619440,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797966027965,
+   "last_ok": 1797966619440,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797966027965
+   "last_ok": 1797966619440
   }
  },
  "skipped": {
