@@ -1,5 +1,5 @@
 {
- "checked": 1797951629742,
+ "checked": 1797952221013,
  "outages": [
   {
    "key": "gapower:34.1688,-82.9517",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797951629742,
    "cause": null,
-   "last_seen": 1797951629742,
+   "last_seen": 1797952221013,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1797951629742,
    "cause": null,
-   "last_seen": 1797951629742,
+   "last_seen": 1797952221013,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 191,
    "start": 1797950421566,
    "cause": null,
-   "last_seen": 1797951629742,
+   "last_seen": 1797952221013,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 22,
    "start": 1797949826210,
    "cause": null,
-   "last_seen": 1797951629742,
+   "last_seen": 1797952221013,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 7,
    "start": 1797949826210,
    "cause": null,
-   "last_seen": 1797951629742,
+   "last_seen": 1797952221013,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1797949238667,
    "cause": null,
-   "last_seen": 1797951629742,
+   "last_seen": 1797952221013,
    "cleared": null
   },
   {
@@ -674,34 +674,6 @@
    "cleared": 1797868219874
   },
   {
-   "key": "gapower:33.9402,-83.3811",
-   "utility": "Georgia Power",
-   "lat": 33.94016,
-   "lon": -83.38111,
-   "county": "Clarke",
-   "location": "Pinecrest Drive near Athens (30605)",
-   "first_seen": 1797861020963,
-   "customers": 4,
-   "start": 1797861020963,
-   "cause": null,
-   "last_seen": 1797865232488,
-   "cleared": 1797865820734
-  },
-  {
-   "key": "gapower:34.1256,-83.5819",
-   "utility": "Georgia Power",
-   "lat": 34.12562,
-   "lon": -83.58193,
-   "county": "Jackson",
-   "location": "Davis Street near Jefferson (30549)",
-   "first_seen": 1797861020963,
-   "customers": 4,
-   "start": 1797861020963,
-   "cause": null,
-   "last_seen": 1797865232488,
-   "cleared": 1797865820734
-  },
-  {
    "key": "gapower:34.0467,-83.0243",
    "utility": "Georgia Power",
    "lat": 34.04672,
@@ -721,21 +693,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797951629742,
+   "last_ok": 1797952221013,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797951629742,
+   "last_ok": 1797952221013,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797951629742,
+   "last_ok": 1797952221013,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -743,7 +715,7 @@
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797951629742
+   "last_ok": 1797952221013
   }
  },
  "skipped": {
