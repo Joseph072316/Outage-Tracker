@@ -1,5 +1,5 @@
 {
- "checked": 1797960020858,
+ "checked": 1797960623715,
  "outages": [
   {
    "key": "gapower:34.0627,-83.1175",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1797954622797,
    "cause": null,
-   "last_seen": 1797960020858,
+   "last_seen": 1797960623715,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 3,
    "start": 1797952354000,
    "cause": "Planned",
-   "last_seen": 1797960020858,
+   "last_seen": 1797960623715,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797951858000,
    "cause": "Planned",
-   "last_seen": 1797960020858,
+   "last_seen": 1797960623715,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1797951629742,
    "cause": null,
-   "last_seen": 1797960020858,
+   "last_seen": 1797960623715,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 191,
    "start": 1797950421566,
    "cause": null,
-   "last_seen": 1797960020858,
+   "last_seen": 1797960623715,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 22,
    "start": 1797949826210,
    "cause": null,
-   "last_seen": 1797960020858,
+   "last_seen": 1797960623715,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1797949238667,
    "cause": null,
-   "last_seen": 1797960020858,
+   "last_seen": 1797960623715,
    "cleared": null
   },
   {
@@ -707,21 +707,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1797960020858,
+   "last_ok": 1797960623715,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797960020858,
+   "last_ok": 1797960623715,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797960020858,
+   "last_ok": 1797960623715,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -729,11 +729,10 @@
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797960020858
+   "last_ok": 1797960623715
   }
  },
  "skipped": {
-  "gapower:34.3320,-83.7991": 1797873623148,
   "gapower:33.8661,-83.9111": 1797874819071,
   "gapower:33.6254,-83.9210": 1797875420357,
   "gapower:34.3210,-83.8269": 1797878420620,
