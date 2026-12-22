@@ -1,5 +1,5 @@
 {
- "checked": 1797976219377,
+ "checked": 1797976831898,
  "outages": [
   {
    "key": "jackson:609438",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1797971620000,
    "cause": "Planned",
-   "last_seen": 1797976219377,
+   "last_seen": 1797976831898,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1797954622797,
    "cause": null,
-   "last_seen": 1797976219377,
+   "last_seen": 1797976831898,
    "cleared": null
   },
   {
@@ -604,20 +604,6 @@
    "cleared": 1797895824258
   },
   {
-   "key": "gapower:33.9310,-83.3292",
-   "utility": "Georgia Power",
-   "lat": 33.93105,
-   "lon": -83.32916,
-   "county": "Clarke",
-   "location": "Ravenwood Run near Athens (30605)",
-   "first_seen": 1797889219431,
-   "customers": 7,
-   "start": 1797889219431,
-   "cause": null,
-   "last_seen": 1797889219431,
-   "cleared": 1797889825706
-  },
-  {
    "key": "jackson:609359",
    "utility": "Jackson EMC",
    "lat": 34.02974684231282,
@@ -665,21 +651,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1797976219377,
+   "last_ok": 1797976831898,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797976219377,
+   "last_ok": 1797976831898,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797976219377,
+   "last_ok": 1797976831898,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -687,7 +673,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797976219377
+   "last_ok": 1797976831898
   }
  },
  "skipped": {
