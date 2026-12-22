@@ -1,32 +1,32 @@
 {
- "checked": 1797952818846,
+ "checked": 1797953439087,
  "outages": [
   {
-   "key": "jackson:609407",
+   "key": "jackson:609411",
    "utility": "Jackson EMC",
-   "lat": 34.00793833211391,
-   "lon": -83.27820164490572,
-   "county": "Madison",
-   "location": "Charlie Bolton Road near Hull (30646)",
-   "first_seen": 1797952818846,
-   "customers": 1,
-   "start": 1797952359000,
+   "lat": 34.083019711829834,
+   "lon": -83.68389879357625,
+   "county": "Jackson",
+   "location": "Gum Springs Church Road (30549)",
+   "first_seen": 1797953439087,
+   "customers": 13,
+   "start": 1797952689000,
    "cause": null,
-   "last_seen": 1797952818846,
+   "last_seen": 1797953439087,
    "cleared": null
   },
   {
-   "key": "jackson:609406",
+   "key": "jackson:609408",
    "utility": "Jackson EMC",
-   "lat": 34.00789365205112,
-   "lon": -83.27879453299332,
+   "lat": 34.00834045162118,
+   "lon": -83.27856995417226,
    "county": "Madison",
    "location": "Charlie Bolton Road near Hull (30646)",
-   "first_seen": 1797952818846,
-   "customers": 1,
+   "first_seen": 1797953439087,
+   "customers": 3,
    "start": 1797952354000,
    "cause": "Planned",
-   "last_seen": 1797952818846,
+   "last_seen": 1797953439087,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1797951858000,
    "cause": "Planned",
-   "last_seen": 1797952818846,
+   "last_seen": 1797953439087,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1797951629742,
    "cause": null,
-   "last_seen": 1797952818846,
+   "last_seen": 1797953439087,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1797951629742,
    "cause": null,
-   "last_seen": 1797952818846,
+   "last_seen": 1797953439087,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 191,
    "start": 1797950421566,
    "cause": null,
-   "last_seen": 1797952818846,
+   "last_seen": 1797953439087,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 22,
    "start": 1797949826210,
    "cause": null,
-   "last_seen": 1797952818846,
+   "last_seen": 1797953439087,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 7,
    "start": 1797949826210,
    "cause": null,
-   "last_seen": 1797952818846,
+   "last_seen": 1797953439087,
    "cleared": null
   },
   {
@@ -124,8 +124,36 @@
    "customers": 4,
    "start": 1797949238667,
    "cause": null,
-   "last_seen": 1797952818846,
+   "last_seen": 1797953439087,
    "cleared": null
+  },
+  {
+   "key": "jackson:609407",
+   "utility": "Jackson EMC",
+   "lat": 34.00793833211391,
+   "lon": -83.27820164490572,
+   "county": "Madison",
+   "location": "Charlie Bolton Road near Hull (30646)",
+   "first_seen": 1797952818846,
+   "customers": 1,
+   "start": 1797952359000,
+   "cause": null,
+   "last_seen": 1797952818846,
+   "cleared": 1797953439087
+  },
+  {
+   "key": "jackson:609406",
+   "utility": "Jackson EMC",
+   "lat": 34.00789365205112,
+   "lon": -83.27879453299332,
+   "county": "Madison",
+   "location": "Charlie Bolton Road near Hull (30646)",
+   "first_seen": 1797952818846,
+   "customers": 1,
+   "start": 1797952354000,
+   "cause": "Planned",
+   "last_seen": 1797952818846,
+   "cleared": 1797953439087
   },
   {
    "key": "jackson:609396",
@@ -735,21 +763,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1797952818846,
+   "last_ok": 1797953439087,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797952818846,
+   "last_ok": 1797953439087,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797952818846,
+   "last_ok": 1797953439087,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -757,13 +785,10 @@
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797952818846
+   "last_ok": 1797953439087
   }
  },
  "skipped": {
-  "gapower:34.3474,-82.9279": 1797866422676,
-  "gapower:34.2862,-83.5913": 1797866422676,
-  "gapower:34.2902,-83.8241": 1797867026976,
   "gapower:33.5582,-82.9091": 1797868829187,
   "gapower:34.2977,-83.6219": 1797868829187,
   "gapower:33.9911,-83.7168": 1797872430620,
@@ -785,6 +810,9 @@
   "gapower:33.5700,-83.3212": 1797947436353,
   "gapower:33.8876,-83.9142": 1797947436353,
   "gapower:33.9976,-83.8296": 1797947436353,
-  "gapower:34.2620,-83.8510": 1797952818846
+  "gapower:34.2620,-83.8510": 1797952818846,
+  "gapower:33.6262,-83.6146": 1797953439087,
+  "gapower:34.2987,-83.8190": 1797953439087,
+  "gapower:34.2847,-83.8416": 1797953439087
  }
 }
