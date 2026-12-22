@@ -1,6 +1,20 @@
 {
- "checked": 1797949826210,
+ "checked": 1797950421566,
  "outages": [
+  {
+   "key": "gapower:33.9768,-83.3782",
+   "utility": "Georgia Power",
+   "lat": 33.97683,
+   "lon": -83.3782,
+   "county": "Clarke",
+   "location": "Doctor Martin Luther King Junior Parkway near Athens (30607)",
+   "first_seen": 1797950421566,
+   "customers": 191,
+   "start": 1797950421566,
+   "cause": null,
+   "last_seen": 1797950421566,
+   "cleared": null
+  },
   {
    "key": "gapower:34.2531,-83.5606",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 22,
    "start": 1797949826210,
    "cause": null,
-   "last_seen": 1797949826210,
+   "last_seen": 1797950421566,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 7,
    "start": 1797949826210,
    "cause": null,
-   "last_seen": 1797949826210,
+   "last_seen": 1797950421566,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1797949238667,
    "cause": null,
-   "last_seen": 1797949826210,
+   "last_seen": 1797950421566,
    "cleared": null
   },
   {
@@ -55,21 +69,7 @@
    "start": 1797947971000,
    "cause": "Planned",
    "last_seen": 1797949826210,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9790,-83.3769",
-   "utility": "Georgia Power",
-   "lat": 33.97898,
-   "lon": -83.37695,
-   "county": "Clarke",
-   "location": "near Athens (30601)",
-   "first_seen": 1797943220584,
-   "customers": 10,
-   "start": 1797943220584,
-   "cause": null,
-   "last_seen": 1797949826210,
-   "cleared": null
+   "cleared": 1797950421566
   },
   {
    "key": "jackson:609391",
@@ -98,6 +98,20 @@
    "cause": null,
    "last_seen": 1797944430309,
    "cleared": 1797945021758
+  },
+  {
+   "key": "gapower:33.9790,-83.3769",
+   "utility": "Georgia Power",
+   "lat": 33.97898,
+   "lon": -83.37695,
+   "county": "Clarke",
+   "location": "near Athens (30601)",
+   "first_seen": 1797943220584,
+   "customers": 10,
+   "start": 1797943220584,
+   "cause": null,
+   "last_seen": 1797949826210,
+   "cleared": 1797950421566
   },
   {
    "key": "jackson:609383",
@@ -692,22 +706,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797949826210,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1797950421566,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797949826210,
+   "last_ok": 1797950421566,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797949826210,
+   "last_ok": 1797950421566,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -715,7 +729,7 @@
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797949826210
+   "last_ok": 1797950421566
   }
  },
  "skipped": {
