@@ -1,6 +1,20 @@
 {
- "checked": 1797967220069,
+ "checked": 1797967823644,
  "outages": [
+  {
+   "key": "jackson:609434",
+   "utility": "Jackson EMC",
+   "lat": 34.09758614470215,
+   "lon": -83.72017276475405,
+   "county": "Jackson",
+   "location": "GA 332 (30567)",
+   "first_seen": 1797967823644,
+   "customers": 2,
+   "start": 1797967407064,
+   "cause": "Planned",
+   "last_seen": 1797967823644,
+   "cleared": null
+  },
   {
    "key": "jackson:609430",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 2,
    "start": 1797964868000,
    "cause": "Planned",
-   "last_seen": 1797967220069,
+   "last_seen": 1797967823644,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1797954622797,
    "cause": null,
-   "last_seen": 1797967220069,
+   "last_seen": 1797967823644,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 22,
    "start": 1797949826210,
    "cause": null,
-   "last_seen": 1797967220069,
+   "last_seen": 1797967823644,
    "cleared": null
   },
   {
@@ -632,20 +646,6 @@
    "cleared": 1797881423837
   },
   {
-   "key": "gapower:34.0637,-83.1292",
-   "utility": "Georgia Power",
-   "lat": 34.06367,
-   "lon": -83.12921,
-   "county": "Madison",
-   "location": "College Avenue near Comer (30629)",
-   "first_seen": 1797877824966,
-   "customers": 7,
-   "start": 1797877824966,
-   "cause": null,
-   "last_seen": 1797880221967,
-   "cleared": 1797880821841
-  },
-  {
    "key": "jackson:609335",
    "utility": "Jackson EMC",
    "lat": 34.0101871982374,
@@ -706,22 +706,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1797967220069,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1797967823644,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797967220069,
+   "last_ok": 1797967823644,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797967220069,
+   "last_ok": 1797967823644,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -729,7 +729,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797967220069
+   "last_ok": 1797967823644
   }
  },
  "skipped": {
