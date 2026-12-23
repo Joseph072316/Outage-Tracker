@@ -1,5 +1,5 @@
 {
- "checked": 1798050624775,
+ "checked": 1798051220792,
  "outages": [
   {
    "key": "gapower:33.9432,-83.4392",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798050624775,
    "cause": null,
-   "last_seen": 1798050624775,
+   "last_seen": 1798051220792,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 79,
    "start": 1798050195000,
    "cause": null,
-   "last_seen": 1798050624775,
+   "last_seen": 1798051220792,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1798050021859,
    "cause": null,
-   "last_seen": 1798050624775,
+   "last_seen": 1798051220792,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1798047619890,
    "cause": null,
-   "last_seen": 1798050624775,
+   "last_seen": 1798051220792,
    "cleared": null
   },
   {
@@ -548,20 +548,6 @@
    "cleared": 1797979220753
   },
   {
-   "key": "gapower:34.1248,-83.5874",
-   "utility": "Georgia Power",
-   "lat": 34.12481,
-   "lon": -83.58737,
-   "county": "Jackson",
-   "location": "Horrace Jackson Road near Jefferson (30549)",
-   "first_seen": 1797951629742,
-   "customers": 4,
-   "start": 1797951629742,
-   "cause": null,
-   "last_seen": 1797964222735,
-   "cleared": 1797964819483
-  },
-  {
    "key": "gapower:33.9768,-83.3782",
    "utility": "Georgia Power",
    "lat": 33.97683,
@@ -623,21 +609,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798050624775,
+   "last_ok": 1798051220792,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798050624775,
+   "last_ok": 1798051220792,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798050624775,
+   "last_ok": 1798051220792,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -645,7 +631,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798050624775
+   "last_ok": 1798051220792
   }
  },
  "skipped": {
