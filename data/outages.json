@@ -1,5 +1,5 @@
 {
- "checked": 1798006218960,
+ "checked": 1798006833915,
  "outages": [
   {
    "key": "jackson:609478",
@@ -12,21 +12,7 @@
    "customers": 1,
    "start": 1798004406313,
    "cause": null,
-   "last_seen": 1798006218960,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609475",
-   "utility": "Jackson EMC",
-   "lat": 34.09313018338015,
-   "lon": -83.50485557427346,
-   "county": "Jackson",
-   "location": "Brockton Loop near Brockton (30549)",
-   "first_seen": 1798002626307,
-   "customers": 54,
-   "start": 1798001734000,
-   "cause": null,
-   "last_seen": 1798006218960,
+   "last_seen": 1798006833915,
    "cleared": null
   },
   {
@@ -42,6 +28,20 @@
    "cause": null,
    "last_seen": 1798005020901,
    "cleared": 1798005627796
+  },
+  {
+   "key": "jackson:609475",
+   "utility": "Jackson EMC",
+   "lat": 34.09313018338015,
+   "lon": -83.50485557427346,
+   "county": "Jackson",
+   "location": "Brockton Loop near Brockton (30549)",
+   "first_seen": 1798002626307,
+   "customers": 54,
+   "start": 1798001734000,
+   "cause": null,
+   "last_seen": 1798006218960,
+   "cleared": 1798006833915
   },
   {
    "key": "gapower:33.9471,-83.3954",
@@ -594,22 +594,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1798006218960,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798006833915,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798006218960,
+   "last_ok": 1798006833915,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798006218960,
+   "last_ok": 1798006833915,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -617,7 +617,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1798006218960
+   "last_ok": 1798006833915
   }
  },
  "skipped": {
