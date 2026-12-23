@@ -1,18 +1,18 @@
 {
- "checked": 1798045227407,
+ "checked": 1798045819241,
  "outages": [
   {
-   "key": "walton:D1212055",
+   "key": "walton:D1212059",
    "utility": "Walton EMC",
    "lat": 33.65894861822831,
    "lon": -83.66250404338864,
    "county": "Walton",
    "location": "Knox Chapel Road (30025)",
-   "first_seen": 1798045227407,
-   "customers": 258,
-   "start": 1798045227407,
+   "first_seen": 1798045819241,
+   "customers": 80,
+   "start": 1798045819241,
    "cause": null,
-   "last_seen": 1798045227407,
+   "last_seen": 1798045819241,
    "cleared": null
   },
   {
@@ -26,8 +26,22 @@
    "customers": 4,
    "start": 1798045227407,
    "cause": null,
-   "last_seen": 1798045227407,
+   "last_seen": 1798045819241,
    "cleared": null
+  },
+  {
+   "key": "walton:D1212055",
+   "utility": "Walton EMC",
+   "lat": 33.65894861822831,
+   "lon": -83.66250404338864,
+   "county": "Walton",
+   "location": "Knox Chapel Road (30025)",
+   "first_seen": 1798045227407,
+   "customers": 258,
+   "start": 1798045227407,
+   "cause": null,
+   "last_seen": 1798045227407,
+   "cleared": 1798045819241
   },
   {
    "key": "walton:C1212045",
@@ -478,20 +492,6 @@
    "cleared": 1797979220753
   },
   {
-   "key": "jackson:609419",
-   "utility": "Jackson EMC",
-   "lat": 34.11023116788323,
-   "lon": -83.35894222265362,
-   "county": "Madison",
-   "location": "Seagraves Mill Road near Seagraves (30565)",
-   "first_seen": 1797954020770,
-   "customers": 1,
-   "start": 1797953307000,
-   "cause": "Planned",
-   "last_seen": 1797958219917,
-   "cleared": 1797958830899
-  },
-  {
    "key": "jackson:609408",
    "utility": "Jackson EMC",
    "lat": 34.00834045162118,
@@ -595,21 +595,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798045227407,
+   "last_ok": 1798045819241,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798045227407,
+   "last_ok": 1798045819241,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798045227407,
+   "last_ok": 1798045819241,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -617,7 +617,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1798045227407
+   "last_ok": 1798045819241
   }
  },
  "skipped": {
