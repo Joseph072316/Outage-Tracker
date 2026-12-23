@@ -1,6 +1,20 @@
 {
- "checked": 1798051220792,
+ "checked": 1798051820307,
  "outages": [
+  {
+   "key": "gapower:33.9243,-83.4065",
+   "utility": "Georgia Power",
+   "lat": 33.92434,
+   "lon": -83.40649,
+   "county": "Clarke",
+   "location": "Sheats Drive near Athens (30606)",
+   "first_seen": 1798051820307,
+   "customers": 12,
+   "start": 1798051820307,
+   "cause": null,
+   "last_seen": 1798051820307,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9432,-83.4392",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1798050624775,
    "cause": null,
-   "last_seen": 1798051220792,
+   "last_seen": 1798051820307,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 79,
    "start": 1798050195000,
    "cause": null,
-   "last_seen": 1798051220792,
+   "last_seen": 1798051820307,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1798050021859,
    "cause": null,
-   "last_seen": 1798051220792,
+   "last_seen": 1798051820307,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1798047619890,
    "cause": null,
-   "last_seen": 1798051220792,
+   "last_seen": 1798051820307,
    "cleared": null
   },
   {
@@ -609,29 +623,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798051220792,
+   "last_ok": 1798051820307,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798051220792,
+   "last_ok": 1798051820307,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798051220792,
+   "last_ok": 1798051820307,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798051220792
+   "last_ok": 1798051820307
   }
  },
  "skipped": {
