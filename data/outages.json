@@ -1,5 +1,5 @@
 {
- "checked": 1798051820307,
+ "checked": 1798052425945,
  "outages": [
   {
    "key": "gapower:33.9243,-83.4065",
@@ -12,7 +12,7 @@
    "customers": 12,
    "start": 1798051820307,
    "cause": null,
-   "last_seen": 1798051820307,
+   "last_seen": 1798052425945,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798050624775,
    "cause": null,
-   "last_seen": 1798051820307,
+   "last_seen": 1798052425945,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 79,
    "start": 1798050195000,
    "cause": null,
-   "last_seen": 1798051820307,
+   "last_seen": 1798052425945,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1798050021859,
    "cause": null,
-   "last_seen": 1798051820307,
+   "last_seen": 1798052425945,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1798047619890,
    "cause": null,
-   "last_seen": 1798051820307,
+   "last_seen": 1798052425945,
    "cleared": null
   },
   {
@@ -562,20 +562,6 @@
    "cleared": 1797979220753
   },
   {
-   "key": "gapower:33.9768,-83.3782",
-   "utility": "Georgia Power",
-   "lat": 33.97683,
-   "lon": -83.3782,
-   "county": "Clarke",
-   "location": "Doctor Martin Luther King Junior Parkway near Athens (30607)",
-   "first_seen": 1797950421566,
-   "customers": 191,
-   "start": 1797950421566,
-   "cause": null,
-   "last_seen": 1797964819483,
-   "cleared": 1797965422213
-  },
-  {
    "key": "gapower:33.9218,-83.4164",
    "utility": "Georgia Power",
    "lat": 33.9218,
@@ -623,21 +609,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798051820307,
+   "last_ok": 1798052425945,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798051820307,
+   "last_ok": 1798052425945,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798051820307,
+   "last_ok": 1798052425945,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -645,7 +631,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798051820307
+   "last_ok": 1798052425945
   }
  },
  "skipped": {
@@ -669,6 +655,7 @@
   "gapower:34.2565,-83.8532": 1798047619890,
   "gapower:34.2078,-83.8741": 1798048222829,
   "gapower:34.0056,-83.7131": 1798048831112,
-  "walton:C1212067": 1798050021859
+  "walton:C1212067": 1798050021859,
+  "walton:C1212070": 1798052425945
  }
 }
