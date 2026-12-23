@@ -1,5 +1,5 @@
 {
- "checked": 1798008618616,
+ "checked": 1798009227722,
  "outages": [
   {
    "key": "walton:D1211949",
@@ -12,7 +12,7 @@
    "customers": 2,
    "start": 1798008618616,
    "cause": null,
-   "last_seen": 1798008618616,
+   "last_seen": 1798009227722,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1798004406313,
    "cause": null,
-   "last_seen": 1798008618616,
+   "last_seen": 1798009227722,
    "cleared": null
   },
   {
@@ -562,20 +562,6 @@
    "cleared": 1797936633092
   },
   {
-   "key": "jackson:609376",
-   "utility": "Jackson EMC",
-   "lat": 34.00002959484711,
-   "lon": -83.41690152479308,
-   "county": "Clarke",
-   "location": "Vineyard Drive near Athens (30607)",
-   "first_seen": 1797922220443,
-   "customers": 1,
-   "start": 1797921643278,
-   "cause": null,
-   "last_seen": 1797922220443,
-   "cleared": 1797922825281
-  },
-  {
    "key": "rayle:2026-12-22-0155",
    "utility": "Rayle EMC",
    "lat": 33.78791393611874,
@@ -602,20 +588,6 @@
    "cause": null,
    "last_seen": 1797925220407,
    "cleared": 1797925821045
-  },
-  {
-   "key": "gapower:34.2431,-83.5489",
-   "utility": "Georgia Power",
-   "lat": 34.24309,
-   "lon": -83.54886,
-   "county": "Jackson",
-   "location": "Industrial Drive near Maysville (30558)",
-   "first_seen": 1797903635930,
-   "customers": 8,
-   "start": 1797903635930,
-   "cause": null,
-   "last_seen": 1797921619448,
-   "cleared": 1797922220443
   }
  ],
  "sources": {
@@ -623,21 +595,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798008618616,
+   "last_ok": 1798009227722,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798008618616,
+   "last_ok": 1798009227722,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798008618616,
+   "last_ok": 1798009227722,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -645,7 +617,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1798008618616
+   "last_ok": 1798009227722
   }
  },
  "skipped": {
