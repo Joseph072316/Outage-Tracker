@@ -1,5 +1,5 @@
 {
- "checked": 1798056026340,
+ "checked": 1798056618897,
  "outages": [
   {
    "key": "gapower:33.4382,-83.2216",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798050021859,
    "cause": null,
-   "last_seen": 1798056026340,
+   "last_seen": 1798056618897,
    "cleared": null
   },
   {
@@ -464,20 +464,6 @@
    "cleared": 1797971425819
   },
   {
-   "key": "gapower:34.0759,-83.1223",
-   "utility": "Georgia Power",
-   "lat": 34.07586,
-   "lon": -83.12228,
-   "county": "Madison",
-   "location": "GA 72 near Comer (30629)",
-   "first_seen": 1797969020108,
-   "customers": 4,
-   "start": 1797969020108,
-   "cause": null,
-   "last_seen": 1797969020108,
-   "cleared": 1797969628122
-  },
-  {
    "key": "jackson:609436",
    "utility": "Jackson EMC",
    "lat": 34.24218427088608,
@@ -567,21 +553,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798056026340,
+   "last_ok": 1798056618897,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798056026340,
+   "last_ok": 1798056618897,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798056026340,
+   "last_ok": 1798056618897,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -589,11 +575,10 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798056026340
+   "last_ok": 1798056618897
   }
  },
  "skipped": {
-  "gapower:34.3230,-83.8132": 1797969628122,
   "walton:C1211878": 1797973231971,
   "gapower:33.9276,-83.7289": 1797977437773,
   "gapower:33.8641,-83.8904": 1797990018893,
@@ -617,6 +602,7 @@
   "walton:C1212070": 1798052425945,
   "gapower:33.6166,-83.5406": 1798053618872,
   "gapower:34.1591,-83.9448": 1798053618872,
-  "walton:C1212073": 1798056026340
+  "walton:C1212073": 1798056026340,
+  "walton:D1212074": 1798056618897
  }
 }
