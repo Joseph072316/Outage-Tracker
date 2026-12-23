@@ -1,5 +1,5 @@
 {
- "checked": 1798062031396,
+ "checked": 1798062136261,
  "outages": [
   {
    "key": "jackson:609879",
@@ -12,7 +12,7 @@
    "customers": 3,
    "start": 1798060024000,
    "cause": null,
-   "last_seen": 1798062031396,
+   "last_seen": 1798062136261,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1798059628369,
    "cause": null,
-   "last_seen": 1798062031396,
+   "last_seen": 1798062136261,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1798058422318,
    "cause": null,
-   "last_seen": 1798062031396,
+   "last_seen": 1798062136261,
    "cleared": null
   },
   {
@@ -54,21 +54,7 @@
    "customers": 4,
    "start": 1798057220823,
    "cause": null,
-   "last_seen": 1798062031396,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609875",
-   "utility": "Jackson EMC",
-   "lat": 34.04601953168323,
-   "lon": -83.45728977997271,
-   "county": "Jackson",
-   "location": "Jefferson River Road (30607)",
-   "first_seen": 1798057822991,
-   "customers": 2,
-   "start": 1798057134000,
-   "cause": null,
-   "last_seen": 1798062031396,
+   "last_seen": 1798062136261,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 4,
    "start": 1798050021859,
    "cause": null,
-   "last_seen": 1798062031396,
+   "last_seen": 1798062136261,
    "cleared": null
   },
   {
@@ -98,6 +84,20 @@
    "cause": null,
    "last_seen": 1798061423885,
    "cleared": 1798062031396
+  },
+  {
+   "key": "jackson:609875",
+   "utility": "Jackson EMC",
+   "lat": 34.04601953168323,
+   "lon": -83.45728977997271,
+   "county": "Jackson",
+   "location": "Jefferson River Road (30607)",
+   "first_seen": 1798057822991,
+   "customers": 2,
+   "start": 1798057134000,
+   "cause": null,
+   "last_seen": 1798062031396,
+   "cleared": 1798062136261
   },
   {
    "key": "jackson:609870",
@@ -532,42 +532,28 @@
    "cause": null,
    "last_seen": 1797975632692,
    "cleared": 1797976219377
-  },
-  {
-   "key": "gapower:34.2531,-83.5606",
-   "utility": "Georgia Power",
-   "lat": 34.25311,
-   "lon": -83.56055,
-   "county": "Unknown",
-   "location": null,
-   "first_seen": 1797949826210,
-   "customers": 22,
-   "start": 1797949826210,
-   "cause": null,
-   "last_seen": 1797975022120,
-   "cleared": 1797975632692
   }
  ],
  "sources": {
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1798062031396,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798062136261,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798062031396,
+   "last_ok": 1798062136261,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798062031396,
+   "last_ok": 1798062136261,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -575,7 +561,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798062031396
+   "last_ok": 1798062136261
   }
  },
  "skipped": {
