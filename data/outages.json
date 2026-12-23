@@ -1,5 +1,5 @@
 {
- "checked": 1798023020312,
+ "checked": 1798023628821,
  "outages": [
   {
    "key": "walton:D1211949",
@@ -546,20 +546,6 @@
    "cause": null,
    "last_seen": 1797945633282,
    "cleared": 1797946241239
-  },
-  {
-   "key": "jackson:609381",
-   "utility": "Jackson EMC",
-   "lat": 34.06860704134607,
-   "lon": -83.31522121776943,
-   "county": "Madison",
-   "location": "Willis Glenn Road (30646)",
-   "first_seen": 1797935422311,
-   "customers": 1,
-   "start": 1797934981000,
-   "cause": null,
-   "last_seen": 1797936020687,
-   "cleared": 1797936633092
   }
  ],
  "sources": {
@@ -567,21 +553,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798023020312,
+   "last_ok": 1798023628821,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798023020312,
+   "last_ok": 1798023628821,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798023020312,
+   "last_ok": 1798023628821,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -589,7 +575,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1798023020312
+   "last_ok": 1798023628821
   }
  },
  "skipped": {
