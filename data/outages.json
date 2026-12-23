@@ -1,6 +1,20 @@
 {
- "checked": 1797990018893,
+ "checked": 1797990620600,
  "outages": [
+  {
+   "key": "gapower:33.9471,-83.3954",
+   "utility": "Georgia Power",
+   "lat": 33.94712,
+   "lon": -83.39536,
+   "county": "Clarke",
+   "location": "Baxter Street near Athens (30606)",
+   "first_seen": 1797990620600,
+   "customers": 4,
+   "start": 1797990620600,
+   "cause": null,
+   "last_seen": 1797990620600,
+   "cleared": null
+  },
   {
    "key": "jackson:609446",
    "utility": "Jackson EMC",
@@ -532,34 +546,6 @@
    "cause": null,
    "last_seen": 1797921619448,
    "cleared": 1797922220443
-  },
-  {
-   "key": "gapower:34.2423,-83.5494",
-   "utility": "Georgia Power",
-   "lat": 34.24233,
-   "lon": -83.54935,
-   "county": "Jackson",
-   "location": "Industrial Drive near Maysville (30558)",
-   "first_seen": 1797896419557,
-   "customers": 20,
-   "start": 1797896419557,
-   "cause": null,
-   "last_seen": 1797903024176,
-   "cleared": 1797903635930
-  },
-  {
-   "key": "gapower:33.9453,-83.3431",
-   "utility": "Georgia Power",
-   "lat": 33.94532,
-   "lon": -83.3431,
-   "county": "Clarke",
-   "location": "Mabry Road near Athens (30605)",
-   "first_seen": 1797891620026,
-   "customers": 7,
-   "start": 1797891620026,
-   "cause": null,
-   "last_seen": 1797903024176,
-   "cleared": 1797903635930
   }
  ],
  "sources": {
@@ -567,29 +553,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797990018893,
+   "last_ok": 1797990620600,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797990018893,
+   "last_ok": 1797990620600,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1797990018893,
+   "last_ok": 1797990620600,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1797990018893
+   "last_ok": 1797990620600
   }
  },
  "skipped": {
