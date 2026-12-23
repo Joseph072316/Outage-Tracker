@@ -1,5 +1,5 @@
 {
- "checked": 1798052425945,
+ "checked": 1798053020458,
  "outages": [
   {
    "key": "gapower:33.9243,-83.4065",
@@ -12,7 +12,7 @@
    "customers": 12,
    "start": 1798051820307,
    "cause": null,
-   "last_seen": 1798052425945,
+   "last_seen": 1798053020458,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798050624775,
    "cause": null,
-   "last_seen": 1798052425945,
+   "last_seen": 1798053020458,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 79,
    "start": 1798050195000,
    "cause": null,
-   "last_seen": 1798052425945,
+   "last_seen": 1798053020458,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1798050021859,
    "cause": null,
-   "last_seen": 1798052425945,
+   "last_seen": 1798053020458,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1798047619890,
    "cause": null,
-   "last_seen": 1798052425945,
+   "last_seen": 1798053020458,
    "cleared": null
   },
   {
@@ -506,34 +506,6 @@
    "cleared": 1797971425819
   },
   {
-   "key": "gapower:34.0620,-83.2153",
-   "utility": "Georgia Power",
-   "lat": 34.06199,
-   "lon": -83.21528,
-   "county": "Madison",
-   "location": "Sourwood Trail (30628)",
-   "first_seen": 1797964819483,
-   "customers": 4,
-   "start": 1797964819483,
-   "cause": null,
-   "last_seen": 1797966027965,
-   "cleared": 1797966619440
-  },
-  {
-   "key": "gapower:33.8104,-83.4343",
-   "utility": "Georgia Power",
-   "lat": 33.81036,
-   "lon": -83.43427,
-   "county": "Oconee",
-   "location": "Macon Highway near Bishop (30638)",
-   "first_seen": 1797963619364,
-   "customers": 5,
-   "start": 1797963619364,
-   "cause": null,
-   "last_seen": 1797966027965,
-   "cleared": 1797966619440
-  },
-  {
    "key": "gapower:33.8839,-83.1251",
    "utility": "Georgia Power",
    "lat": 33.88389,
@@ -588,20 +560,6 @@
    "cause": null,
    "last_seen": 1797975022120,
    "cleared": 1797975632692
-  },
-  {
-   "key": "gapower:34.1045,-83.7369",
-   "utility": "Georgia Power",
-   "lat": 34.10454,
-   "lon": -83.73685,
-   "county": "Jackson",
-   "location": "Winding Rose Drive (30517)",
-   "first_seen": 1797949238667,
-   "customers": 4,
-   "start": 1797949238667,
-   "cause": null,
-   "last_seen": 1797965422213,
-   "cleared": 1797966027965
   }
  ],
  "sources": {
@@ -609,21 +567,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798052425945,
+   "last_ok": 1798053020458,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798052425945,
+   "last_ok": 1798053020458,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798052425945,
+   "last_ok": 1798053020458,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -631,7 +589,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798052425945
+   "last_ok": 1798053020458
   }
  },
  "skipped": {
