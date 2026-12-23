@@ -1,6 +1,20 @@
 {
- "checked": 1798066835575,
+ "checked": 1798067431260,
  "outages": [
+  {
+   "key": "gapower:33.4318,-83.2190",
+   "utility": "Georgia Power",
+   "lat": 33.43184,
+   "lon": -83.21896,
+   "county": "Greene",
+   "location": "Dyall's View",
+   "first_seen": 1798067431260,
+   "customers": 10,
+   "start": 1798067431260,
+   "cause": null,
+   "last_seen": 1798067431260,
+   "cleared": null
+  },
   {
    "key": "gapower:33.4340,-83.2184",
    "utility": "Georgia Power",
@@ -12,7 +26,49 @@
    "customers": 81,
    "start": 1798066835575,
    "cause": null,
-   "last_seen": 1798066835575,
+   "last_seen": 1798067431260,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609881",
+   "utility": "Jackson EMC",
+   "lat": 34.17854108053848,
+   "lon": -83.60485603171557,
+   "county": "Jackson",
+   "location": "Otis Holman Road near Jefferson",
+   "first_seen": 1798066835575,
+   "customers": 1,
+   "start": 1798066114000,
+   "cause": null,
+   "last_seen": 1798067431260,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-23-0167",
+   "utility": "Rayle EMC",
+   "lat": 33.62181049796907,
+   "lon": -83.33784314629193,
+   "county": "Greene",
+   "location": "Jack Malcolm Road near Greshamville (30642)",
+   "first_seen": 1798064419517,
+   "customers": 59,
+   "start": 1798063790000,
+   "cause": null,
+   "last_seen": 1798067431260,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.4382,-83.2216",
+   "utility": "Georgia Power",
+   "lat": 33.43819,
+   "lon": -83.22157,
+   "county": "Greene",
+   "location": "Callahan's Ridge Road (30650)",
+   "first_seen": 1798050021859,
+   "customers": 4,
+   "start": 1798050021859,
+   "cause": null,
+   "last_seen": 1798067431260,
    "cleared": null
   },
   {
@@ -27,21 +83,7 @@
    "start": 1798066835575,
    "cause": null,
    "last_seen": 1798066835575,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609881",
-   "utility": "Jackson EMC",
-   "lat": 34.17854108053848,
-   "lon": -83.60485603171557,
-   "county": "Jackson",
-   "location": "Otis Holman Road near Jefferson",
-   "first_seen": 1798066835575,
-   "customers": 1,
-   "start": 1798066114000,
-   "cause": null,
-   "last_seen": 1798066835575,
-   "cleared": null
+   "cleared": 1798067431260
   },
   {
    "key": "gapower:33.9581,-83.5138",
@@ -55,35 +97,7 @@
    "start": 1798065632611,
    "cause": null,
    "last_seen": 1798066835575,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-23-0167",
-   "utility": "Rayle EMC",
-   "lat": 33.62181049796907,
-   "lon": -83.33784314629193,
-   "county": "Greene",
-   "location": "Jack Malcolm Road near Greshamville (30642)",
-   "first_seen": 1798064419517,
-   "customers": 59,
-   "start": 1798063790000,
-   "cause": null,
-   "last_seen": 1798066835575,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.4382,-83.2216",
-   "utility": "Georgia Power",
-   "lat": 33.43819,
-   "lon": -83.22157,
-   "county": "Greene",
-   "location": "Callahan's Ridge Road (30650)",
-   "first_seen": 1798050021859,
-   "customers": 4,
-   "start": 1798050021859,
-   "cause": null,
-   "last_seen": 1798066835575,
-   "cleared": null
+   "cleared": 1798067431260
   },
   {
    "key": "jackson:609880",
@@ -553,29 +567,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798066835575,
+   "last_ok": 1798067431260,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798066835575,
+   "last_ok": 1798067431260,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798066835575,
+   "last_ok": 1798067431260,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798066835575
+   "last_ok": 1798067431260
   }
  },
  "skipped": {
