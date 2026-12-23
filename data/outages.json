@@ -1,5 +1,5 @@
 {
- "checked": 1798035626667,
+ "checked": 1798036239154,
  "outages": [
   {
    "key": "gapower:33.8830,-83.3999",
@@ -12,7 +12,35 @@
    "customers": 4,
    "start": 1798035626667,
    "cause": null,
-   "last_seen": 1798035626667,
+   "last_seen": 1798036239154,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-23-0159",
+   "utility": "Rayle EMC",
+   "lat": 33.891102925370234,
+   "lon": -83.178033920705,
+   "county": "Oglethorpe",
+   "location": "Smokey Road (30630)",
+   "first_seen": 1798036239154,
+   "customers": 98,
+   "start": 1798035227000,
+   "cause": null,
+   "last_seen": 1798036239154,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609500",
+   "utility": "Jackson EMC",
+   "lat": 34.206561297848666,
+   "lon": -83.4836553335653,
+   "county": "Jackson",
+   "location": "Wilson Garage Road (30529)",
+   "first_seen": 1798035021749,
+   "customers": 1,
+   "start": 1798034323000,
+   "cause": null,
+   "last_seen": 1798036239154,
    "cleared": null
   },
   {
@@ -27,21 +55,7 @@
    "start": 1798035227000,
    "cause": null,
    "last_seen": 1798035626667,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609500",
-   "utility": "Jackson EMC",
-   "lat": 34.206561297848666,
-   "lon": -83.4836553335653,
-   "county": "Jackson",
-   "location": "Wilson Garage Road (30529)",
-   "first_seen": 1798035021749,
-   "customers": 1,
-   "start": 1798034323000,
-   "cause": null,
-   "last_seen": 1798035626667,
-   "cleared": null
+   "cleared": 1798036239154
   },
   {
    "key": "walton:C1212019",
@@ -609,21 +623,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798035626667,
+   "last_ok": 1798036239154,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798035626667,
+   "last_ok": 1798036239154,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798035626667,
+   "last_ok": 1798036239154,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -631,7 +645,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1798035626667
+   "last_ok": 1798036239154
   }
  },
  "skipped": {
@@ -655,6 +669,7 @@
   "walton:D1212004": 1798034433091,
   "walton:C1212001": 1798034433091,
   "walton:D1212028": 1798035626667,
-  "gapower:34.2627,-83.5449": 1798035626667
+  "gapower:34.2627,-83.5449": 1798035626667,
+  "gapower:34.3070,-83.6260": 1798036239154
  }
 }
