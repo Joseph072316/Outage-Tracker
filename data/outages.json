@@ -1,6 +1,20 @@
 {
- "checked": 1798025425438,
+ "checked": 1798026020209,
  "outages": [
+  {
+   "key": "gapower:34.0687,-83.1672",
+   "utility": "Georgia Power",
+   "lat": 34.06871,
+   "lon": -83.16717,
+   "county": "Madison",
+   "location": "GA 172 (30629)",
+   "first_seen": 1798026020209,
+   "customers": 15,
+   "start": 1798026020209,
+   "cause": null,
+   "last_seen": 1798026020209,
+   "cleared": null
+  },
   {
    "key": "walton:D1211949",
    "utility": "Walton EMC",
@@ -553,29 +567,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798025425438,
+   "last_ok": 1798026020209,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798025425438,
+   "last_ok": 1798026020209,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798025425438,
+   "last_ok": 1798026020209,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1798025425438
+   "last_ok": 1798026020209
   }
  },
  "skipped": {
