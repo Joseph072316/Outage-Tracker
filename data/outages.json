@@ -1,5 +1,5 @@
 {
- "checked": 1798062136261,
+ "checked": 1798062621698,
  "outages": [
   {
    "key": "jackson:609879",
@@ -12,7 +12,7 @@
    "customers": 3,
    "start": 1798060024000,
    "cause": null,
-   "last_seen": 1798062136261,
+   "last_seen": 1798062621698,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1798059628369,
    "cause": null,
-   "last_seen": 1798062136261,
+   "last_seen": 1798062621698,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1798058422318,
    "cause": null,
-   "last_seen": 1798062136261,
+   "last_seen": 1798062621698,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1798057220823,
    "cause": null,
-   "last_seen": 1798062136261,
+   "last_seen": 1798062621698,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1798050021859,
    "cause": null,
-   "last_seen": 1798062136261,
+   "last_seen": 1798062621698,
    "cleared": null
   },
   {
@@ -464,34 +464,6 @@
    "cleared": 1797982822203
   },
   {
-   "key": "gapower:34.0757,-83.7722",
-   "utility": "Georgia Power",
-   "lat": 34.07572,
-   "lon": -83.77222,
-   "county": "Jackson",
-   "location": "near Hoschton (30548)",
-   "first_seen": 1797973819527,
-   "customers": 4,
-   "start": 1797973819527,
-   "cause": null,
-   "last_seen": 1797975632692,
-   "cleared": 1797976219377
-  },
-  {
-   "key": "gapower:33.4761,-83.2085",
-   "utility": "Georgia Power",
-   "lat": 33.4761,
-   "lon": -83.20849,
-   "county": "Greene",
-   "location": "Carnoustie Drive (30650)",
-   "first_seen": 1797973231971,
-   "customers": 5,
-   "start": 1797973231971,
-   "cause": null,
-   "last_seen": 1797975632692,
-   "cleared": 1797976219377
-  },
-  {
    "key": "jackson:609438",
    "utility": "Jackson EMC",
    "lat": 34.0392830467406,
@@ -518,20 +490,6 @@
    "cause": null,
    "last_seen": 1797978626044,
    "cleared": 1797979220753
-  },
-  {
-   "key": "gapower:33.9218,-83.4164",
-   "utility": "Georgia Power",
-   "lat": 33.9218,
-   "lon": -83.41644,
-   "county": "Clarke",
-   "location": "Township Lane near Athens (30606)",
-   "first_seen": 1797949826210,
-   "customers": 7,
-   "start": 1797949826210,
-   "cause": null,
-   "last_seen": 1797975632692,
-   "cleared": 1797976219377
   }
  ],
  "sources": {
@@ -539,21 +497,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798062136261,
+   "last_ok": 1798062621698,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798062136261,
+   "last_ok": 1798062621698,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798062136261,
+   "last_ok": 1798062621698,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -561,7 +519,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798062136261
+   "last_ok": 1798062621698
   }
  },
  "skipped": {
