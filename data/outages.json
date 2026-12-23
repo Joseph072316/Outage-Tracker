@@ -1,5 +1,5 @@
 {
- "checked": 1798065632611,
+ "checked": 1798066218367,
  "outages": [
   {
    "key": "gapower:33.9581,-83.5138",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798065632611,
    "cause": null,
-   "last_seen": 1798065632611,
+   "last_seen": 1798066218367,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 59,
    "start": 1798063790000,
    "cause": null,
-   "last_seen": 1798065632611,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1212076",
-   "utility": "Walton EMC",
-   "lat": 33.6230881149759,
-   "lon": -83.68147971079226,
-   "county": "Walton",
-   "location": "US 278;GA 12 near Social Circle (30025)",
-   "first_seen": 1798058422318,
-   "customers": 1,
-   "start": 1798058422318,
-   "cause": null,
-   "last_seen": 1798065632611,
+   "last_seen": 1798066218367,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 4,
    "start": 1798050021859,
    "cause": null,
-   "last_seen": 1798065632611,
+   "last_seen": 1798066218367,
    "cleared": null
   },
   {
@@ -98,6 +84,20 @@
    "cause": null,
    "last_seen": 1798064419517,
    "cleared": 1798065025378
+  },
+  {
+   "key": "walton:C1212076",
+   "utility": "Walton EMC",
+   "lat": 33.6230881149759,
+   "lon": -83.68147971079226,
+   "county": "Walton",
+   "location": "US 278;GA 12 near Social Circle (30025)",
+   "first_seen": 1798058422318,
+   "customers": 1,
+   "start": 1798058422318,
+   "cause": null,
+   "last_seen": 1798065632611,
+   "cleared": 1798066218367
   },
   {
    "key": "gapower:33.9434,-83.3448",
@@ -511,21 +511,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798065632611,
+   "last_ok": 1798066218367,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798065632611,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798066218367,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798065632611,
+   "last_ok": 1798066218367,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -533,7 +533,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798065632611
+   "last_ok": 1798066218367
   }
  },
  "skipped": {
@@ -562,6 +562,7 @@
   "walton:D1212074": 1798056618897,
   "walton:C1212075": 1798057220823,
   "walton:C1212078": 1798060220432,
-  "walton:C1212079": 1798060826266
+  "walton:C1212079": 1798060826266,
+  "gapower:34.2826,-83.5365": 1798066218367
  }
 }
