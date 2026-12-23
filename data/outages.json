@@ -1,5 +1,5 @@
 {
- "checked": 1798053020458,
+ "checked": 1798053618872,
  "outages": [
   {
    "key": "gapower:33.9243,-83.4065",
@@ -12,7 +12,7 @@
    "customers": 12,
    "start": 1798051820307,
    "cause": null,
-   "last_seen": 1798053020458,
+   "last_seen": 1798053618872,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798050624775,
    "cause": null,
-   "last_seen": 1798053020458,
+   "last_seen": 1798053618872,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 79,
    "start": 1798050195000,
    "cause": null,
-   "last_seen": 1798053020458,
+   "last_seen": 1798053618872,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1798050021859,
    "cause": null,
-   "last_seen": 1798053020458,
+   "last_seen": 1798053618872,
    "cleared": null
   },
   {
@@ -69,7 +69,7 @@
    "start": 1798047619890,
    "cause": null,
    "last_seen": 1798053020458,
-   "cleared": null
+   "cleared": 1798053618872
   },
   {
    "key": "walton:D1212059",
@@ -567,21 +567,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798053020458,
+   "last_ok": 1798053618872,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798053020458,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798053618872,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798053020458,
+   "last_ok": 1798053618872,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -589,7 +589,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798053020458
+   "last_ok": 1798053618872
   }
  },
  "skipped": {
@@ -614,6 +614,8 @@
   "gapower:34.2078,-83.8741": 1798048222829,
   "gapower:34.0056,-83.7131": 1798048831112,
   "walton:C1212067": 1798050021859,
-  "walton:C1212070": 1798052425945
+  "walton:C1212070": 1798052425945,
+  "gapower:33.6166,-83.5406": 1798053618872,
+  "gapower:34.1591,-83.9448": 1798053618872
  }
 }
