@@ -1,6 +1,20 @@
 {
- "checked": 1798069219987,
+ "checked": 1798069828785,
  "outages": [
+  {
+   "key": "rayle:2026-12-23-0169",
+   "utility": "Rayle EMC",
+   "lat": 33.64039996070186,
+   "lon": -83.30699778110632,
+   "county": "Greene",
+   "location": "Chappelear Road near Greshamville (30650)",
+   "first_seen": 1798069828785,
+   "customers": 1,
+   "start": 1798069020000,
+   "cause": null,
+   "last_seen": 1798069828785,
+   "cleared": null
+  },
   {
    "key": "jackson:609881",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1798066114000,
    "cause": null,
-   "last_seen": 1798069219987,
+   "last_seen": 1798069828785,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 59,
    "start": 1798063790000,
    "cause": null,
-   "last_seen": 1798069219987,
+   "last_seen": 1798069828785,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1798050021859,
    "cause": null,
-   "last_seen": 1798069219987,
+   "last_seen": 1798069828785,
    "cleared": null
   },
   {
@@ -546,20 +560,6 @@
    "cause": null,
    "last_seen": 1797991225830,
    "cleared": 1797991820176
-  },
-  {
-   "key": "jackson:609446",
-   "utility": "Jackson EMC",
-   "lat": 34.163059467421796,
-   "lon": -83.16805022475164,
-   "county": "Madison",
-   "location": "near Dalton (30633)",
-   "first_seen": 1797981036013,
-   "customers": 1,
-   "start": 1797980175277,
-   "cause": null,
-   "last_seen": 1797982222688,
-   "cleared": 1797982822203
   }
  ],
  "sources": {
@@ -567,21 +567,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798069219987,
+   "last_ok": 1798069828785,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798069219987,
+   "last_ok": 1798069828785,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798069219987,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1798069828785,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -589,7 +589,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798069219987
+   "last_ok": 1798069828785
   }
  },
  "skipped": {
