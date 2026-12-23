@@ -1,5 +1,5 @@
 {
- "checked": 1798061423885,
+ "checked": 1798062031396,
  "outages": [
   {
    "key": "jackson:609879",
@@ -12,7 +12,7 @@
    "customers": 3,
    "start": 1798060024000,
    "cause": null,
-   "last_seen": 1798061423885,
+   "last_seen": 1798062031396,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1798059628369,
    "cause": null,
-   "last_seen": 1798061423885,
+   "last_seen": 1798062031396,
    "cleared": null
   },
   {
@@ -40,7 +40,49 @@
    "customers": 1,
    "start": 1798058422318,
    "cause": null,
-   "last_seen": 1798061423885,
+   "last_seen": 1798062031396,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6530,-83.7334",
+   "utility": "Georgia Power",
+   "lat": 33.653,
+   "lon": -83.7334,
+   "county": "Walton",
+   "location": "Lakewood Drive near Social Circle (30025)",
+   "first_seen": 1798057220823,
+   "customers": 4,
+   "start": 1798057220823,
+   "cause": null,
+   "last_seen": 1798062031396,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609875",
+   "utility": "Jackson EMC",
+   "lat": 34.04601953168323,
+   "lon": -83.45728977997271,
+   "county": "Jackson",
+   "location": "Jefferson River Road (30607)",
+   "first_seen": 1798057822991,
+   "customers": 2,
+   "start": 1798057134000,
+   "cause": null,
+   "last_seen": 1798062031396,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.4382,-83.2216",
+   "utility": "Georgia Power",
+   "lat": 33.43819,
+   "lon": -83.22157,
+   "county": "Greene",
+   "location": "Callahan's Ridge Road (30650)",
+   "first_seen": 1798050021859,
+   "customers": 4,
+   "start": 1798050021859,
+   "cause": null,
+   "last_seen": 1798062031396,
    "cleared": null
   },
   {
@@ -55,49 +97,7 @@
    "start": 1798058422318,
    "cause": null,
    "last_seen": 1798061423885,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6530,-83.7334",
-   "utility": "Georgia Power",
-   "lat": 33.653,
-   "lon": -83.7334,
-   "county": "Walton",
-   "location": "Lakewood Drive near Social Circle (30025)",
-   "first_seen": 1798057220823,
-   "customers": 4,
-   "start": 1798057220823,
-   "cause": null,
-   "last_seen": 1798061423885,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609875",
-   "utility": "Jackson EMC",
-   "lat": 34.04601953168323,
-   "lon": -83.45728977997271,
-   "county": "Jackson",
-   "location": "Jefferson River Road (30607)",
-   "first_seen": 1798057822991,
-   "customers": 2,
-   "start": 1798057134000,
-   "cause": null,
-   "last_seen": 1798061423885,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.4382,-83.2216",
-   "utility": "Georgia Power",
-   "lat": 33.43819,
-   "lon": -83.22157,
-   "county": "Greene",
-   "location": "Callahan's Ridge Road (30650)",
-   "first_seen": 1798050021859,
-   "customers": 4,
-   "start": 1798050021859,
-   "cause": null,
-   "last_seen": 1798061423885,
-   "cleared": null
+   "cleared": 1798062031396
   },
   {
    "key": "jackson:609870",
@@ -553,29 +553,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798061423885,
+   "last_ok": 1798062031396,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798061423885,
+   "last_ok": 1798062031396,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798061423885,
+   "last_ok": 1798062031396,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798061423885
+   "last_ok": 1798062031396
   }
  },
  "skipped": {
