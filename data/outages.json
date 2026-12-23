@@ -1,5 +1,5 @@
 {
- "checked": 1798060826266,
+ "checked": 1798061423885,
  "outages": [
   {
    "key": "jackson:609879",
@@ -12,7 +12,7 @@
    "customers": 3,
    "start": 1798060024000,
    "cause": null,
-   "last_seen": 1798060826266,
+   "last_seen": 1798061423885,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1798059628369,
    "cause": null,
-   "last_seen": 1798060826266,
+   "last_seen": 1798061423885,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1798058422318,
    "cause": null,
-   "last_seen": 1798060826266,
+   "last_seen": 1798061423885,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 11,
    "start": 1798058422318,
    "cause": null,
-   "last_seen": 1798060826266,
+   "last_seen": 1798061423885,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1798057220823,
    "cause": null,
-   "last_seen": 1798060826266,
+   "last_seen": 1798061423885,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 2,
    "start": 1798057134000,
    "cause": null,
-   "last_seen": 1798060826266,
+   "last_seen": 1798061423885,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1798050021859,
    "cause": null,
-   "last_seen": 1798060826266,
+   "last_seen": 1798061423885,
    "cleared": null
   },
   {
@@ -492,20 +492,6 @@
    "cleared": 1797976219377
   },
   {
-   "key": "walton:D1211941",
-   "utility": "Walton EMC",
-   "lat": 33.804807721247435,
-   "lon": -83.88579369629299,
-   "county": "Walton",
-   "location": "Milton Bryan Drive (30052)",
-   "first_seen": 1797973231971,
-   "customers": 4,
-   "start": 1797973231971,
-   "cause": null,
-   "last_seen": 1797974435333,
-   "cleared": 1797975022120
-  },
-  {
    "key": "jackson:609438",
    "utility": "Jackson EMC",
    "lat": 34.0392830467406,
@@ -518,20 +504,6 @@
    "cause": "Planned",
    "last_seen": 1797978626044,
    "cleared": 1797979220753
-  },
-  {
-   "key": "jackson:609434",
-   "utility": "Jackson EMC",
-   "lat": 34.09758614470215,
-   "lon": -83.72017276475405,
-   "county": "Jackson",
-   "location": "GA 332 (30567)",
-   "first_seen": 1797967823644,
-   "customers": 2,
-   "start": 1797967407064,
-   "cause": "Planned",
-   "last_seen": 1797974435333,
-   "cleared": 1797975022120
   },
   {
    "key": "gapower:34.0627,-83.1175",
@@ -581,21 +553,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798060826266,
+   "last_ok": 1798061423885,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798060826266,
+   "last_ok": 1798061423885,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798060826266,
+   "last_ok": 1798061423885,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -603,7 +575,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798060826266
+   "last_ok": 1798061423885
   }
  },
  "skipped": {
