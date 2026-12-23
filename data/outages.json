@@ -1,6 +1,20 @@
 {
- "checked": 1798047031010,
+ "checked": 1798047619890,
  "outages": [
+  {
+   "key": "walton:C1211935",
+   "utility": "Walton EMC",
+   "lat": 33.839810996533345,
+   "lon": -83.64902871559593,
+   "county": "Walton",
+   "location": "Tommy Dillard Road near Mount Vernon",
+   "first_seen": 1798047619890,
+   "customers": 1,
+   "start": 1798047619890,
+   "cause": null,
+   "last_seen": 1798047619890,
+   "cleared": null
+  },
   {
    "key": "walton:D1212059",
    "utility": "Walton EMC",
@@ -12,7 +26,7 @@
    "customers": 80,
    "start": 1798045819241,
    "cause": null,
-   "last_seen": 1798047031010,
+   "last_seen": 1798047619890,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1798045227407,
    "cause": null,
-   "last_seen": 1798047031010,
+   "last_seen": 1798047619890,
    "cleared": null
   },
   {
@@ -595,21 +609,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798047031010,
+   "last_ok": 1798047619890,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798047031010,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1798047619890,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798047031010,
+   "last_ok": 1798047619890,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -617,7 +631,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798047031010
+   "last_ok": 1798047619890
   }
  },
  "skipped": {
@@ -637,6 +651,7 @@
   "rayle:2026-12-23-0162": 1798038619801,
   "walton:C1212047": 1798042218827,
   "gapower:33.5812,-83.9022": 1798042821702,
-  "gapower:34.2660,-83.8611": 1798044018214
+  "gapower:34.2660,-83.8611": 1798044018214,
+  "gapower:34.2565,-83.8532": 1798047619890
  }
 }
