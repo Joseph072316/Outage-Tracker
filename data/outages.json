@@ -1,5 +1,5 @@
 {
- "checked": 1798011620933,
+ "checked": 1798012232598,
  "outages": [
   {
    "key": "walton:D1211949",
@@ -12,7 +12,7 @@
    "customers": 2,
    "start": 1798008618616,
    "cause": null,
-   "last_seen": 1798011620933,
+   "last_seen": 1798012232598,
    "cleared": null
   },
   {
@@ -560,34 +560,6 @@
    "cause": null,
    "last_seen": 1797936020687,
    "cleared": 1797936633092
-  },
-  {
-   "key": "rayle:2026-12-22-0155",
-   "utility": "Rayle EMC",
-   "lat": 33.78791393611874,
-   "lon": -83.09498966149533,
-   "county": "Oglethorpe",
-   "location": "Hugh Culbreth Road (30630)",
-   "first_seen": 1797921619448,
-   "customers": 128,
-   "start": 1797921288000,
-   "cause": null,
-   "last_seen": 1797925220407,
-   "cleared": 1797925821045
-  },
-  {
-   "key": "rayle:2026-12-22-0156",
-   "utility": "Rayle EMC",
-   "lat": 33.76838787439773,
-   "lon": -83.09500537477871,
-   "county": "Oglethorpe",
-   "location": "Sims Cross Road (30667)",
-   "first_seen": 1797921619448,
-   "customers": 3,
-   "start": 1797921180000,
-   "cause": null,
-   "last_seen": 1797925220407,
-   "cleared": 1797925821045
   }
  ],
  "sources": {
@@ -595,21 +567,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798011620933,
+   "last_ok": 1798012232598,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798011620933,
+   "last_ok": 1798012232598,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798011620933,
+   "last_ok": 1798012232598,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -617,7 +589,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1797919820957,
-   "last_ok": 1798011620933
+   "last_ok": 1798012232598
   }
  },
  "skipped": {
