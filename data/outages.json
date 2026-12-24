@@ -1,18 +1,18 @@
 {
- "checked": 1798116020021,
+ "checked": 1798116621173,
  "outages": [
   {
-   "key": "jackson:609912",
+   "key": "jackson:609966",
    "utility": "Jackson EMC",
-   "lat": 34.21694669761156,
-   "lon": -83.22812056780909,
+   "lat": 34.217332968192544,
+   "lon": -83.22833616347731,
    "county": "Madison",
-   "location": "GA 174 near Shiloh (30633)",
-   "first_seen": 1798113627767,
-   "customers": 1,
-   "start": 1798112628111,
-   "cause": "Planned",
-   "last_seen": 1798116020021,
+   "location": "Shiloh Fort Lamar Road near Shiloh (30633)",
+   "first_seen": 1798116621173,
+   "customers": 39,
+   "start": 1798115803000,
+   "cause": null,
+   "last_seen": 1798116621173,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1798111440000,
    "cause": null,
-   "last_seen": 1798116020021,
+   "last_seen": 1798116621173,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1798110026748,
    "cause": null,
-   "last_seen": 1798116020021,
+   "last_seen": 1798116621173,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1798108225610,
    "cause": null,
-   "last_seen": 1798116020021,
+   "last_seen": 1798116621173,
    "cleared": null
   },
   {
@@ -68,8 +68,22 @@
    "customers": 4,
    "start": 1798092032573,
    "cause": null,
-   "last_seen": 1798116020021,
+   "last_seen": 1798116621173,
    "cleared": null
+  },
+  {
+   "key": "jackson:609912",
+   "utility": "Jackson EMC",
+   "lat": 34.21694669761156,
+   "lon": -83.22812056780909,
+   "county": "Madison",
+   "location": "GA 174 near Shiloh (30633)",
+   "first_seen": 1798113627767,
+   "customers": 1,
+   "start": 1798112628111,
+   "cause": "Planned",
+   "last_seen": 1798116020021,
+   "cleared": 1798116621173
   },
   {
    "key": "gapower:33.8765,-83.1185",
@@ -730,20 +744,6 @@
    "cleared": 1798035626667
   },
   {
-   "key": "gapower:33.5699,-83.1118",
-   "utility": "Georgia Power",
-   "lat": 33.56993,
-   "lon": -83.11175,
-   "county": "Greene",
-   "location": "Sibley School Road (30642)",
-   "first_seen": 1798028422060,
-   "customers": 4,
-   "start": 1798028422060,
-   "cause": null,
-   "last_seen": 1798029025281,
-   "cleared": 1798029620518
-  },
-  {
    "key": "gapower:34.0687,-83.1672",
    "utility": "Georgia Power",
    "lat": 34.06871,
@@ -763,21 +763,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798116020021,
+   "last_ok": 1798116621173,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798116020021,
+   "last_ok": 1798116621173,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798116020021,
+   "last_ok": 1798116621173,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -785,11 +785,10 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798116020021
+   "last_ok": 1798116621173
   }
  },
  "skipped": {
-  "gapower:33.9819,-83.8763": 1798029620518,
   "gapower:34.2608,-83.5692": 1798031429672,
   "walton:D1212004": 1798034433091,
   "walton:C1212001": 1798034433091,
