@@ -1,6 +1,20 @@
 {
- "checked": 1798073419739,
+ "checked": 1798074024597,
  "outages": [
+  {
+   "key": "rayle:2026-12-23-0169",
+   "utility": "Rayle EMC",
+   "lat": 33.64039996070186,
+   "lon": -83.30699778110632,
+   "county": "Greene",
+   "location": "Chappelear Road near Greshamville (30650)",
+   "first_seen": 1798069828785,
+   "customers": 1,
+   "start": 1798069020000,
+   "cause": null,
+   "last_seen": 1798074024597,
+   "cleared": null
+  },
   {
    "key": "gapower:33.4384,-83.2196",
    "utility": "Georgia Power",
@@ -13,21 +27,7 @@
    "start": 1798073419739,
    "cause": null,
    "last_seen": 1798073419739,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-23-0169",
-   "utility": "Rayle EMC",
-   "lat": 33.64039996070186,
-   "lon": -83.30699778110632,
-   "county": "Greene",
-   "location": "Chappelear Road near Greshamville (30650)",
-   "first_seen": 1798069828785,
-   "customers": 1,
-   "start": 1798069020000,
-   "cause": null,
-   "last_seen": 1798073419739,
-   "cleared": null
+   "cleared": 1798074024597
   },
   {
    "key": "gapower:33.4318,-83.2190",
@@ -581,29 +581,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798073419739,
+   "last_ok": 1798074024597,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798073419739,
+   "last_ok": 1798074024597,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798073419739,
+   "last_ok": 1798074024597,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798073419739
+   "last_ok": 1798074024597
   }
  },
  "skipped": {
@@ -644,6 +644,7 @@
   "walton:C1212116": 1798072222224,
   "walton:C1212119": 1798072222224,
   "walton:C1212118": 1798072222224,
-  "walton:D1212128": 1798072818620
+  "walton:D1212128": 1798072818620,
+  "walton:C1212135": 1798074024597
  }
 }
