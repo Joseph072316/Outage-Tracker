@@ -1,6 +1,20 @@
 {
- "checked": 1798147824650,
+ "checked": 1798148418347,
  "outages": [
+  {
+   "key": "jackson:610011",
+   "utility": "Jackson EMC",
+   "lat": 34.091962221495315,
+   "lon": -83.19082251720724,
+   "county": "Madison",
+   "location": "Bullock Mill Road (30629)",
+   "first_seen": 1798148418347,
+   "customers": 1,
+   "start": 1798148260502,
+   "cause": null,
+   "last_seen": 1798148418347,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9548,-83.3964",
    "utility": "Georgia Power",
@@ -734,22 +748,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798147824650,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798148418347,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798147824650,
+   "last_ok": 1798148418347,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798147824650,
+   "last_ok": 1798148418347,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -757,7 +771,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798147824650
+   "last_ok": 1798148418347
   }
  },
  "skipped": {
