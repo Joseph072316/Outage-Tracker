@@ -1,6 +1,20 @@
 {
- "checked": 1798121419560,
+ "checked": 1798122018704,
  "outages": [
+  {
+   "key": "gapower:34.1103,-83.5784",
+   "utility": "Georgia Power",
+   "lat": 34.11025,
+   "lon": -83.57844,
+   "county": "Jackson",
+   "location": "M L King Jr Drive near Jefferson (30549)",
+   "first_seen": 1798122018704,
+   "customers": 6,
+   "start": 1798122018704,
+   "cause": null,
+   "last_seen": 1798122018704,
+   "cleared": null
+  },
   {
    "key": "jackson:609968",
    "utility": "Jackson EMC",
@@ -12,7 +26,35 @@
    "customers": 1,
    "start": 1798116389538,
    "cause": "Planned",
-   "last_seen": 1798121419560,
+   "last_seen": 1798122018704,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-24-0172",
+   "utility": "Rayle EMC",
+   "lat": 34.008190577769504,
+   "lon": -83.11929135657869,
+   "county": "Oglethorpe",
+   "location": "Comer Road",
+   "first_seen": 1798112418415,
+   "customers": 1,
+   "start": 1798111440000,
+   "cause": null,
+   "last_seen": 1798122018704,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.5790,-83.1277",
+   "utility": "Georgia Power",
+   "lat": 33.57898,
+   "lon": -83.12767,
+   "county": "Greene",
+   "location": "Bowden Pond Road (30642)",
+   "first_seen": 1798110026748,
+   "customers": 4,
+   "start": 1798110026748,
+   "cause": null,
+   "last_seen": 1798122018704,
    "cleared": null
   },
   {
@@ -27,49 +69,7 @@
    "start": 1798115803000,
    "cause": null,
    "last_seen": 1798121419560,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-24-0172",
-   "utility": "Rayle EMC",
-   "lat": 34.008190577769504,
-   "lon": -83.11929135657869,
-   "county": "Oglethorpe",
-   "location": "Comer Road",
-   "first_seen": 1798112418415,
-   "customers": 1,
-   "start": 1798111440000,
-   "cause": null,
-   "last_seen": 1798121419560,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.5790,-83.1277",
-   "utility": "Georgia Power",
-   "lat": 33.57898,
-   "lon": -83.12767,
-   "county": "Greene",
-   "location": "Bowden Pond Road (30642)",
-   "first_seen": 1798110026748,
-   "customers": 4,
-   "start": 1798110026748,
-   "cause": null,
-   "last_seen": 1798121419560,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9323,-83.4149",
-   "utility": "Georgia Power",
-   "lat": 33.93229,
-   "lon": -83.41488,
-   "county": "Clarke",
-   "location": "Devonshire Drive near Athens (30606)",
-   "first_seen": 1798108225610,
-   "customers": 4,
-   "start": 1798108225610,
-   "cause": null,
-   "last_seen": 1798121419560,
-   "cleared": null
+   "cleared": 1798122018704
   },
   {
    "key": "jackson:609912",
@@ -98,6 +98,20 @@
    "cause": null,
    "last_seen": 1798113021049,
    "cleared": 1798113627767
+  },
+  {
+   "key": "gapower:33.9323,-83.4149",
+   "utility": "Georgia Power",
+   "lat": 33.93229,
+   "lon": -83.41488,
+   "county": "Clarke",
+   "location": "Devonshire Drive near Athens (30606)",
+   "first_seen": 1798108225610,
+   "customers": 4,
+   "start": 1798108225610,
+   "cause": null,
+   "last_seen": 1798121419560,
+   "cleared": 1798122018704
   },
   {
    "key": "gapower:34.0316,-83.1848",
@@ -762,22 +776,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1798121419560,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798122018704,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798121419560,
+   "last_ok": 1798122018704,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798121419560,
+   "last_ok": 1798122018704,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -785,7 +799,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798121419560
+   "last_ok": 1798122018704
   }
  },
  "skipped": {
