@@ -1,5 +1,5 @@
 {
- "checked": 1798148418347,
+ "checked": 1798149019147,
  "outages": [
   {
    "key": "jackson:610011",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1798148260502,
    "cause": null,
-   "last_seen": 1798148418347,
+   "last_seen": 1798149019147,
    "cleared": null
   },
   {
@@ -688,20 +688,6 @@
    "cleared": 1798066218367
   },
   {
-   "key": "gapower:33.9434,-83.3448",
-   "utility": "Georgia Power",
-   "lat": 33.94344,
-   "lon": -83.34485,
-   "county": "Clarke",
-   "location": "Quail Hollow near Athens (30605)",
-   "first_seen": 1798058422318,
-   "customers": 11,
-   "start": 1798058422318,
-   "cause": null,
-   "last_seen": 1798061423885,
-   "cleared": 1798062031396
-  },
-  {
    "key": "gapower:33.6530,-83.7334",
    "utility": "Georgia Power",
    "lat": 33.653,
@@ -714,20 +700,6 @@
    "cause": null,
    "last_seen": 1798062621698,
    "cleared": 1798063225114
-  },
-  {
-   "key": "jackson:609875",
-   "utility": "Jackson EMC",
-   "lat": 34.04601953168323,
-   "lon": -83.45728977997271,
-   "county": "Jackson",
-   "location": "Jefferson River Road (30607)",
-   "first_seen": 1798057822991,
-   "customers": 2,
-   "start": 1798057134000,
-   "cause": null,
-   "last_seen": 1798062031396,
-   "cleared": 1798062136261
   },
   {
    "key": "gapower:33.4382,-83.2216",
@@ -749,21 +721,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798148418347,
+   "last_ok": 1798149019147,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798148418347,
+   "last_ok": 1798149019147,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798148418347,
+   "last_ok": 1798149019147,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -771,7 +743,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798148418347
+   "last_ok": 1798149019147
   }
  },
  "skipped": {
