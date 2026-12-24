@@ -1,6 +1,20 @@
 {
- "checked": 1798134020378,
+ "checked": 1798134636562,
  "outages": [
+  {
+   "key": "gapower:34.1290,-83.2111",
+   "utility": "Georgia Power",
+   "lat": 34.129,
+   "lon": -83.21111,
+   "county": "Madison",
+   "location": "Sunset Drive near Danielsville (30633)",
+   "first_seen": 1798134636562,
+   "customers": 4,
+   "start": 1798134636562,
+   "cause": null,
+   "last_seen": 1798134636562,
+   "cleared": null
+  },
   {
    "key": "jackson:610002",
    "utility": "Jackson EMC",
@@ -12,7 +26,21 @@
    "customers": 1,
    "start": 1798132920000,
    "cause": null,
-   "last_seen": 1798134020378,
+   "last_seen": 1798134636562,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9621,-83.5240",
+   "utility": "Georgia Power",
+   "lat": 33.96207,
+   "lon": -83.52399,
+   "county": "Clarke",
+   "location": "Fowler Mill Road near Athens (30622)",
+   "first_seen": 1798131628449,
+   "customers": 4,
+   "start": 1798131628449,
+   "cause": null,
+   "last_seen": 1798134636562,
    "cleared": null
   },
   {
@@ -27,21 +55,7 @@
    "start": 1798132818967,
    "cause": null,
    "last_seen": 1798134020378,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9621,-83.5240",
-   "utility": "Georgia Power",
-   "lat": 33.96207,
-   "lon": -83.52399,
-   "county": "Clarke",
-   "location": "Fowler Mill Road near Athens (30622)",
-   "first_seen": 1798131628449,
-   "customers": 4,
-   "start": 1798131628449,
-   "cause": null,
-   "last_seen": 1798134020378,
-   "cleared": null
+   "cleared": 1798134636562
   },
   {
    "key": "gapower:33.8622,-83.3340",
@@ -700,34 +714,6 @@
    "cause": null,
    "last_seen": 1798053020458,
    "cleared": 1798053618872
-  },
-  {
-   "key": "walton:D1212059",
-   "utility": "Walton EMC",
-   "lat": 33.65894861822831,
-   "lon": -83.66250404338864,
-   "county": "Walton",
-   "location": "Knox Chapel Road (30025)",
-   "first_seen": 1798045819241,
-   "customers": 80,
-   "start": 1798045819241,
-   "cause": null,
-   "last_seen": 1798047619890,
-   "cleared": 1798048222829
-  },
-  {
-   "key": "gapower:33.5751,-83.1732",
-   "utility": "Georgia Power",
-   "lat": 33.57509,
-   "lon": -83.17323,
-   "county": "Greene",
-   "location": "Pinecrest Street near Greensboro (30642)",
-   "first_seen": 1798045227407,
-   "customers": 4,
-   "start": 1798045227407,
-   "cause": null,
-   "last_seen": 1798047619890,
-   "cleared": 1798048222829
   }
  ],
  "sources": {
@@ -735,21 +721,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798134020378,
+   "last_ok": 1798134636562,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798134020378,
+   "last_ok": 1798134636562,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798134020378,
+   "last_ok": 1798134636562,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -757,11 +743,10 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798134020378
+   "last_ok": 1798134636562
   }
  },
  "skipped": {
-  "gapower:34.2078,-83.8741": 1798048222829,
   "gapower:34.0056,-83.7131": 1798048831112,
   "walton:C1212067": 1798050021859,
   "walton:C1212070": 1798052425945,
