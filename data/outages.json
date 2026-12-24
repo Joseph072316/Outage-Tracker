@@ -1,5 +1,5 @@
 {
- "checked": 1798122628182,
+ "checked": 1798123220429,
  "outages": [
   {
    "key": "gapower:34.1103,-83.5784",
@@ -12,7 +12,7 @@
    "customers": 6,
    "start": 1798122018704,
    "cause": null,
-   "last_seen": 1798122628182,
+   "last_seen": 1798123220429,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1798116389538,
    "cause": "Planned",
-   "last_seen": 1798122628182,
+   "last_seen": 1798123220429,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1798110026748,
    "cause": null,
-   "last_seen": 1798122628182,
+   "last_seen": 1798123220429,
    "cleared": null
   },
   {
@@ -702,20 +702,6 @@
    "cleared": 1798037419682
   },
   {
-   "key": "rayle:2026-12-23-0157",
-   "utility": "Rayle EMC",
-   "lat": 33.89160537681613,
-   "lon": -83.17989998903026,
-   "county": "Oglethorpe",
-   "location": "Smokey Road (30630)",
-   "first_seen": 1798035626667,
-   "customers": 74,
-   "start": 1798035227000,
-   "cause": null,
-   "last_seen": 1798035626667,
-   "cleared": 1798036239154
-  },
-  {
    "key": "jackson:609500",
    "utility": "Jackson EMC",
    "lat": 34.206561297848666,
@@ -735,21 +721,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798122628182,
+   "last_ok": 1798123220429,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798122628182,
+   "last_ok": 1798123220429,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798122628182,
+   "last_ok": 1798123220429,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -757,11 +743,10 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798122628182
+   "last_ok": 1798123220429
   }
  },
  "skipped": {
-  "gapower:34.3070,-83.6260": 1798036239154,
   "rayle:2026-12-23-0162": 1798038619801,
   "walton:C1212047": 1798042218827,
   "gapower:33.5812,-83.9022": 1798042821702,
@@ -805,6 +790,7 @@
   "walton:C1212177": 1798102220416,
   "gapower:33.5754,-83.3637": 1798104624414,
   "gapower:33.9400,-83.7113": 1798117227288,
-  "gapower:34.3268,-83.8322": 1798122628182
+  "gapower:34.3268,-83.8322": 1798122628182,
+  "gapower:34.3214,-83.8344": 1798123220429
  }
 }
