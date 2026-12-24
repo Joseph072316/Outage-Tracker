@@ -1,5 +1,5 @@
 {
- "checked": 1798097434452,
+ "checked": 1798098019639,
  "outages": [
   {
    "key": "gapower:34.1677,-83.6291",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798096219830,
    "cause": null,
-   "last_seen": 1798097434452,
+   "last_seen": 1798098019639,
    "cleared": null
   },
   {
@@ -26,7 +26,35 @@
    "customers": 1,
    "start": 1798095646000,
    "cause": null,
-   "last_seen": 1798097434452,
+   "last_seen": 1798098019639,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-24-0170",
+   "utility": "Rayle EMC",
+   "lat": 33.76078015954529,
+   "lon": -83.10712442541744,
+   "county": "Oglethorpe",
+   "location": "Walker Gresham Road (30667)",
+   "first_seen": 1798093823299,
+   "customers": 20,
+   "start": 1798093080000,
+   "cause": null,
+   "last_seen": 1798098019639,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8902,-83.1121",
+   "utility": "Georgia Power",
+   "lat": 33.89018,
+   "lon": -83.11206,
+   "county": "Oglethorpe",
+   "location": null,
+   "first_seen": 1798092032573,
+   "customers": 4,
+   "start": 1798092032573,
+   "cause": null,
+   "last_seen": 1798098019639,
    "cleared": null
   },
   {
@@ -41,35 +69,7 @@
    "start": 1798093846000,
    "cause": null,
    "last_seen": 1798097434452,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-24-0170",
-   "utility": "Rayle EMC",
-   "lat": 33.76078015954529,
-   "lon": -83.10712442541744,
-   "county": "Oglethorpe",
-   "location": "Walker Gresham Road (30667)",
-   "first_seen": 1798093823299,
-   "customers": 20,
-   "start": 1798093080000,
-   "cause": null,
-   "last_seen": 1798097434452,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8902,-83.1121",
-   "utility": "Georgia Power",
-   "lat": 33.89018,
-   "lon": -83.11206,
-   "county": "Oglethorpe",
-   "location": null,
-   "first_seen": 1798092032573,
-   "customers": 4,
-   "start": 1798092032573,
-   "cause": null,
-   "last_seen": 1798097434452,
-   "cleared": null
+   "cleared": 1798098019639
   },
   {
    "key": "jackson:609897",
@@ -636,22 +636,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1798097434452,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798098019639,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798097434452,
+   "last_ok": 1798098019639,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798097434452,
+   "last_ok": 1798098019639,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -659,7 +659,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798097434452
+   "last_ok": 1798098019639
   }
  },
  "skipped": {
