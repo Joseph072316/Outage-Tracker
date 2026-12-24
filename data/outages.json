@@ -1,5 +1,5 @@
 {
- "checked": 1798100421367,
+ "checked": 1798101025915,
  "outages": [
   {
    "key": "gapower:34.1670,-83.6321",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798100421367,
    "cause": null,
-   "last_seen": 1798100421367,
+   "last_seen": 1798101025915,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 1,
    "start": 1798095646000,
    "cause": null,
-   "last_seen": 1798100421367,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-24-0170",
-   "utility": "Rayle EMC",
-   "lat": 33.76078015954529,
-   "lon": -83.10712442541744,
-   "county": "Oglethorpe",
-   "location": "Walker Gresham Road (30667)",
-   "first_seen": 1798093823299,
-   "customers": 20,
-   "start": 1798093080000,
-   "cause": null,
-   "last_seen": 1798100421367,
+   "last_seen": 1798101025915,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 4,
    "start": 1798092032573,
    "cause": null,
-   "last_seen": 1798100421367,
+   "last_seen": 1798101025915,
    "cleared": null
   },
   {
@@ -98,6 +84,20 @@
    "cause": null,
    "last_seen": 1798094418610,
    "cleared": 1798095019688
+  },
+  {
+   "key": "rayle:2026-12-24-0170",
+   "utility": "Rayle EMC",
+   "lat": 33.76078015954529,
+   "lon": -83.10712442541744,
+   "county": "Oglethorpe",
+   "location": "Walker Gresham Road (30667)",
+   "first_seen": 1798093823299,
+   "customers": 20,
+   "start": 1798093080000,
+   "cause": null,
+   "last_seen": 1798100421367,
+   "cleared": 1798101025915
   },
   {
    "key": "jackson:609889",
@@ -637,21 +637,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798100421367,
+   "last_ok": 1798101025915,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798100421367,
+   "last_ok": 1798101025915,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798100421367,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798101025915,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -659,7 +659,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798100421367
+   "last_ok": 1798101025915
   }
  },
  "skipped": {
