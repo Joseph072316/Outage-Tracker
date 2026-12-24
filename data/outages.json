@@ -1,20 +1,6 @@
 {
- "checked": 1798137619504,
+ "checked": 1798138222670,
  "outages": [
-  {
-   "key": "walton:C1212190",
-   "utility": "Walton EMC",
-   "lat": 33.81841171187569,
-   "lon": -83.87092445053807,
-   "county": "Walton",
-   "location": "Arbor Drive near Loganville (30052)",
-   "first_seen": 1798137619504,
-   "customers": 1,
-   "start": 1798137619504,
-   "cause": null,
-   "last_seen": 1798137619504,
-   "cleared": null
-  },
   {
    "key": "gapower:33.4637,-83.2662",
    "utility": "Georgia Power",
@@ -26,7 +12,7 @@
    "customers": 4,
    "start": 1798137024513,
    "cause": null,
-   "last_seen": 1798137619504,
+   "last_seen": 1798138222670,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 4,
    "start": 1798134636562,
    "cause": null,
-   "last_seen": 1798137619504,
+   "last_seen": 1798138222670,
    "cleared": null
   },
   {
@@ -54,8 +40,22 @@
    "customers": 4,
    "start": 1798131628449,
    "cause": null,
-   "last_seen": 1798137619504,
+   "last_seen": 1798138222670,
    "cleared": null
+  },
+  {
+   "key": "walton:C1212190",
+   "utility": "Walton EMC",
+   "lat": 33.81841171187569,
+   "lon": -83.87092445053807,
+   "county": "Walton",
+   "location": "Arbor Drive near Loganville (30052)",
+   "first_seen": 1798137619504,
+   "customers": 1,
+   "start": 1798137619504,
+   "cause": null,
+   "last_seen": 1798137619504,
+   "cleared": 1798138222670
   },
   {
    "key": "gapower:33.4124,-83.2383",
@@ -763,21 +763,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798137619504,
+   "last_ok": 1798138222670,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798137619504,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798138222670,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798137619504,
+   "last_ok": 1798138222670,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -785,7 +785,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798137619504
+   "last_ok": 1798138222670
   }
  },
  "skipped": {
