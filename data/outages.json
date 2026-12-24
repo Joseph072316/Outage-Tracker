@@ -1,6 +1,34 @@
 {
- "checked": 1798111825084,
+ "checked": 1798112418415,
  "outages": [
+  {
+   "key": "gapower:33.8765,-83.1185",
+   "utility": "Georgia Power",
+   "lat": 33.87651,
+   "lon": -83.11854,
+   "county": "Oglethorpe",
+   "location": "Athens Road near Crawford (30630)",
+   "first_seen": 1798112418415,
+   "customers": 4,
+   "start": 1798112418415,
+   "cause": null,
+   "last_seen": 1798112418415,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-24-0172",
+   "utility": "Rayle EMC",
+   "lat": 34.008190577769504,
+   "lon": -83.11929135657869,
+   "county": "Oglethorpe",
+   "location": "Comer Road",
+   "first_seen": 1798112418415,
+   "customers": 1,
+   "start": 1798111440000,
+   "cause": null,
+   "last_seen": 1798112418415,
+   "cleared": null
+  },
   {
    "key": "gapower:33.5790,-83.1277",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 4,
    "start": 1798110026748,
    "cause": null,
-   "last_seen": 1798111825084,
+   "last_seen": 1798112418415,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 4,
    "start": 1798108225610,
    "cause": null,
-   "last_seen": 1798111825084,
+   "last_seen": 1798112418415,
    "cleared": null
   },
   {
@@ -40,21 +68,7 @@
    "customers": 28,
    "start": 1798105830312,
    "cause": null,
-   "last_seen": 1798111825084,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1670,-83.6321",
-   "utility": "Georgia Power",
-   "lat": 34.16696,
-   "lon": -83.63206,
-   "county": "Jackson",
-   "location": "Valentine Industrial Parkway near Jefferson (30549)",
-   "first_seen": 1798100421367,
-   "customers": 4,
-   "start": 1798100421367,
-   "cause": null,
-   "last_seen": 1798111825084,
+   "last_seen": 1798112418415,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 4,
    "start": 1798092032573,
    "cause": null,
-   "last_seen": 1798111825084,
+   "last_seen": 1798112418415,
    "cleared": null
   },
   {
@@ -98,6 +112,20 @@
    "cause": null,
    "last_seen": 1798107621326,
    "cleared": 1798108225610
+  },
+  {
+   "key": "gapower:34.1670,-83.6321",
+   "utility": "Georgia Power",
+   "lat": 34.16696,
+   "lon": -83.63206,
+   "county": "Jackson",
+   "location": "Valentine Industrial Parkway near Jefferson (30549)",
+   "first_seen": 1798100421367,
+   "customers": 4,
+   "start": 1798100421367,
+   "cause": null,
+   "last_seen": 1798111825084,
+   "cleared": 1798112418415
   },
   {
    "key": "gapower:34.1677,-83.6291",
@@ -721,21 +749,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798111825084,
+   "last_ok": 1798112418415,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798111825084,
+   "last_ok": 1798112418415,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798111825084,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798112418415,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -743,7 +771,7 @@
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798111825084
+   "last_ok": 1798112418415
   }
  },
  "skipped": {
