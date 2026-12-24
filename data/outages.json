@@ -1,18 +1,18 @@
 {
- "checked": 1798094418610,
+ "checked": 1798095019688,
  "outages": [
   {
-   "key": "jackson:609897",
+   "key": "jackson:609898",
    "utility": "Jackson EMC",
-   "lat": 34.14285403374322,
-   "lon": -83.58600039389928,
+   "lat": 34.144645807229345,
+   "lon": -83.585389539506,
    "county": "Jackson",
    "location": "Jett Roberts Road near Jefferson (30549)",
-   "first_seen": 1798094418610,
-   "customers": 2,
+   "first_seen": 1798095019688,
+   "customers": 3,
    "start": 1798093846000,
    "cause": null,
-   "last_seen": 1798094418610,
+   "last_seen": 1798095019688,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 20,
    "start": 1798093080000,
    "cause": null,
-   "last_seen": 1798094418610,
+   "last_seen": 1798095019688,
    "cleared": null
   },
   {
@@ -40,8 +40,22 @@
    "customers": 4,
    "start": 1798092032573,
    "cause": null,
-   "last_seen": 1798094418610,
+   "last_seen": 1798095019688,
    "cleared": null
+  },
+  {
+   "key": "jackson:609897",
+   "utility": "Jackson EMC",
+   "lat": 34.14285403374322,
+   "lon": -83.58600039389928,
+   "county": "Jackson",
+   "location": "Jett Roberts Road near Jefferson (30549)",
+   "first_seen": 1798094418610,
+   "customers": 2,
+   "start": 1798093846000,
+   "cause": null,
+   "last_seen": 1798094418610,
+   "cleared": 1798095019688
   },
   {
    "key": "jackson:609889",
@@ -590,20 +604,6 @@
    "cleared": 1798014020441
   },
   {
-   "key": "walton:C1211948",
-   "utility": "Walton EMC",
-   "lat": 33.93431374240997,
-   "lon": -83.44944960651613,
-   "county": "Clarke",
-   "location": "Kings Road near Athens (30606)",
-   "first_seen": 1798008020429,
-   "customers": 1,
-   "start": 1798008020429,
-   "cause": null,
-   "last_seen": 1798008020429,
-   "cleared": 1798008618616
-  },
-  {
    "key": "jackson:609478",
    "utility": "Jackson EMC",
    "lat": 34.107843634704224,
@@ -623,21 +623,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798094418610,
+   "last_ok": 1798095019688,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798094418610,
+   "last_ok": 1798095019688,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798094418610,
+   "last_ok": 1798095019688,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -645,7 +645,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798094418610
+   "last_ok": 1798095019688
   }
  },
  "skipped": {
@@ -696,6 +696,7 @@
   "walton:C1212176": 1798084218743,
   "gapower:33.9773,-83.8951": 1798084827784,
   "gapower:33.5758,-83.3632": 1798086623558,
-  "gapower:33.5896,-83.4803": 1798092032573
+  "gapower:33.5896,-83.4803": 1798092032573,
+  "gapower:33.5786,-83.3594": 1798095019688
  }
 }
