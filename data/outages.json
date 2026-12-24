@@ -1,6 +1,34 @@
 {
- "checked": 1798126983662,
+ "checked": 1798127419643,
  "outages": [
+  {
+   "key": "gapower:33.8622,-83.3340",
+   "utility": "Georgia Power",
+   "lat": 33.86221,
+   "lon": -83.33399,
+   "county": "Oconee",
+   "location": "Barnett Shoals Road near River Farms (30677)",
+   "first_seen": 1798127419643,
+   "customers": 4,
+   "start": 1798127419643,
+   "cause": null,
+   "last_seen": 1798127419643,
+   "cleared": null
+  },
+  {
+   "key": "jackson:609993",
+   "utility": "Jackson EMC",
+   "lat": 34.151879427453814,
+   "lon": -83.14028329931566,
+   "county": "Madison",
+   "location": "Duffell Martin Road near Transco (30629)",
+   "first_seen": 1798127419643,
+   "customers": 64,
+   "start": 1798126876000,
+   "cause": null,
+   "last_seen": 1798127419643,
+   "cleared": null
+  },
   {
    "key": "gapower:34.1110,-83.5794",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 132,
    "start": 1798126234634,
    "cause": null,
-   "last_seen": 1798126983662,
+   "last_seen": 1798127419643,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 15,
    "start": 1798125322000,
    "cause": null,
-   "last_seen": 1798126983662,
+   "last_seen": 1798127419643,
    "cleared": null
   },
   {
@@ -40,7 +68,7 @@
    "customers": 6,
    "start": 1798122018704,
    "cause": null,
-   "last_seen": 1798126983662,
+   "last_seen": 1798127419643,
    "cleared": null
   },
   {
@@ -54,7 +82,7 @@
    "customers": 1,
    "start": 1798116389538,
    "cause": "Planned",
-   "last_seen": 1798126983662,
+   "last_seen": 1798127419643,
    "cleared": null
   },
   {
@@ -686,50 +714,36 @@
    "cause": null,
    "last_seen": 1798044621075,
    "cleared": 1798044805829
-  },
-  {
-   "key": "jackson:609512",
-   "utility": "Jackson EMC",
-   "lat": 34.174550173040124,
-   "lon": -83.75467705482187,
-   "county": "Jackson",
-   "location": "Price Mountain Road near Fairview",
-   "first_seen": 1798038030288,
-   "customers": 1,
-   "start": 1798037551000,
-   "cause": null,
-   "last_seen": 1798040420429,
-   "cleared": 1798041018325
   }
  ],
  "sources": {
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1798126983662,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1798127419643,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798126983662,
+   "last_ok": 1798127419643,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798126983662,
+   "last_ok": 1798127419643,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798126983662
+   "last_ok": 1798127419643
   }
  },
  "skipped": {
