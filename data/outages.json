@@ -1,5 +1,5 @@
 {
- "checked": 1798139420444,
+ "checked": 1798140019177,
  "outages": [
   {
    "key": "gapower:33.9544,-83.3963",
@@ -12,7 +12,7 @@
    "customers": 16,
    "start": 1798139420444,
    "cause": null,
-   "last_seen": 1798139420444,
+   "last_seen": 1798140019177,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1798139322558,
    "cause": null,
-   "last_seen": 1798139420444,
+   "last_seen": 1798140019177,
    "cleared": null
   },
   {
@@ -40,21 +40,7 @@
    "customers": 4,
    "start": 1798137024513,
    "cause": null,
-   "last_seen": 1798139420444,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1290,-83.2111",
-   "utility": "Georgia Power",
-   "lat": 34.129,
-   "lon": -83.21111,
-   "county": "Madison",
-   "location": "Sunset Drive near Danielsville (30633)",
-   "first_seen": 1798134636562,
-   "customers": 4,
-   "start": 1798134636562,
-   "cause": null,
-   "last_seen": 1798139420444,
+   "last_seen": 1798140019177,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 4,
    "start": 1798131628449,
    "cause": null,
-   "last_seen": 1798139420444,
+   "last_seen": 1798140019177,
    "cleared": null
   },
   {
@@ -98,6 +84,20 @@
    "cause": null,
    "last_seen": 1798137024513,
    "cleared": 1798137619504
+  },
+  {
+   "key": "gapower:34.1290,-83.2111",
+   "utility": "Georgia Power",
+   "lat": 34.129,
+   "lon": -83.21111,
+   "county": "Madison",
+   "location": "Sunset Drive near Danielsville (30633)",
+   "first_seen": 1798134636562,
+   "customers": 4,
+   "start": 1798134636562,
+   "cause": null,
+   "last_seen": 1798139420444,
+   "cleared": 1798140019177
   },
   {
    "key": "jackson:610002",
@@ -770,20 +770,6 @@
    "cause": null,
    "last_seen": 1798072222224,
    "cleared": 1798072818620
-  },
-  {
-   "key": "walton:C1211935",
-   "utility": "Walton EMC",
-   "lat": 33.839810996533345,
-   "lon": -83.64902871559593,
-   "county": "Walton",
-   "location": "Tommy Dillard Road near Mount Vernon",
-   "first_seen": 1798047619890,
-   "customers": 1,
-   "start": 1798047619890,
-   "cause": null,
-   "last_seen": 1798053020458,
-   "cleared": 1798053618872
   }
  ],
  "sources": {
@@ -791,34 +777,32 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798139420444,
+   "last_ok": 1798140019177,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798139420444,
+   "last_ok": 1798140019177,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798139420444,
+   "last_ok": 1798140019177,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798139420444
+   "last_ok": 1798140019177
   }
  },
  "skipped": {
-  "gapower:33.6166,-83.5406": 1798053618872,
-  "gapower:34.1591,-83.9448": 1798053618872,
   "walton:C1212073": 1798056026340,
   "walton:D1212074": 1798056618897,
   "walton:C1212075": 1798057220823,
