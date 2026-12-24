@@ -1,5 +1,5 @@
 {
- "checked": 1798131628449,
+ "checked": 1798132220048,
  "outages": [
   {
    "key": "gapower:33.9621,-83.5240",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798131628449,
    "cause": null,
-   "last_seen": 1798131628449,
+   "last_seen": 1798132220048,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798127419643,
    "cause": null,
-   "last_seen": 1798131628449,
+   "last_seen": 1798132220048,
    "cleared": null
   },
   {
@@ -41,7 +41,7 @@
    "start": 1798126876000,
    "cause": null,
    "last_seen": 1798131628449,
-   "cleared": null
+   "cleared": 1798132220048
   },
   {
    "key": "gapower:34.1110,-83.5794",
@@ -700,42 +700,28 @@
    "cause": null,
    "last_seen": 1798047619890,
    "cleared": 1798048222829
-  },
-  {
-   "key": "walton:D1212055",
-   "utility": "Walton EMC",
-   "lat": 33.65894861822831,
-   "lon": -83.66250404338864,
-   "county": "Walton",
-   "location": "Knox Chapel Road (30025)",
-   "first_seen": 1798045227407,
-   "customers": 258,
-   "start": 1798045227407,
-   "cause": null,
-   "last_seen": 1798045227407,
-   "cleared": 1798045819241
   }
  ],
  "sources": {
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798131628449,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798132220048,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798131628449,
+   "last_ok": 1798132220048,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798131628449,
+   "last_ok": 1798132220048,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -743,7 +729,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798131628449
+   "last_ok": 1798132220048
   }
  },
  "skipped": {
