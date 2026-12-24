@@ -1,6 +1,20 @@
 {
- "checked": 1798136419606,
+ "checked": 1798137024513,
  "outages": [
+  {
+   "key": "gapower:33.4637,-83.2662",
+   "utility": "Georgia Power",
+   "lat": 33.46369,
+   "lon": -83.26619,
+   "county": "Greene",
+   "location": "Garner's Ferry Road near Lake Oconee (30652)",
+   "first_seen": 1798137024513,
+   "customers": 4,
+   "start": 1798137024513,
+   "cause": null,
+   "last_seen": 1798137024513,
+   "cleared": null
+  },
   {
    "key": "gapower:33.4124,-83.2383",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1798135226670,
    "cause": null,
-   "last_seen": 1798136419606,
+   "last_seen": 1798137024513,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1798134636562,
    "cause": null,
-   "last_seen": 1798136419606,
+   "last_seen": 1798137024513,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1798131628449,
    "cause": null,
-   "last_seen": 1798136419606,
+   "last_seen": 1798137024513,
    "cleared": null
   },
   {
@@ -735,33 +749,32 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798136419606,
+   "last_ok": 1798137024513,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798136419606,
+   "last_ok": 1798137024513,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798136419606,
+   "last_ok": 1798137024513,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "4 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798136419606
+   "last_ok": 1798137024513
   }
  },
  "skipped": {
-  "walton:C1212067": 1798050021859,
   "walton:C1212070": 1798052425945,
   "gapower:33.6166,-83.5406": 1798053618872,
   "gapower:34.1591,-83.9448": 1798053618872,
@@ -801,6 +814,7 @@
   "gapower:34.3214,-83.8344": 1798123220429,
   "gapower:34.2119,-83.9310": 1798128029267,
   "gapower:34.3103,-83.4576": 1798131628449,
-  "gapower:34.3272,-83.7897": 1798135226670
+  "gapower:34.3272,-83.7897": 1798135226670,
+  "gapower:33.9686,-83.6137": 1798137024513
  }
 }
