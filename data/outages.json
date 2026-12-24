@@ -1,6 +1,20 @@
 {
- "checked": 1798137024513,
+ "checked": 1798137619504,
  "outages": [
+  {
+   "key": "walton:C1212190",
+   "utility": "Walton EMC",
+   "lat": 33.81841171187569,
+   "lon": -83.87092445053807,
+   "county": "Walton",
+   "location": "Arbor Drive near Loganville (30052)",
+   "first_seen": 1798137619504,
+   "customers": 1,
+   "start": 1798137619504,
+   "cause": null,
+   "last_seen": 1798137619504,
+   "cleared": null
+  },
   {
    "key": "gapower:33.4637,-83.2662",
    "utility": "Georgia Power",
@@ -12,7 +26,35 @@
    "customers": 4,
    "start": 1798137024513,
    "cause": null,
-   "last_seen": 1798137024513,
+   "last_seen": 1798137619504,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1290,-83.2111",
+   "utility": "Georgia Power",
+   "lat": 34.129,
+   "lon": -83.21111,
+   "county": "Madison",
+   "location": "Sunset Drive near Danielsville (30633)",
+   "first_seen": 1798134636562,
+   "customers": 4,
+   "start": 1798134636562,
+   "cause": null,
+   "last_seen": 1798137619504,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9621,-83.5240",
+   "utility": "Georgia Power",
+   "lat": 33.96207,
+   "lon": -83.52399,
+   "county": "Clarke",
+   "location": "Fowler Mill Road near Athens (30622)",
+   "first_seen": 1798131628449,
+   "customers": 4,
+   "start": 1798131628449,
+   "cause": null,
+   "last_seen": 1798137619504,
    "cleared": null
   },
   {
@@ -27,35 +69,7 @@
    "start": 1798135226670,
    "cause": null,
    "last_seen": 1798137024513,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1290,-83.2111",
-   "utility": "Georgia Power",
-   "lat": 34.129,
-   "lon": -83.21111,
-   "county": "Madison",
-   "location": "Sunset Drive near Danielsville (30633)",
-   "first_seen": 1798134636562,
-   "customers": 4,
-   "start": 1798134636562,
-   "cause": null,
-   "last_seen": 1798137024513,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9621,-83.5240",
-   "utility": "Georgia Power",
-   "lat": 33.96207,
-   "lon": -83.52399,
-   "county": "Clarke",
-   "location": "Fowler Mill Road near Athens (30622)",
-   "first_seen": 1798131628449,
-   "customers": 4,
-   "start": 1798131628449,
-   "cause": null,
-   "last_seen": 1798137024513,
-   "cleared": null
+   "cleared": 1798137619504
   },
   {
    "key": "jackson:610002",
@@ -749,29 +763,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798137024513,
+   "last_ok": 1798137619504,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798137024513,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798137619504,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798137024513,
+   "last_ok": 1798137619504,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798137024513
+   "last_ok": 1798137619504
   }
  },
  "skipped": {
