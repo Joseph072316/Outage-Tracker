@@ -1,6 +1,20 @@
 {
- "checked": 1798131019637,
+ "checked": 1798131628449,
  "outages": [
+  {
+   "key": "gapower:33.9621,-83.5240",
+   "utility": "Georgia Power",
+   "lat": 33.96207,
+   "lon": -83.52399,
+   "county": "Clarke",
+   "location": "Fowler Mill Road near Athens (30622)",
+   "first_seen": 1798131628449,
+   "customers": 4,
+   "start": 1798131628449,
+   "cause": null,
+   "last_seen": 1798131628449,
+   "cleared": null
+  },
   {
    "key": "gapower:33.8622,-83.3340",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1798127419643,
    "cause": null,
-   "last_seen": 1798131019637,
+   "last_seen": 1798131628449,
    "cleared": null
   },
   {
@@ -26,35 +40,7 @@
    "customers": 64,
    "start": 1798126876000,
    "cause": null,
-   "last_seen": 1798131019637,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609986",
-   "utility": "Jackson EMC",
-   "lat": 34.15177535097961,
-   "lon": -83.56685729519202,
-   "county": "Jackson",
-   "location": "GA 82 near Jefferson (30529)",
-   "first_seen": 1798125621986,
-   "customers": 15,
-   "start": 1798125322000,
-   "cause": null,
-   "last_seen": 1798131019637,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1103,-83.5784",
-   "utility": "Georgia Power",
-   "lat": 34.11025,
-   "lon": -83.57844,
-   "county": "Jackson",
-   "location": "M L King Jr Drive near Jefferson (30549)",
-   "first_seen": 1798122018704,
-   "customers": 6,
-   "start": 1798122018704,
-   "cause": null,
-   "last_seen": 1798131019637,
+   "last_seen": 1798131628449,
    "cleared": null
   },
   {
@@ -70,6 +56,34 @@
    "cause": null,
    "last_seen": 1798130418533,
    "cleared": 1798131019637
+  },
+  {
+   "key": "jackson:609986",
+   "utility": "Jackson EMC",
+   "lat": 34.15177535097961,
+   "lon": -83.56685729519202,
+   "county": "Jackson",
+   "location": "GA 82 near Jefferson (30529)",
+   "first_seen": 1798125621986,
+   "customers": 15,
+   "start": 1798125322000,
+   "cause": null,
+   "last_seen": 1798131019637,
+   "cleared": 1798131628449
+  },
+  {
+   "key": "gapower:34.1103,-83.5784",
+   "utility": "Georgia Power",
+   "lat": 34.11025,
+   "lon": -83.57844,
+   "county": "Jackson",
+   "location": "M L King Jr Drive near Jefferson (30549)",
+   "first_seen": 1798122018704,
+   "customers": 6,
+   "start": 1798122018704,
+   "cause": null,
+   "last_seen": 1798131019637,
+   "cleared": 1798131628449
   },
   {
    "key": "jackson:609968",
@@ -700,42 +714,28 @@
    "cause": null,
    "last_seen": 1798045227407,
    "cleared": 1798045819241
-  },
-  {
-   "key": "walton:C1212045",
-   "utility": "Walton EMC",
-   "lat": 33.84754828762772,
-   "lon": -83.48993346546955,
-   "county": "Oconee",
-   "location": "Elder Road near North High Shoals (30621)",
-   "first_seen": 1798038030288,
-   "customers": 1,
-   "start": 1798038030288,
-   "cause": null,
-   "last_seen": 1798044621075,
-   "cleared": 1798044805829
   }
  ],
  "sources": {
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1798131019637,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798131628449,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798131019637,
+   "last_ok": 1798131628449,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798131019637,
+   "last_ok": 1798131628449,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -743,7 +743,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798131019637
+   "last_ok": 1798131628449
   }
  },
  "skipped": {
@@ -788,6 +788,7 @@
   "gapower:33.9400,-83.7113": 1798117227288,
   "gapower:34.3268,-83.8322": 1798122628182,
   "gapower:34.3214,-83.8344": 1798123220429,
-  "gapower:34.2119,-83.9310": 1798128029267
+  "gapower:34.2119,-83.9310": 1798128029267,
+  "gapower:34.3103,-83.4576": 1798131628449
  }
 }
