@@ -1,5 +1,5 @@
 {
- "checked": 1798104624414,
+ "checked": 1798105219255,
  "outages": [
   {
    "key": "gapower:33.9517,-83.4164",
@@ -12,7 +12,7 @@
    "customers": 21,
    "start": 1798101620363,
    "cause": null,
-   "last_seen": 1798104624414,
+   "last_seen": 1798105219255,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 4,
    "start": 1798100421367,
    "cause": null,
-   "last_seen": 1798104624414,
-   "cleared": null
-  },
-  {
-   "key": "jackson:609909",
-   "utility": "Jackson EMC",
-   "lat": 34.00946488680298,
-   "lon": -83.36850928043083,
-   "county": "Clarke",
-   "location": "Featherwood Hollow near Athens (30601)",
-   "first_seen": 1798102220416,
-   "customers": 2,
-   "start": 1798095646000,
-   "cause": null,
-   "last_seen": 1798104624414,
+   "last_seen": 1798105219255,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 4,
    "start": 1798092032573,
    "cause": null,
-   "last_seen": 1798104624414,
+   "last_seen": 1798105219255,
    "cleared": null
   },
   {
@@ -70,6 +56,20 @@
    "cause": null,
    "last_seen": 1798099987374,
    "cleared": 1798100421367
+  },
+  {
+   "key": "jackson:609909",
+   "utility": "Jackson EMC",
+   "lat": 34.00946488680298,
+   "lon": -83.36850928043083,
+   "county": "Clarke",
+   "location": "Featherwood Hollow near Athens (30601)",
+   "first_seen": 1798102220416,
+   "customers": 2,
+   "start": 1798095646000,
+   "cause": null,
+   "last_seen": 1798104624414,
+   "cleared": 1798105219255
   },
   {
    "key": "jackson:609899",
@@ -664,22 +664,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798104624414,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798105219255,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798104624414,
+   "last_ok": 1798105219255,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798104624414,
+   "last_ok": 1798105219255,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -687,7 +687,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798104624414
+   "last_ok": 1798105219255
   }
  },
  "skipped": {
