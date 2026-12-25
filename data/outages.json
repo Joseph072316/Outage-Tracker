@@ -1,5 +1,5 @@
 {
- "checked": 1798186218928,
+ "checked": 1798186832659,
  "outages": [
   {
    "key": "gapower:34.0928,-83.1765",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798186218928,
    "cause": null,
-   "last_seen": 1798186218928,
+   "last_seen": 1798186832659,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1336,
    "start": 1798185018494,
    "cause": null,
-   "last_seen": 1798186218928,
+   "last_seen": 1798186832659,
    "cleared": null
   },
   {
@@ -450,20 +450,6 @@
    "cleared": 1798112418415
   },
   {
-   "key": "gapower:34.1677,-83.6291",
-   "utility": "Georgia Power",
-   "lat": 34.16771,
-   "lon": -83.62905,
-   "county": "Jackson",
-   "location": "I 85 near Jefferson",
-   "first_seen": 1798096219830,
-   "customers": 4,
-   "start": 1798096219830,
-   "cause": null,
-   "last_seen": 1798099987374,
-   "cleared": 1798100421367
-  },
-  {
    "key": "jackson:609909",
    "utility": "Jackson EMC",
    "lat": 34.00946488680298,
@@ -525,21 +511,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798186218928,
+   "last_ok": 1798186832659,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798186218928,
+   "last_ok": 1798186832659,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798186218928,
+   "last_ok": 1798186832659,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -547,7 +533,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798186218928
+   "last_ok": 1798186832659
   }
  },
  "skipped": {
