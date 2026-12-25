@@ -1,6 +1,20 @@
 {
- "checked": 1798184419040,
+ "checked": 1798185018494,
  "outages": [
+  {
+   "key": "gapower:33.6390,-83.7209",
+   "utility": "Georgia Power",
+   "lat": 33.63904,
+   "lon": -83.7209,
+   "county": "Walton",
+   "location": "Social Circle Parkway near Social Circle (30025)",
+   "first_seen": 1798185018494,
+   "customers": 1336,
+   "start": 1798185018494,
+   "cause": null,
+   "last_seen": 1798185018494,
+   "cleared": null
+  },
   {
    "key": "gapower:34.1995,-83.7190",
    "utility": "Georgia Power",
@@ -464,20 +478,6 @@
    "cleared": 1798102220416
   },
   {
-   "key": "jackson:609898",
-   "utility": "Jackson EMC",
-   "lat": 34.144645807229345,
-   "lon": -83.585389539506,
-   "county": "Jackson",
-   "location": "Jett Roberts Road near Jefferson (30549)",
-   "first_seen": 1798095019688,
-   "customers": 3,
-   "start": 1798093846000,
-   "cause": null,
-   "last_seen": 1798097434452,
-   "cleared": 1798098019639
-  },
-  {
    "key": "rayle:2026-12-24-0170",
    "utility": "Rayle EMC",
    "lat": 33.76078015954529,
@@ -511,29 +511,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798184419040,
+   "last_ok": 1798185018494,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798184419040,
+   "last_ok": 1798185018494,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798184419040,
+   "last_ok": 1798185018494,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798184419040
+   "last_ok": 1798185018494
   }
  },
  "skipped": {
