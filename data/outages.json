@@ -1,5 +1,5 @@
 {
- "checked": 1798219824474,
+ "checked": 1798220420468,
  "outages": [
   {
    "key": "gapower:33.7737,-83.1720",
@@ -12,7 +12,7 @@
    "customers": 23,
    "start": 1798219824474,
    "cause": null,
-   "last_seen": 1798219824474,
+   "last_seen": 1798220420468,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798219824474,
    "cause": null,
-   "last_seen": 1798219824474,
+   "last_seen": 1798220420468,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 604,
    "start": 1798213217968,
    "cause": null,
-   "last_seen": 1798219824474,
+   "last_seen": 1798220420468,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 57,
    "start": 1798192828523,
    "cause": null,
-   "last_seen": 1798219824474,
+   "last_seen": 1798220420468,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1798186218928,
    "cause": null,
-   "last_seen": 1798219824474,
+   "last_seen": 1798220420468,
    "cleared": null
   },
   {
@@ -504,20 +504,6 @@
    "cause": null,
    "last_seen": 1798141218775,
    "cleared": 1798141832397
-  },
-  {
-   "key": "gapower:33.8622,-83.3340",
-   "utility": "Georgia Power",
-   "lat": 33.86221,
-   "lon": -83.33399,
-   "county": "Oconee",
-   "location": "Barnett Shoals Road near River Farms (30677)",
-   "first_seen": 1798127419643,
-   "customers": 4,
-   "start": 1798127419643,
-   "cause": null,
-   "last_seen": 1798133424442,
-   "cleared": 1798134020378
   }
  ],
  "sources": {
@@ -525,21 +511,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798219824474,
+   "last_ok": 1798220420468,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798219824474,
+   "last_ok": 1798220420468,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798219824474,
+   "last_ok": 1798220420468,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -547,7 +533,7 @@
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798219824474
+   "last_ok": 1798220420468
   }
  },
  "skipped": {
