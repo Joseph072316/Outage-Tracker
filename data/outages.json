@@ -1,5 +1,5 @@
 {
- "checked": 1798222819307,
+ "checked": 1798223423456,
  "outages": [
   {
    "key": "walton:C1212223",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1798222220151,
    "cause": null,
-   "last_seen": 1798222819307,
+   "last_seen": 1798223423456,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 23,
    "start": 1798219824474,
    "cause": null,
-   "last_seen": 1798222819307,
+   "last_seen": 1798223423456,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1798219824474,
    "cause": null,
-   "last_seen": 1798222819307,
+   "last_seen": 1798223423456,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 57,
    "start": 1798192828523,
    "cause": null,
-   "last_seen": 1798222819307,
+   "last_seen": 1798223423456,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1798186218928,
    "cause": null,
-   "last_seen": 1798222819307,
+   "last_seen": 1798223423456,
    "cleared": null
   },
   {
@@ -562,20 +562,6 @@
    "cleared": 1798140019177
   },
   {
-   "key": "jackson:610002",
-   "utility": "Jackson EMC",
-   "lat": 34.1507197109226,
-   "lon": -83.13366271567077,
-   "county": "Madison",
-   "location": "Winns Lake Road near Transco (30629)",
-   "first_seen": 1798133424442,
-   "customers": 1,
-   "start": 1798132920000,
-   "cause": null,
-   "last_seen": 1798135818866,
-   "cleared": 1798136419606
-  },
-  {
    "key": "gapower:33.9621,-83.5240",
    "utility": "Georgia Power",
    "lat": 33.96207,
@@ -595,21 +581,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798222819307,
+   "last_ok": 1798223423456,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798222819307,
+   "last_ok": 1798223423456,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798222819307,
+   "last_ok": 1798223423456,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -617,7 +603,7 @@
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798222819307
+   "last_ok": 1798223423456
   }
  },
  "skipped": {
@@ -632,6 +618,7 @@
   "gapower:33.6329,-83.7407": 1798199417547,
   "gapower:33.6267,-83.7503": 1798213217968,
   "walton:C1212200": 1798222220151,
-  "gapower:33.7260,-83.5711": 1798222220151
+  "gapower:33.7260,-83.5711": 1798222220151,
+  "gapower:34.3360,-83.7931": 1798223423456
  }
 }
