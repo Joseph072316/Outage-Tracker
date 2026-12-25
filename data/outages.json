@@ -1,18 +1,46 @@
 {
- "checked": 1798200040623,
+ "checked": 1798200618588,
  "outages": [
   {
-   "key": "gapower:33.6684,-83.7440",
+   "key": "gapower:33.5711,-83.1103",
    "utility": "Georgia Power",
-   "lat": 33.66837,
-   "lon": -83.74403,
+   "lat": 33.57106,
+   "lon": -83.11029,
+   "county": "Greene",
+   "location": "Sibley School Road (30669)",
+   "first_seen": 1798200618588,
+   "customers": 4,
+   "start": 1798200618588,
+   "cause": null,
+   "last_seen": 1798200618588,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6597,-83.7178",
+   "utility": "Georgia Power",
+   "lat": 33.65966,
+   "lon": -83.71776,
+   "county": "Walton",
+   "location": "Juniper Street near Social Circle (30025)",
+   "first_seen": 1798200618588,
+   "customers": 43,
+   "start": 1798200618588,
+   "cause": null,
+   "last_seen": 1798200618588,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6692,-83.7455",
+   "utility": "Georgia Power",
+   "lat": 33.66918,
+   "lon": -83.74548,
    "county": "Walton",
    "location": "Laurel Lane near Social Circle (30025)",
-   "first_seen": 1798197019162,
-   "customers": 982,
-   "start": 1798197019162,
+   "first_seen": 1798200618588,
+   "customers": 805,
+   "start": 1798200618588,
    "cause": null,
-   "last_seen": 1798200040623,
+   "last_seen": 1798200618588,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 57,
    "start": 1798192828523,
    "cause": null,
-   "last_seen": 1798200040623,
+   "last_seen": 1798200618588,
    "cleared": null
   },
   {
@@ -40,7 +68,7 @@
    "customers": 195,
    "start": 1798189832860,
    "cause": null,
-   "last_seen": 1798200040623,
+   "last_seen": 1798200618588,
    "cleared": null
   },
   {
@@ -54,8 +82,22 @@
    "customers": 4,
    "start": 1798186218928,
    "cause": null,
-   "last_seen": 1798200040623,
+   "last_seen": 1798200618588,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.6684,-83.7440",
+   "utility": "Georgia Power",
+   "lat": 33.66837,
+   "lon": -83.74403,
+   "county": "Walton",
+   "location": "Laurel Lane near Social Circle (30025)",
+   "first_seen": 1798197019162,
+   "customers": 982,
+   "start": 1798197019162,
+   "cause": null,
+   "last_seen": 1798200040623,
+   "cleared": 1798200618588
   },
   {
    "key": "gapower:33.6895,-83.7003",
@@ -581,29 +623,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798200040623,
+   "last_ok": 1798200618588,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798200040623,
+   "last_ok": 1798200618588,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798200040623,
+   "last_ok": 1798200618588,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "6 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798200040623
+   "last_ok": 1798200618588
   }
  },
  "skipped": {
