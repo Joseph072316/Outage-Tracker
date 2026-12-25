@@ -1,5 +1,5 @@
 {
- "checked": 1798159818209,
+ "checked": 1798160244502,
  "outages": [
   {
    "key": "gapower:33.9689,-83.3841",
@@ -560,20 +560,6 @@
    "cause": null,
    "last_seen": 1798082419149,
    "cleared": 1798083033763
-  },
-  {
-   "key": "gapower:33.4388,-83.2194",
-   "utility": "Georgia Power",
-   "lat": 33.43879,
-   "lon": -83.21943,
-   "county": "Greene",
-   "location": "Callahan's Ridge Road (30650)",
-   "first_seen": 1798066835575,
-   "customers": 15,
-   "start": 1798066835575,
-   "cause": null,
-   "last_seen": 1798072818620,
-   "cleared": 1798073419739
   }
  ],
  "sources": {
@@ -581,21 +567,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798159818209,
+   "last_ok": 1798160244502,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798159818209,
+   "last_ok": 1798160244502,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798159818209,
+   "last_ok": 1798160244502,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -603,7 +589,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798159818209
+   "last_ok": 1798160244502
   }
  },
  "skipped": {
