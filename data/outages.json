@@ -1,6 +1,20 @@
 {
- "checked": 1798212624404,
+ "checked": 1798213217968,
  "outages": [
+  {
+   "key": "gapower:33.6431,-83.7223",
+   "utility": "Georgia Power",
+   "lat": 33.6431,
+   "lon": -83.72232,
+   "county": "Walton",
+   "location": "South Cherokee Road near Social Circle (30025)",
+   "first_seen": 1798213217968,
+   "customers": 604,
+   "start": 1798213217968,
+   "cause": null,
+   "last_seen": 1798213217968,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9421,-83.3028",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1798205426694,
    "cause": null,
-   "last_seen": 1798212624404,
+   "last_seen": 1798213217968,
    "cleared": null
   },
   {
@@ -26,21 +40,7 @@
    "customers": 4,
    "start": 1798200618588,
    "cause": null,
-   "last_seen": 1798212624404,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6692,-83.7455",
-   "utility": "Georgia Power",
-   "lat": 33.66918,
-   "lon": -83.74548,
-   "county": "Walton",
-   "location": "Laurel Lane near Social Circle (30025)",
-   "first_seen": 1798200618588,
-   "customers": 805,
-   "start": 1798200618588,
-   "cause": null,
-   "last_seen": 1798212624404,
+   "last_seen": 1798213217968,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 57,
    "start": 1798192828523,
    "cause": null,
-   "last_seen": 1798212624404,
+   "last_seen": 1798213217968,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1798186218928,
    "cause": null,
-   "last_seen": 1798212624404,
+   "last_seen": 1798213217968,
    "cleared": null
   },
   {
@@ -84,6 +84,20 @@
    "cause": null,
    "last_seen": 1798211418824,
    "cleared": 1798212018554
+  },
+  {
+   "key": "gapower:33.6692,-83.7455",
+   "utility": "Georgia Power",
+   "lat": 33.66918,
+   "lon": -83.74548,
+   "county": "Walton",
+   "location": "Laurel Lane near Social Circle (30025)",
+   "first_seen": 1798200618588,
+   "customers": 805,
+   "start": 1798200618588,
+   "cause": null,
+   "last_seen": 1798212624404,
+   "cleared": 1798213217968
   },
   {
    "key": "gapower:33.6597,-83.7178",
@@ -553,21 +567,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798212624404,
+   "last_ok": 1798213217968,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798212624404,
+   "last_ok": 1798213217968,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798212624404,
+   "last_ok": 1798213217968,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -575,7 +589,7 @@
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798212624404
+   "last_ok": 1798213217968
   }
  },
  "skipped": {
@@ -590,6 +604,7 @@
   "gapower:34.2066,-83.8817": 1798188618816,
   "gapower:33.6368,-83.7351": 1798189832860,
   "gapower:33.6331,-83.7404": 1798197019162,
-  "gapower:33.6329,-83.7407": 1798199417547
+  "gapower:33.6329,-83.7407": 1798199417547,
+  "gapower:33.6267,-83.7503": 1798213217968
  }
 }
