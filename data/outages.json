@@ -1,6 +1,34 @@
 {
- "checked": 1798191619225,
+ "checked": 1798192219540,
  "outages": [
+  {
+   "key": "gapower:33.6468,-83.7066",
+   "utility": "Georgia Power",
+   "lat": 33.64682,
+   "lon": -83.7066,
+   "county": "Walton",
+   "location": "near Social Circle (30025)",
+   "first_seen": 1798192219540,
+   "customers": 53,
+   "start": 1798192219540,
+   "cause": null,
+   "last_seen": 1798192219540,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6476,-83.7062",
+   "utility": "Georgia Power",
+   "lat": 33.6476,
+   "lon": -83.7062,
+   "county": "Walton",
+   "location": "Dove Place near Social Circle (30025)",
+   "first_seen": 1798192219540,
+   "customers": 4,
+   "start": 1798192219540,
+   "cause": null,
+   "last_seen": 1798192219540,
+   "cleared": null
+  },
   {
    "key": "gapower:33.6638,-83.7723",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 4,
    "start": 1798191619225,
    "cause": null,
-   "last_seen": 1798191619225,
+   "last_seen": 1798192219540,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 4,
    "start": 1798191619225,
    "cause": null,
-   "last_seen": 1798191619225,
+   "last_seen": 1798192219540,
    "cleared": null
   },
   {
@@ -40,7 +68,7 @@
    "customers": 4,
    "start": 1798191619225,
    "cause": null,
-   "last_seen": 1798191619225,
+   "last_seen": 1798192219540,
    "cleared": null
   },
   {
@@ -54,7 +82,7 @@
    "customers": 195,
    "start": 1798189832860,
    "cause": null,
-   "last_seen": 1798191619225,
+   "last_seen": 1798192219540,
    "cleared": null
   },
   {
@@ -68,7 +96,7 @@
    "customers": 4,
    "start": 1798186218928,
    "cause": null,
-   "last_seen": 1798191619225,
+   "last_seen": 1798192219540,
    "cleared": null
   },
   {
@@ -506,20 +534,6 @@
    "cleared": 1798112418415
   },
   {
-   "key": "jackson:609909",
-   "utility": "Jackson EMC",
-   "lat": 34.00946488680298,
-   "lon": -83.36850928043083,
-   "county": "Clarke",
-   "location": "Featherwood Hollow near Athens (30601)",
-   "first_seen": 1798102220416,
-   "customers": 2,
-   "start": 1798095646000,
-   "cause": null,
-   "last_seen": 1798104624414,
-   "cleared": 1798105219255
-  },
-  {
    "key": "gapower:33.8902,-83.1121",
    "utility": "Georgia Power",
    "lat": 33.89018,
@@ -539,29 +553,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798191619225,
+   "last_ok": 1798192219540,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798191619225,
+   "last_ok": 1798192219540,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798191619225,
+   "last_ok": 1798192219540,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "7 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798191619225
+   "last_ok": 1798192219540
   }
  },
  "skipped": {
