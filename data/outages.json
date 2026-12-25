@@ -1,5 +1,5 @@
 {
- "checked": 1798181418028,
+ "checked": 1798182037512,
  "outages": [
   {
    "key": "gapower:34.1995,-83.7190",
@@ -478,20 +478,6 @@
    "cleared": 1798098019639
   },
   {
-   "key": "jackson:609897",
-   "utility": "Jackson EMC",
-   "lat": 34.14285403374322,
-   "lon": -83.58600039389928,
-   "county": "Jackson",
-   "location": "Jett Roberts Road near Jefferson (30549)",
-   "first_seen": 1798094418610,
-   "customers": 2,
-   "start": 1798093846000,
-   "cause": null,
-   "last_seen": 1798094418610,
-   "cleared": 1798095019688
-  },
-  {
    "key": "rayle:2026-12-24-0170",
    "utility": "Rayle EMC",
    "lat": 33.76078015954529,
@@ -525,21 +511,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798181418028,
+   "last_ok": 1798182037512,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798181418028,
+   "last_ok": 1798182037512,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798181418028,
+   "last_ok": 1798182037512,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -547,11 +533,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798181418028
+   "last_ok": 1798182037512
   }
  },
  "skipped": {
-  "gapower:33.5786,-83.3594": 1798095019688,
   "walton:C1212177": 1798102220416,
   "gapower:33.5754,-83.3637": 1798104624414,
   "gapower:33.9400,-83.7113": 1798117227288,
