@@ -1,6 +1,20 @@
 {
- "checked": 1798227617687,
+ "checked": 1798228218976,
  "outages": [
+  {
+   "key": "gapower:33.6472,-83.7224",
+   "utility": "Georgia Power",
+   "lat": 33.64717,
+   "lon": -83.72235,
+   "county": "Walton",
+   "location": "South Cherokee Road near Social Circle (30025)",
+   "first_seen": 1798228218976,
+   "customers": 4,
+   "start": 1798228218976,
+   "cause": null,
+   "last_seen": 1798228218976,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9166,-83.3430",
    "utility": "Georgia Power",
@@ -12,7 +26,49 @@
    "customers": 4,
    "start": 1798225818669,
    "cause": null,
-   "last_seen": 1798227617687,
+   "last_seen": 1798228218976,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6599,-83.7052",
+   "utility": "Georgia Power",
+   "lat": 33.65988,
+   "lon": -83.70515,
+   "county": "Walton",
+   "location": "Fairplay Drive near Social Circle (30025)",
+   "first_seen": 1798225229301,
+   "customers": 199,
+   "start": 1798225229301,
+   "cause": null,
+   "last_seen": 1798228218976,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6469,-83.7066",
+   "utility": "Georgia Power",
+   "lat": 33.64694,
+   "lon": -83.70657,
+   "county": "Walton",
+   "location": "near Social Circle (30025)",
+   "first_seen": 1798192828523,
+   "customers": 57,
+   "start": 1798192828523,
+   "cause": null,
+   "last_seen": 1798228218976,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6463,-83.6845",
+   "utility": "Georgia Power",
+   "lat": 33.64629,
+   "lon": -83.6845,
+   "county": "Walton",
+   "location": "near Social Circle (30025)",
+   "first_seen": 1798189832860,
+   "customers": 195,
+   "start": 1798189832860,
+   "cause": null,
+   "last_seen": 1798228218976,
    "cleared": null
   },
   {
@@ -27,49 +83,7 @@
    "start": 1798225229301,
    "cause": null,
    "last_seen": 1798227617687,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6599,-83.7052",
-   "utility": "Georgia Power",
-   "lat": 33.65988,
-   "lon": -83.70515,
-   "county": "Walton",
-   "location": "Fairplay Drive near Social Circle (30025)",
-   "first_seen": 1798225229301,
-   "customers": 199,
-   "start": 1798225229301,
-   "cause": null,
-   "last_seen": 1798227617687,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6469,-83.7066",
-   "utility": "Georgia Power",
-   "lat": 33.64694,
-   "lon": -83.70657,
-   "county": "Walton",
-   "location": "near Social Circle (30025)",
-   "first_seen": 1798192828523,
-   "customers": 57,
-   "start": 1798192828523,
-   "cause": null,
-   "last_seen": 1798227617687,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6463,-83.6845",
-   "utility": "Georgia Power",
-   "lat": 33.64629,
-   "lon": -83.6845,
-   "county": "Walton",
-   "location": "near Social Circle (30025)",
-   "first_seen": 1798189832860,
-   "customers": 195,
-   "start": 1798189832860,
-   "cause": null,
-   "last_seen": 1798227617687,
-   "cleared": null
+   "cleared": 1798228218976
   },
   {
    "key": "gapower:33.6486,-83.7327",
@@ -562,20 +576,6 @@
    "cleared": 1798144223663
   },
   {
-   "key": "gapower:33.4637,-83.2662",
-   "utility": "Georgia Power",
-   "lat": 33.46369,
-   "lon": -83.26619,
-   "county": "Greene",
-   "location": "Garner's Ferry Road near Lake Oconee (30652)",
-   "first_seen": 1798137024513,
-   "customers": 4,
-   "start": 1798137024513,
-   "cause": null,
-   "last_seen": 1798140621361,
-   "cleared": 1798141218775
-  },
-  {
    "key": "gapower:33.9621,-83.5240",
    "utility": "Georgia Power",
    "lat": 33.96207,
@@ -595,21 +595,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798227617687,
+   "last_ok": 1798228218976,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798227617687,
+   "last_ok": 1798228218976,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798227617687,
+   "last_ok": 1798228218976,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -617,7 +617,7 @@
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798227617687
+   "last_ok": 1798228218976
   }
  },
  "skipped": {
