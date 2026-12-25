@@ -1,5 +1,5 @@
 {
- "checked": 1798158635763,
+ "checked": 1798159218634,
  "outages": [
   {
    "key": "gapower:33.9689,-83.3841",
@@ -574,34 +574,6 @@
    "cause": null,
    "last_seen": 1798072818620,
    "cleared": 1798073419739
-  },
-  {
-   "key": "rayle:2026-12-23-0167",
-   "utility": "Rayle EMC",
-   "lat": 33.62181049796907,
-   "lon": -83.33784314629193,
-   "county": "Greene",
-   "location": "Jack Malcolm Road near Greshamville (30642)",
-   "first_seen": 1798064419517,
-   "customers": 59,
-   "start": 1798063790000,
-   "cause": null,
-   "last_seen": 1798072222224,
-   "cleared": 1798072818620
-  },
-  {
-   "key": "gapower:33.4382,-83.2216",
-   "utility": "Georgia Power",
-   "lat": 33.43819,
-   "lon": -83.22157,
-   "county": "Greene",
-   "location": "Callahan's Ridge Road (30650)",
-   "first_seen": 1798050021859,
-   "customers": 4,
-   "start": 1798050021859,
-   "cause": null,
-   "last_seen": 1798072222224,
-   "cleared": 1798072818620
   }
  ],
  "sources": {
@@ -609,21 +581,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798158635763,
+   "last_ok": 1798159218634,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798158635763,
+   "last_ok": 1798159218634,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798158635763,
+   "last_ok": 1798159218634,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -631,11 +603,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798158635763
+   "last_ok": 1798159218634
   }
  },
  "skipped": {
-  "walton:D1212128": 1798072818620,
   "walton:C1212135": 1798074024597,
   "walton:C1212141": 1798078838813,
   "walton:C1212143": 1798080018370,
