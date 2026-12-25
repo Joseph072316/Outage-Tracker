@@ -1,18 +1,32 @@
 {
- "checked": 1798196428351,
+ "checked": 1798197019162,
  "outages": [
   {
-   "key": "gapower:33.6491,-83.7456",
+   "key": "gapower:33.6895,-83.7003",
    "utility": "Georgia Power",
-   "lat": 33.64908,
-   "lon": -83.74564,
+   "lat": 33.68949,
+   "lon": -83.70034,
    "county": "Walton",
-   "location": "Wildflower Drive near Social Circle (30025)",
-   "first_seen": 1798196428351,
-   "customers": 1947,
-   "start": 1798196428351,
+   "location": "Lipscomb Road (30025)",
+   "first_seen": 1798197019162,
+   "customers": 727,
+   "start": 1798197019162,
    "cause": null,
-   "last_seen": 1798196428351,
+   "last_seen": 1798197019162,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6684,-83.7440",
+   "utility": "Georgia Power",
+   "lat": 33.66837,
+   "lon": -83.74403,
+   "county": "Walton",
+   "location": "Laurel Lane near Social Circle (30025)",
+   "first_seen": 1798197019162,
+   "customers": 982,
+   "start": 1798197019162,
+   "cause": null,
+   "last_seen": 1798197019162,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 57,
    "start": 1798192828523,
    "cause": null,
-   "last_seen": 1798196428351,
+   "last_seen": 1798197019162,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 195,
    "start": 1798189832860,
    "cause": null,
-   "last_seen": 1798196428351,
+   "last_seen": 1798197019162,
    "cleared": null
   },
   {
@@ -54,8 +68,22 @@
    "customers": 4,
    "start": 1798186218928,
    "cause": null,
-   "last_seen": 1798196428351,
+   "last_seen": 1798197019162,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.6491,-83.7456",
+   "utility": "Georgia Power",
+   "lat": 33.64908,
+   "lon": -83.74564,
+   "county": "Walton",
+   "location": "Wildflower Drive near Social Circle (30025)",
+   "first_seen": 1798196428351,
+   "customers": 1947,
+   "start": 1798196428351,
+   "cause": null,
+   "last_seen": 1798196428351,
+   "cleared": 1798197019162
   },
   {
    "key": "gapower:33.6503,-83.7420",
@@ -581,29 +609,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798196428351,
+   "last_ok": 1798197019162,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798196428351,
+   "last_ok": 1798197019162,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798196428351,
+   "last_ok": 1798197019162,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798196428351
+   "last_ok": 1798197019162
   }
  },
  "skipped": {
@@ -619,6 +647,7 @@
   "gapower:33.9706,-83.6105": 1798161018612,
   "gapower:34.2857,-83.8274": 1798176020176,
   "gapower:34.2066,-83.8817": 1798188618816,
-  "gapower:33.6368,-83.7351": 1798189832860
+  "gapower:33.6368,-83.7351": 1798189832860,
+  "gapower:33.6331,-83.7404": 1798197019162
  }
 }
