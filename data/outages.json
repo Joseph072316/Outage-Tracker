@@ -1,5 +1,5 @@
 {
- "checked": 1798212018554,
+ "checked": 1798212624404,
  "outages": [
   {
    "key": "gapower:33.9421,-83.3028",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798205426694,
    "cause": null,
-   "last_seen": 1798212018554,
+   "last_seen": 1798212624404,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 4,
    "start": 1798200618588,
    "cause": null,
-   "last_seen": 1798212018554,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6597,-83.7178",
-   "utility": "Georgia Power",
-   "lat": 33.65966,
-   "lon": -83.71776,
-   "county": "Walton",
-   "location": "Juniper Street near Social Circle (30025)",
-   "first_seen": 1798200618588,
-   "customers": 43,
-   "start": 1798200618588,
-   "cause": null,
-   "last_seen": 1798212018554,
+   "last_seen": 1798212624404,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 805,
    "start": 1798200618588,
    "cause": null,
-   "last_seen": 1798212018554,
+   "last_seen": 1798212624404,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 57,
    "start": 1798192828523,
    "cause": null,
-   "last_seen": 1798212018554,
+   "last_seen": 1798212624404,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 4,
    "start": 1798186218928,
    "cause": null,
-   "last_seen": 1798212018554,
+   "last_seen": 1798212624404,
    "cleared": null
   },
   {
@@ -98,6 +84,20 @@
    "cause": null,
    "last_seen": 1798211418824,
    "cleared": 1798212018554
+  },
+  {
+   "key": "gapower:33.6597,-83.7178",
+   "utility": "Georgia Power",
+   "lat": 33.65966,
+   "lon": -83.71776,
+   "county": "Walton",
+   "location": "Juniper Street near Social Circle (30025)",
+   "first_seen": 1798200618588,
+   "customers": 43,
+   "start": 1798200618588,
+   "cause": null,
+   "last_seen": 1798212018554,
+   "cleared": 1798212624404
   },
   {
    "key": "gapower:33.6684,-83.7440",
@@ -553,29 +553,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798212018554,
+   "last_ok": 1798212624404,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798212018554,
+   "last_ok": 1798212624404,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798212018554,
+   "last_ok": 1798212624404,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798212018554
+   "last_ok": 1798212624404
   }
  },
  "skipped": {
