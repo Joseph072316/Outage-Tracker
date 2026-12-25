@@ -1,5 +1,5 @@
 {
- "checked": 1798210217922,
+ "checked": 1798210659899,
  "outages": [
   {
    "key": "gapower:33.9430,-83.3113",
@@ -12,7 +12,7 @@
    "customers": 8,
    "start": 1798205426694,
    "cause": null,
-   "last_seen": 1798210217922,
+   "last_seen": 1798210659899,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798205426694,
    "cause": null,
-   "last_seen": 1798210217922,
+   "last_seen": 1798210659899,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1798200618588,
    "cause": null,
-   "last_seen": 1798210217922,
+   "last_seen": 1798210659899,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 43,
    "start": 1798200618588,
    "cause": null,
-   "last_seen": 1798210217922,
+   "last_seen": 1798210659899,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 805,
    "start": 1798200618588,
    "cause": null,
-   "last_seen": 1798210217922,
+   "last_seen": 1798210659899,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 57,
    "start": 1798192828523,
    "cause": null,
-   "last_seen": 1798210217922,
+   "last_seen": 1798210659899,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1798186218928,
    "cause": null,
-   "last_seen": 1798210217922,
+   "last_seen": 1798210659899,
    "cleared": null
   },
   {
@@ -546,20 +546,6 @@
    "cause": "Planned",
    "last_seen": 1798129822916,
    "cleared": 1798130418533
-  },
-  {
-   "key": "gapower:33.5790,-83.1277",
-   "utility": "Georgia Power",
-   "lat": 33.57898,
-   "lon": -83.12767,
-   "county": "Greene",
-   "location": "Bowden Pond Road (30642)",
-   "first_seen": 1798110026748,
-   "customers": 4,
-   "start": 1798110026748,
-   "cause": null,
-   "last_seen": 1798123220429,
-   "cleared": 1798123831520
   }
  ],
  "sources": {
@@ -567,21 +553,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798210217922,
+   "last_ok": 1798210659899,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798210217922,
+   "last_ok": 1798210659899,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798210217922,
+   "last_ok": 1798210659899,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -589,7 +575,7 @@
    "state": "ok",
    "message": "7 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798210217922
+   "last_ok": 1798210659899
   }
  },
  "skipped": {
