@@ -1,6 +1,20 @@
 {
- "checked": 1798225229301,
+ "checked": 1798225818669,
  "outages": [
+  {
+   "key": "gapower:33.9166,-83.3430",
+   "utility": "Georgia Power",
+   "lat": 33.91657,
+   "lon": -83.34297,
+   "county": "Clarke",
+   "location": "Rumson Road near Athens (30605)",
+   "first_seen": 1798225818669,
+   "customers": 4,
+   "start": 1798225818669,
+   "cause": null,
+   "last_seen": 1798225818669,
+   "cleared": null
+  },
   {
    "key": "gapower:33.6518,-83.7251",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1798225229301,
    "cause": null,
-   "last_seen": 1798225229301,
+   "last_seen": 1798225818669,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 199,
    "start": 1798225229301,
    "cause": null,
-   "last_seen": 1798225229301,
+   "last_seen": 1798225818669,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1798222220151,
    "cause": null,
-   "last_seen": 1798225229301,
+   "last_seen": 1798225818669,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 57,
    "start": 1798192828523,
    "cause": null,
-   "last_seen": 1798225229301,
+   "last_seen": 1798225818669,
    "cleared": null
   },
   {
@@ -68,21 +82,7 @@
    "customers": 195,
    "start": 1798189832860,
    "cause": null,
-   "last_seen": 1798225229301,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0928,-83.1765",
-   "utility": "Georgia Power",
-   "lat": 34.09279,
-   "lon": -83.17651,
-   "county": "Madison",
-   "location": "Esco Road (30629)",
-   "first_seen": 1798186218928,
-   "customers": 4,
-   "start": 1798186218928,
-   "cause": null,
-   "last_seen": 1798225229301,
+   "last_seen": 1798225818669,
    "cleared": null
   },
   {
@@ -436,6 +436,20 @@
    "cleared": 1798192828523
   },
   {
+   "key": "gapower:34.0928,-83.1765",
+   "utility": "Georgia Power",
+   "lat": 34.09279,
+   "lon": -83.17651,
+   "county": "Madison",
+   "location": "Esco Road (30629)",
+   "first_seen": 1798186218928,
+   "customers": 4,
+   "start": 1798186218928,
+   "cause": null,
+   "last_seen": 1798225229301,
+   "cleared": 1798225818669
+  },
+  {
    "key": "gapower:33.6390,-83.7209",
    "utility": "Georgia Power",
    "lat": 33.63904,
@@ -595,21 +609,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798225229301,
+   "last_ok": 1798225818669,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798225229301,
+   "last_ok": 1798225818669,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798225229301,
+   "last_ok": 1798225818669,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -617,7 +631,7 @@
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798225229301
+   "last_ok": 1798225818669
   }
  },
  "skipped": {
@@ -634,6 +648,7 @@
   "gapower:33.7260,-83.5711": 1798222220151,
   "gapower:34.3360,-83.7931": 1798223423456,
   "gapower:34.3334,-83.8003": 1798224021181,
-  "gapower:33.6304,-83.7401": 1798224618991
+  "gapower:33.6304,-83.7401": 1798224618991,
+  "gapower:34.3340,-83.7985": 1798225818669
  }
 }
