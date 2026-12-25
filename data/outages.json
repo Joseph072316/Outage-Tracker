@@ -1,18 +1,18 @@
 {
- "checked": 1798231819936,
+ "checked": 1798232428023,
  "outages": [
   {
-   "key": "gapower:33.6495,-83.7126",
-   "utility": "Georgia Power",
-   "lat": 33.64955,
-   "lon": -83.71258,
-   "county": "Walton",
-   "location": "Orwell Drive near Social Circle (30025)",
-   "first_seen": 1798231219920,
-   "customers": 4,
-   "start": 1798231219920,
+   "key": "walton:C1212225",
+   "utility": "Walton EMC",
+   "lat": 33.84155007087941,
+   "lon": -83.32868166247474,
+   "county": "Oconee",
+   "location": "Pioneer Circle near Pioneer Woods (30605)",
+   "first_seen": 1798232428023,
+   "customers": 1,
+   "start": 1798232428023,
    "cause": null,
-   "last_seen": 1798231819936,
+   "last_seen": 1798232428023,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798228218976,
    "cause": null,
-   "last_seen": 1798231819936,
+   "last_seen": 1798232428023,
    "cleared": null
   },
   {
@@ -40,8 +40,22 @@
    "customers": 57,
    "start": 1798192828523,
    "cause": null,
-   "last_seen": 1798231819936,
+   "last_seen": 1798232428023,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.6495,-83.7126",
+   "utility": "Georgia Power",
+   "lat": 33.64955,
+   "lon": -83.71258,
+   "county": "Walton",
+   "location": "Orwell Drive near Social Circle (30025)",
+   "first_seen": 1798231219920,
+   "customers": 4,
+   "start": 1798231219920,
+   "cause": null,
+   "last_seen": 1798231819936,
+   "cleared": 1798232428023
   },
   {
    "key": "gapower:33.9166,-83.3430",
@@ -581,29 +595,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798231819936,
+   "last_ok": 1798232428023,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798231819936,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798232428023,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798231819936,
+   "last_ok": 1798232428023,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798231819936
+   "last_ok": 1798232428023
   }
  },
  "skipped": {
@@ -621,6 +635,7 @@
   "gapower:34.3334,-83.8003": 1798224021181,
   "gapower:33.6304,-83.7401": 1798224618991,
   "gapower:34.3340,-83.7985": 1798225818669,
-  "gapower:33.8791,-83.9164": 1798231219920
+  "gapower:33.8791,-83.9164": 1798231219920,
+  "gapower:34.3348,-83.7976": 1798232428023
  }
 }
