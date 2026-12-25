@@ -1,6 +1,48 @@
 {
- "checked": 1798191037167,
+ "checked": 1798191619225,
  "outages": [
+  {
+   "key": "gapower:33.6638,-83.7723",
+   "utility": "Georgia Power",
+   "lat": 33.66385,
+   "lon": -83.77226,
+   "county": "Walton",
+   "location": "County Line Road (30025)",
+   "first_seen": 1798191619225,
+   "customers": 4,
+   "start": 1798191619225,
+   "cause": null,
+   "last_seen": 1798191619225,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6774,-83.7075",
+   "utility": "Georgia Power",
+   "lat": 33.67739,
+   "lon": -83.70748,
+   "county": "Walton",
+   "location": "North Cherokee Road near Social Circle (30025)",
+   "first_seen": 1798191619225,
+   "customers": 4,
+   "start": 1798191619225,
+   "cause": null,
+   "last_seen": 1798191619225,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6289,-83.7045",
+   "utility": "Georgia Power",
+   "lat": 33.62888,
+   "lon": -83.70454,
+   "county": "Walton",
+   "location": "Cannon Drive near Social Circle (30025)",
+   "first_seen": 1798191619225,
+   "customers": 4,
+   "start": 1798191619225,
+   "cause": null,
+   "last_seen": 1798191619225,
+   "cleared": null
+  },
   {
    "key": "gapower:33.6463,-83.6845",
    "utility": "Georgia Power",
@@ -12,7 +54,7 @@
    "customers": 195,
    "start": 1798189832860,
    "cause": null,
-   "last_seen": 1798191037167,
+   "last_seen": 1798191619225,
    "cleared": null
   },
   {
@@ -26,7 +68,7 @@
    "customers": 4,
    "start": 1798186218928,
    "cause": null,
-   "last_seen": 1798191037167,
+   "last_seen": 1798191619225,
    "cleared": null
   },
   {
@@ -497,29 +539,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798191037167,
+   "last_ok": 1798191619225,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798191037167,
+   "last_ok": 1798191619225,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798191037167,
+   "last_ok": 1798191619225,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798191037167
+   "last_ok": 1798191619225
   }
  },
  "skipped": {
