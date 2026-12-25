@@ -1,6 +1,90 @@
 {
- "checked": 1798221016864,
+ "checked": 1798221627291,
  "outages": [
+  {
+   "key": "gapower:33.8802,-83.2745",
+   "utility": "Georgia Power",
+   "lat": 33.88025,
+   "lon": -83.27454,
+   "county": "Clarke",
+   "location": "Morton Farm Lane near Athens (30605)",
+   "first_seen": 1798221627291,
+   "customers": 4,
+   "start": 1798221627291,
+   "cause": null,
+   "last_seen": 1798221627291,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6491,-83.7065",
+   "utility": "Georgia Power",
+   "lat": 33.64915,
+   "lon": -83.70647,
+   "county": "Walton",
+   "location": "Dove Place near Social Circle (30025)",
+   "first_seen": 1798221627291,
+   "customers": 4,
+   "start": 1798221627291,
+   "cause": null,
+   "last_seen": 1798221627291,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6485,-83.7198",
+   "utility": "Georgia Power",
+   "lat": 33.64853,
+   "lon": -83.7198,
+   "county": "Walton",
+   "location": "Spring Street near Social Circle (30025)",
+   "first_seen": 1798221627291,
+   "customers": 4,
+   "start": 1798221627291,
+   "cause": null,
+   "last_seen": 1798221627291,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6517,-83.7238",
+   "utility": "Georgia Power",
+   "lat": 33.65174,
+   "lon": -83.72383,
+   "county": "Walton",
+   "location": "Joseph Lane near Social Circle (30025)",
+   "first_seen": 1798221627291,
+   "customers": 4,
+   "start": 1798221627291,
+   "cause": null,
+   "last_seen": 1798221627291,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6518,-83.7259",
+   "utility": "Georgia Power",
+   "lat": 33.65178,
+   "lon": -83.72591,
+   "county": "Walton",
+   "location": "Hickory Drive near Social Circle (30025)",
+   "first_seen": 1798221627291,
+   "customers": 4,
+   "start": 1798221627291,
+   "cause": null,
+   "last_seen": 1798221627291,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6534,-83.7226",
+   "utility": "Georgia Power",
+   "lat": 33.65336,
+   "lon": -83.72262,
+   "county": "Walton",
+   "location": "Hickory Drive near Social Circle (30025)",
+   "first_seen": 1798221627291,
+   "customers": 4,
+   "start": 1798221627291,
+   "cause": null,
+   "last_seen": 1798221627291,
+   "cleared": null
+  },
   {
    "key": "gapower:33.7737,-83.1720",
    "utility": "Georgia Power",
@@ -12,7 +96,7 @@
    "customers": 23,
    "start": 1798219824474,
    "cause": null,
-   "last_seen": 1798221016864,
+   "last_seen": 1798221627291,
    "cleared": null
   },
   {
@@ -26,7 +110,7 @@
    "customers": 4,
    "start": 1798219824474,
    "cause": null,
-   "last_seen": 1798221016864,
+   "last_seen": 1798221627291,
    "cleared": null
   },
   {
@@ -40,7 +124,7 @@
    "customers": 57,
    "start": 1798192828523,
    "cause": null,
-   "last_seen": 1798221016864,
+   "last_seen": 1798221627291,
    "cleared": null
   },
   {
@@ -54,7 +138,7 @@
    "customers": 4,
    "start": 1798186218928,
    "cause": null,
-   "last_seen": 1798221016864,
+   "last_seen": 1798221627291,
    "cleared": null
   },
   {
@@ -478,20 +562,6 @@
    "cleared": 1798136419606
   },
   {
-   "key": "gapower:34.1134,-83.5805",
-   "utility": "Georgia Power",
-   "lat": 34.11344,
-   "lon": -83.58054,
-   "county": "Jackson",
-   "location": "Cobb Street near Jefferson (30549)",
-   "first_seen": 1798132818967,
-   "customers": 9,
-   "start": 1798132818967,
-   "cause": null,
-   "last_seen": 1798134020378,
-   "cleared": 1798134636562
-  },
-  {
    "key": "gapower:33.9621,-83.5240",
    "utility": "Georgia Power",
    "lat": 33.96207,
@@ -511,33 +581,32 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798221016864,
+   "last_ok": 1798221627291,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798221016864,
+   "last_ok": 1798221627291,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798221016864,
+   "last_ok": 1798221627291,
    "last_error": 1797313821448
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "10 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798221016864
+   "last_ok": 1798221627291
   }
  },
  "skipped": {
-  "gapower:34.3272,-83.7897": 1798135226670,
   "gapower:33.9686,-83.6137": 1798137024513,
   "gapower:34.0117,-83.8281": 1798139420444,
   "gapower:33.5090,-83.6932": 1798146618473,
