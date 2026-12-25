@@ -1,5 +1,5 @@
 {
- "checked": 1798169422265,
+ "checked": 1798170035107,
  "outages": [
   {
    "key": "gapower:34.1995,-83.7190",
@@ -12,7 +12,7 @@
    "customers": 8,
    "start": 1798161618961,
    "cause": null,
-   "last_seen": 1798169422265,
+   "last_seen": 1798170035107,
    "cleared": null
   },
   {
@@ -546,20 +546,6 @@
    "cause": null,
    "last_seen": 1798087821342,
    "cleared": 1798088425940
-  },
-  {
-   "key": "rayle:2026-12-23-0169",
-   "utility": "Rayle EMC",
-   "lat": 33.64039996070186,
-   "lon": -83.30699778110632,
-   "county": "Greene",
-   "location": "Chappelear Road near Greshamville (30650)",
-   "first_seen": 1798069828785,
-   "customers": 1,
-   "start": 1798069020000,
-   "cause": null,
-   "last_seen": 1798082419149,
-   "cleared": 1798083033763
   }
  ],
  "sources": {
@@ -567,21 +553,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798169422265,
+   "last_ok": 1798170035107,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798169422265,
+   "last_ok": 1798170035107,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798169422265,
+   "last_ok": 1798170035107,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -589,12 +575,10 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798169422265
+   "last_ok": 1798170035107
   }
  },
  "skipped": {
-  "walton:G1212154": 1798083033763,
-  "walton:D1212157": 1798083619195,
   "walton:C1212176": 1798084218743,
   "gapower:33.9773,-83.8951": 1798084827784,
   "gapower:33.5758,-83.3632": 1798086623558,
