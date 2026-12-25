@@ -1,5 +1,5 @@
 {
- "checked": 1798174218100,
+ "checked": 1798174838290,
  "outages": [
   {
    "key": "gapower:34.1995,-83.7190",
@@ -518,20 +518,6 @@
    "cause": null,
    "last_seen": 1798120827267,
    "cleared": 1798121419560
-  },
-  {
-   "key": "gapower:33.8340,-83.4922",
-   "utility": "Georgia Power",
-   "lat": 33.83397,
-   "lon": -83.49217,
-   "county": "Oconee",
-   "location": "Hardwood Court near North High Shoals (30621)",
-   "first_seen": 1798079421793,
-   "customers": 6,
-   "start": 1798079421793,
-   "cause": null,
-   "last_seen": 1798087821342,
-   "cleared": 1798088425940
   }
  ],
  "sources": {
@@ -539,21 +525,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798174218100,
+   "last_ok": 1798174838290,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798174218100,
+   "last_ok": 1798174838290,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798174218100,
+   "last_ok": 1798174838290,
    "last_error": 1797313821448
   },
   "gapower": {
@@ -561,7 +547,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798174218100
+   "last_ok": 1798174838290
   }
  },
  "skipped": {
