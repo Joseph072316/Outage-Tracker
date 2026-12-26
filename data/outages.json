@@ -1,6 +1,20 @@
 {
- "checked": 1798290026855,
+ "checked": 1798290500834,
  "outages": [
+  {
+   "key": "jackson:610026",
+   "utility": "Jackson EMC",
+   "lat": 34.1463111559808,
+   "lon": -83.65968919666585,
+   "county": "Jackson",
+   "location": "South Holland Drive near Jefferson (30567)",
+   "first_seen": 1798290500834,
+   "customers": 1,
+   "start": 1798289843000,
+   "cause": "Planned",
+   "last_seen": 1798290500834,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9628,-83.2757",
    "utility": "Georgia Power",
@@ -454,22 +468,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798290026855,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798290500834,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798290026855,
+   "last_ok": 1798290500834,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798290026855,
+   "last_ok": 1798290500834,
    "last_error": 1798279821302
   },
   "gapower": {
@@ -477,7 +491,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798290026855
+   "last_ok": 1798290500834
   }
  },
  "skipped": {
