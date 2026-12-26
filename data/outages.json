@@ -1,6 +1,20 @@
 {
- "checked": 1798324224789,
+ "checked": 1798324818921,
  "outages": [
+  {
+   "key": "jackson:610033",
+   "utility": "Jackson EMC",
+   "lat": 34.15844342022487,
+   "lon": -83.35810678943928,
+   "county": "Madison",
+   "location": "Neese Commerce Road near Minish (30647)",
+   "first_seen": 1798324818921,
+   "customers": 1,
+   "start": 1798324318237,
+   "cause": null,
+   "last_seen": 1798324818921,
+   "cleared": null
+  },
   {
    "key": "gapower:33.8222,-83.4989",
    "utility": "Georgia Power",
@@ -300,22 +314,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798324224789,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798324818921,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798324224789,
+   "last_ok": 1798324818921,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798324224789,
+   "last_ok": 1798324818921,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -323,7 +337,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798324224789
+   "last_ok": 1798324818921
   }
  },
  "skipped": {
