@@ -1,5 +1,5 @@
 {
- "checked": 1798305618184,
+ "checked": 1798306234258,
  "outages": [
   {
    "key": "gapower:33.8611,-83.4066",
@@ -12,7 +12,21 @@
    "customers": 4,
    "start": 1798305618184,
    "cause": null,
-   "last_seen": 1798305618184,
+   "last_seen": 1798306234258,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610029",
+   "utility": "Jackson EMC",
+   "lat": 34.10196748726559,
+   "lon": -83.67820347467413,
+   "county": "Jackson",
+   "location": "Shamus Way",
+   "first_seen": 1798302625767,
+   "customers": 1,
+   "start": 1798301752071,
+   "cause": null,
+   "last_seen": 1798306234258,
    "cleared": null
   },
   {
@@ -27,21 +41,7 @@
    "start": 1798302625767,
    "cause": null,
    "last_seen": 1798305618184,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610029",
-   "utility": "Jackson EMC",
-   "lat": 34.10196748726559,
-   "lon": -83.67820347467413,
-   "county": "Jackson",
-   "location": "Shamus Way",
-   "first_seen": 1798302625767,
-   "customers": 1,
-   "start": 1798301752071,
-   "cause": null,
-   "last_seen": 1798305618184,
-   "cleared": null
+   "cleared": 1798306234258
   },
   {
    "key": "gapower:33.9789,-83.3767",
@@ -525,29 +525,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798305618184,
+   "last_ok": 1798306234258,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798305618184,
+   "last_ok": 1798306234258,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798305618184,
+   "last_ok": 1798306234258,
    "last_error": 1798279821302
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798305618184
+   "last_ok": 1798306234258
   }
  },
  "skipped": {
