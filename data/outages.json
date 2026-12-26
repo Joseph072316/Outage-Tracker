@@ -1,6 +1,20 @@
 {
- "checked": 1798305019189,
+ "checked": 1798305618184,
  "outages": [
+  {
+   "key": "gapower:33.8611,-83.4066",
+   "utility": "Georgia Power",
+   "lat": 33.86106,
+   "lon": -83.40661,
+   "county": "Oconee",
+   "location": "Barnett Shoals Road near Watkinsville (30677)",
+   "first_seen": 1798305618184,
+   "customers": 4,
+   "start": 1798305618184,
+   "cause": null,
+   "last_seen": 1798305618184,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9199,-83.3601",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 57,
    "start": 1798302625767,
    "cause": null,
-   "last_seen": 1798305019189,
+   "last_seen": 1798305618184,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1798301752071,
    "cause": null,
-   "last_seen": 1798305019189,
+   "last_seen": 1798305618184,
    "cleared": null
   },
   {
@@ -511,29 +525,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798305019189,
+   "last_ok": 1798305618184,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798305019189,
+   "last_ok": 1798305618184,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798305019189,
+   "last_ok": 1798305618184,
    "last_error": 1798279821302
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798305019189
+   "last_ok": 1798305618184
   }
  },
  "skipped": {
