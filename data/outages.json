@@ -1,5 +1,5 @@
 {
- "checked": 1798317023264,
+ "checked": 1798317620065,
  "outages": [
   {
    "key": "gapower:33.8166,-83.4567",
@@ -322,20 +322,6 @@
    "cause": null,
    "last_seen": 1798234232975,
    "cleared": 1798234835914
-  },
-  {
-   "key": "gapower:33.6463,-83.6845",
-   "utility": "Georgia Power",
-   "lat": 33.64629,
-   "lon": -83.6845,
-   "county": "Walton",
-   "location": "near Social Circle (30025)",
-   "first_seen": 1798189832860,
-   "customers": 195,
-   "start": 1798189832860,
-   "cause": null,
-   "last_seen": 1798230622048,
-   "cleared": 1798231219920
   }
  ],
  "sources": {
@@ -343,21 +329,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798317023264,
+   "last_ok": 1798317620065,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798317023264,
+   "last_ok": 1798317620065,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798317023264,
+   "last_ok": 1798317620065,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -365,11 +351,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798317023264
+   "last_ok": 1798317620065
   }
  },
  "skipped": {
-  "gapower:33.8791,-83.9164": 1798231219920,
   "gapower:34.3348,-83.7976": 1798232428023,
   "rayle:2026-12-25-0178": 1798237220006,
   "gapower:33.6157,-83.7621": 1798238421363,
