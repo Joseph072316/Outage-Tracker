@@ -1,20 +1,6 @@
 {
- "checked": 1798258219268,
+ "checked": 1798258819639,
  "outages": [
-  {
-   "key": "gapower:33.8255,-83.3076",
-   "utility": "Georgia Power",
-   "lat": 33.82548,
-   "lon": -83.30756,
-   "county": "Oconee",
-   "location": "Flat Rock Loop near Pioneer Woods (30677)",
-   "first_seen": 1798239626393,
-   "customers": 4,
-   "start": 1798239626393,
-   "cause": null,
-   "last_seen": 1798258219268,
-   "cleared": null
-  },
   {
    "key": "rayle:2026-12-25-0179",
    "utility": "Rayle EMC",
@@ -42,6 +28,20 @@
    "cause": null,
    "last_seen": 1798244407264,
    "cleared": 1798245030590
+  },
+  {
+   "key": "gapower:33.8255,-83.3076",
+   "utility": "Georgia Power",
+   "lat": 33.82548,
+   "lon": -83.30756,
+   "county": "Oconee",
+   "location": "Flat Rock Loop near Pioneer Woods (30677)",
+   "first_seen": 1798239626393,
+   "customers": 4,
+   "start": 1798239626393,
+   "cause": null,
+   "last_seen": 1798258219268,
+   "cleared": 1798258819639
   },
   {
    "key": "walton:C1212229",
@@ -609,29 +609,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798258219268,
+   "last_ok": 1798258819639,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798258219268,
+   "last_ok": 1798258819639,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798258219268,
+   "last_ok": 1798258819639,
    "last_error": 1798255232952
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798258219268
+   "last_ok": 1798258819639
   }
  },
  "skipped": {
