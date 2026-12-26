@@ -1,5 +1,5 @@
 {
- "checked": 1798282828591,
+ "checked": 1798283419221,
  "outages": [
   {
    "key": "gapower:33.9628,-83.2757",
@@ -436,20 +436,6 @@
    "cleared": 1798198223447
   },
   {
-   "key": "gapower:33.6491,-83.7456",
-   "utility": "Georgia Power",
-   "lat": 33.64908,
-   "lon": -83.74564,
-   "county": "Walton",
-   "location": "Wildflower Drive near Social Circle (30025)",
-   "first_seen": 1798196428351,
-   "customers": 1947,
-   "start": 1798196428351,
-   "cause": null,
-   "last_seen": 1798196428351,
-   "cleared": 1798197019162
-  },
-  {
    "key": "gapower:33.6469,-83.7066",
    "utility": "Georgia Power",
    "lat": 33.64694,
@@ -497,21 +483,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798282828591,
+   "last_ok": 1798283419221,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798282828591,
+   "last_ok": 1798283419221,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798282828591,
+   "last_ok": 1798283419221,
    "last_error": 1798279821302
   },
   "gapower": {
@@ -519,11 +505,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798282828591
+   "last_ok": 1798283419221
   }
  },
  "skipped": {
-  "gapower:33.6331,-83.7404": 1798197019162,
   "gapower:33.6329,-83.7407": 1798199417547,
   "gapower:33.6267,-83.7503": 1798213217968,
   "walton:C1212200": 1798222220151,
