@@ -1,5 +1,5 @@
 {
- "checked": 1798306818594,
+ "checked": 1798307435673,
  "outages": [
   {
    "key": "gapower:33.8611,-83.4066",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798305618184,
    "cause": null,
-   "last_seen": 1798306818594,
+   "last_seen": 1798307435673,
    "cleared": null
   },
   {
@@ -464,20 +464,6 @@
    "cleared": 1798224618991
   },
   {
-   "key": "gapower:33.6431,-83.7223",
-   "utility": "Georgia Power",
-   "lat": 33.6431,
-   "lon": -83.72232,
-   "county": "Walton",
-   "location": "South Cherokee Road near Social Circle (30025)",
-   "first_seen": 1798213217968,
-   "customers": 604,
-   "start": 1798213217968,
-   "cause": null,
-   "last_seen": 1798220420468,
-   "cleared": 1798221016864
-  },
-  {
    "key": "gapower:33.6469,-83.7066",
    "utility": "Georgia Power",
    "lat": 33.64694,
@@ -525,21 +511,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798306818594,
+   "last_ok": 1798307435673,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798306818594,
+   "last_ok": 1798307435673,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798306818594,
+   "last_ok": 1798307435673,
    "last_error": 1798279821302
   },
   "gapower": {
@@ -547,7 +533,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798306818594
+   "last_ok": 1798307435673
   }
  },
  "skipped": {
