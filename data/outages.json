@@ -1,5 +1,5 @@
 {
- "checked": 1798279821302,
+ "checked": 1798280417579,
  "outages": [
   {
    "key": "gapower:33.9628,-83.2757",
@@ -12,7 +12,7 @@
    "customers": 5,
    "start": 1798278621755,
    "cause": null,
-   "last_seen": 1798279225941,
+   "last_seen": 1798280417579,
    "cleared": null
   },
   {
@@ -525,29 +525,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798279821302,
+   "last_ok": 1798280417579,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
-   "state": "error",
-   "message": "HTTP Error 403: Forbidden",
-   "last_ok": 1798279225941,
+   "state": "ok",
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798280417579,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
-   "state": "error",
-   "message": "<urlopen error timed out>",
-   "last_ok": 1798279225941,
+   "state": "ok",
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798280417579,
    "last_error": 1798279821302
   },
   "gapower": {
    "name": "Georgia Power",
-   "state": "error",
-   "message": "HTTP Error 403: Forbidden",
+   "state": "ok",
+   "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798279225941
+   "last_ok": 1798280417579
   }
  },
  "skipped": {
