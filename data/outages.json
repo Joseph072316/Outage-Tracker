@@ -1,5 +1,5 @@
 {
- "checked": 1798276220419,
+ "checked": 1798276821238,
  "outages": [
   {
    "key": "rayle:2026-12-25-0179",
@@ -574,20 +574,6 @@
    "cause": null,
    "last_seen": 1798225229301,
    "cleared": 1798225818669
-  },
-  {
-   "key": "gapower:33.6390,-83.7209",
-   "utility": "Georgia Power",
-   "lat": 33.63904,
-   "lon": -83.7209,
-   "county": "Walton",
-   "location": "Social Circle Parkway near Social Circle (30025)",
-   "first_seen": 1798185018494,
-   "customers": 1336,
-   "start": 1798185018494,
-   "cause": null,
-   "last_seen": 1798189225759,
-   "cleared": 1798189832860
   }
  ],
  "sources": {
@@ -595,21 +581,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798276220419,
+   "last_ok": 1798276821238,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798276220419,
+   "last_ok": 1798276821238,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798276220419,
+   "last_ok": 1798276821238,
    "last_error": 1798255232952
   },
   "gapower": {
@@ -617,11 +603,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798276220419
+   "last_ok": 1798276821238
   }
  },
  "skipped": {
-  "gapower:33.6368,-83.7351": 1798189832860,
   "gapower:33.6331,-83.7404": 1798197019162,
   "gapower:33.6329,-83.7407": 1798199417547,
   "gapower:33.6267,-83.7503": 1798213217968,
