@@ -1,6 +1,20 @@
 {
- "checked": 1798327823397,
+ "checked": 1798328418761,
  "outages": [
+  {
+   "key": "jackson:610040",
+   "utility": "Jackson EMC",
+   "lat": 34.11337725356215,
+   "lon": -83.42774419027391,
+   "county": "Jackson",
+   "location": "Sanford Drive near Nicholson (30565)",
+   "first_seen": 1798328418761,
+   "customers": 25,
+   "start": 1798327493000,
+   "cause": null,
+   "last_seen": 1798328418761,
+   "cleared": null
+  },
   {
    "key": "jackson:610034",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1798326420000,
    "cause": null,
-   "last_seen": 1798327823397,
+   "last_seen": 1798328418761,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1798326029465,
    "cause": null,
-   "last_seen": 1798327823397,
+   "last_seen": 1798328418761,
    "cleared": null
   },
   {
@@ -314,22 +328,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798327823397,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1798328418761,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798327823397,
+   "last_ok": 1798328418761,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798327823397,
+   "last_ok": 1798328418761,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -337,12 +351,10 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798327823397
+   "last_ok": 1798328418761
   }
  },
  "skipped": {
-  "gapower:34.3125,-83.8431": 1798242018011,
-  "gapower:34.3124,-83.8439": 1798242018011,
   "gapower:34.2803,-83.8110": 1798290617934,
   "gapower:34.2799,-83.1329": 1798293017759,
   "gapower:33.8925,-83.8980": 1798293017759,
