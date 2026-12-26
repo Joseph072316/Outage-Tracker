@@ -1,5 +1,5 @@
 {
- "checked": 1798297820089,
+ "checked": 1798298419545,
  "outages": [
   {
    "key": "gapower:34.1294,-83.2117",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798293017759,
    "cause": null,
-   "last_seen": 1798297820089,
+   "last_seen": 1798298419545,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798293017759,
    "cause": null,
-   "last_seen": 1798297820089,
+   "last_seen": 1798298419545,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1798292417423,
    "cause": null,
-   "last_seen": 1798297820089,
+   "last_seen": 1798298419545,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1798292417423,
    "cause": null,
-   "last_seen": 1798297820089,
+   "last_seen": 1798298419545,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1798292417423,
    "cause": null,
-   "last_seen": 1798297820089,
+   "last_seen": 1798298419545,
    "cleared": null
   },
   {
@@ -436,20 +436,6 @@
    "cleared": 1798214429839
   },
   {
-   "key": "gapower:33.9430,-83.3113",
-   "utility": "Georgia Power",
-   "lat": 33.94295,
-   "lon": -83.31129,
-   "county": "Clarke",
-   "location": "Cherokee Road near Athens (30683)",
-   "first_seen": 1798205426694,
-   "customers": 8,
-   "start": 1798205426694,
-   "cause": null,
-   "last_seen": 1798211418824,
-   "cleared": 1798212018554
-  },
-  {
    "key": "gapower:33.5711,-83.1103",
    "utility": "Georgia Power",
    "lat": 33.57106,
@@ -539,21 +525,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798297820089,
+   "last_ok": 1798298419545,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798297820089,
+   "last_ok": 1798298419545,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798297820089,
+   "last_ok": 1798298419545,
    "last_error": 1798279821302
   },
   "gapower": {
@@ -561,7 +547,7 @@
    "state": "ok",
    "message": "5 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798297820089
+   "last_ok": 1798298419545
   }
  },
  "skipped": {
