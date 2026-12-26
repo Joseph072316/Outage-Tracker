@@ -1,5 +1,5 @@
 {
- "checked": 1798254620086,
+ "checked": 1798255232952,
  "outages": [
   {
    "key": "rayle:2026-12-25-0179",
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798239626393,
    "cause": null,
-   "last_seen": 1798254620086,
+   "last_seen": 1798255232952,
    "cleared": null
   },
   {
@@ -609,29 +609,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798254620086,
+   "last_ok": 1798255232952,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798254620086,
+   "last_ok": 1798255232952,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
-   "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "state": "error",
+   "message": "<urlopen error _ssl.c:1063: The handshake operation timed out>",
    "last_ok": 1798254620086,
-   "last_error": 1797313821448
+   "last_error": 1798255232952
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798254620086
+   "last_ok": 1798255232952
   }
  },
  "skipped": {
