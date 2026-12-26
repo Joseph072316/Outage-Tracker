@@ -1,5 +1,5 @@
 {
- "checked": 1798297225880,
+ "checked": 1798297820089,
  "outages": [
   {
    "key": "gapower:34.1294,-83.2117",
@@ -12,49 +12,7 @@
    "customers": 4,
    "start": 1798293017759,
    "cause": null,
-   "last_seen": 1798297225880,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9517,-83.4307",
-   "utility": "Georgia Power",
-   "lat": 33.95166,
-   "lon": -83.43068,
-   "county": "Clarke",
-   "location": "Rivermont Road near Athens (30606)",
-   "first_seen": 1798292417423,
-   "customers": 4,
-   "start": 1798292417423,
-   "cause": null,
-   "last_seen": 1798297225880,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1280,-83.2087",
-   "utility": "Georgia Power",
-   "lat": 34.12804,
-   "lon": -83.20871,
-   "county": "Madison",
-   "location": "Sunset Circle near Danielsville (30633)",
-   "first_seen": 1798292417423,
-   "customers": 4,
-   "start": 1798292417423,
-   "cause": null,
-   "last_seen": 1798297225880,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1290,-83.2111",
-   "utility": "Georgia Power",
-   "lat": 34.129,
-   "lon": -83.21111,
-   "county": "Madison",
-   "location": "Sunset Drive near Danielsville (30633)",
-   "first_seen": 1798292417423,
-   "customers": 4,
-   "start": 1798292417423,
-   "cause": null,
-   "last_seen": 1798297225880,
+   "last_seen": 1798297820089,
    "cleared": null
   },
   {
@@ -68,8 +26,50 @@
    "customers": 4,
    "start": 1798293017759,
    "cause": null,
-   "last_seen": 1798296619598,
-   "cleared": 1798297225880
+   "last_seen": 1798297820089,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9517,-83.4307",
+   "utility": "Georgia Power",
+   "lat": 33.95166,
+   "lon": -83.43068,
+   "county": "Clarke",
+   "location": "Rivermont Road near Athens (30606)",
+   "first_seen": 1798292417423,
+   "customers": 4,
+   "start": 1798292417423,
+   "cause": null,
+   "last_seen": 1798297820089,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1280,-83.2087",
+   "utility": "Georgia Power",
+   "lat": 34.12804,
+   "lon": -83.20871,
+   "county": "Madison",
+   "location": "Sunset Circle near Danielsville (30633)",
+   "first_seen": 1798292417423,
+   "customers": 4,
+   "start": 1798292417423,
+   "cause": null,
+   "last_seen": 1798297820089,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1290,-83.2111",
+   "utility": "Georgia Power",
+   "lat": 34.129,
+   "lon": -83.21111,
+   "county": "Madison",
+   "location": "Sunset Drive near Danielsville (30633)",
+   "first_seen": 1798292417423,
+   "customers": 4,
+   "start": 1798292417423,
+   "cause": null,
+   "last_seen": 1798297820089,
+   "cleared": null
   },
   {
    "key": "jackson:610026",
@@ -539,29 +539,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798297225880,
+   "last_ok": 1798297820089,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798297225880,
+   "last_ok": 1798297820089,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798297225880,
+   "last_ok": 1798297820089,
    "last_error": 1798279821302
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798297225880
+   "last_ok": 1798297820089
   }
  },
  "skipped": {
