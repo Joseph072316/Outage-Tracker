@@ -1,5 +1,5 @@
 {
- "checked": 1798260018342,
+ "checked": 1798260622159,
  "outages": [
   {
    "key": "rayle:2026-12-25-0179",
@@ -588,20 +588,6 @@
    "cause": null,
    "last_seen": 1798189225759,
    "cleared": 1798189832860
-  },
-  {
-   "key": "gapower:34.1995,-83.7190",
-   "utility": "Georgia Power",
-   "lat": 34.19948,
-   "lon": -83.71896,
-   "county": "Jackson",
-   "location": "Pleasant Hill Circle (30567)",
-   "first_seen": 1798161618961,
-   "customers": 8,
-   "start": 1798161618961,
-   "cause": null,
-   "last_seen": 1798173022946,
-   "cleared": 1798173621215
   }
  ],
  "sources": {
@@ -609,21 +595,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798260018342,
+   "last_ok": 1798260622159,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798260018342,
+   "last_ok": 1798260622159,
    "last_error": 1796965819001
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798260018342,
+   "last_ok": 1798260622159,
    "last_error": 1798255232952
   },
   "gapower": {
@@ -631,7 +617,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798046420408,
-   "last_ok": 1798260018342
+   "last_ok": 1798260622159
   }
  },
  "skipped": {
