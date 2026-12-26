@@ -1,6 +1,20 @@
 {
- "checked": 1798325419304,
+ "checked": 1798326029465,
  "outages": [
+  {
+   "key": "gapower:33.6530,-83.7083",
+   "utility": "Georgia Power",
+   "lat": 33.65303,
+   "lon": -83.70832,
+   "county": "Walton",
+   "location": "East Hightower Trail near Social Circle (30025)",
+   "first_seen": 1798326029465,
+   "customers": 4,
+   "start": 1798326029465,
+   "cause": null,
+   "last_seen": 1798326029465,
+   "cleared": null
+  },
   {
    "key": "jackson:610033",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1798324318237,
    "cause": null,
-   "last_seen": 1798325419304,
+   "last_seen": 1798326029465,
    "cleared": null
   },
   {
@@ -280,20 +294,6 @@
    "cause": null,
    "last_seen": 1798243821348,
    "cleared": 1798244407264
-  },
-  {
-   "key": "gapower:33.6531,-83.7099",
-   "utility": "Georgia Power",
-   "lat": 33.65307,
-   "lon": -83.70993,
-   "county": "Walton",
-   "location": "East Hightower Trail near Social Circle (30025)",
-   "first_seen": 1798234835914,
-   "customers": 4,
-   "start": 1798234835914,
-   "cause": null,
-   "last_seen": 1798239036146,
-   "cleared": 1798239626393
   }
  ],
  "sources": {
@@ -301,29 +301,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798325419304,
+   "last_ok": 1798326029465,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798325419304,
+   "last_ok": 1798326029465,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798325419304,
+   "last_ok": 1798326029465,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798325419304
+   "last_ok": 1798326029465
   }
  },
  "skipped": {
