@@ -1,5 +1,5 @@
 {
- "checked": 1798279225941,
+ "checked": 1798279821302,
  "outages": [
   {
    "key": "gapower:33.9628,-83.2757",
@@ -492,76 +492,6 @@
    "cleared": 1798195220583
   },
   {
-   "key": "gapower:33.6468,-83.7066",
-   "utility": "Georgia Power",
-   "lat": 33.64682,
-   "lon": -83.7066,
-   "county": "Walton",
-   "location": "near Social Circle (30025)",
-   "first_seen": 1798192219540,
-   "customers": 53,
-   "start": 1798192219540,
-   "cause": null,
-   "last_seen": 1798192219540,
-   "cleared": 1798192828523
-  },
-  {
-   "key": "gapower:33.6476,-83.7062",
-   "utility": "Georgia Power",
-   "lat": 33.6476,
-   "lon": -83.7062,
-   "county": "Walton",
-   "location": "Dove Place near Social Circle (30025)",
-   "first_seen": 1798192219540,
-   "customers": 4,
-   "start": 1798192219540,
-   "cause": null,
-   "last_seen": 1798192219540,
-   "cleared": 1798192828523
-  },
-  {
-   "key": "gapower:33.6638,-83.7723",
-   "utility": "Georgia Power",
-   "lat": 33.66385,
-   "lon": -83.77226,
-   "county": "Walton",
-   "location": "County Line Road (30025)",
-   "first_seen": 1798191619225,
-   "customers": 4,
-   "start": 1798191619225,
-   "cause": null,
-   "last_seen": 1798192219540,
-   "cleared": 1798192828523
-  },
-  {
-   "key": "gapower:33.6774,-83.7075",
-   "utility": "Georgia Power",
-   "lat": 33.67739,
-   "lon": -83.70748,
-   "county": "Walton",
-   "location": "North Cherokee Road near Social Circle (30025)",
-   "first_seen": 1798191619225,
-   "customers": 4,
-   "start": 1798191619225,
-   "cause": null,
-   "last_seen": 1798192219540,
-   "cleared": 1798192828523
-  },
-  {
-   "key": "gapower:33.6289,-83.7045",
-   "utility": "Georgia Power",
-   "lat": 33.62888,
-   "lon": -83.70454,
-   "county": "Walton",
-   "location": "Cannon Drive near Social Circle (30025)",
-   "first_seen": 1798191619225,
-   "customers": 4,
-   "start": 1798191619225,
-   "cause": null,
-   "last_seen": 1798192219540,
-   "cleared": 1798192828523
-  },
-  {
    "key": "gapower:33.6463,-83.6845",
    "utility": "Georgia Power",
    "lat": 33.64629,
@@ -595,28 +525,28 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798279225941,
+   "last_ok": 1798279821302,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
-   "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "state": "error",
+   "message": "HTTP Error 403: Forbidden",
    "last_ok": 1798279225941,
-   "last_error": 1796965819001
+   "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
-   "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "state": "error",
+   "message": "<urlopen error timed out>",
    "last_ok": 1798279225941,
-   "last_error": 1798255232952
+   "last_error": 1798279821302
   },
   "gapower": {
    "name": "Georgia Power",
-   "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_error": 1798046420408,
+   "state": "error",
+   "message": "HTTP Error 403: Forbidden",
+   "last_error": 1798279821302,
    "last_ok": 1798279225941
   }
  },
