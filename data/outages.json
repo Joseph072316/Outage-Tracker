@@ -1,5 +1,5 @@
 {
- "checked": 1798324818921,
+ "checked": 1798325419304,
  "outages": [
   {
    "key": "jackson:610033",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1798324318237,
    "cause": null,
-   "last_seen": 1798324818921,
+   "last_seen": 1798325419304,
    "cleared": null
   },
   {
@@ -294,20 +294,6 @@
    "cause": null,
    "last_seen": 1798239036146,
    "cleared": 1798239626393
-  },
-  {
-   "key": "gapower:33.6571,-83.7122",
-   "utility": "Georgia Power",
-   "lat": 33.65714,
-   "lon": -83.71224,
-   "county": "Walton",
-   "location": "Sweet Gum Street near Social Circle (30025)",
-   "first_seen": 1798234232975,
-   "customers": 4,
-   "start": 1798234232975,
-   "cause": null,
-   "last_seen": 1798237821726,
-   "cleared": 1798238421363
   }
  ],
  "sources": {
@@ -315,21 +301,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798324818921,
+   "last_ok": 1798325419304,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798324818921,
+   "last_ok": 1798325419304,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798324818921,
+   "last_ok": 1798325419304,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -337,11 +323,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798324818921
+   "last_ok": 1798325419304
   }
  },
  "skipped": {
-  "gapower:33.6157,-83.7621": 1798238421363,
   "gapower:34.3125,-83.8431": 1798242018011,
   "gapower:34.3124,-83.8439": 1798242018011,
   "gapower:34.2803,-83.8110": 1798290617934,
