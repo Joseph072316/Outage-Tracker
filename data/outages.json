@@ -1,5 +1,5 @@
 {
- "checked": 1798284622959,
+ "checked": 1798285231281,
  "outages": [
   {
    "key": "gapower:33.9628,-83.2757",
@@ -422,20 +422,6 @@
    "cleared": 1798200618588
   },
   {
-   "key": "gapower:33.6895,-83.7003",
-   "utility": "Georgia Power",
-   "lat": 33.68949,
-   "lon": -83.70034,
-   "county": "Walton",
-   "location": "Lipscomb Road (30025)",
-   "first_seen": 1798197019162,
-   "customers": 727,
-   "start": 1798197019162,
-   "cause": null,
-   "last_seen": 1798197620723,
-   "cleared": 1798198223447
-  },
-  {
    "key": "gapower:33.6469,-83.7066",
    "utility": "Georgia Power",
    "lat": 33.64694,
@@ -483,21 +469,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798284622959,
+   "last_ok": 1798285231281,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798284622959,
+   "last_ok": 1798285231281,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798284622959,
+   "last_ok": 1798285231281,
    "last_error": 1798279821302
   },
   "gapower": {
@@ -505,7 +491,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798284622959
+   "last_ok": 1798285231281
   }
  },
  "skipped": {
