@@ -1,20 +1,6 @@
 {
- "checked": 1798323627758,
+ "checked": 1798324224789,
  "outages": [
-  {
-   "key": "rayle:2026-12-26-0181",
-   "utility": "Rayle EMC",
-   "lat": 33.81665146206198,
-   "lon": -83.19969883649277,
-   "county": "Oglethorpe",
-   "location": "Bull Bray Road (30630)",
-   "first_seen": 1798319420739,
-   "customers": 1,
-   "start": 1798318680000,
-   "cause": null,
-   "last_seen": 1798323627758,
-   "cleared": null
-  },
   {
    "key": "gapower:33.8222,-83.4989",
    "utility": "Georgia Power",
@@ -28,6 +14,20 @@
    "cause": null,
    "last_seen": 1798322425861,
    "cleared": 1798323017473
+  },
+  {
+   "key": "rayle:2026-12-26-0181",
+   "utility": "Rayle EMC",
+   "lat": 33.81665146206198,
+   "lon": -83.19969883649277,
+   "county": "Oglethorpe",
+   "location": "Bull Bray Road (30630)",
+   "first_seen": 1798319420739,
+   "customers": 1,
+   "start": 1798318680000,
+   "cause": null,
+   "last_seen": 1798323627758,
+   "cleared": 1798324224789
   },
   {
    "key": "gapower:33.8166,-83.4567",
@@ -294,20 +294,6 @@
    "cause": null,
    "last_seen": 1798237821726,
    "cleared": 1798238421363
-  },
-  {
-   "key": "gapower:33.6472,-83.7224",
-   "utility": "Georgia Power",
-   "lat": 33.64717,
-   "lon": -83.72235,
-   "county": "Walton",
-   "location": "South Cherokee Road near Social Circle (30025)",
-   "first_seen": 1798228218976,
-   "customers": 4,
-   "start": 1798228218976,
-   "cause": null,
-   "last_seen": 1798237220006,
-   "cleared": 1798237821726
   }
  ],
  "sources": {
@@ -315,21 +301,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798323627758,
+   "last_ok": 1798324224789,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798323627758,
+   "last_ok": 1798324224789,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798323627758,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798324224789,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -337,7 +323,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798323627758
+   "last_ok": 1798324224789
   }
  },
  "skipped": {
