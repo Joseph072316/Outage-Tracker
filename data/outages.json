@@ -1,5 +1,5 @@
 {
- "checked": 1798316419303,
+ "checked": 1798317023264,
  "outages": [
   {
    "key": "gapower:33.8166,-83.4567",
@@ -310,20 +310,6 @@
    "cleared": 1798237821726
   },
   {
-   "key": "gapower:33.6599,-83.7052",
-   "utility": "Georgia Power",
-   "lat": 33.65988,
-   "lon": -83.70515,
-   "county": "Walton",
-   "location": "Fairplay Drive near Social Circle (30025)",
-   "first_seen": 1798225229301,
-   "customers": 199,
-   "start": 1798225229301,
-   "cause": null,
-   "last_seen": 1798230219185,
-   "cleared": 1798230622048
-  },
-  {
    "key": "gapower:33.6469,-83.7066",
    "utility": "Georgia Power",
    "lat": 33.64694,
@@ -357,21 +343,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798316419303,
+   "last_ok": 1798317023264,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798316419303,
+   "last_ok": 1798317023264,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798316419303,
+   "last_ok": 1798317023264,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -379,7 +365,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798316419303
+   "last_ok": 1798317023264
   }
  },
  "skipped": {
