@@ -1,5 +1,5 @@
 {
- "checked": 1798310419188,
+ "checked": 1798311019305,
  "outages": [
   {
    "key": "gapower:33.8611,-83.4066",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798305618184,
    "cause": null,
-   "last_seen": 1798310419188,
+   "last_seen": 1798311019305,
    "cleared": null
   },
   {
@@ -338,20 +338,6 @@
    "cleared": 1798228218976
   },
   {
-   "key": "gapower:33.6486,-83.7327",
-   "utility": "Georgia Power",
-   "lat": 33.64861,
-   "lon": -83.73269,
-   "county": "Walton",
-   "location": "Lakewood Drive near Social Circle (30025)",
-   "first_seen": 1798224021181,
-   "customers": 254,
-   "start": 1798224021181,
-   "cause": null,
-   "last_seen": 1798224021181,
-   "cleared": 1798224618991
-  },
-  {
    "key": "walton:C1212223",
    "utility": "Walton EMC",
    "lat": 33.86891613946738,
@@ -364,34 +350,6 @@
    "cause": null,
    "last_seen": 1798227023731,
    "cleared": 1798227617687
-  },
-  {
-   "key": "gapower:33.7737,-83.1720",
-   "utility": "Georgia Power",
-   "lat": 33.77371,
-   "lon": -83.17199,
-   "county": "Oglethorpe",
-   "location": "Union Point Road near Lexington (30630)",
-   "first_seen": 1798219824474,
-   "customers": 23,
-   "start": 1798219824474,
-   "cause": null,
-   "last_seen": 1798224021181,
-   "cleared": 1798224618991
-  },
-  {
-   "key": "gapower:33.7598,-83.1722",
-   "utility": "Georgia Power",
-   "lat": 33.75983,
-   "lon": -83.17215,
-   "county": "Oglethorpe",
-   "location": "Laurel Street near Maxeys (30667)",
-   "first_seen": 1798219824474,
-   "customers": 4,
-   "start": 1798219824474,
-   "cause": null,
-   "last_seen": 1798224021181,
-   "cleared": 1798224618991
   },
   {
    "key": "gapower:33.6469,-83.7066",
@@ -441,21 +399,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798310419188,
+   "last_ok": 1798311019305,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798310419188,
+   "last_ok": 1798311019305,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798310419188,
+   "last_ok": 1798311019305,
    "last_error": 1798279821302
   },
   "gapower": {
@@ -463,12 +421,10 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798310419188
+   "last_ok": 1798311019305
   }
  },
  "skipped": {
-  "gapower:34.3334,-83.8003": 1798224021181,
-  "gapower:33.6304,-83.7401": 1798224618991,
   "gapower:34.3340,-83.7985": 1798225818669,
   "gapower:33.8791,-83.9164": 1798231219920,
   "gapower:34.3348,-83.7976": 1798232428023,
