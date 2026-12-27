@@ -1,6 +1,20 @@
 {
- "checked": 1798380617952,
+ "checked": 1798381219469,
  "outages": [
+  {
+   "key": "gapower:33.4442,-83.2207",
+   "utility": "Georgia Power",
+   "lat": 33.44424,
+   "lon": -83.22069,
+   "county": "Greene",
+   "location": "near Lake Oconee",
+   "first_seen": 1798381219469,
+   "customers": 4,
+   "start": 1798381219469,
+   "cause": null,
+   "last_seen": 1798381219469,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-27-0184",
    "utility": "Rayle EMC",
@@ -12,7 +26,7 @@
    "customers": 1,
    "start": 1798378740000,
    "cause": null,
-   "last_seen": 1798380617952,
+   "last_seen": 1798381219469,
    "cleared": null
   },
   {
@@ -315,33 +329,32 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798380617952,
+   "last_ok": 1798381219469,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798380617952,
+   "last_ok": 1798381219469,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798380617952,
+   "last_ok": 1798381219469,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798380617952
+   "last_ok": 1798381219469
   }
  },
  "skipped": {
-  "gapower:34.0024,-83.9043": 1798294218197,
   "gapower:34.2232,-83.8794": 1798318829247,
   "gapower:34.1713,-83.9268": 1798330218977,
   "gapower:34.1728,-83.9275": 1798354218141
