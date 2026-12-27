@@ -1,5 +1,5 @@
 {
- "checked": 1798400419297,
+ "checked": 1798401019381,
  "outages": [
   {
    "key": "jackson:610049",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1798394468641,
    "cause": null,
-   "last_seen": 1798400419297,
+   "last_seen": 1798401019381,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 3,
    "start": 1798392960000,
    "cause": null,
-   "last_seen": 1798400419297,
+   "last_seen": 1798401019381,
    "cleared": null
   },
   {
@@ -294,34 +294,6 @@
    "cause": null,
    "last_seen": 1798323627758,
    "cleared": 1798324224789
-  },
-  {
-   "key": "gapower:33.8166,-83.4567",
-   "utility": "Georgia Power",
-   "lat": 33.81658,
-   "lon": -83.45674,
-   "county": "Oconee",
-   "location": "Rollingwood drive (30621)",
-   "first_seen": 1798311630565,
-   "customers": 4,
-   "start": 1798311630565,
-   "cause": null,
-   "last_seen": 1798313427917,
-   "cleared": 1798314033322
-  },
-  {
-   "key": "gapower:33.8611,-83.4066",
-   "utility": "Georgia Power",
-   "lat": 33.86106,
-   "lon": -83.40661,
-   "county": "Oconee",
-   "location": "Barnett Shoals Road near Watkinsville (30677)",
-   "first_seen": 1798305618184,
-   "customers": 4,
-   "start": 1798305618184,
-   "cause": null,
-   "last_seen": 1798313427917,
-   "cleared": 1798314033322
   }
  ],
  "sources": {
@@ -329,21 +301,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798400419297,
+   "last_ok": 1798401019381,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798400419297,
+   "last_ok": 1798401019381,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798400419297,
+   "last_ok": 1798401019381,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -351,7 +323,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798400419297
+   "last_ok": 1798401019381
   }
  },
  "skipped": {
