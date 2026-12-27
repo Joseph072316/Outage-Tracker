@@ -1,6 +1,20 @@
 {
- "checked": 1798390217390,
+ "checked": 1798390827995,
  "outages": [
+  {
+   "key": "gapower:33.9382,-83.3147",
+   "utility": "Georgia Power",
+   "lat": 33.93819,
+   "lon": -83.31468,
+   "county": "Clarke",
+   "location": "Deerpark Drive near Athens (30605)",
+   "first_seen": 1798389619851,
+   "customers": 4,
+   "start": 1798389619851,
+   "cause": null,
+   "last_seen": 1798390827995,
+   "cleared": null
+  },
   {
    "key": "jackson:610047",
    "utility": "Jackson EMC",
@@ -13,21 +27,7 @@
    "start": 1798389869936,
    "cause": null,
    "last_seen": 1798390217390,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9382,-83.3147",
-   "utility": "Georgia Power",
-   "lat": 33.93819,
-   "lon": -83.31468,
-   "county": "Clarke",
-   "location": "Deerpark Drive near Athens (30605)",
-   "first_seen": 1798389619851,
-   "customers": 4,
-   "start": 1798389619851,
-   "cause": null,
-   "last_seen": 1798390217390,
-   "cleared": null
+   "cleared": 1798390827995
   },
   {
    "key": "rayle:2026-12-27-0186",
@@ -324,20 +324,6 @@
    "cleared": 1798305019189
   },
   {
-   "key": "gapower:34.1279,-83.2099",
-   "utility": "Georgia Power",
-   "lat": 34.12789,
-   "lon": -83.20989,
-   "county": "Madison",
-   "location": "Sunset Circle near Danielsville (30633)",
-   "first_seen": 1798293017759,
-   "customers": 4,
-   "start": 1798293017759,
-   "cause": null,
-   "last_seen": 1798303218405,
-   "cleared": 1798303819536
-  },
-  {
    "key": "gapower:34.1290,-83.2111",
    "utility": "Georgia Power",
    "lat": 34.129,
@@ -350,42 +336,28 @@
    "cause": null,
    "last_seen": 1798304425236,
    "cleared": 1798305019189
-  },
-  {
-   "key": "gapower:34.1280,-83.2087",
-   "utility": "Georgia Power",
-   "lat": 34.12804,
-   "lon": -83.20871,
-   "county": "Madison",
-   "location": "Sunset Circle near Danielsville (30633)",
-   "first_seen": 1798292417423,
-   "customers": 4,
-   "start": 1798292417423,
-   "cause": null,
-   "last_seen": 1798303218405,
-   "cleared": 1798303819536
   }
  ],
  "sources": {
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798390217390,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798390827995,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798390217390,
+   "last_ok": 1798390827995,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798390217390,
+   "last_ok": 1798390827995,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -393,7 +365,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798390217390
+   "last_ok": 1798390827995
   }
  },
  "skipped": {
@@ -403,6 +375,7 @@
   "gapower:33.5577,-83.4732": 1798387227702,
   "gapower:33.5566,-83.4772": 1798387227702,
   "gapower:33.5572,-83.4752": 1798387227702,
-  "gapower:33.5590,-83.4743": 1798388421020
+  "gapower:33.5590,-83.4743": 1798388421020,
+  "gapower:33.5583,-83.4739": 1798390827995
  }
 }
