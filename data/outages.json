@@ -1,18 +1,18 @@
 {
- "checked": 1798381821808,
+ "checked": 1798382418925,
  "outages": [
   {
-   "key": "gapower:33.4442,-83.2207",
-   "utility": "Georgia Power",
-   "lat": 33.44424,
-   "lon": -83.22069,
-   "county": "Greene",
-   "location": "near Lake Oconee",
-   "first_seen": 1798381219469,
-   "customers": 4,
-   "start": 1798381219469,
+   "key": "jackson:610046",
+   "utility": "Jackson EMC",
+   "lat": 34.11791395594197,
+   "lon": -83.412059605411,
+   "county": "Jackson",
+   "location": "Jim David Road near Nicholson (30565)",
+   "first_seen": 1798382418925,
+   "customers": 1,
+   "start": 1798382100000,
    "cause": null,
-   "last_seen": 1798381821808,
+   "last_seen": 1798382418925,
    "cleared": null
   },
   {
@@ -26,8 +26,22 @@
    "customers": 1,
    "start": 1798378740000,
    "cause": null,
-   "last_seen": 1798381821808,
+   "last_seen": 1798382418925,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.4442,-83.2207",
+   "utility": "Georgia Power",
+   "lat": 33.44424,
+   "lon": -83.22069,
+   "county": "Greene",
+   "location": "near Lake Oconee",
+   "first_seen": 1798381219469,
+   "customers": 4,
+   "start": 1798381219469,
+   "cause": null,
+   "last_seen": 1798381821808,
+   "cleared": 1798382418925
   },
   {
    "key": "gapower:33.6472,-83.7224",
@@ -328,30 +342,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798381821808,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798382418925,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798381821808,
+   "last_ok": 1798382418925,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798381821808,
+   "last_ok": 1798382418925,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798381821808
+   "last_ok": 1798382418925
   }
  },
  "skipped": {
