@@ -1,5 +1,5 @@
 {
- "checked": 1798402833727,
+ "checked": 1798403422721,
  "outages": [
   {
    "key": "jackson:610049",
@@ -12,21 +12,7 @@
    "customers": 1,
    "start": 1798394468641,
    "cause": null,
-   "last_seen": 1798402833727,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610050",
-   "utility": "Jackson EMC",
-   "lat": 33.97189622683727,
-   "lon": -83.43704175346585,
-   "county": "Clarke",
-   "location": "Whitehead Road near Athens (30606)",
-   "first_seen": 1798399821938,
-   "customers": 3,
-   "start": 1798392960000,
-   "cause": null,
-   "last_seen": 1798402833727,
+   "last_seen": 1798403422721,
    "cleared": null
   },
   {
@@ -42,6 +28,20 @@
    "cause": null,
    "last_seen": 1798397420363,
    "cleared": 1798397976593
+  },
+  {
+   "key": "jackson:610050",
+   "utility": "Jackson EMC",
+   "lat": 33.97189622683727,
+   "lon": -83.43704175346585,
+   "county": "Clarke",
+   "location": "Whitehead Road near Athens (30606)",
+   "first_seen": 1798399821938,
+   "customers": 3,
+   "start": 1798392960000,
+   "cause": null,
+   "last_seen": 1798402833727,
+   "cleared": 1798403422721
   },
   {
    "key": "jackson:610048",
@@ -300,22 +300,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1798402833727,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798403422721,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798402833727,
+   "last_ok": 1798403422721,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798402833727,
+   "last_ok": 1798403422721,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -323,7 +323,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798402833727
+   "last_ok": 1798403422721
   }
  },
  "skipped": {
