@@ -1,5 +1,5 @@
 {
- "checked": 1798390827995,
+ "checked": 1798391420824,
  "outages": [
   {
    "key": "gapower:33.9382,-83.3147",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798389619851,
    "cause": null,
-   "last_seen": 1798390827995,
+   "last_seen": 1798391420824,
    "cleared": null
   },
   {
@@ -308,34 +308,6 @@
    "cause": null,
    "last_seen": 1798306234258,
    "cleared": 1798306818594
-  },
-  {
-   "key": "gapower:34.1294,-83.2117",
-   "utility": "Georgia Power",
-   "lat": 34.12944,
-   "lon": -83.21165,
-   "county": "Madison",
-   "location": "Sunset Drive near Danielsville (30633)",
-   "first_seen": 1798293017759,
-   "customers": 4,
-   "start": 1798293017759,
-   "cause": null,
-   "last_seen": 1798304425236,
-   "cleared": 1798305019189
-  },
-  {
-   "key": "gapower:34.1290,-83.2111",
-   "utility": "Georgia Power",
-   "lat": 34.129,
-   "lon": -83.21111,
-   "county": "Madison",
-   "location": "Sunset Drive near Danielsville (30633)",
-   "first_seen": 1798292417423,
-   "customers": 4,
-   "start": 1798292417423,
-   "cause": null,
-   "last_seen": 1798304425236,
-   "cleared": 1798305019189
   }
  ],
  "sources": {
@@ -343,21 +315,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798390827995,
+   "last_ok": 1798391420824,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798390827995,
+   "last_ok": 1798391420824,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798390827995,
+   "last_ok": 1798391420824,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -365,7 +337,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798390827995
+   "last_ok": 1798391420824
   }
  },
  "skipped": {
