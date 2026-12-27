@@ -1,5 +1,5 @@
 {
- "checked": 1798342222390,
+ "checked": 1798342818464,
  "outages": [
   {
    "key": "gapower:33.8940,-83.1546",
@@ -282,20 +282,6 @@
    "cleared": 1798281025372
   },
   {
-   "key": "rayle:2026-12-25-0179",
-   "utility": "Rayle EMC",
-   "lat": 33.95361533804392,
-   "lon": -83.12501642371494,
-   "county": "Oglethorpe",
-   "location": "Paul Lane (30630)",
-   "first_seen": 1798251620292,
-   "customers": 3,
-   "start": 1798251000000,
-   "cause": null,
-   "last_seen": 1798254620086,
-   "cleared": 1798255824023
-  },
-  {
    "key": "gapower:33.8255,-83.3076",
    "utility": "Georgia Power",
    "lat": 33.82548,
@@ -315,21 +301,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798342222390,
+   "last_ok": 1798342818464,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798342222390,
+   "last_ok": 1798342818464,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798342222390,
+   "last_ok": 1798342818464,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -337,7 +323,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798342222390
+   "last_ok": 1798342818464
   }
  },
  "skipped": {
