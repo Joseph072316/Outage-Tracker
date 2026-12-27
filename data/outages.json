@@ -1,5 +1,5 @@
 {
- "checked": 1798397420363,
+ "checked": 1798397976593,
  "outages": [
   {
    "key": "jackson:610049",
@@ -12,7 +12,21 @@
    "customers": 1,
    "start": 1798394468641,
    "cause": null,
-   "last_seen": 1798397420363,
+   "last_seen": 1798397976593,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610048",
+   "utility": "Jackson EMC",
+   "lat": 33.972276167536876,
+   "lon": -83.437203450217,
+   "county": "Clarke",
+   "location": "Westwood Drive near Athens (30606)",
+   "first_seen": 1798393818628,
+   "customers": 1,
+   "start": 1798392960000,
+   "cause": null,
+   "last_seen": 1798397976593,
    "cleared": null
   },
   {
@@ -27,21 +41,7 @@
    "start": 1798393231625,
    "cause": null,
    "last_seen": 1798397420363,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610048",
-   "utility": "Jackson EMC",
-   "lat": 33.972276167536876,
-   "lon": -83.437203450217,
-   "county": "Clarke",
-   "location": "Westwood Drive near Athens (30606)",
-   "first_seen": 1798393818628,
-   "customers": 1,
-   "start": 1798392960000,
-   "cause": null,
-   "last_seen": 1798397420363,
-   "cleared": null
+   "cleared": 1798397976593
   },
   {
    "key": "jackson:610047",
@@ -315,29 +315,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798397420363,
+   "last_ok": 1798397976593,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798397420363,
+   "last_ok": 1798397976593,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798397420363,
+   "last_ok": 1798397976593,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798397420363
+   "last_ok": 1798397976593
   }
  },
  "skipped": {
