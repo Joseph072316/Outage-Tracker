@@ -1,5 +1,5 @@
 {
- "checked": 1798393231625,
+ "checked": 1798393818628,
  "outages": [
   {
    "key": "gapower:33.4382,-83.2216",
@@ -12,7 +12,21 @@
    "customers": 4,
    "start": 1798393231625,
    "cause": null,
-   "last_seen": 1798393231625,
+   "last_seen": 1798393818628,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610048",
+   "utility": "Jackson EMC",
+   "lat": 33.972276167536876,
+   "lon": -83.437203450217,
+   "county": "Clarke",
+   "location": "Westwood Drive near Athens (30606)",
+   "first_seen": 1798393818628,
+   "customers": 1,
+   "start": 1798392960000,
+   "cause": null,
+   "last_seen": 1798393818628,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1798389619851,
    "cause": null,
-   "last_seen": 1798393231625,
+   "last_seen": 1798393818628,
    "cleared": null
   },
   {
@@ -300,22 +314,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798393231625,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798393818628,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798393231625,
+   "last_ok": 1798393818628,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798393231625,
+   "last_ok": 1798393818628,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -323,7 +337,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798393231625
+   "last_ok": 1798393818628
   }
  },
  "skipped": {
