@@ -1,6 +1,20 @@
 {
- "checked": 1798469425336,
+ "checked": 1798470026311,
  "outages": [
+  {
+   "key": "rayle:2026-12-28-0191",
+   "utility": "Rayle EMC",
+   "lat": 33.546387668611885,
+   "lon": -83.28499383461542,
+   "county": "Greene",
+   "location": "Twin Rivers Road (30642)",
+   "first_seen": 1798470026311,
+   "customers": 1,
+   "start": 1798469850000,
+   "cause": null,
+   "last_seen": 1798470026311,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-28-0190",
    "utility": "Rayle EMC",
@@ -12,7 +26,7 @@
    "customers": 9,
    "start": 1798469151000,
    "cause": null,
-   "last_seen": 1798469425336,
+   "last_seen": 1798470026311,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1798468408000,
    "cause": "Planned",
-   "last_seen": 1798469425336,
+   "last_seen": 1798470026311,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1798468226709,
    "cause": null,
-   "last_seen": 1798469425336,
+   "last_seen": 1798470026311,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 6,
    "start": 1798467823000,
    "cause": null,
-   "last_seen": 1798469425336,
+   "last_seen": 1798470026311,
    "cleared": null
   },
   {
@@ -68,7 +82,35 @@
    "customers": 4,
    "start": 1798467021167,
    "cause": null,
-   "last_seen": 1798469425336,
+   "last_seen": 1798470026311,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1677,-83.6291",
+   "utility": "Georgia Power",
+   "lat": 34.16771,
+   "lon": -83.62905,
+   "county": "Jackson",
+   "location": "I 85 near Jefferson",
+   "first_seen": 1798464021754,
+   "customers": 4,
+   "start": 1798464021754,
+   "cause": null,
+   "last_seen": 1798470026311,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610079",
+   "utility": "Jackson EMC",
+   "lat": 34.172179321120076,
+   "lon": -83.48941353453729,
+   "county": "Jackson",
+   "location": "Jefferson Road (30529)",
+   "first_seen": 1798464021754,
+   "customers": 2,
+   "start": 1798462277000,
+   "cause": null,
+   "last_seen": 1798470026311,
    "cleared": null
   },
   {
@@ -83,35 +125,7 @@
    "start": 1798464626645,
    "cause": null,
    "last_seen": 1798469425336,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1677,-83.6291",
-   "utility": "Georgia Power",
-   "lat": 34.16771,
-   "lon": -83.62905,
-   "county": "Jackson",
-   "location": "I 85 near Jefferson",
-   "first_seen": 1798464021754,
-   "customers": 4,
-   "start": 1798464021754,
-   "cause": null,
-   "last_seen": 1798469425336,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610079",
-   "utility": "Jackson EMC",
-   "lat": 34.172179321120076,
-   "lon": -83.48941353453729,
-   "county": "Jackson",
-   "location": "Jefferson Road (30529)",
-   "first_seen": 1798464021754,
-   "customers": 2,
-   "start": 1798462277000,
-   "cause": null,
-   "last_seen": 1798469425336,
-   "cleared": null
+   "cleared": 1798470026311
   },
   {
    "key": "jackson:610082",
@@ -371,29 +385,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1798469425336,
+   "last_ok": 1798470026311,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798469425336,
+   "last_ok": 1798470026311,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798469425336,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1798470026311,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798469425336
+   "last_ok": 1798470026311
   }
  },
  "skipped": {
@@ -411,6 +425,8 @@
   "gapower:34.2883,-83.8744": 1798465821734,
   "gapower:34.0032,-83.8270": 1798467622557,
   "gapower:33.5929,-83.3514": 1798468226709,
-  "rayle:2026-12-28-0189": 1798468820770
+  "rayle:2026-12-28-0189": 1798468820770,
+  "gapower:33.8641,-83.8904": 1798470026311,
+  "gapower:34.3342,-83.8311": 1798470026311
  }
 }
