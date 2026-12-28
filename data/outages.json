@@ -1,6 +1,20 @@
 {
- "checked": 1798437639113,
+ "checked": 1798438236160,
  "outages": [
+  {
+   "key": "jackson:610069",
+   "utility": "Jackson EMC",
+   "lat": 34.06368816564211,
+   "lon": -83.69661893800115,
+   "county": "Jackson",
+   "location": "Jackson Trail Road near Hoschton (30548)",
+   "first_seen": 1798438236160,
+   "customers": 3,
+   "start": 1798437705000,
+   "cause": null,
+   "last_seen": 1798438236160,
+   "cleared": null
+  },
   {
    "key": "jackson:610065",
    "utility": "Jackson EMC",
@@ -258,22 +272,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798437639113,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798438236160,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798437639113,
+   "last_ok": 1798438236160,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798437639113,
+   "last_ok": 1798438236160,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -281,7 +295,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798437639113
+   "last_ok": 1798438236160
   }
  },
  "skipped": {
