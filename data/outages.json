@@ -1,5 +1,5 @@
 {
- "checked": 1798483836722,
+ "checked": 1798484443211,
  "outages": [
   {
    "key": "gapower:33.9406,-83.5170",
@@ -12,7 +12,7 @@
    "customers": 8,
    "start": 1798483836722,
    "cause": null,
-   "last_seen": 1798483836722,
+   "last_seen": 1798484443211,
    "cleared": null
   },
   {
@@ -26,7 +26,21 @@
    "customers": 4,
    "start": 1798483836722,
    "cause": null,
-   "last_seen": 1798483836722,
+   "last_seen": 1798484443211,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610113",
+   "utility": "Jackson EMC",
+   "lat": 34.128206161824686,
+   "lon": -83.26663134404464,
+   "county": "Madison",
+   "location": "Coley Davis Road (30633)",
+   "first_seen": 1798484443211,
+   "customers": 2,
+   "start": 1798483531000,
+   "cause": "Planned",
+   "last_seen": 1798484443211,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1798483239361,
    "cause": null,
-   "last_seen": 1798483836722,
+   "last_seen": 1798484443211,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1798483239361,
    "cause": null,
-   "last_seen": 1798483836722,
+   "last_seen": 1798484443211,
    "cleared": null
   },
   {
@@ -68,7 +82,35 @@
    "customers": 4,
    "start": 1798482032886,
    "cause": null,
-   "last_seen": 1798483836722,
+   "last_seen": 1798484443211,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8872,-83.1421",
+   "utility": "Georgia Power",
+   "lat": 33.88723,
+   "lon": -83.1421,
+   "county": "Oglethorpe",
+   "location": "Old Lexington Road near Crawford (30630)",
+   "first_seen": 1798480828832,
+   "customers": 4,
+   "start": 1798480828832,
+   "cause": null,
+   "last_seen": 1798484443211,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610089",
+   "utility": "Jackson EMC",
+   "lat": 34.16007876371756,
+   "lon": -83.59718441918812,
+   "county": "Jackson",
+   "location": "Bailey Drive near Jefferson",
+   "first_seen": 1798468226709,
+   "customers": 6,
+   "start": 1798467823000,
+   "cause": "Planned",
+   "last_seen": 1798484443211,
    "cleared": null
   },
   {
@@ -83,35 +125,7 @@
    "start": 1798481420203,
    "cause": null,
    "last_seen": 1798483836722,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8872,-83.1421",
-   "utility": "Georgia Power",
-   "lat": 33.88723,
-   "lon": -83.1421,
-   "county": "Oglethorpe",
-   "location": "Old Lexington Road near Crawford (30630)",
-   "first_seen": 1798480828832,
-   "customers": 4,
-   "start": 1798480828832,
-   "cause": null,
-   "last_seen": 1798483836722,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610089",
-   "utility": "Jackson EMC",
-   "lat": 34.16007876371756,
-   "lon": -83.59718441918812,
-   "county": "Jackson",
-   "location": "Bailey Drive near Jefferson",
-   "first_seen": 1798468226709,
-   "customers": 6,
-   "start": 1798467823000,
-   "cause": "Planned",
-   "last_seen": 1798483836722,
-   "cleared": null
+   "cleared": 1798484443211
   },
   {
    "key": "jackson:610106",
@@ -576,20 +590,6 @@
    "cleared": 1798405832574
   },
   {
-   "key": "gapower:33.4382,-83.2216",
-   "utility": "Georgia Power",
-   "lat": 33.43819,
-   "lon": -83.22157,
-   "county": "Greene",
-   "location": "Callahan's Ridge Road (30650)",
-   "first_seen": 1798393231625,
-   "customers": 4,
-   "start": 1798393231625,
-   "cause": null,
-   "last_seen": 1798397420363,
-   "cleared": 1798397976593
-  },
-  {
    "key": "jackson:610050",
    "utility": "Jackson EMC",
    "lat": 33.97189622683727,
@@ -622,30 +622,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798483836722,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1798484443211,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798483836722,
+   "last_ok": 1798484443211,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798483836722,
+   "last_ok": 1798484443211,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
+   "message": "6 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798483836722
+   "last_ok": 1798484443211
   }
  },
  "skipped": {
