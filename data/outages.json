@@ -1,5 +1,5 @@
 {
- "checked": 1798475425030,
+ "checked": 1798476021709,
  "outages": [
   {
    "key": "gapower:33.8237,-83.5031",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798475425030,
    "cause": null,
-   "last_seen": 1798475425030,
+   "last_seen": 1798476021709,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798475425030,
    "cause": null,
-   "last_seen": 1798475425030,
+   "last_seen": 1798476021709,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1798474272325,
    "cause": null,
-   "last_seen": 1798475425030,
+   "last_seen": 1798476021709,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1798474219471,
    "cause": null,
-   "last_seen": 1798475425030,
+   "last_seen": 1798476021709,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1798473629012,
    "cause": null,
-   "last_seen": 1798475425030,
+   "last_seen": 1798476021709,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1798473020962,
    "cause": null,
-   "last_seen": 1798475425030,
+   "last_seen": 1798476021709,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1798472420577,
    "cause": null,
-   "last_seen": 1798475425030,
+   "last_seen": 1798476021709,
    "cleared": null
   },
   {
@@ -110,35 +110,7 @@
    "customers": 4,
    "start": 1798471221829,
    "cause": null,
-   "last_seen": 1798475425030,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.5772,-83.2074",
-   "utility": "Georgia Power",
-   "lat": 33.57722,
-   "lon": -83.20737,
-   "county": "Greene",
-   "location": "Jefferson Davis Memorial Highway near Greensboro (30650)",
-   "first_seen": 1798470632325,
-   "customers": 4,
-   "start": 1798470632325,
-   "cause": null,
-   "last_seen": 1798475425030,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2908,-83.6157",
-   "utility": "Georgia Power",
-   "lat": 34.29085,
-   "lon": -83.61567,
-   "county": "Jackson",
-   "location": "GA 52 near Gillsville (30543)",
-   "first_seen": 1798468226709,
-   "customers": 4,
-   "start": 1798468226709,
-   "cause": null,
-   "last_seen": 1798475425030,
+   "last_seen": 1798476021709,
    "cleared": null
   },
   {
@@ -152,7 +124,7 @@
    "customers": 6,
    "start": 1798467823000,
    "cause": null,
-   "last_seen": 1798475425030,
+   "last_seen": 1798476021709,
    "cleared": null
   },
   {
@@ -166,7 +138,7 @@
    "customers": 4,
    "start": 1798467021167,
    "cause": null,
-   "last_seen": 1798475425030,
+   "last_seen": 1798476021709,
    "cleared": null
   },
   {
@@ -180,7 +152,7 @@
    "customers": 2,
    "start": 1798462277000,
    "cause": null,
-   "last_seen": 1798475425030,
+   "last_seen": 1798476021709,
    "cleared": null
   },
   {
@@ -226,6 +198,20 @@
    "cleared": 1798471823801
   },
   {
+   "key": "gapower:33.5772,-83.2074",
+   "utility": "Georgia Power",
+   "lat": 33.57722,
+   "lon": -83.20737,
+   "county": "Greene",
+   "location": "Jefferson Davis Memorial Highway near Greensboro (30650)",
+   "first_seen": 1798470632325,
+   "customers": 4,
+   "start": 1798470632325,
+   "cause": null,
+   "last_seen": 1798475425030,
+   "cleared": 1798476021709
+  },
+  {
    "key": "rayle:2026-12-28-0191",
    "utility": "Rayle EMC",
    "lat": 33.546387668611885,
@@ -266,6 +252,20 @@
    "cause": "Planned",
    "last_seen": 1798472420577,
    "cleared": 1798473020962
+  },
+  {
+   "key": "gapower:34.2908,-83.6157",
+   "utility": "Georgia Power",
+   "lat": 34.29085,
+   "lon": -83.61567,
+   "county": "Jackson",
+   "location": "GA 52 near Gillsville (30543)",
+   "first_seen": 1798468226709,
+   "customers": 4,
+   "start": 1798468226709,
+   "cause": null,
+   "last_seen": 1798475425030,
+   "cleared": 1798476021709
   },
   {
    "key": "gapower:33.9700,-83.3736",
@@ -490,20 +490,6 @@
    "cause": null,
    "last_seen": 1798393818628,
    "cleared": 1798394433423
-  },
-  {
-   "key": "rayle:2026-12-27-0186",
-   "utility": "Rayle EMC",
-   "lat": 33.51898639110334,
-   "lon": -83.18296112794597,
-   "county": "Unknown",
-   "location": null,
-   "first_seen": 1798386630989,
-   "customers": 1,
-   "start": 1798386000000,
-   "cause": null,
-   "last_seen": 1798388421020,
-   "cleared": 1798389025357
   }
  ],
  "sources": {
@@ -511,29 +497,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1798475425030,
+   "last_ok": 1798476021709,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798475425030,
+   "last_ok": 1798476021709,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798475425030,
+   "last_ok": 1798476021709,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "10 outage(s) in your counties",
+   "message": "8 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798475425030
+   "last_ok": 1798476021709
   }
  },
  "skipped": {
