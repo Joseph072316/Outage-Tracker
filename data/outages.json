@@ -1,5 +1,5 @@
 {
- "checked": 1798478419601,
+ "checked": 1798479025985,
  "outages": [
   {
    "key": "gapower:33.8197,-83.4645",
@@ -12,21 +12,7 @@
    "customers": 7,
    "start": 1798477821873,
    "cause": null,
-   "last_seen": 1798478419601,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8237,-83.5031",
-   "utility": "Georgia Power",
-   "lat": 33.82374,
-   "lon": -83.50307,
-   "county": "Oconee",
-   "location": "Hillsboro Road near North High Shoals (30621)",
-   "first_seen": 1798475425030,
-   "customers": 4,
-   "start": 1798475425030,
-   "cause": null,
-   "last_seen": 1798478419601,
+   "last_seen": 1798479025985,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 1,
    "start": 1798474272325,
    "cause": null,
-   "last_seen": 1798478419601,
+   "last_seen": 1798479025985,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 4,
    "start": 1798474219471,
    "cause": null,
-   "last_seen": 1798478419601,
+   "last_seen": 1798479025985,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 4,
    "start": 1798473020962,
    "cause": null,
-   "last_seen": 1798478419601,
+   "last_seen": 1798479025985,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 4,
    "start": 1798472420577,
    "cause": null,
-   "last_seen": 1798478419601,
+   "last_seen": 1798479025985,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 4,
    "start": 1798471221829,
    "cause": null,
-   "last_seen": 1798478419601,
+   "last_seen": 1798479025985,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 6,
    "start": 1798467823000,
    "cause": "Planned",
-   "last_seen": 1798478419601,
+   "last_seen": 1798479025985,
    "cleared": null
   },
   {
@@ -126,6 +112,20 @@
    "cause": null,
    "last_seen": 1798477821873,
    "cleared": 1798478419601
+  },
+  {
+   "key": "gapower:33.8237,-83.5031",
+   "utility": "Georgia Power",
+   "lat": 33.82374,
+   "lon": -83.50307,
+   "county": "Oconee",
+   "location": "Hillsboro Road near North High Shoals (30621)",
+   "first_seen": 1798475425030,
+   "customers": 4,
+   "start": 1798475425030,
+   "cause": null,
+   "last_seen": 1798478419601,
+   "cleared": 1798479025985
   },
   {
    "key": "gapower:33.9579,-83.3908",
@@ -511,29 +511,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798478419601,
+   "last_ok": 1798479025985,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798478419601,
+   "last_ok": 1798479025985,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798478419601,
+   "last_ok": 1798479025985,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798478419601
+   "last_ok": 1798479025985
   }
  },
  "skipped": {
@@ -550,6 +550,8 @@
   "gapower:33.8641,-83.8904": 1798470026311,
   "gapower:34.3342,-83.8311": 1798470026311,
   "gapower:34.1902,-83.0417": 1798473020962,
-  "gapower:33.4804,-83.3086": 1798474219471
+  "gapower:33.4804,-83.3086": 1798474219471,
+  "gapower:33.9800,-83.8280": 1798479025985,
+  "gapower:34.3293,-83.8312": 1798479025985
  }
 }
