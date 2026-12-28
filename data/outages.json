@@ -1,5 +1,5 @@
 {
- "checked": 1798476619937,
+ "checked": 1798477230975,
  "outages": [
   {
    "key": "jackson:610101",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1798475902206,
    "cause": null,
-   "last_seen": 1798476619937,
+   "last_seen": 1798477230975,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798475425030,
    "cause": null,
-   "last_seen": 1798476619937,
+   "last_seen": 1798477230975,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1798475425030,
    "cause": null,
-   "last_seen": 1798476619937,
+   "last_seen": 1798477230975,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1798474272325,
    "cause": null,
-   "last_seen": 1798476619937,
+   "last_seen": 1798477230975,
    "cleared": null
   },
   {
@@ -68,21 +68,7 @@
    "customers": 4,
    "start": 1798474219471,
    "cause": null,
-   "last_seen": 1798476619937,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0680,-83.7508",
-   "utility": "Georgia Power",
-   "lat": 34.06795,
-   "lon": -83.75079,
-   "county": "Jackson",
-   "location": "Platte Drive near Hoschton",
-   "first_seen": 1798473629012,
-   "customers": 4,
-   "start": 1798473629012,
-   "cause": null,
-   "last_seen": 1798476619937,
+   "last_seen": 1798477230975,
    "cleared": null
   },
   {
@@ -96,7 +82,7 @@
    "customers": 4,
    "start": 1798472420577,
    "cause": null,
-   "last_seen": 1798476619937,
+   "last_seen": 1798477230975,
    "cleared": null
   },
   {
@@ -110,7 +96,7 @@
    "customers": 4,
    "start": 1798471221829,
    "cause": null,
-   "last_seen": 1798476619937,
+   "last_seen": 1798477230975,
    "cleared": null
   },
   {
@@ -124,7 +110,7 @@
    "customers": 6,
    "start": 1798467823000,
    "cause": "Planned",
-   "last_seen": 1798476619937,
+   "last_seen": 1798477230975,
    "cleared": null
   },
   {
@@ -140,6 +126,20 @@
    "cause": null,
    "last_seen": 1798474219471,
    "cleared": 1798474830085
+  },
+  {
+   "key": "gapower:34.0680,-83.7508",
+   "utility": "Georgia Power",
+   "lat": 34.06795,
+   "lon": -83.75079,
+   "county": "Jackson",
+   "location": "Platte Drive near Hoschton",
+   "first_seen": 1798473629012,
+   "customers": 4,
+   "start": 1798473629012,
+   "cause": null,
+   "last_seen": 1798476619937,
+   "cleared": 1798477230975
   },
   {
    "key": "gapower:34.0888,-83.5896",
@@ -478,20 +478,6 @@
    "cleared": 1798399821938
   },
   {
-   "key": "jackson:610047",
-   "utility": "Jackson EMC",
-   "lat": 33.972320866331096,
-   "lon": -83.44984274626633,
-   "county": "Clarke",
-   "location": "Tallassee Road near Athens (30606)",
-   "first_seen": 1798390217390,
-   "customers": 1,
-   "start": 1798389869936,
-   "cause": null,
-   "last_seen": 1798390217390,
-   "cleared": 1798390827995
-  },
-  {
    "key": "gapower:33.9382,-83.3147",
    "utility": "Georgia Power",
    "lat": 33.93819,
@@ -511,33 +497,32 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1798476619937,
+   "last_ok": 1798477230975,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798476619937,
+   "last_ok": 1798477230975,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798476619937,
+   "last_ok": 1798477230975,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
+   "message": "5 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798476619937
+   "last_ok": 1798477230975
   }
  },
  "skipped": {
-  "gapower:33.5583,-83.4739": 1798390827995,
   "gapower:33.8937,-83.9103": 1798399821938,
   "gapower:33.5916,-83.4722": 1798402833727,
   "gapower:33.5909,-83.4725": 1798407617592,
