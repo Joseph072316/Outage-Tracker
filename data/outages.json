@@ -1,6 +1,20 @@
 {
- "checked": 1798466429209,
+ "checked": 1798467021167,
  "outages": [
+  {
+   "key": "gapower:33.6594,-83.7088",
+   "utility": "Georgia Power",
+   "lat": 33.65935,
+   "lon": -83.70879,
+   "county": "Walton",
+   "location": "A P Henderson Drive near Social Circle (30025)",
+   "first_seen": 1798467021167,
+   "customers": 4,
+   "start": 1798467021167,
+   "cause": null,
+   "last_seen": 1798467021167,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9700,-83.3736",
    "utility": "Georgia Power",
@@ -12,7 +26,35 @@
    "customers": 41,
    "start": 1798464626645,
    "cause": null,
-   "last_seen": 1798466429209,
+   "last_seen": 1798467021167,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1677,-83.6291",
+   "utility": "Georgia Power",
+   "lat": 34.16771,
+   "lon": -83.62905,
+   "county": "Jackson",
+   "location": "I 85 near Jefferson",
+   "first_seen": 1798464021754,
+   "customers": 4,
+   "start": 1798464021754,
+   "cause": null,
+   "last_seen": 1798467021167,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610079",
+   "utility": "Jackson EMC",
+   "lat": 34.172179321120076,
+   "lon": -83.48941353453729,
+   "county": "Jackson",
+   "location": "Jefferson Road (30529)",
+   "first_seen": 1798464021754,
+   "customers": 2,
+   "start": 1798462277000,
+   "cause": null,
+   "last_seen": 1798467021167,
    "cleared": null
   },
   {
@@ -27,35 +69,7 @@
    "start": 1798464431767,
    "cause": null,
    "last_seen": 1798466429209,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1677,-83.6291",
-   "utility": "Georgia Power",
-   "lat": 34.16771,
-   "lon": -83.62905,
-   "county": "Jackson",
-   "location": "I 85 near Jefferson",
-   "first_seen": 1798464021754,
-   "customers": 4,
-   "start": 1798464021754,
-   "cause": null,
-   "last_seen": 1798466429209,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610079",
-   "utility": "Jackson EMC",
-   "lat": 34.172179321120076,
-   "lon": -83.48941353453729,
-   "county": "Jackson",
-   "location": "Jefferson Road (30529)",
-   "first_seen": 1798464021754,
-   "customers": 2,
-   "start": 1798462277000,
-   "cause": null,
-   "last_seen": 1798466429209,
-   "cleared": null
+   "cleared": 1798467021167
   },
   {
    "key": "jackson:610078",
@@ -314,30 +328,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1798466429209,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798467021167,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798466429209,
+   "last_ok": 1798467021167,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798466429209,
+   "last_ok": 1798467021167,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798466429209
+   "last_ok": 1798467021167
   }
  },
  "skipped": {
