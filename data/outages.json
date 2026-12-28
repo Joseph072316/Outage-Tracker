@@ -1,34 +1,6 @@
 {
- "checked": 1798479622731,
+ "checked": 1798480220708,
  "outages": [
-  {
-   "key": "jackson:610106",
-   "utility": "Jackson EMC",
-   "lat": 34.00168289459335,
-   "lon": -83.38316978586968,
-   "county": "Clarke",
-   "location": "North Bluff Road near Athens (30601)",
-   "first_seen": 1798479622731,
-   "customers": 1,
-   "start": 1798479529563,
-   "cause": null,
-   "last_seen": 1798479622731,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8197,-83.4645",
-   "utility": "Georgia Power",
-   "lat": 33.8197,
-   "lon": -83.46447,
-   "county": "Oconee",
-   "location": "GA 186 near North High Shoals (30621)",
-   "first_seen": 1798477821873,
-   "customers": 7,
-   "start": 1798477821873,
-   "cause": null,
-   "last_seen": 1798479622731,
-   "cleared": null
-  },
   {
    "key": "jackson:610105",
    "utility": "Jackson EMC",
@@ -40,7 +12,7 @@
    "customers": 3,
    "start": 1798474272325,
    "cause": null,
-   "last_seen": 1798479622731,
+   "last_seen": 1798480220708,
    "cleared": null
   },
   {
@@ -54,7 +26,7 @@
    "customers": 4,
    "start": 1798474219471,
    "cause": null,
-   "last_seen": 1798479622731,
+   "last_seen": 1798480220708,
    "cleared": null
   },
   {
@@ -68,7 +40,7 @@
    "customers": 4,
    "start": 1798472420577,
    "cause": null,
-   "last_seen": 1798479622731,
+   "last_seen": 1798480220708,
    "cleared": null
   },
   {
@@ -82,7 +54,7 @@
    "customers": 4,
    "start": 1798471221829,
    "cause": null,
-   "last_seen": 1798479622731,
+   "last_seen": 1798480220708,
    "cleared": null
   },
   {
@@ -96,8 +68,36 @@
    "customers": 6,
    "start": 1798467823000,
    "cause": "Planned",
-   "last_seen": 1798479622731,
+   "last_seen": 1798480220708,
    "cleared": null
+  },
+  {
+   "key": "jackson:610106",
+   "utility": "Jackson EMC",
+   "lat": 34.00168289459335,
+   "lon": -83.38316978586968,
+   "county": "Clarke",
+   "location": "North Bluff Road near Athens (30601)",
+   "first_seen": 1798479622731,
+   "customers": 1,
+   "start": 1798479529563,
+   "cause": null,
+   "last_seen": 1798479622731,
+   "cleared": 1798480220708
+  },
+  {
+   "key": "gapower:33.8197,-83.4645",
+   "utility": "Georgia Power",
+   "lat": 33.8197,
+   "lon": -83.46447,
+   "county": "Oconee",
+   "location": "GA 186 near North High Shoals (30621)",
+   "first_seen": 1798477821873,
+   "customers": 7,
+   "start": 1798477821873,
+   "cause": null,
+   "last_seen": 1798479622731,
+   "cleared": 1798480220708
   },
   {
    "key": "jackson:610101",
@@ -538,30 +538,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1798479622731,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1798480220708,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798479622731,
+   "last_ok": 1798480220708,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798479622731,
+   "last_ok": 1798480220708,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798479622731
+   "last_ok": 1798480220708
   }
  },
  "skipped": {
