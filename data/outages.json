@@ -1,6 +1,20 @@
 {
- "checked": 1798472420577,
+ "checked": 1798473020962,
  "outages": [
+  {
+   "key": "gapower:34.0888,-83.5896",
+   "utility": "Georgia Power",
+   "lat": 34.08882,
+   "lon": -83.58959,
+   "county": "Jackson",
+   "location": "Galilee Church Road near Jefferson (30549)",
+   "first_seen": 1798473020962,
+   "customers": 4,
+   "start": 1798473020962,
+   "cause": null,
+   "last_seen": 1798473020962,
+   "cleared": null
+  },
   {
    "key": "gapower:34.0627,-83.1175",
    "utility": "Georgia Power",
@@ -12,7 +26,91 @@
    "customers": 4,
    "start": 1798472420577,
    "cause": null,
-   "last_seen": 1798472420577,
+   "last_seen": 1798473020962,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9194,-83.3223",
+   "utility": "Georgia Power",
+   "lat": 33.91942,
+   "lon": -83.32226,
+   "county": "Clarke",
+   "location": "Cedar Springs Drive near Athens (30605)",
+   "first_seen": 1798471221829,
+   "customers": 4,
+   "start": 1798471221829,
+   "cause": null,
+   "last_seen": 1798473020962,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.5772,-83.2074",
+   "utility": "Georgia Power",
+   "lat": 33.57722,
+   "lon": -83.20737,
+   "county": "Greene",
+   "location": "Jefferson Davis Memorial Highway near Greensboro (30650)",
+   "first_seen": 1798470632325,
+   "customers": 4,
+   "start": 1798470632325,
+   "cause": null,
+   "last_seen": 1798473020962,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.2908,-83.6157",
+   "utility": "Georgia Power",
+   "lat": 34.29085,
+   "lon": -83.61567,
+   "county": "Jackson",
+   "location": "GA 52 near Gillsville (30543)",
+   "first_seen": 1798468226709,
+   "customers": 4,
+   "start": 1798468226709,
+   "cause": null,
+   "last_seen": 1798473020962,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610089",
+   "utility": "Jackson EMC",
+   "lat": 34.16007876371756,
+   "lon": -83.59718441918812,
+   "county": "Jackson",
+   "location": "Bailey Drive near Jefferson",
+   "first_seen": 1798468226709,
+   "customers": 6,
+   "start": 1798467823000,
+   "cause": null,
+   "last_seen": 1798473020962,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6594,-83.7088",
+   "utility": "Georgia Power",
+   "lat": 33.65935,
+   "lon": -83.70879,
+   "county": "Walton",
+   "location": "A P Henderson Drive near Social Circle (30025)",
+   "first_seen": 1798467021167,
+   "customers": 4,
+   "start": 1798467021167,
+   "cause": null,
+   "last_seen": 1798473020962,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610079",
+   "utility": "Jackson EMC",
+   "lat": 34.172179321120076,
+   "lon": -83.48941353453729,
+   "county": "Jackson",
+   "location": "Jefferson Road (30529)",
+   "first_seen": 1798464021754,
+   "customers": 2,
+   "start": 1798462277000,
+   "cause": null,
+   "last_seen": 1798473020962,
    "cleared": null
   },
   {
@@ -27,105 +125,7 @@
    "start": 1798472420577,
    "cause": null,
    "last_seen": 1798472420577,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9194,-83.3223",
-   "utility": "Georgia Power",
-   "lat": 33.91942,
-   "lon": -83.32226,
-   "county": "Clarke",
-   "location": "Cedar Springs Drive near Athens (30605)",
-   "first_seen": 1798471221829,
-   "customers": 4,
-   "start": 1798471221829,
-   "cause": null,
-   "last_seen": 1798472420577,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.5772,-83.2074",
-   "utility": "Georgia Power",
-   "lat": 33.57722,
-   "lon": -83.20737,
-   "county": "Greene",
-   "location": "Jefferson Davis Memorial Highway near Greensboro (30650)",
-   "first_seen": 1798470632325,
-   "customers": 4,
-   "start": 1798470632325,
-   "cause": null,
-   "last_seen": 1798472420577,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610092",
-   "utility": "Jackson EMC",
-   "lat": 34.02705924059018,
-   "lon": -83.29528760161205,
-   "county": "Madison",
-   "location": "Maplewood Lane near Dogsboro (30646)",
-   "first_seen": 1798468820770,
-   "customers": 1,
-   "start": 1798468408000,
-   "cause": "Planned",
-   "last_seen": 1798472420577,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2908,-83.6157",
-   "utility": "Georgia Power",
-   "lat": 34.29085,
-   "lon": -83.61567,
-   "county": "Jackson",
-   "location": "GA 52 near Gillsville (30543)",
-   "first_seen": 1798468226709,
-   "customers": 4,
-   "start": 1798468226709,
-   "cause": null,
-   "last_seen": 1798472420577,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610089",
-   "utility": "Jackson EMC",
-   "lat": 34.16007876371756,
-   "lon": -83.59718441918812,
-   "county": "Jackson",
-   "location": "Bailey Drive near Jefferson",
-   "first_seen": 1798468226709,
-   "customers": 6,
-   "start": 1798467823000,
-   "cause": null,
-   "last_seen": 1798472420577,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6594,-83.7088",
-   "utility": "Georgia Power",
-   "lat": 33.65935,
-   "lon": -83.70879,
-   "county": "Walton",
-   "location": "A P Henderson Drive near Social Circle (30025)",
-   "first_seen": 1798467021167,
-   "customers": 4,
-   "start": 1798467021167,
-   "cause": null,
-   "last_seen": 1798472420577,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610079",
-   "utility": "Jackson EMC",
-   "lat": 34.172179321120076,
-   "lon": -83.48941353453729,
-   "county": "Jackson",
-   "location": "Jefferson Road (30529)",
-   "first_seen": 1798464021754,
-   "customers": 2,
-   "start": 1798462277000,
-   "cause": null,
-   "last_seen": 1798472420577,
-   "cleared": null
+   "cleared": 1798473020962
   },
   {
    "key": "gapower:33.9327,-83.3239",
@@ -168,6 +168,20 @@
    "cause": null,
    "last_seen": 1798471823801,
    "cleared": 1798472420577
+  },
+  {
+   "key": "jackson:610092",
+   "utility": "Jackson EMC",
+   "lat": 34.02705924059018,
+   "lon": -83.29528760161205,
+   "county": "Madison",
+   "location": "Maplewood Lane near Dogsboro (30646)",
+   "first_seen": 1798468820770,
+   "customers": 1,
+   "start": 1798468408000,
+   "cause": "Planned",
+   "last_seen": 1798472420577,
+   "cleared": 1798473020962
   },
   {
    "key": "gapower:33.9700,-83.3736",
@@ -440,22 +454,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1798472420577,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1798473020962,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798472420577,
+   "last_ok": 1798473020962,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798472420577,
+   "last_ok": 1798473020962,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -463,7 +477,7 @@
    "state": "ok",
    "message": "6 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798472420577
+   "last_ok": 1798473020962
   }
  },
  "skipped": {
@@ -483,6 +497,7 @@
   "gapower:33.5929,-83.3514": 1798468226709,
   "rayle:2026-12-28-0189": 1798468820770,
   "gapower:33.8641,-83.8904": 1798470026311,
-  "gapower:34.3342,-83.8311": 1798470026311
+  "gapower:34.3342,-83.8311": 1798470026311,
+  "gapower:34.1902,-83.0417": 1798473020962
  }
 }
