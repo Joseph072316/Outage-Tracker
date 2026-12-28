@@ -1,6 +1,34 @@
 {
- "checked": 1798471823801,
+ "checked": 1798472420577,
  "outages": [
+  {
+   "key": "gapower:34.0627,-83.1175",
+   "utility": "Georgia Power",
+   "lat": 34.06273,
+   "lon": -83.11755,
+   "county": "Madison",
+   "location": "East Sunset Avenue near Comer (30629)",
+   "first_seen": 1798472420577,
+   "customers": 4,
+   "start": 1798472420577,
+   "cause": null,
+   "last_seen": 1798472420577,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9325,-83.3231",
+   "utility": "Georgia Power",
+   "lat": 33.93247,
+   "lon": -83.32314,
+   "county": "Clarke",
+   "location": "Ponderosa Drive near Athens (30605)",
+   "first_seen": 1798472420577,
+   "customers": 5,
+   "start": 1798472420577,
+   "cause": null,
+   "last_seen": 1798472420577,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9194,-83.3223",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 4,
    "start": 1798471221829,
    "cause": null,
-   "last_seen": 1798471823801,
+   "last_seen": 1798472420577,
    "cleared": null
   },
   {
@@ -26,35 +54,7 @@
    "customers": 4,
    "start": 1798470632325,
    "cause": null,
-   "last_seen": 1798471823801,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-28-0191",
-   "utility": "Rayle EMC",
-   "lat": 33.546387668611885,
-   "lon": -83.28499383461542,
-   "county": "Greene",
-   "location": "Twin Rivers Road (30642)",
-   "first_seen": 1798470026311,
-   "customers": 1,
-   "start": 1798469850000,
-   "cause": null,
-   "last_seen": 1798471823801,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-28-0190",
-   "utility": "Rayle EMC",
-   "lat": 33.99002205732865,
-   "lon": -83.20907364849909,
-   "county": "Oglethorpe",
-   "location": "Long Br Lane (30628)",
-   "first_seen": 1798469425336,
-   "customers": 9,
-   "start": 1798469151000,
-   "cause": null,
-   "last_seen": 1798471823801,
+   "last_seen": 1798472420577,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1798468408000,
    "cause": "Planned",
-   "last_seen": 1798471823801,
+   "last_seen": 1798472420577,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1798468226709,
    "cause": null,
-   "last_seen": 1798471823801,
+   "last_seen": 1798472420577,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 6,
    "start": 1798467823000,
    "cause": null,
-   "last_seen": 1798471823801,
+   "last_seen": 1798472420577,
    "cleared": null
   },
   {
@@ -110,21 +110,7 @@
    "customers": 4,
    "start": 1798467021167,
    "cause": null,
-   "last_seen": 1798471823801,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1677,-83.6291",
-   "utility": "Georgia Power",
-   "lat": 34.16771,
-   "lon": -83.62905,
-   "county": "Jackson",
-   "location": "I 85 near Jefferson",
-   "first_seen": 1798464021754,
-   "customers": 4,
-   "start": 1798464021754,
-   "cause": null,
-   "last_seen": 1798471823801,
+   "last_seen": 1798472420577,
    "cleared": null
   },
   {
@@ -138,7 +124,7 @@
    "customers": 2,
    "start": 1798462277000,
    "cause": null,
-   "last_seen": 1798471823801,
+   "last_seen": 1798472420577,
    "cleared": null
   },
   {
@@ -154,6 +140,34 @@
    "cause": null,
    "last_seen": 1798471221829,
    "cleared": 1798471823801
+  },
+  {
+   "key": "rayle:2026-12-28-0191",
+   "utility": "Rayle EMC",
+   "lat": 33.546387668611885,
+   "lon": -83.28499383461542,
+   "county": "Greene",
+   "location": "Twin Rivers Road (30642)",
+   "first_seen": 1798470026311,
+   "customers": 1,
+   "start": 1798469850000,
+   "cause": null,
+   "last_seen": 1798471823801,
+   "cleared": 1798472420577
+  },
+  {
+   "key": "rayle:2026-12-28-0190",
+   "utility": "Rayle EMC",
+   "lat": 33.99002205732865,
+   "lon": -83.20907364849909,
+   "county": "Oglethorpe",
+   "location": "Long Br Lane (30628)",
+   "first_seen": 1798469425336,
+   "customers": 9,
+   "start": 1798469151000,
+   "cause": null,
+   "last_seen": 1798471823801,
+   "cleared": 1798472420577
   },
   {
    "key": "gapower:33.9700,-83.3736",
@@ -182,6 +196,20 @@
    "cause": null,
    "last_seen": 1798466429209,
    "cleared": 1798467021167
+  },
+  {
+   "key": "gapower:34.1677,-83.6291",
+   "utility": "Georgia Power",
+   "lat": 34.16771,
+   "lon": -83.62905,
+   "county": "Jackson",
+   "location": "I 85 near Jefferson",
+   "first_seen": 1798464021754,
+   "customers": 4,
+   "start": 1798464021754,
+   "cause": null,
+   "last_seen": 1798471823801,
+   "cleared": 1798472420577
   },
   {
    "key": "jackson:610078",
@@ -380,20 +408,6 @@
    "cleared": 1798389025357
   },
   {
-   "key": "rayle:2026-12-27-0185",
-   "utility": "Rayle EMC",
-   "lat": 33.95380848994618,
-   "lon": -83.16600485365727,
-   "county": "Oglethorpe",
-   "location": "Crawford Smithonia Road near Smithsonia (30630)",
-   "first_seen": 1798383019694,
-   "customers": 1,
-   "start": 1798382160000,
-   "cause": null,
-   "last_seen": 1798385424099,
-   "cleared": 1798386016903
-  },
-  {
    "key": "jackson:610046",
    "utility": "Jackson EMC",
    "lat": 34.11791395594197,
@@ -427,29 +441,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1798471823801,
+   "last_ok": 1798472420577,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798471823801,
+   "last_ok": 1798472420577,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1798471823801,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798472420577,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "6 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798471823801
+   "last_ok": 1798472420577
   }
  },
  "skipped": {
