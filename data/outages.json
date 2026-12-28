@@ -1,6 +1,20 @@
 {
- "checked": 1798468820770,
+ "checked": 1798469425336,
  "outages": [
+  {
+   "key": "rayle:2026-12-28-0190",
+   "utility": "Rayle EMC",
+   "lat": 33.99002205732865,
+   "lon": -83.20907364849909,
+   "county": "Oglethorpe",
+   "location": "Long Br Lane (30628)",
+   "first_seen": 1798469425336,
+   "customers": 9,
+   "start": 1798469151000,
+   "cause": null,
+   "last_seen": 1798469425336,
+   "cleared": null
+  },
   {
    "key": "jackson:610092",
    "utility": "Jackson EMC",
@@ -11,8 +25,8 @@
    "first_seen": 1798468820770,
    "customers": 1,
    "start": 1798468408000,
-   "cause": null,
-   "last_seen": 1798468820770,
+   "cause": "Planned",
+   "last_seen": 1798469425336,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1798468226709,
    "cause": null,
-   "last_seen": 1798468820770,
+   "last_seen": 1798469425336,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 6,
    "start": 1798467823000,
    "cause": null,
-   "last_seen": 1798468820770,
+   "last_seen": 1798469425336,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 4,
    "start": 1798467021167,
    "cause": null,
-   "last_seen": 1798468820770,
+   "last_seen": 1798469425336,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 41,
    "start": 1798464626645,
    "cause": null,
-   "last_seen": 1798468820770,
+   "last_seen": 1798469425336,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 4,
    "start": 1798464021754,
    "cause": null,
-   "last_seen": 1798468820770,
+   "last_seen": 1798469425336,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 2,
    "start": 1798462277000,
    "cause": null,
-   "last_seen": 1798468820770,
+   "last_seen": 1798469425336,
    "cleared": null
   },
   {
@@ -357,21 +371,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1798468820770,
+   "last_ok": 1798469425336,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798468820770,
+   "last_ok": 1798469425336,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798468820770,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798469425336,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -379,7 +393,7 @@
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798468820770
+   "last_ok": 1798469425336
   }
  },
  "skipped": {
