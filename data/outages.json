@@ -1,6 +1,20 @@
 {
- "checked": 1798480220708,
+ "checked": 1798480828832,
  "outages": [
+  {
+   "key": "gapower:33.8872,-83.1421",
+   "utility": "Georgia Power",
+   "lat": 33.88723,
+   "lon": -83.1421,
+   "county": "Oglethorpe",
+   "location": "Old Lexington Road near Crawford (30630)",
+   "first_seen": 1798480828832,
+   "customers": 4,
+   "start": 1798480828832,
+   "cause": null,
+   "last_seen": 1798480828832,
+   "cleared": null
+  },
   {
    "key": "jackson:610105",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 3,
    "start": 1798474272325,
    "cause": null,
-   "last_seen": 1798480220708,
+   "last_seen": 1798480828832,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1798474219471,
    "cause": null,
-   "last_seen": 1798480220708,
+   "last_seen": 1798480828832,
    "cleared": null
   },
   {
@@ -40,21 +54,7 @@
    "customers": 4,
    "start": 1798472420577,
    "cause": null,
-   "last_seen": 1798480220708,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9194,-83.3223",
-   "utility": "Georgia Power",
-   "lat": 33.91942,
-   "lon": -83.32226,
-   "county": "Clarke",
-   "location": "Cedar Springs Drive near Athens (30605)",
-   "first_seen": 1798471221829,
-   "customers": 4,
-   "start": 1798471221829,
-   "cause": null,
-   "last_seen": 1798480220708,
+   "last_seen": 1798480828832,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 6,
    "start": 1798467823000,
    "cause": "Planned",
-   "last_seen": 1798480220708,
+   "last_seen": 1798480828832,
    "cleared": null
   },
   {
@@ -210,6 +210,20 @@
    "cause": null,
    "last_seen": 1798472420577,
    "cleared": 1798473020962
+  },
+  {
+   "key": "gapower:33.9194,-83.3223",
+   "utility": "Georgia Power",
+   "lat": 33.91942,
+   "lon": -83.32226,
+   "county": "Clarke",
+   "location": "Cedar Springs Drive near Athens (30605)",
+   "first_seen": 1798471221829,
+   "customers": 4,
+   "start": 1798471221829,
+   "cause": null,
+   "last_seen": 1798480220708,
+   "cleared": 1798480828832
   },
   {
    "key": "gapower:33.9327,-83.3239",
@@ -539,21 +553,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798480220708,
+   "last_ok": 1798480828832,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798480220708,
+   "last_ok": 1798480828832,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798480220708,
+   "last_ok": 1798480828832,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -561,7 +575,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798480220708
+   "last_ok": 1798480828832
   }
  },
  "skipped": {
