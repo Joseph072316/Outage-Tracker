@@ -1,5 +1,5 @@
 {
- "checked": 1798489825927,
+ "checked": 1798490426375,
  "outages": [
   {
    "key": "walton:C1212332",
@@ -12,7 +12,49 @@
    "customers": 1,
    "start": 1798488621631,
    "cause": null,
-   "last_seen": 1798489825927,
+   "last_seen": 1798490426375,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9406,-83.5170",
+   "utility": "Georgia Power",
+   "lat": 33.94061,
+   "lon": -83.51704,
+   "county": "Clarke",
+   "location": "Dozer Drive near Athens (30622)",
+   "first_seen": 1798483836722,
+   "customers": 8,
+   "start": 1798483836722,
+   "cause": null,
+   "last_seen": 1798490426375,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9386,-83.5138",
+   "utility": "Georgia Power",
+   "lat": 33.93856,
+   "lon": -83.51384,
+   "county": "Clarke",
+   "location": "Dozer Drive near Athens (30622)",
+   "first_seen": 1798483836722,
+   "customers": 4,
+   "start": 1798483836722,
+   "cause": null,
+   "last_seen": 1798490426375,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610089",
+   "utility": "Jackson EMC",
+   "lat": 34.16007876371756,
+   "lon": -83.59718441918812,
+   "county": "Jackson",
+   "location": "Bailey Drive near Jefferson",
+   "first_seen": 1798468226709,
+   "customers": 6,
+   "start": 1798467823000,
+   "cause": "Planned",
+   "last_seen": 1798490426375,
    "cleared": null
   },
   {
@@ -27,77 +69,7 @@
    "start": 1798487420940,
    "cause": null,
    "last_seen": 1798489825927,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9406,-83.5170",
-   "utility": "Georgia Power",
-   "lat": 33.94061,
-   "lon": -83.51704,
-   "county": "Clarke",
-   "location": "Dozer Drive near Athens (30622)",
-   "first_seen": 1798483836722,
-   "customers": 8,
-   "start": 1798483836722,
-   "cause": null,
-   "last_seen": 1798489825927,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9386,-83.5138",
-   "utility": "Georgia Power",
-   "lat": 33.93856,
-   "lon": -83.51384,
-   "county": "Clarke",
-   "location": "Dozer Drive near Athens (30622)",
-   "first_seen": 1798483836722,
-   "customers": 4,
-   "start": 1798483836722,
-   "cause": null,
-   "last_seen": 1798489825927,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610113",
-   "utility": "Jackson EMC",
-   "lat": 34.128206161824686,
-   "lon": -83.26663134404464,
-   "county": "Madison",
-   "location": "Coley Davis Road (30633)",
-   "first_seen": 1798484443211,
-   "customers": 2,
-   "start": 1798483531000,
-   "cause": "Planned",
-   "last_seen": 1798489825927,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9413,-83.4638",
-   "utility": "Georgia Power",
-   "lat": 33.94132,
-   "lon": -83.46383,
-   "county": "Clarke",
-   "location": "Huntington Court near Athens (30606)",
-   "first_seen": 1798482032886,
-   "customers": 4,
-   "start": 1798482032886,
-   "cause": null,
-   "last_seen": 1798489825927,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610089",
-   "utility": "Jackson EMC",
-   "lat": 34.16007876371756,
-   "lon": -83.59718441918812,
-   "county": "Jackson",
-   "location": "Bailey Drive near Jefferson",
-   "first_seen": 1798468226709,
-   "customers": 6,
-   "start": 1798467823000,
-   "cause": "Planned",
-   "last_seen": 1798489825927,
-   "cleared": null
+   "cleared": 1798490426375
   },
   {
    "key": "rayle:2026-12-28-0192",
@@ -112,6 +84,20 @@
    "cause": null,
    "last_seen": 1798488027354,
    "cleared": 1798488621631
+  },
+  {
+   "key": "jackson:610113",
+   "utility": "Jackson EMC",
+   "lat": 34.128206161824686,
+   "lon": -83.26663134404464,
+   "county": "Madison",
+   "location": "Coley Davis Road (30633)",
+   "first_seen": 1798484443211,
+   "customers": 2,
+   "start": 1798483531000,
+   "cause": "Planned",
+   "last_seen": 1798489825927,
+   "cleared": 1798490426375
   },
   {
    "key": "gapower:33.4077,-83.2100",
@@ -140,6 +126,20 @@
    "cause": null,
    "last_seen": 1798488027354,
    "cleared": 1798488621631
+  },
+  {
+   "key": "gapower:33.9413,-83.4638",
+   "utility": "Georgia Power",
+   "lat": 33.94132,
+   "lon": -83.46383,
+   "county": "Clarke",
+   "location": "Huntington Court near Athens (30606)",
+   "first_seen": 1798482032886,
+   "customers": 4,
+   "start": 1798482032886,
+   "cause": null,
+   "last_seen": 1798489825927,
+   "cleared": 1798490426375
   },
   {
    "key": "gapower:33.8833,-83.3927",
@@ -636,30 +636,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1798489825927,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798490426375,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798489825927,
+   "last_ok": 1798490426375,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798489825927,
+   "last_ok": 1798490426375,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798489825927
+   "last_ok": 1798490426375
   }
  },
  "skipped": {
