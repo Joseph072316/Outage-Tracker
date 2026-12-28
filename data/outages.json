@@ -1,6 +1,34 @@
 {
- "checked": 1798473629012,
+ "checked": 1798474219471,
  "outages": [
+  {
+   "key": "gapower:34.0912,-83.5430",
+   "utility": "Georgia Power",
+   "lat": 34.09124,
+   "lon": -83.54298,
+   "county": "Jackson",
+   "location": "Azalea Drive near Arcade (30549)",
+   "first_seen": 1798474219471,
+   "customers": 4,
+   "start": 1798474219471,
+   "cause": null,
+   "last_seen": 1798474219471,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1248,-83.5819",
+   "utility": "Georgia Power",
+   "lat": 34.12481,
+   "lon": -83.58191,
+   "county": "Jackson",
+   "location": "Washington Street near Jefferson (30549)",
+   "first_seen": 1798474219471,
+   "customers": 4,
+   "start": 1798474219471,
+   "cause": null,
+   "last_seen": 1798474219471,
+   "cleared": null
+  },
   {
    "key": "gapower:34.0680,-83.7508",
    "utility": "Georgia Power",
@@ -12,7 +40,7 @@
    "customers": 4,
    "start": 1798473629012,
    "cause": null,
-   "last_seen": 1798473629012,
+   "last_seen": 1798474219471,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 4,
    "start": 1798473020962,
    "cause": null,
-   "last_seen": 1798473629012,
+   "last_seen": 1798474219471,
    "cleared": null
   },
   {
@@ -40,7 +68,7 @@
    "customers": 4,
    "start": 1798472420577,
    "cause": null,
-   "last_seen": 1798473629012,
+   "last_seen": 1798474219471,
    "cleared": null
   },
   {
@@ -54,7 +82,7 @@
    "customers": 4,
    "start": 1798471221829,
    "cause": null,
-   "last_seen": 1798473629012,
+   "last_seen": 1798474219471,
    "cleared": null
   },
   {
@@ -68,7 +96,7 @@
    "customers": 4,
    "start": 1798470632325,
    "cause": null,
-   "last_seen": 1798473629012,
+   "last_seen": 1798474219471,
    "cleared": null
   },
   {
@@ -82,7 +110,7 @@
    "customers": 4,
    "start": 1798468226709,
    "cause": null,
-   "last_seen": 1798473629012,
+   "last_seen": 1798474219471,
    "cleared": null
   },
   {
@@ -96,7 +124,7 @@
    "customers": 6,
    "start": 1798467823000,
    "cause": null,
-   "last_seen": 1798473629012,
+   "last_seen": 1798474219471,
    "cleared": null
   },
   {
@@ -110,7 +138,7 @@
    "customers": 4,
    "start": 1798467021167,
    "cause": null,
-   "last_seen": 1798473629012,
+   "last_seen": 1798474219471,
    "cleared": null
   },
   {
@@ -124,7 +152,7 @@
    "customers": 2,
    "start": 1798462277000,
    "cause": null,
-   "last_seen": 1798473629012,
+   "last_seen": 1798474219471,
    "cleared": null
   },
   {
@@ -441,29 +469,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798473629012,
+   "last_ok": 1798474219471,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798473629012,
+   "last_ok": 1798474219471,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798473629012,
+   "last_ok": 1798474219471,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "7 outage(s) in your counties",
+   "message": "9 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798473629012
+   "last_ok": 1798474219471
   }
  },
  "skipped": {
@@ -481,6 +509,7 @@
   "rayle:2026-12-28-0189": 1798468820770,
   "gapower:33.8641,-83.8904": 1798470026311,
   "gapower:34.3342,-83.8311": 1798470026311,
-  "gapower:34.1902,-83.0417": 1798473020962
+  "gapower:34.1902,-83.0417": 1798473020962,
+  "gapower:33.4804,-83.3086": 1798474219471
  }
 }
