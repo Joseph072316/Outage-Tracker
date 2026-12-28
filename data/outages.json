@@ -1,18 +1,18 @@
 {
- "checked": 1798474219471,
+ "checked": 1798474830085,
  "outages": [
   {
-   "key": "gapower:34.0912,-83.5430",
-   "utility": "Georgia Power",
-   "lat": 34.09124,
-   "lon": -83.54298,
-   "county": "Jackson",
-   "location": "Azalea Drive near Arcade (30549)",
-   "first_seen": 1798474219471,
-   "customers": 4,
-   "start": 1798474219471,
+   "key": "jackson:610100",
+   "utility": "Jackson EMC",
+   "lat": 34.04421078219844,
+   "lon": -83.36965912399465,
+   "county": "Madison",
+   "location": "Nowhere Trail (30646)",
+   "first_seen": 1798474830085,
+   "customers": 1,
+   "start": 1798474272325,
    "cause": null,
-   "last_seen": 1798474219471,
+   "last_seen": 1798474830085,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798474219471,
    "cause": null,
-   "last_seen": 1798474219471,
+   "last_seen": 1798474830085,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1798473629012,
    "cause": null,
-   "last_seen": 1798474219471,
+   "last_seen": 1798474830085,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 4,
    "start": 1798473020962,
    "cause": null,
-   "last_seen": 1798474219471,
+   "last_seen": 1798474830085,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1798472420577,
    "cause": null,
-   "last_seen": 1798474219471,
+   "last_seen": 1798474830085,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1798471221829,
    "cause": null,
-   "last_seen": 1798474219471,
+   "last_seen": 1798474830085,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1798470632325,
    "cause": null,
-   "last_seen": 1798474219471,
+   "last_seen": 1798474830085,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 4,
    "start": 1798468226709,
    "cause": null,
-   "last_seen": 1798474219471,
+   "last_seen": 1798474830085,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 6,
    "start": 1798467823000,
    "cause": null,
-   "last_seen": 1798474219471,
+   "last_seen": 1798474830085,
    "cleared": null
   },
   {
@@ -138,7 +138,7 @@
    "customers": 4,
    "start": 1798467021167,
    "cause": null,
-   "last_seen": 1798474219471,
+   "last_seen": 1798474830085,
    "cleared": null
   },
   {
@@ -152,8 +152,22 @@
    "customers": 2,
    "start": 1798462277000,
    "cause": null,
-   "last_seen": 1798474219471,
+   "last_seen": 1798474830085,
    "cleared": null
+  },
+  {
+   "key": "gapower:34.0912,-83.5430",
+   "utility": "Georgia Power",
+   "lat": 34.09124,
+   "lon": -83.54298,
+   "county": "Jackson",
+   "location": "Azalea Drive near Arcade (30549)",
+   "first_seen": 1798474219471,
+   "customers": 4,
+   "start": 1798474219471,
+   "cause": null,
+   "last_seen": 1798474219471,
+   "cleared": 1798474830085
   },
   {
    "key": "gapower:33.9325,-83.3231",
@@ -468,34 +482,33 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1798474219471,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1798474830085,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798474219471,
+   "last_ok": 1798474830085,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798474219471,
+   "last_ok": 1798474830085,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "9 outage(s) in your counties",
+   "message": "8 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798474219471
+   "last_ok": 1798474830085
   }
  },
  "skipped": {
-  "gapower:33.5590,-83.4743": 1798388421020,
   "gapower:33.5583,-83.4739": 1798390827995,
   "gapower:33.8937,-83.9103": 1798399821938,
   "gapower:33.5916,-83.4722": 1798402833727,
