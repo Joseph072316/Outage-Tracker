@@ -1,5 +1,5 @@
 {
- "checked": 1798419017979,
+ "checked": 1798419625259,
  "outages": [
   {
    "key": "gapower:33.9445,-83.3362",
@@ -238,20 +238,6 @@
    "cause": null,
    "last_seen": 1798333819262,
    "cleared": 1798334419578
-  },
-  {
-   "key": "jackson:610034",
-   "utility": "Jackson EMC",
-   "lat": 34.07885316184941,
-   "lon": -83.42174344417516,
-   "county": "Jackson",
-   "location": "Jennings Lane (30565)",
-   "first_seen": 1798327235159,
-   "customers": 1,
-   "start": 1798326420000,
-   "cause": null,
-   "last_seen": 1798332617533,
-   "cleared": 1798333223313
   }
  ],
  "sources": {
@@ -259,21 +245,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798419017979,
+   "last_ok": 1798419625259,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798419017979,
+   "last_ok": 1798419625259,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798419017979,
+   "last_ok": 1798419625259,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -281,7 +267,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798419017979
+   "last_ok": 1798419625259
   }
  },
  "skipped": {
