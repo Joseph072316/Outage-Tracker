@@ -1,6 +1,20 @@
 {
- "checked": 1798563021566,
+ "checked": 1798563631395,
  "outages": [
+  {
+   "key": "walton:C1212553",
+   "utility": "Walton EMC",
+   "lat": 33.77971979252767,
+   "lon": -83.76708454326165,
+   "county": "Walton",
+   "location": "Camp Lake Road (30656)",
+   "first_seen": 1798563631395,
+   "customers": 1,
+   "start": 1798563631395,
+   "cause": null,
+   "last_seen": 1798563631395,
+   "cleared": null
+  },
   {
    "key": "jackson:610141",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 2,
    "start": 1798562539000,
    "cause": null,
-   "last_seen": 1798563021566,
+   "last_seen": 1798563631395,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1798562419102,
    "cause": null,
-   "last_seen": 1798563021566,
+   "last_seen": 1798563631395,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 1,
    "start": 1798562419102,
    "cause": null,
-   "last_seen": 1798563021566,
+   "last_seen": 1798563631395,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 1,
    "start": 1798562419102,
    "cause": null,
-   "last_seen": 1798563021566,
+   "last_seen": 1798563631395,
    "cleared": null
   },
   {
@@ -68,21 +82,7 @@
    "customers": 1,
    "start": 1798562419102,
    "cause": null,
-   "last_seen": 1798563021566,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0868,-83.5948",
-   "utility": "Georgia Power",
-   "lat": 34.08677,
-   "lon": -83.59483,
-   "county": "Jackson",
-   "location": "Galilee Church Road near Jefferson (30549)",
-   "first_seen": 1798559421222,
-   "customers": 4,
-   "start": 1798559421222,
-   "cause": null,
-   "last_seen": 1798563021566,
+   "last_seen": 1798563631395,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1798558839416,
    "cause": null,
-   "last_seen": 1798563021566,
+   "last_seen": 1798563631395,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 2,
    "start": 1798556148000,
    "cause": "Planned",
-   "last_seen": 1798563021566,
+   "last_seen": 1798563631395,
    "cleared": null
   },
   {
@@ -124,7 +124,7 @@
    "customers": 36,
    "start": 1798553419699,
    "cause": null,
-   "last_seen": 1798563021566,
+   "last_seen": 1798563631395,
    "cleared": null
   },
   {
@@ -140,6 +140,20 @@
    "cause": null,
    "last_seen": 1798562419102,
    "cleared": 1798563021566
+  },
+  {
+   "key": "gapower:34.0868,-83.5948",
+   "utility": "Georgia Power",
+   "lat": 34.08677,
+   "lon": -83.59483,
+   "county": "Jackson",
+   "location": "Galilee Church Road near Jefferson (30549)",
+   "first_seen": 1798559421222,
+   "customers": 4,
+   "start": 1798559421222,
+   "cause": null,
+   "last_seen": 1798563021566,
+   "cleared": 1798563631395
   },
   {
    "key": "gapower:33.9529,-83.3949",
@@ -660,20 +674,6 @@
    "cleared": 1798483239361
   },
   {
-   "key": "gapower:34.0680,-83.7508",
-   "utility": "Georgia Power",
-   "lat": 34.06795,
-   "lon": -83.75079,
-   "county": "Jackson",
-   "location": "Platte Drive near Hoschton",
-   "first_seen": 1798473629012,
-   "customers": 4,
-   "start": 1798473629012,
-   "cause": null,
-   "last_seen": 1798476619937,
-   "cleared": 1798477230975
-  },
-  {
    "key": "gapower:34.0888,-83.5896",
    "utility": "Georgia Power",
    "lat": 34.08882,
@@ -735,29 +735,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798563021566,
+   "last_ok": 1798563631395,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
-   "last_ok": 1798563021566,
+   "message": "5 outage(s) in your counties",
+   "last_ok": 1798563631395,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798563021566,
+   "last_ok": 1798563631395,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798563021566
+   "last_ok": 1798563631395
   }
  },
  "skipped": {
