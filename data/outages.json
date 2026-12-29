@@ -1,5 +1,5 @@
 {
- "checked": 1798566619069,
+ "checked": 1798567227731,
  "outages": [
   {
    "key": "jackson:610157",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1798566425000,
    "cause": "Planned",
-   "last_seen": 1798566619069,
+   "last_seen": 1798567227731,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1798566332815,
    "cause": null,
-   "last_seen": 1798566619069,
+   "last_seen": 1798567227731,
    "cleared": null
   },
   {
@@ -40,49 +40,7 @@
    "customers": 61,
    "start": 1798565744000,
    "cause": null,
-   "last_seen": 1798566619069,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1212401",
-   "utility": "Walton EMC",
-   "lat": 33.79762518740397,
-   "lon": -83.38280128664928,
-   "county": "Oconee",
-   "location": "Woodruff Place (30638)",
-   "first_seen": 1798562419102,
-   "customers": 1,
-   "start": 1798562419102,
-   "cause": null,
-   "last_seen": 1798566619069,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1212403",
-   "utility": "Walton EMC",
-   "lat": 33.83077939963025,
-   "lon": -83.6666487997711,
-   "county": "Walton",
-   "location": "Jim Daws Road (30656)",
-   "first_seen": 1798562419102,
-   "customers": 1,
-   "start": 1798562419102,
-   "cause": null,
-   "last_seen": 1798566619069,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6625,-83.7128",
-   "utility": "Georgia Power",
-   "lat": 33.66252,
-   "lon": -83.71281,
-   "county": "Walton",
-   "location": "Annie P. Henderson Drive near Social Circle (30025)",
-   "first_seen": 1798558839416,
-   "customers": 4,
-   "start": 1798558839416,
-   "cause": null,
-   "last_seen": 1798566619069,
+   "last_seen": 1798567227731,
    "cleared": null
   },
   {
@@ -96,7 +54,7 @@
    "customers": 2,
    "start": 1798556148000,
    "cause": "Planned",
-   "last_seen": 1798566619069,
+   "last_seen": 1798567227731,
    "cleared": null
   },
   {
@@ -110,7 +68,7 @@
    "customers": 36,
    "start": 1798553419699,
    "cause": null,
-   "last_seen": 1798566619069,
+   "last_seen": 1798567227731,
    "cleared": null
   },
   {
@@ -212,6 +170,34 @@
    "cleared": 1798564831837
   },
   {
+   "key": "walton:C1212401",
+   "utility": "Walton EMC",
+   "lat": 33.79762518740397,
+   "lon": -83.38280128664928,
+   "county": "Oconee",
+   "location": "Woodruff Place (30638)",
+   "first_seen": 1798562419102,
+   "customers": 1,
+   "start": 1798562419102,
+   "cause": null,
+   "last_seen": 1798566619069,
+   "cleared": 1798567227731
+  },
+  {
+   "key": "walton:C1212403",
+   "utility": "Walton EMC",
+   "lat": 33.83077939963025,
+   "lon": -83.6666487997711,
+   "county": "Walton",
+   "location": "Jim Daws Road (30656)",
+   "first_seen": 1798562419102,
+   "customers": 1,
+   "start": 1798562419102,
+   "cause": null,
+   "last_seen": 1798566619069,
+   "cleared": 1798567227731
+  },
+  {
    "key": "walton:C1212395",
    "utility": "Walton EMC",
    "lat": 33.8135238787032,
@@ -266,6 +252,20 @@
    "cause": null,
    "last_seen": 1798563021566,
    "cleared": 1798563631395
+  },
+  {
+   "key": "gapower:33.6625,-83.7128",
+   "utility": "Georgia Power",
+   "lat": 33.66252,
+   "lon": -83.71281,
+   "county": "Walton",
+   "location": "Annie P. Henderson Drive near Social Circle (30025)",
+   "first_seen": 1798558839416,
+   "customers": 4,
+   "start": 1798558839416,
+   "cause": null,
+   "last_seen": 1798566619069,
+   "cleared": 1798567227731
   },
   {
    "key": "gapower:33.9529,-83.3949",
@@ -674,34 +674,6 @@
    "cleared": 1798485021725
   },
   {
-   "key": "jackson:610106",
-   "utility": "Jackson EMC",
-   "lat": 34.00168289459335,
-   "lon": -83.38316978586968,
-   "county": "Clarke",
-   "location": "North Bluff Road near Athens (30601)",
-   "first_seen": 1798479622731,
-   "customers": 1,
-   "start": 1798479529563,
-   "cause": null,
-   "last_seen": 1798479622731,
-   "cleared": 1798480220708
-  },
-  {
-   "key": "gapower:33.8197,-83.4645",
-   "utility": "Georgia Power",
-   "lat": 33.8197,
-   "lon": -83.46447,
-   "county": "Oconee",
-   "location": "GA 186 near North High Shoals (30621)",
-   "first_seen": 1798477821873,
-   "customers": 7,
-   "start": 1798477821873,
-   "cause": null,
-   "last_seen": 1798479622731,
-   "cleared": 1798480220708
-  },
-  {
    "key": "jackson:610105",
    "utility": "Jackson EMC",
    "lat": 34.04438198236232,
@@ -777,29 +749,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "4 outage(s) in your counties",
-   "last_ok": 1798566619069,
+   "last_ok": 1798567227731,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1798566619069,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798567227731,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798566619069,
+   "last_ok": 1798567227731,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798566619069
+   "last_ok": 1798567227731
   }
  },
  "skipped": {
