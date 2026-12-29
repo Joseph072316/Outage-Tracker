@@ -1,18 +1,18 @@
 {
- "checked": 1798573818390,
+ "checked": 1798574426934,
  "outages": [
   {
-   "key": "gapower:33.9308,-83.3129",
+   "key": "gapower:33.9668,-83.4947",
    "utility": "Georgia Power",
-   "lat": 33.93082,
-   "lon": -83.31286,
+   "lat": 33.96682,
+   "lon": -83.49468,
    "county": "Clarke",
-   "location": "Firewood Court near Athens (30605)",
-   "first_seen": 1798573219254,
-   "customers": 4,
-   "start": 1798573219254,
+   "location": "Cleveland Road near Athens (30622)",
+   "first_seen": 1798574426934,
+   "customers": 22,
+   "start": 1798574426934,
    "cause": null,
-   "last_seen": 1798573818390,
+   "last_seen": 1798574426934,
    "cleared": null
   },
   {
@@ -26,21 +26,7 @@
    "customers": 4,
    "start": 1798573219254,
    "cause": null,
-   "last_seen": 1798573818390,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-29-0196",
-   "utility": "Rayle EMC",
-   "lat": 33.98377492324964,
-   "lon": -83.22334510510902,
-   "county": "Oglethorpe",
-   "location": "Beaverdam Road near Smithsonia (30628)",
-   "first_seen": 1798572623681,
-   "customers": 2,
-   "start": 1798572024000,
-   "cause": null,
-   "last_seen": 1798573818390,
+   "last_seen": 1798574426934,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 4,
    "start": 1798567828038,
    "cause": null,
-   "last_seen": 1798573818390,
+   "last_seen": 1798574426934,
    "cleared": null
   },
   {
@@ -68,8 +54,36 @@
    "customers": 2,
    "start": 1798556148000,
    "cause": "Planned",
-   "last_seen": 1798573818390,
+   "last_seen": 1798574426934,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.9308,-83.3129",
+   "utility": "Georgia Power",
+   "lat": 33.93082,
+   "lon": -83.31286,
+   "county": "Clarke",
+   "location": "Firewood Court near Athens (30605)",
+   "first_seen": 1798573219254,
+   "customers": 4,
+   "start": 1798573219254,
+   "cause": null,
+   "last_seen": 1798573818390,
+   "cleared": 1798574426934
+  },
+  {
+   "key": "rayle:2026-12-29-0196",
+   "utility": "Rayle EMC",
+   "lat": 33.98377492324964,
+   "lon": -83.22334510510902,
+   "county": "Oglethorpe",
+   "location": "Beaverdam Road near Smithsonia (30628)",
+   "first_seen": 1798572623681,
+   "customers": 2,
+   "start": 1798572024000,
+   "cause": null,
+   "last_seen": 1798573818390,
+   "cleared": 1798574426934
   },
   {
    "key": "jackson:610161",
@@ -763,21 +777,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798573818390,
+   "last_ok": 1798574426934,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798573818390,
+   "last_ok": 1798574426934,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798573818390,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798574426934,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -785,11 +799,10 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798573818390
+   "last_ok": 1798574426934
   }
  },
  "skipped": {
-  "walton:C1212322": 1798487420940,
   "gapower:34.1596,-83.9446": 1798491630248,
   "gapower:34.1592,-83.9458": 1798492219863,
   "gapower:34.2119,-83.9310": 1798501231489,
