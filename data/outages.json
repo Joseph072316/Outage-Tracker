@@ -1,5 +1,5 @@
 {
- "checked": 1798561221516,
+ "checked": 1798561826954,
  "outages": [
   {
    "key": "gapower:34.0868,-83.5948",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798559421222,
    "cause": null,
-   "last_seen": 1798561221516,
+   "last_seen": 1798561826954,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798558839416,
    "cause": null,
-   "last_seen": 1798561221516,
+   "last_seen": 1798561826954,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1798558839416,
    "cause": null,
-   "last_seen": 1798561221516,
+   "last_seen": 1798561826954,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 2,
    "start": 1798556148000,
    "cause": "Planned",
-   "last_seen": 1798561221516,
+   "last_seen": 1798561826954,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 36,
    "start": 1798553419699,
    "cause": null,
-   "last_seen": 1798561221516,
+   "last_seen": 1798561826954,
    "cleared": null
   },
   {
@@ -576,20 +576,6 @@
    "cleared": 1798483239361
   },
   {
-   "key": "gapower:34.0912,-83.5430",
-   "utility": "Georgia Power",
-   "lat": 34.09124,
-   "lon": -83.54298,
-   "county": "Jackson",
-   "location": "Azalea Drive near Arcade (30549)",
-   "first_seen": 1798474219471,
-   "customers": 4,
-   "start": 1798474219471,
-   "cause": null,
-   "last_seen": 1798474219471,
-   "cleared": 1798474830085
-  },
-  {
    "key": "gapower:34.0680,-83.7508",
    "utility": "Georgia Power",
    "lat": 34.06795,
@@ -721,21 +707,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798561221516,
+   "last_ok": 1798561826954,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798561221516,
+   "last_ok": 1798561826954,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798561221516,
+   "last_ok": 1798561826954,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -743,7 +729,7 @@
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798561221516
+   "last_ok": 1798561826954
   }
  },
  "skipped": {
