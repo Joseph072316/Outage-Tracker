@@ -1,5 +1,5 @@
 {
- "checked": 1798563631395,
+ "checked": 1798564221027,
  "outages": [
   {
    "key": "walton:C1212553",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1798563631395,
    "cause": null,
-   "last_seen": 1798563631395,
+   "last_seen": 1798564221027,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 2,
    "start": 1798562539000,
    "cause": null,
-   "last_seen": 1798563631395,
+   "last_seen": 1798564221027,
    "cleared": null
   },
   {
@@ -40,7 +40,77 @@
    "customers": 1,
    "start": 1798562419102,
    "cause": null,
-   "last_seen": 1798563631395,
+   "last_seen": 1798564221027,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1212403",
+   "utility": "Walton EMC",
+   "lat": 33.83077939963025,
+   "lon": -83.6666487997711,
+   "county": "Walton",
+   "location": "Jim Daws Road (30656)",
+   "first_seen": 1798562419102,
+   "customers": 1,
+   "start": 1798562419102,
+   "cause": null,
+   "last_seen": 1798564221027,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1212395",
+   "utility": "Walton EMC",
+   "lat": 33.8135238787032,
+   "lon": -83.67916660842684,
+   "county": "Walton",
+   "location": "Unisia Drive near Monroe (30655)",
+   "first_seen": 1798562419102,
+   "customers": 1,
+   "start": 1798562419102,
+   "cause": null,
+   "last_seen": 1798564221027,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6625,-83.7128",
+   "utility": "Georgia Power",
+   "lat": 33.66252,
+   "lon": -83.71281,
+   "county": "Walton",
+   "location": "Annie P. Henderson Drive near Social Circle (30025)",
+   "first_seen": 1798558839416,
+   "customers": 4,
+   "start": 1798558839416,
+   "cause": null,
+   "last_seen": 1798564221027,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610133",
+   "utility": "Jackson EMC",
+   "lat": 34.14749323628895,
+   "lon": -83.16070200572652,
+   "county": "Madison",
+   "location": "GA 191 near Bluestone (30633)",
+   "first_seen": 1798556428045,
+   "customers": 2,
+   "start": 1798556148000,
+   "cause": "Planned",
+   "last_seen": 1798564221027,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9500,-83.3875",
+   "utility": "Georgia Power",
+   "lat": 33.95,
+   "lon": -83.38746,
+   "county": "Clarke",
+   "location": "South Milledge Avenue near Athens (30609)",
+   "first_seen": 1798553419699,
+   "customers": 36,
+   "start": 1798553419699,
+   "cause": null,
+   "last_seen": 1798564221027,
    "cleared": null
   },
   {
@@ -55,77 +125,7 @@
    "start": 1798562419102,
    "cause": null,
    "last_seen": 1798563631395,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1212403",
-   "utility": "Walton EMC",
-   "lat": 33.83077939963025,
-   "lon": -83.6666487997711,
-   "county": "Walton",
-   "location": "Jim Daws Road (30656)",
-   "first_seen": 1798562419102,
-   "customers": 1,
-   "start": 1798562419102,
-   "cause": null,
-   "last_seen": 1798563631395,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1212395",
-   "utility": "Walton EMC",
-   "lat": 33.8135238787032,
-   "lon": -83.67916660842684,
-   "county": "Walton",
-   "location": "Unisia Drive near Monroe (30655)",
-   "first_seen": 1798562419102,
-   "customers": 1,
-   "start": 1798562419102,
-   "cause": null,
-   "last_seen": 1798563631395,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6625,-83.7128",
-   "utility": "Georgia Power",
-   "lat": 33.66252,
-   "lon": -83.71281,
-   "county": "Walton",
-   "location": "Annie P. Henderson Drive near Social Circle (30025)",
-   "first_seen": 1798558839416,
-   "customers": 4,
-   "start": 1798558839416,
-   "cause": null,
-   "last_seen": 1798563631395,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610133",
-   "utility": "Jackson EMC",
-   "lat": 34.14749323628895,
-   "lon": -83.16070200572652,
-   "county": "Madison",
-   "location": "GA 191 near Bluestone (30633)",
-   "first_seen": 1798556428045,
-   "customers": 2,
-   "start": 1798556148000,
-   "cause": "Planned",
-   "last_seen": 1798563631395,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9500,-83.3875",
-   "utility": "Georgia Power",
-   "lat": 33.95,
-   "lon": -83.38746,
-   "county": "Clarke",
-   "location": "South Milledge Avenue near Athens (30609)",
-   "first_seen": 1798553419699,
-   "customers": 36,
-   "start": 1798553419699,
-   "cause": null,
-   "last_seen": 1798563631395,
-   "cleared": null
+   "cleared": 1798564221027
   },
   {
    "key": "walton:D1212400",
@@ -735,21 +735,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798563631395,
+   "last_ok": 1798564221027,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
-   "last_ok": 1798563631395,
+   "message": "4 outage(s) in your counties",
+   "last_ok": 1798564221027,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798563631395,
+   "last_ok": 1798564221027,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -757,7 +757,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798563631395
+   "last_ok": 1798564221027
   }
  },
  "skipped": {
