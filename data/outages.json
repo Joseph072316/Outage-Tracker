@@ -1,5 +1,5 @@
 {
- "checked": 1798569637678,
+ "checked": 1798569858591,
  "outages": [
   {
    "key": "jackson:610161",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1798568751000,
    "cause": null,
-   "last_seen": 1798569637678,
+   "last_seen": 1798569858591,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798568422525,
    "cause": null,
-   "last_seen": 1798569637678,
+   "last_seen": 1798569858591,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1798567828038,
    "cause": null,
-   "last_seen": 1798569637678,
+   "last_seen": 1798569858591,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1798567721383,
    "cause": null,
-   "last_seen": 1798569637678,
+   "last_seen": 1798569858591,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1798566425000,
    "cause": "Planned",
-   "last_seen": 1798569637678,
+   "last_seen": 1798569858591,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 1,
    "start": 1798566332815,
    "cause": null,
-   "last_seen": 1798569637678,
+   "last_seen": 1798569858591,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 61,
    "start": 1798565744000,
    "cause": null,
-   "last_seen": 1798569637678,
+   "last_seen": 1798569858591,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 2,
    "start": 1798556148000,
    "cause": "Planned",
-   "last_seen": 1798569637678,
+   "last_seen": 1798569858591,
    "cleared": null
   },
   {
@@ -730,20 +730,6 @@
    "cleared": 1798485021725
   },
   {
-   "key": "gapower:34.1248,-83.5819",
-   "utility": "Georgia Power",
-   "lat": 34.12481,
-   "lon": -83.58191,
-   "county": "Jackson",
-   "location": "Washington Street near Jefferson (30549)",
-   "first_seen": 1798474219471,
-   "customers": 4,
-   "start": 1798474219471,
-   "cause": null,
-   "last_seen": 1798482634300,
-   "cleared": 1798483239361
-  },
-  {
    "key": "jackson:610089",
    "utility": "Jackson EMC",
    "lat": 34.16007876371756,
@@ -763,21 +749,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "6 outage(s) in your counties",
-   "last_ok": 1798569637678,
+   "last_ok": 1798569858591,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798569637678,
+   "last_ok": 1798569858591,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798569637678,
+   "last_ok": 1798569858591,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -785,7 +771,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798569637678
+   "last_ok": 1798569858591
   }
  },
  "skipped": {
