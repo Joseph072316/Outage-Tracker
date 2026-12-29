@@ -1,6 +1,20 @@
 {
- "checked": 1798576819666,
+ "checked": 1798577419673,
  "outages": [
+  {
+   "key": "walton:C1212664",
+   "utility": "Walton EMC",
+   "lat": 33.72613732528175,
+   "lon": -83.33347045694693,
+   "county": "Oconee",
+   "location": "Black Ike Road (30650)",
+   "first_seen": 1798577419673,
+   "customers": 1,
+   "start": 1798577419673,
+   "cause": null,
+   "last_seen": 1798577419673,
+   "cleared": null
+  },
   {
    "key": "gapower:33.8708,-83.4220",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 94,
    "start": 1798576819666,
    "cause": null,
-   "last_seen": 1798576819666,
+   "last_seen": 1798577419673,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1798573219254,
    "cause": null,
-   "last_seen": 1798576819666,
+   "last_seen": 1798577419673,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 2,
    "start": 1798556148000,
    "cause": "Planned",
-   "last_seen": 1798576819666,
+   "last_seen": 1798577419673,
    "cleared": null
   },
   {
@@ -674,20 +688,6 @@
    "cleared": 1798491630248
   },
   {
-   "key": "gapower:33.8196,-83.4650",
-   "utility": "Georgia Power",
-   "lat": 33.81958,
-   "lon": -83.46497,
-   "county": "Oconee",
-   "location": "GA 186 near North High Shoals (30621)",
-   "first_seen": 1798487420940,
-   "customers": 5,
-   "start": 1798487420940,
-   "cause": null,
-   "last_seen": 1798489825927,
-   "cleared": 1798490426375
-  },
-  {
    "key": "gapower:33.9406,-83.5170",
    "utility": "Georgia Power",
    "lat": 33.94061,
@@ -716,34 +716,6 @@
    "cleared": 1798492219863
   },
   {
-   "key": "jackson:610113",
-   "utility": "Jackson EMC",
-   "lat": 34.128206161824686,
-   "lon": -83.26663134404464,
-   "county": "Madison",
-   "location": "Coley Davis Road (30633)",
-   "first_seen": 1798484443211,
-   "customers": 2,
-   "start": 1798483531000,
-   "cause": "Planned",
-   "last_seen": 1798489825927,
-   "cleared": 1798490426375
-  },
-  {
-   "key": "gapower:33.9413,-83.4638",
-   "utility": "Georgia Power",
-   "lat": 33.94132,
-   "lon": -83.46383,
-   "county": "Clarke",
-   "location": "Huntington Court near Athens (30606)",
-   "first_seen": 1798482032886,
-   "customers": 4,
-   "start": 1798482032886,
-   "cause": null,
-   "last_seen": 1798489825927,
-   "cleared": 1798490426375
-  },
-  {
    "key": "jackson:610089",
    "utility": "Jackson EMC",
    "lat": 34.16007876371756,
@@ -763,21 +735,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798576819666,
+   "last_ok": 1798577419673,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798576819666,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798577419673,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798576819666,
+   "last_ok": 1798577419673,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -785,7 +757,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798576819666
+   "last_ok": 1798577419673
   }
  },
  "skipped": {
