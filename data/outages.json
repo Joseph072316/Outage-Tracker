@@ -1,5 +1,5 @@
 {
- "checked": 1798559421222,
+ "checked": 1798560041896,
  "outages": [
   {
    "key": "gapower:34.0868,-83.5948",
@@ -12,7 +12,63 @@
    "customers": 4,
    "start": 1798559421222,
    "cause": null,
-   "last_seen": 1798559421222,
+   "last_seen": 1798560041896,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6625,-83.7128",
+   "utility": "Georgia Power",
+   "lat": 33.66252,
+   "lon": -83.71281,
+   "county": "Walton",
+   "location": "Annie P. Henderson Drive near Social Circle (30025)",
+   "first_seen": 1798558839416,
+   "customers": 4,
+   "start": 1798558839416,
+   "cause": null,
+   "last_seen": 1798560041896,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9529,-83.3949",
+   "utility": "Georgia Power",
+   "lat": 33.95287,
+   "lon": -83.39487,
+   "county": "Clarke",
+   "location": "Miller Street near Athens (30606)",
+   "first_seen": 1798558839416,
+   "customers": 4,
+   "start": 1798558839416,
+   "cause": null,
+   "last_seen": 1798560041896,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610133",
+   "utility": "Jackson EMC",
+   "lat": 34.14749323628895,
+   "lon": -83.16070200572652,
+   "county": "Madison",
+   "location": "GA 191 near Bluestone (30633)",
+   "first_seen": 1798556428045,
+   "customers": 2,
+   "start": 1798556148000,
+   "cause": "Planned",
+   "last_seen": 1798560041896,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9500,-83.3875",
+   "utility": "Georgia Power",
+   "lat": 33.95,
+   "lon": -83.38746,
+   "county": "Clarke",
+   "location": "South Milledge Avenue near Athens (30609)",
+   "first_seen": 1798553419699,
+   "customers": 36,
+   "start": 1798553419699,
+   "cause": null,
+   "last_seen": 1798560041896,
    "cleared": null
   },
   {
@@ -27,35 +83,7 @@
    "start": 1798558839416,
    "cause": null,
    "last_seen": 1798559421222,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6625,-83.7128",
-   "utility": "Georgia Power",
-   "lat": 33.66252,
-   "lon": -83.71281,
-   "county": "Walton",
-   "location": "Annie P. Henderson Drive near Social Circle (30025)",
-   "first_seen": 1798558839416,
-   "customers": 4,
-   "start": 1798558839416,
-   "cause": null,
-   "last_seen": 1798559421222,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9529,-83.3949",
-   "utility": "Georgia Power",
-   "lat": 33.95287,
-   "lon": -83.39487,
-   "county": "Clarke",
-   "location": "Miller Street near Athens (30606)",
-   "first_seen": 1798558839416,
-   "customers": 4,
-   "start": 1798558839416,
-   "cause": null,
-   "last_seen": 1798559421222,
-   "cleared": null
+   "cleared": 1798560041896
   },
   {
    "key": "jackson:610137",
@@ -69,49 +97,7 @@
    "start": 1798558379184,
    "cause": null,
    "last_seen": 1798559421222,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610133",
-   "utility": "Jackson EMC",
-   "lat": 34.14749323628895,
-   "lon": -83.16070200572652,
-   "county": "Madison",
-   "location": "GA 191 near Bluestone (30633)",
-   "first_seen": 1798556428045,
-   "customers": 2,
-   "start": 1798556148000,
-   "cause": "Planned",
-   "last_seen": 1798559421222,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610127",
-   "utility": "Jackson EMC",
-   "lat": 34.03397536187838,
-   "lon": -83.26901187954789,
-   "county": "Madison",
-   "location": "S M Smith Road (30646)",
-   "first_seen": 1798554626500,
-   "customers": 1,
-   "start": 1798553792000,
-   "cause": null,
-   "last_seen": 1798559421222,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9500,-83.3875",
-   "utility": "Georgia Power",
-   "lat": 33.95,
-   "lon": -83.38746,
-   "county": "Clarke",
-   "location": "South Milledge Avenue near Athens (30609)",
-   "first_seen": 1798553419699,
-   "customers": 36,
-   "start": 1798553419699,
-   "cause": null,
-   "last_seen": 1798559421222,
-   "cleared": null
+   "cleared": 1798560041896
   },
   {
    "key": "rayle:2026-12-29-0194",
@@ -126,6 +112,20 @@
    "cause": null,
    "last_seen": 1798557018382,
    "cleared": 1798557618929
+  },
+  {
+   "key": "jackson:610127",
+   "utility": "Jackson EMC",
+   "lat": 34.03397536187838,
+   "lon": -83.26901187954789,
+   "county": "Madison",
+   "location": "S M Smith Road (30646)",
+   "first_seen": 1798554626500,
+   "customers": 1,
+   "start": 1798553792000,
+   "cause": null,
+   "last_seen": 1798559421222,
+   "cleared": 1798560041896
   },
   {
    "key": "gapower:33.9394,-83.4819",
@@ -720,30 +720,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1798559421222,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798560041896,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798559421222,
+   "last_ok": 1798560041896,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798559421222,
+   "last_ok": 1798560041896,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
+   "message": "4 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798559421222
+   "last_ok": 1798560041896
   }
  },
  "skipped": {
@@ -765,6 +765,7 @@
   "gapower:34.2875,-83.8782": 1798555220532,
   "gapower:33.6027,-83.4414": 1798556428045,
   "gapower:34.3297,-83.8311": 1798556428045,
-  "gapower:34.2545,-83.5631": 1798558839416
+  "gapower:34.2545,-83.5631": 1798558839416,
+  "gapower:33.9008,-83.9474": 1798560041896
  }
 }
