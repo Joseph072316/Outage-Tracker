@@ -1,6 +1,34 @@
 {
- "checked": 1798572623681,
+ "checked": 1798573219254,
  "outages": [
+  {
+   "key": "gapower:33.9308,-83.3129",
+   "utility": "Georgia Power",
+   "lat": 33.93082,
+   "lon": -83.31286,
+   "county": "Clarke",
+   "location": "Firewood Court near Athens (30605)",
+   "first_seen": 1798573219254,
+   "customers": 4,
+   "start": 1798573219254,
+   "cause": null,
+   "last_seen": 1798573219254,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6102,-83.0960",
+   "utility": "Georgia Power",
+   "lat": 33.61021,
+   "lon": -83.09601,
+   "county": "Greene",
+   "location": "Landfill Road (30669)",
+   "first_seen": 1798573219254,
+   "customers": 4,
+   "start": 1798573219254,
+   "cause": null,
+   "last_seen": 1798573219254,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-29-0196",
    "utility": "Rayle EMC",
@@ -12,7 +40,7 @@
    "customers": 2,
    "start": 1798572024000,
    "cause": null,
-   "last_seen": 1798572623681,
+   "last_seen": 1798573219254,
    "cleared": null
   },
   {
@@ -26,21 +54,7 @@
    "customers": 4,
    "start": 1798567828038,
    "cause": null,
-   "last_seen": 1798572623681,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610156",
-   "utility": "Jackson EMC",
-   "lat": 34.01039569936434,
-   "lon": -83.28245965935304,
-   "county": "Madison",
-   "location": "Charlie Bolton Road near Hull (30646)",
-   "first_seen": 1798566619069,
-   "customers": 1,
-   "start": 1798566332815,
-   "cause": null,
-   "last_seen": 1798572623681,
+   "last_seen": 1798573219254,
    "cleared": null
   },
   {
@@ -54,7 +68,7 @@
    "customers": 2,
    "start": 1798556148000,
    "cause": "Planned",
-   "last_seen": 1798572623681,
+   "last_seen": 1798573219254,
    "cleared": null
   },
   {
@@ -112,6 +126,20 @@
    "cause": "Planned",
    "last_seen": 1798570830660,
    "cleared": 1798571419382
+  },
+  {
+   "key": "jackson:610156",
+   "utility": "Jackson EMC",
+   "lat": 34.01039569936434,
+   "lon": -83.28245965935304,
+   "county": "Madison",
+   "location": "Charlie Bolton Road near Hull (30646)",
+   "first_seen": 1798566619069,
+   "customers": 1,
+   "start": 1798566332815,
+   "cause": null,
+   "last_seen": 1798572623681,
+   "cleared": 1798573219254
   },
   {
    "key": "jackson:610153",
@@ -734,30 +762,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1798572623681,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798573219254,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798572623681,
+   "last_ok": 1798573219254,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798572623681,
+   "last_ok": 1798573219254,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798572623681
+   "last_ok": 1798573219254
   }
  },
  "skipped": {
