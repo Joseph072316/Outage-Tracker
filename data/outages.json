@@ -1,5 +1,5 @@
 {
- "checked": 1798549819157,
+ "checked": 1798550435360,
  "outages": [
   {
    "key": "jackson:610124",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1798547955473,
    "cause": null,
-   "last_seen": 1798549819157,
+   "last_seen": 1798550435360,
    "cleared": null
   },
   {
@@ -630,34 +630,6 @@
    "cause": null,
    "last_seen": 1798476021709,
    "cleared": 1798476619937
-  },
-  {
-   "key": "jackson:610078",
-   "utility": "Jackson EMC",
-   "lat": 34.17281105933211,
-   "lon": -83.49010523730617,
-   "county": "Jackson",
-   "location": "Jefferson Road (30529)",
-   "first_seen": 1798462833529,
-   "customers": 2,
-   "start": 1798462277000,
-   "cause": null,
-   "last_seen": 1798463418849,
-   "cleared": 1798464021754
-  },
-  {
-   "key": "gapower:33.9318,-83.4192",
-   "utility": "Georgia Power",
-   "lat": 33.93176,
-   "lon": -83.41918,
-   "county": "Clarke",
-   "location": "Timothy Road near Athens (30606)",
-   "first_seen": 1798462221260,
-   "customers": 4,
-   "start": 1798462221260,
-   "cause": null,
-   "last_seen": 1798463418849,
-   "cleared": 1798464021754
   }
  ],
  "sources": {
@@ -665,21 +637,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798549819157,
+   "last_ok": 1798550435360,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798549819157,
+   "last_ok": 1798550435360,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798549819157,
+   "last_ok": 1798550435360,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -687,7 +659,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798549819157
+   "last_ok": 1798550435360
   }
  },
  "skipped": {
