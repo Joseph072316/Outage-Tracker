@@ -1,6 +1,20 @@
 {
- "checked": 1798564831837,
+ "checked": 1798565427729,
  "outages": [
+  {
+   "key": "walton:C1212651",
+   "utility": "Walton EMC",
+   "lat": 33.77317473798812,
+   "lon": -83.78318266941811,
+   "county": "Walton",
+   "location": "Jewel Ridge",
+   "first_seen": 1798565427729,
+   "customers": 1,
+   "start": 1798565427729,
+   "cause": null,
+   "last_seen": 1798565427729,
+   "cleared": null
+  },
   {
    "key": "walton:C1212643",
    "utility": "Walton EMC",
@@ -12,7 +26,119 @@
    "customers": 1,
    "start": 1798564831837,
    "cause": null,
-   "last_seen": 1798564831837,
+   "last_seen": 1798565427729,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8202,-83.4662",
+   "utility": "Georgia Power",
+   "lat": 33.82024,
+   "lon": -83.46623,
+   "county": "Oconee",
+   "location": "GA 186 near North High Shoals (30621)",
+   "first_seen": 1798564831837,
+   "customers": 4,
+   "start": 1798564831837,
+   "cause": null,
+   "last_seen": 1798565427729,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.8118,-83.4739",
+   "utility": "Georgia Power",
+   "lat": 33.81175,
+   "lon": -83.47389,
+   "county": "Oconee",
+   "location": null,
+   "first_seen": 1798564831837,
+   "customers": 4,
+   "start": 1798564831837,
+   "cause": null,
+   "last_seen": 1798565427729,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1212401",
+   "utility": "Walton EMC",
+   "lat": 33.79762518740397,
+   "lon": -83.38280128664928,
+   "county": "Oconee",
+   "location": "Woodruff Place (30638)",
+   "first_seen": 1798562419102,
+   "customers": 1,
+   "start": 1798562419102,
+   "cause": null,
+   "last_seen": 1798565427729,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1212403",
+   "utility": "Walton EMC",
+   "lat": 33.83077939963025,
+   "lon": -83.6666487997711,
+   "county": "Walton",
+   "location": "Jim Daws Road (30656)",
+   "first_seen": 1798562419102,
+   "customers": 1,
+   "start": 1798562419102,
+   "cause": null,
+   "last_seen": 1798565427729,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1212395",
+   "utility": "Walton EMC",
+   "lat": 33.8135238787032,
+   "lon": -83.67916660842684,
+   "county": "Walton",
+   "location": "Unisia Drive near Monroe (30655)",
+   "first_seen": 1798562419102,
+   "customers": 1,
+   "start": 1798562419102,
+   "cause": null,
+   "last_seen": 1798565427729,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6625,-83.7128",
+   "utility": "Georgia Power",
+   "lat": 33.66252,
+   "lon": -83.71281,
+   "county": "Walton",
+   "location": "Annie P. Henderson Drive near Social Circle (30025)",
+   "first_seen": 1798558839416,
+   "customers": 4,
+   "start": 1798558839416,
+   "cause": null,
+   "last_seen": 1798565427729,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610133",
+   "utility": "Jackson EMC",
+   "lat": 34.14749323628895,
+   "lon": -83.16070200572652,
+   "county": "Madison",
+   "location": "GA 191 near Bluestone (30633)",
+   "first_seen": 1798556428045,
+   "customers": 2,
+   "start": 1798556148000,
+   "cause": "Planned",
+   "last_seen": 1798565427729,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9500,-83.3875",
+   "utility": "Georgia Power",
+   "lat": 33.95,
+   "lon": -83.38746,
+   "county": "Clarke",
+   "location": "South Milledge Avenue near Athens (30609)",
+   "first_seen": 1798553419699,
+   "customers": 36,
+   "start": 1798553419699,
+   "cause": null,
+   "last_seen": 1798565427729,
    "cleared": null
   },
   {
@@ -27,35 +153,7 @@
    "start": 1798564831837,
    "cause": null,
    "last_seen": 1798564831837,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8202,-83.4662",
-   "utility": "Georgia Power",
-   "lat": 33.82024,
-   "lon": -83.46623,
-   "county": "Oconee",
-   "location": "GA 186 near North High Shoals (30621)",
-   "first_seen": 1798564831837,
-   "customers": 4,
-   "start": 1798564831837,
-   "cause": null,
-   "last_seen": 1798564831837,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8118,-83.4739",
-   "utility": "Georgia Power",
-   "lat": 33.81175,
-   "lon": -83.47389,
-   "county": "Oconee",
-   "location": null,
-   "first_seen": 1798564831837,
-   "customers": 4,
-   "start": 1798564831837,
-   "cause": null,
-   "last_seen": 1798564831837,
-   "cleared": null
+   "cleared": 1798565427729
   },
   {
    "key": "walton:C1212553",
@@ -69,91 +167,7 @@
    "start": 1798563631395,
    "cause": null,
    "last_seen": 1798564831837,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1212401",
-   "utility": "Walton EMC",
-   "lat": 33.79762518740397,
-   "lon": -83.38280128664928,
-   "county": "Oconee",
-   "location": "Woodruff Place (30638)",
-   "first_seen": 1798562419102,
-   "customers": 1,
-   "start": 1798562419102,
-   "cause": null,
-   "last_seen": 1798564831837,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1212403",
-   "utility": "Walton EMC",
-   "lat": 33.83077939963025,
-   "lon": -83.6666487997711,
-   "county": "Walton",
-   "location": "Jim Daws Road (30656)",
-   "first_seen": 1798562419102,
-   "customers": 1,
-   "start": 1798562419102,
-   "cause": null,
-   "last_seen": 1798564831837,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1212395",
-   "utility": "Walton EMC",
-   "lat": 33.8135238787032,
-   "lon": -83.67916660842684,
-   "county": "Walton",
-   "location": "Unisia Drive near Monroe (30655)",
-   "first_seen": 1798562419102,
-   "customers": 1,
-   "start": 1798562419102,
-   "cause": null,
-   "last_seen": 1798564831837,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6625,-83.7128",
-   "utility": "Georgia Power",
-   "lat": 33.66252,
-   "lon": -83.71281,
-   "county": "Walton",
-   "location": "Annie P. Henderson Drive near Social Circle (30025)",
-   "first_seen": 1798558839416,
-   "customers": 4,
-   "start": 1798558839416,
-   "cause": null,
-   "last_seen": 1798564831837,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610133",
-   "utility": "Jackson EMC",
-   "lat": 34.14749323628895,
-   "lon": -83.16070200572652,
-   "county": "Madison",
-   "location": "GA 191 near Bluestone (30633)",
-   "first_seen": 1798556428045,
-   "customers": 2,
-   "start": 1798556148000,
-   "cause": "Planned",
-   "last_seen": 1798564831837,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9500,-83.3875",
-   "utility": "Georgia Power",
-   "lat": 33.95,
-   "lon": -83.38746,
-   "county": "Clarke",
-   "location": "South Milledge Avenue near Athens (30609)",
-   "first_seen": 1798553419699,
-   "customers": 36,
-   "start": 1798553419699,
-   "cause": null,
-   "last_seen": 1798564831837,
-   "cleared": null
+   "cleared": 1798565427729
   },
   {
    "key": "jackson:610141",
@@ -646,20 +660,6 @@
    "cleared": 1798480220708
   },
   {
-   "key": "gapower:33.8237,-83.5031",
-   "utility": "Georgia Power",
-   "lat": 33.82374,
-   "lon": -83.50307,
-   "county": "Oconee",
-   "location": "Hillsboro Road near North High Shoals (30621)",
-   "first_seen": 1798475425030,
-   "customers": 4,
-   "start": 1798475425030,
-   "cause": null,
-   "last_seen": 1798478419601,
-   "cleared": 1798479025985
-  },
-  {
    "key": "jackson:610105",
    "utility": "Jackson EMC",
    "lat": 34.04438198236232,
@@ -763,21 +763,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798564831837,
+   "last_ok": 1798565427729,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
-   "last_ok": 1798564831837,
+   "message": "5 outage(s) in your counties",
+   "last_ok": 1798565427729,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798564831837,
+   "last_ok": 1798565427729,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -785,12 +785,10 @@
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798564831837
+   "last_ok": 1798565427729
   }
  },
  "skipped": {
-  "gapower:33.9800,-83.8280": 1798479025985,
-  "gapower:34.3293,-83.8312": 1798479025985,
   "gapower:34.3301,-83.8313": 1798479622731,
   "gapower:34.0068,-83.7396": 1798481420203,
   "gapower:34.0056,-83.7131": 1798481420203,
