@@ -1,5 +1,5 @@
 {
- "checked": 1798557018382,
+ "checked": 1798557618929,
  "outages": [
   {
    "key": "jackson:610133",
@@ -12,7 +12,35 @@
    "customers": 2,
    "start": 1798556148000,
    "cause": "Planned",
-   "last_seen": 1798557018382,
+   "last_seen": 1798557618929,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610127",
+   "utility": "Jackson EMC",
+   "lat": 34.03397536187838,
+   "lon": -83.26901187954789,
+   "county": "Madison",
+   "location": "S M Smith Road (30646)",
+   "first_seen": 1798554626500,
+   "customers": 1,
+   "start": 1798553792000,
+   "cause": null,
+   "last_seen": 1798557618929,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9500,-83.3875",
+   "utility": "Georgia Power",
+   "lat": 33.95,
+   "lon": -83.38746,
+   "county": "Clarke",
+   "location": "South Milledge Avenue near Athens (30609)",
+   "first_seen": 1798553419699,
+   "customers": 36,
+   "start": 1798553419699,
+   "cause": null,
+   "last_seen": 1798557618929,
    "cleared": null
   },
   {
@@ -27,35 +55,7 @@
    "start": 1798555532000,
    "cause": null,
    "last_seen": 1798557018382,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610127",
-   "utility": "Jackson EMC",
-   "lat": 34.03397536187838,
-   "lon": -83.26901187954789,
-   "county": "Madison",
-   "location": "S M Smith Road (30646)",
-   "first_seen": 1798554626500,
-   "customers": 1,
-   "start": 1798553792000,
-   "cause": null,
-   "last_seen": 1798557018382,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9500,-83.3875",
-   "utility": "Georgia Power",
-   "lat": 33.95,
-   "lon": -83.38746,
-   "county": "Clarke",
-   "location": "South Milledge Avenue near Athens (30609)",
-   "first_seen": 1798553419699,
-   "customers": 36,
-   "start": 1798553419699,
-   "cause": null,
-   "last_seen": 1798557018382,
-   "cleared": null
+   "cleared": 1798557618929
   },
   {
    "key": "gapower:33.9394,-83.4819",
@@ -735,21 +735,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798557018382,
+   "last_ok": 1798557618929,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798557018382,
+   "last_ok": 1798557618929,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798557018382,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798557618929,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -757,7 +757,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798557018382
+   "last_ok": 1798557618929
   }
  },
  "skipped": {
