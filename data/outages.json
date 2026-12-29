@@ -1,18 +1,18 @@
 {
- "checked": 1798562419102,
+ "checked": 1798563021566,
  "outages": [
   {
-   "key": "walton:D1212400",
-   "utility": "Walton EMC",
-   "lat": 33.76089607715552,
-   "lon": -83.72497637600276,
-   "county": "Walton",
-   "location": "Monroe Jersey Road Southeast near Monroe (30655)",
-   "first_seen": 1798562419102,
-   "customers": 14,
-   "start": 1798562419102,
+   "key": "jackson:610141",
+   "utility": "Jackson EMC",
+   "lat": 34.12131260466371,
+   "lon": -83.56692017726192,
+   "county": "Jackson",
+   "location": "Peach Hill Circle near Jefferson (30549)",
+   "first_seen": 1798563021566,
+   "customers": 2,
+   "start": 1798562539000,
    "cause": null,
-   "last_seen": 1798562419102,
+   "last_seen": 1798563021566,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1798562419102,
    "cause": null,
-   "last_seen": 1798562419102,
+   "last_seen": 1798563021566,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1798562419102,
    "cause": null,
-   "last_seen": 1798562419102,
+   "last_seen": 1798563021566,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1798562419102,
    "cause": null,
-   "last_seen": 1798562419102,
+   "last_seen": 1798563021566,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1798562419102,
    "cause": null,
-   "last_seen": 1798562419102,
+   "last_seen": 1798563021566,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 4,
    "start": 1798559421222,
    "cause": null,
-   "last_seen": 1798562419102,
+   "last_seen": 1798563021566,
    "cleared": null
   },
   {
@@ -96,7 +96,7 @@
    "customers": 4,
    "start": 1798558839416,
    "cause": null,
-   "last_seen": 1798562419102,
+   "last_seen": 1798563021566,
    "cleared": null
   },
   {
@@ -110,7 +110,7 @@
    "customers": 2,
    "start": 1798556148000,
    "cause": "Planned",
-   "last_seen": 1798562419102,
+   "last_seen": 1798563021566,
    "cleared": null
   },
   {
@@ -124,8 +124,22 @@
    "customers": 36,
    "start": 1798553419699,
    "cause": null,
-   "last_seen": 1798562419102,
+   "last_seen": 1798563021566,
    "cleared": null
+  },
+  {
+   "key": "walton:D1212400",
+   "utility": "Walton EMC",
+   "lat": 33.76089607715552,
+   "lon": -83.72497637600276,
+   "county": "Walton",
+   "location": "Monroe Jersey Road Southeast near Monroe (30655)",
+   "first_seen": 1798562419102,
+   "customers": 14,
+   "start": 1798562419102,
+   "cause": null,
+   "last_seen": 1798562419102,
+   "cleared": 1798563021566
   },
   {
    "key": "gapower:33.9529,-83.3949",
@@ -702,34 +716,6 @@
    "cleared": 1798480828832
   },
   {
-   "key": "gapower:33.5772,-83.2074",
-   "utility": "Georgia Power",
-   "lat": 33.57722,
-   "lon": -83.20737,
-   "county": "Greene",
-   "location": "Jefferson Davis Memorial Highway near Greensboro (30650)",
-   "first_seen": 1798470632325,
-   "customers": 4,
-   "start": 1798470632325,
-   "cause": null,
-   "last_seen": 1798475425030,
-   "cleared": 1798476021709
-  },
-  {
-   "key": "gapower:34.2908,-83.6157",
-   "utility": "Georgia Power",
-   "lat": 34.29085,
-   "lon": -83.61567,
-   "county": "Jackson",
-   "location": "GA 52 near Gillsville (30543)",
-   "first_seen": 1798468226709,
-   "customers": 4,
-   "start": 1798468226709,
-   "cause": null,
-   "last_seen": 1798475425030,
-   "cleared": 1798476021709
-  },
-  {
    "key": "jackson:610089",
    "utility": "Jackson EMC",
    "lat": 34.16007876371756,
@@ -742,56 +728,28 @@
    "cause": "Planned",
    "last_seen": 1798495229611,
    "cleared": 1798495818707
-  },
-  {
-   "key": "gapower:33.6594,-83.7088",
-   "utility": "Georgia Power",
-   "lat": 33.65935,
-   "lon": -83.70879,
-   "county": "Walton",
-   "location": "A P Henderson Drive near Social Circle (30025)",
-   "first_seen": 1798467021167,
-   "customers": 4,
-   "start": 1798467021167,
-   "cause": null,
-   "last_seen": 1798476021709,
-   "cleared": 1798476619937
-  },
-  {
-   "key": "jackson:610079",
-   "utility": "Jackson EMC",
-   "lat": 34.172179321120076,
-   "lon": -83.48941353453729,
-   "county": "Jackson",
-   "location": "Jefferson Road (30529)",
-   "first_seen": 1798464021754,
-   "customers": 2,
-   "start": 1798462277000,
-   "cause": null,
-   "last_seen": 1798476021709,
-   "cleared": 1798476619937
   }
  ],
  "sources": {
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798562419102,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1798563021566,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
-   "last_ok": 1798562419102,
+   "message": "4 outage(s) in your counties",
+   "last_ok": 1798563021566,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798562419102,
+   "last_ok": 1798563021566,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -799,7 +757,7 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798562419102
+   "last_ok": 1798563021566
   }
  },
  "skipped": {
