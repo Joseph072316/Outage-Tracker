@@ -1,5 +1,5 @@
 {
- "checked": 1798579220076,
+ "checked": 1798579824397,
  "outages": [
   {
    "key": "gapower:33.8678,-83.4287",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798579220076,
    "cause": null,
-   "last_seen": 1798579220076,
+   "last_seen": 1798579824397,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 81,
    "start": 1798579220076,
    "cause": null,
-   "last_seen": 1798579220076,
+   "last_seen": 1798579824397,
    "cleared": null
   },
   {
@@ -40,7 +40,35 @@
    "customers": 4,
    "start": 1798579220076,
    "cause": null,
-   "last_seen": 1798579220076,
+   "last_seen": 1798579824397,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.6102,-83.0960",
+   "utility": "Georgia Power",
+   "lat": 33.61021,
+   "lon": -83.09601,
+   "county": "Greene",
+   "location": "Landfill Road (30669)",
+   "first_seen": 1798573219254,
+   "customers": 4,
+   "start": 1798573219254,
+   "cause": null,
+   "last_seen": 1798579824397,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610133",
+   "utility": "Jackson EMC",
+   "lat": 34.14749323628895,
+   "lon": -83.16070200572652,
+   "county": "Madison",
+   "location": "GA 191 near Bluestone (30633)",
+   "first_seen": 1798556428045,
+   "customers": 2,
+   "start": 1798556148000,
+   "cause": "Planned",
+   "last_seen": 1798579824397,
    "cleared": null
   },
   {
@@ -55,35 +83,7 @@
    "start": 1798577419673,
    "cause": null,
    "last_seen": 1798579220076,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.6102,-83.0960",
-   "utility": "Georgia Power",
-   "lat": 33.61021,
-   "lon": -83.09601,
-   "county": "Greene",
-   "location": "Landfill Road (30669)",
-   "first_seen": 1798573219254,
-   "customers": 4,
-   "start": 1798573219254,
-   "cause": null,
-   "last_seen": 1798579220076,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610133",
-   "utility": "Jackson EMC",
-   "lat": 34.14749323628895,
-   "lon": -83.16070200572652,
-   "county": "Madison",
-   "location": "GA 191 near Bluestone (30633)",
-   "first_seen": 1798556428045,
-   "customers": 2,
-   "start": 1798556148000,
-   "cause": "Planned",
-   "last_seen": 1798579220076,
-   "cleared": null
+   "cleared": 1798579824397
   },
   {
    "key": "gapower:33.8708,-83.4220",
@@ -702,20 +702,6 @@
    "cleared": 1798503618332
   },
   {
-   "key": "gapower:33.9389,-83.5177",
-   "utility": "Georgia Power",
-   "lat": 33.93891,
-   "lon": -83.51774,
-   "county": "Oconee",
-   "location": "Dozer Drive near Athens (30622)",
-   "first_seen": 1798492219863,
-   "customers": 4,
-   "start": 1798492219863,
-   "cause": null,
-   "last_seen": 1798492219863,
-   "cleared": 1798492820982
-  },
-  {
    "key": "jackson:610089",
    "utility": "Jackson EMC",
    "lat": 34.16007876371756,
@@ -735,21 +721,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798579220076,
+   "last_ok": 1798579824397,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798579220076,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798579824397,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798579220076,
+   "last_ok": 1798579824397,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -757,7 +743,7 @@
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798579220076
+   "last_ok": 1798579824397
   }
  },
  "skipped": {
