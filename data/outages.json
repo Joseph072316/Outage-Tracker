@@ -1,6 +1,34 @@
 {
- "checked": 1798567227731,
+ "checked": 1798567828038,
  "outages": [
+  {
+   "key": "gapower:34.2554,-83.5640",
+   "utility": "Georgia Power",
+   "lat": 34.25542,
+   "lon": -83.56404,
+   "county": "Jackson",
+   "location": "Bacon Street near Maysville (30558)",
+   "first_seen": 1798567828038,
+   "customers": 4,
+   "start": 1798567828038,
+   "cause": null,
+   "last_seen": 1798567828038,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610158",
+   "utility": "Jackson EMC",
+   "lat": 34.168738122886715,
+   "lon": -83.13209964707617,
+   "county": "Madison",
+   "location": "Davids Home Church Road (30629)",
+   "first_seen": 1798567828038,
+   "customers": 1,
+   "start": 1798567721383,
+   "cause": null,
+   "last_seen": 1798567828038,
+   "cleared": null
+  },
   {
    "key": "jackson:610157",
    "utility": "Jackson EMC",
@@ -12,7 +40,7 @@
    "customers": 1,
    "start": 1798566425000,
    "cause": "Planned",
-   "last_seen": 1798567227731,
+   "last_seen": 1798567828038,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 1,
    "start": 1798566332815,
    "cause": null,
-   "last_seen": 1798567227731,
+   "last_seen": 1798567828038,
    "cleared": null
   },
   {
@@ -40,7 +68,7 @@
    "customers": 61,
    "start": 1798565744000,
    "cause": null,
-   "last_seen": 1798567227731,
+   "last_seen": 1798567828038,
    "cleared": null
   },
   {
@@ -54,7 +82,7 @@
    "customers": 2,
    "start": 1798556148000,
    "cause": "Planned",
-   "last_seen": 1798567227731,
+   "last_seen": 1798567828038,
    "cleared": null
   },
   {
@@ -68,7 +96,7 @@
    "customers": 36,
    "start": 1798553419699,
    "cause": null,
-   "last_seen": 1798567227731,
+   "last_seen": 1798567828038,
    "cleared": null
   },
   {
@@ -674,20 +702,6 @@
    "cleared": 1798485021725
   },
   {
-   "key": "jackson:610105",
-   "utility": "Jackson EMC",
-   "lat": 34.04438198236232,
-   "lon": -83.36914708428264,
-   "county": "Madison",
-   "location": "Nowhere Trail (30646)",
-   "first_seen": 1798479622731,
-   "customers": 3,
-   "start": 1798474272325,
-   "cause": null,
-   "last_seen": 1798480828832,
-   "cleared": 1798481420203
-  },
-  {
    "key": "gapower:34.1248,-83.5819",
    "utility": "Georgia Power",
    "lat": 34.12481,
@@ -700,34 +714,6 @@
    "cause": null,
    "last_seen": 1798482634300,
    "cleared": 1798483239361
-  },
-  {
-   "key": "gapower:34.0627,-83.1175",
-   "utility": "Georgia Power",
-   "lat": 34.06273,
-   "lon": -83.11755,
-   "county": "Madison",
-   "location": "East Sunset Avenue near Comer (30629)",
-   "first_seen": 1798472420577,
-   "customers": 4,
-   "start": 1798472420577,
-   "cause": null,
-   "last_seen": 1798480828832,
-   "cleared": 1798481420203
-  },
-  {
-   "key": "gapower:33.9194,-83.3223",
-   "utility": "Georgia Power",
-   "lat": 33.91942,
-   "lon": -83.32226,
-   "county": "Clarke",
-   "location": "Cedar Springs Drive near Athens (30605)",
-   "first_seen": 1798471221829,
-   "customers": 4,
-   "start": 1798471221829,
-   "cause": null,
-   "last_seen": 1798480220708,
-   "cleared": 1798480828832
   },
   {
    "key": "jackson:610089",
@@ -748,35 +734,33 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
-   "last_ok": 1798567227731,
+   "message": "5 outage(s) in your counties",
+   "last_ok": 1798567828038,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798567227731,
+   "last_ok": 1798567828038,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798567227731,
+   "last_ok": 1798567828038,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798567227731
+   "last_ok": 1798567828038
   }
  },
  "skipped": {
-  "gapower:34.0068,-83.7396": 1798481420203,
-  "gapower:34.0056,-83.7131": 1798481420203,
   "gapower:34.2987,-83.8190": 1798485620851,
   "gapower:34.0069,-83.7399": 1798485620851,
   "walton:C1212322": 1798487420940,
