@@ -1,5 +1,5 @@
 {
- "checked": 1798577419673,
+ "checked": 1798578037133,
  "outages": [
   {
    "key": "walton:C1212664",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1798577419673,
    "cause": null,
-   "last_seen": 1798577419673,
+   "last_seen": 1798578037133,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 94,
    "start": 1798576819666,
    "cause": null,
-   "last_seen": 1798577419673,
+   "last_seen": 1798578037133,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1798573219254,
    "cause": null,
-   "last_seen": 1798577419673,
+   "last_seen": 1798578037133,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 2,
    "start": 1798556148000,
    "cause": "Planned",
-   "last_seen": 1798577419673,
+   "last_seen": 1798578037133,
    "cleared": null
   },
   {
@@ -674,20 +674,6 @@
    "cleared": 1798492820982
   },
   {
-   "key": "walton:C1212332",
-   "utility": "Walton EMC",
-   "lat": 33.89469573882515,
-   "lon": -83.70995725102462,
-   "county": "Walton",
-   "location": "Emmett Doster Road Northwest (30656)",
-   "first_seen": 1798488621631,
-   "customers": 1,
-   "start": 1798488621631,
-   "cause": null,
-   "last_seen": 1798491018910,
-   "cleared": 1798491630248
-  },
-  {
    "key": "gapower:33.9406,-83.5170",
    "utility": "Georgia Power",
    "lat": 33.94061,
@@ -735,21 +721,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798577419673,
+   "last_ok": 1798578037133,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798577419673,
+   "last_ok": 1798578037133,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798577419673,
+   "last_ok": 1798578037133,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -757,11 +743,10 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798577419673
+   "last_ok": 1798578037133
   }
  },
  "skipped": {
-  "gapower:34.1596,-83.9446": 1798491630248,
   "gapower:34.1592,-83.9458": 1798492219863,
   "gapower:34.2119,-83.9310": 1798501231489,
   "gapower:33.9621,-83.9079": 1798512621079,
@@ -776,6 +761,7 @@
   "walton:C1212402": 1798562419102,
   "gapower:34.1744,-83.9143": 1798562419102,
   "gapower:34.2977,-83.8201": 1798568422525,
-  "gapower:33.9353,-83.7291": 1798576223921
+  "gapower:33.9353,-83.7291": 1798576223921,
+  "rayle:2026-12-29-0197": 1798578037133
  }
 }
