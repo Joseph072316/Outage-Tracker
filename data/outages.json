@@ -1,60 +1,18 @@
 {
- "checked": 1798565427729,
+ "checked": 1798566021562,
  "outages": [
   {
-   "key": "walton:C1212651",
-   "utility": "Walton EMC",
-   "lat": 33.77317473798812,
-   "lon": -83.78318266941811,
-   "county": "Walton",
-   "location": "Jewel Ridge",
-   "first_seen": 1798565427729,
-   "customers": 1,
-   "start": 1798565427729,
+   "key": "jackson:610153",
+   "utility": "Jackson EMC",
+   "lat": 34.20278717318508,
+   "lon": -83.48633231311234,
+   "county": "Jackson",
+   "location": "B Wilson Road near Commerce (30529)",
+   "first_seen": 1798566021562,
+   "customers": 61,
+   "start": 1798565744000,
    "cause": null,
-   "last_seen": 1798565427729,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1212643",
-   "utility": "Walton EMC",
-   "lat": 33.77375322701003,
-   "lon": -83.7835509460541,
-   "county": "Walton",
-   "location": "Jewel Ridge",
-   "first_seen": 1798564831837,
-   "customers": 1,
-   "start": 1798564831837,
-   "cause": null,
-   "last_seen": 1798565427729,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8202,-83.4662",
-   "utility": "Georgia Power",
-   "lat": 33.82024,
-   "lon": -83.46623,
-   "county": "Oconee",
-   "location": "GA 186 near North High Shoals (30621)",
-   "first_seen": 1798564831837,
-   "customers": 4,
-   "start": 1798564831837,
-   "cause": null,
-   "last_seen": 1798565427729,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8118,-83.4739",
-   "utility": "Georgia Power",
-   "lat": 33.81175,
-   "lon": -83.47389,
-   "county": "Oconee",
-   "location": null,
-   "first_seen": 1798564831837,
-   "customers": 4,
-   "start": 1798564831837,
-   "cause": null,
-   "last_seen": 1798565427729,
+   "last_seen": 1798566021562,
    "cleared": null
   },
   {
@@ -68,7 +26,7 @@
    "customers": 1,
    "start": 1798562419102,
    "cause": null,
-   "last_seen": 1798565427729,
+   "last_seen": 1798566021562,
    "cleared": null
   },
   {
@@ -82,7 +40,7 @@
    "customers": 1,
    "start": 1798562419102,
    "cause": null,
-   "last_seen": 1798565427729,
+   "last_seen": 1798566021562,
    "cleared": null
   },
   {
@@ -96,7 +54,7 @@
    "customers": 1,
    "start": 1798562419102,
    "cause": null,
-   "last_seen": 1798565427729,
+   "last_seen": 1798566021562,
    "cleared": null
   },
   {
@@ -110,7 +68,7 @@
    "customers": 4,
    "start": 1798558839416,
    "cause": null,
-   "last_seen": 1798565427729,
+   "last_seen": 1798566021562,
    "cleared": null
   },
   {
@@ -124,7 +82,7 @@
    "customers": 2,
    "start": 1798556148000,
    "cause": "Planned",
-   "last_seen": 1798565427729,
+   "last_seen": 1798566021562,
    "cleared": null
   },
   {
@@ -138,8 +96,64 @@
    "customers": 36,
    "start": 1798553419699,
    "cause": null,
-   "last_seen": 1798565427729,
+   "last_seen": 1798566021562,
    "cleared": null
+  },
+  {
+   "key": "walton:C1212651",
+   "utility": "Walton EMC",
+   "lat": 33.77317473798812,
+   "lon": -83.78318266941811,
+   "county": "Walton",
+   "location": "Jewel Ridge",
+   "first_seen": 1798565427729,
+   "customers": 1,
+   "start": 1798565427729,
+   "cause": null,
+   "last_seen": 1798565427729,
+   "cleared": 1798566021562
+  },
+  {
+   "key": "walton:C1212643",
+   "utility": "Walton EMC",
+   "lat": 33.77375322701003,
+   "lon": -83.7835509460541,
+   "county": "Walton",
+   "location": "Jewel Ridge",
+   "first_seen": 1798564831837,
+   "customers": 1,
+   "start": 1798564831837,
+   "cause": null,
+   "last_seen": 1798565427729,
+   "cleared": 1798566021562
+  },
+  {
+   "key": "gapower:33.8202,-83.4662",
+   "utility": "Georgia Power",
+   "lat": 33.82024,
+   "lon": -83.46623,
+   "county": "Oconee",
+   "location": "GA 186 near North High Shoals (30621)",
+   "first_seen": 1798564831837,
+   "customers": 4,
+   "start": 1798564831837,
+   "cause": null,
+   "last_seen": 1798565427729,
+   "cleared": 1798566021562
+  },
+  {
+   "key": "gapower:33.8118,-83.4739",
+   "utility": "Georgia Power",
+   "lat": 33.81175,
+   "lon": -83.47389,
+   "county": "Oconee",
+   "location": null,
+   "first_seen": 1798564831837,
+   "customers": 4,
+   "start": 1798564831837,
+   "cause": null,
+   "last_seen": 1798565427729,
+   "cleared": 1798566021562
   },
   {
    "key": "walton:C1212645",
@@ -762,30 +776,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798565427729,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1798566021562,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "5 outage(s) in your counties",
-   "last_ok": 1798565427729,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1798566021562,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798565427729,
+   "last_ok": 1798566021562,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798565427729
+   "last_ok": 1798566021562
   }
  },
  "skipped": {
