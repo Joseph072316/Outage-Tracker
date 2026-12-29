@@ -1,6 +1,20 @@
 {
- "checked": 1798580417597,
+ "checked": 1798581017871,
  "outages": [
+  {
+   "key": "walton:D1212676",
+   "utility": "Walton EMC",
+   "lat": 33.705005528382195,
+   "lon": -83.66798399611785,
+   "county": "Walton",
+   "location": "Mount Paran Church Road (30655)",
+   "first_seen": 1798581017871,
+   "customers": 19,
+   "start": 1798581017871,
+   "cause": null,
+   "last_seen": 1798581017871,
+   "cleared": null
+  },
   {
    "key": "gapower:33.8678,-83.4287",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1798579220076,
    "cause": null,
-   "last_seen": 1798580417597,
+   "last_seen": 1798581017871,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 81,
    "start": 1798579220076,
    "cause": null,
-   "last_seen": 1798580417597,
+   "last_seen": 1798581017871,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 4,
    "start": 1798579220076,
    "cause": null,
-   "last_seen": 1798580417597,
+   "last_seen": 1798581017871,
    "cleared": null
   },
   {
@@ -54,21 +68,7 @@
    "customers": 4,
    "start": 1798573219254,
    "cause": null,
-   "last_seen": 1798580417597,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610133",
-   "utility": "Jackson EMC",
-   "lat": 34.14749323628895,
-   "lon": -83.16070200572652,
-   "county": "Madison",
-   "location": "GA 191 near Bluestone (30633)",
-   "first_seen": 1798556428045,
-   "customers": 2,
-   "start": 1798556148000,
-   "cause": "Planned",
-   "last_seen": 1798580417597,
+   "last_seen": 1798581017871,
    "cleared": null
   },
   {
@@ -492,6 +492,20 @@
    "cleared": 1798560041896
   },
   {
+   "key": "jackson:610133",
+   "utility": "Jackson EMC",
+   "lat": 34.14749323628895,
+   "lon": -83.16070200572652,
+   "county": "Madison",
+   "location": "GA 191 near Bluestone (30633)",
+   "first_seen": 1798556428045,
+   "customers": 2,
+   "start": 1798556148000,
+   "cause": "Planned",
+   "last_seen": 1798580417597,
+   "cleared": 1798581017871
+  },
+  {
    "key": "rayle:2026-12-29-0194",
    "utility": "Rayle EMC",
    "lat": 33.98540737426664,
@@ -720,22 +734,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798580417597,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798581017871,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798580417597,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798581017871,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798580417597,
+   "last_ok": 1798581017871,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -743,7 +757,7 @@
    "state": "ok",
    "message": "4 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798580417597
+   "last_ok": 1798581017871
   }
  },
  "skipped": {
