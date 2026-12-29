@@ -1,34 +1,6 @@
 {
- "checked": 1798570222393,
+ "checked": 1798570830660,
  "outages": [
-  {
-   "key": "jackson:610161",
-   "utility": "Jackson EMC",
-   "lat": 34.16667185005688,
-   "lon": -83.13273745092799,
-   "county": "Madison",
-   "location": "Davids Home Church Road (30629)",
-   "first_seen": 1798569637678,
-   "customers": 1,
-   "start": 1798568751000,
-   "cause": null,
-   "last_seen": 1798570222393,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.8315,-83.4865",
-   "utility": "Georgia Power",
-   "lat": 33.83152,
-   "lon": -83.48654,
-   "county": "Oconee",
-   "location": "New High Shoals Road near North High Shoals (30621)",
-   "first_seen": 1798568422525,
-   "customers": 4,
-   "start": 1798568422525,
-   "cause": null,
-   "last_seen": 1798570222393,
-   "cleared": null
-  },
   {
    "key": "gapower:34.2554,-83.5640",
    "utility": "Georgia Power",
@@ -40,21 +12,7 @@
    "customers": 4,
    "start": 1798567828038,
    "cause": null,
-   "last_seen": 1798570222393,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610158",
-   "utility": "Jackson EMC",
-   "lat": 34.168738122886715,
-   "lon": -83.13209964707617,
-   "county": "Madison",
-   "location": "Davids Home Church Road (30629)",
-   "first_seen": 1798567828038,
-   "customers": 1,
-   "start": 1798567721383,
-   "cause": null,
-   "last_seen": 1798570222393,
+   "last_seen": 1798570830660,
    "cleared": null
   },
   {
@@ -68,7 +26,7 @@
    "customers": 1,
    "start": 1798566425000,
    "cause": "Planned",
-   "last_seen": 1798570222393,
+   "last_seen": 1798570830660,
    "cleared": null
   },
   {
@@ -82,7 +40,7 @@
    "customers": 1,
    "start": 1798566332815,
    "cause": null,
-   "last_seen": 1798570222393,
+   "last_seen": 1798570830660,
    "cleared": null
   },
   {
@@ -96,7 +54,7 @@
    "customers": 61,
    "start": 1798565744000,
    "cause": null,
-   "last_seen": 1798570222393,
+   "last_seen": 1798570830660,
    "cleared": null
   },
   {
@@ -110,8 +68,50 @@
    "customers": 2,
    "start": 1798556148000,
    "cause": "Planned",
-   "last_seen": 1798570222393,
+   "last_seen": 1798570830660,
    "cleared": null
+  },
+  {
+   "key": "jackson:610161",
+   "utility": "Jackson EMC",
+   "lat": 34.16667185005688,
+   "lon": -83.13273745092799,
+   "county": "Madison",
+   "location": "Davids Home Church Road (30629)",
+   "first_seen": 1798569637678,
+   "customers": 1,
+   "start": 1798568751000,
+   "cause": null,
+   "last_seen": 1798570222393,
+   "cleared": 1798570830660
+  },
+  {
+   "key": "gapower:33.8315,-83.4865",
+   "utility": "Georgia Power",
+   "lat": 33.83152,
+   "lon": -83.48654,
+   "county": "Oconee",
+   "location": "New High Shoals Road near North High Shoals (30621)",
+   "first_seen": 1798568422525,
+   "customers": 4,
+   "start": 1798568422525,
+   "cause": null,
+   "last_seen": 1798570222393,
+   "cleared": 1798570830660
+  },
+  {
+   "key": "jackson:610158",
+   "utility": "Jackson EMC",
+   "lat": 34.168738122886715,
+   "lon": -83.13209964707617,
+   "county": "Madison",
+   "location": "Davids Home Church Road (30629)",
+   "first_seen": 1798567828038,
+   "customers": 1,
+   "start": 1798567721383,
+   "cause": null,
+   "last_seen": 1798570222393,
+   "cleared": 1798570830660
   },
   {
    "key": "walton:C1212651",
@@ -748,30 +748,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "6 outage(s) in your counties",
-   "last_ok": 1798570222393,
+   "message": "4 outage(s) in your counties",
+   "last_ok": 1798570830660,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798570222393,
+   "last_ok": 1798570830660,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798570222393,
+   "last_ok": 1798570830660,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798570222393
+   "last_ok": 1798570830660
   }
  },
  "skipped": {
