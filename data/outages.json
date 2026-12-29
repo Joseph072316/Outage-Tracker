@@ -1,5 +1,5 @@
 {
- "checked": 1798571419382,
+ "checked": 1798572024292,
  "outages": [
   {
    "key": "gapower:34.2554,-83.5640",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798567828038,
    "cause": null,
-   "last_seen": 1798571419382,
+   "last_seen": 1798572024292,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1798566332815,
    "cause": null,
-   "last_seen": 1798571419382,
+   "last_seen": 1798572024292,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 2,
    "start": 1798556148000,
    "cause": "Planned",
-   "last_seen": 1798571419382,
+   "last_seen": 1798572024292,
    "cleared": null
   },
   {
@@ -702,20 +702,6 @@
    "cleared": 1798490426375
   },
   {
-   "key": "gapower:33.8872,-83.1421",
-   "utility": "Georgia Power",
-   "lat": 33.88723,
-   "lon": -83.1421,
-   "county": "Oglethorpe",
-   "location": "Old Lexington Road near Crawford (30630)",
-   "first_seen": 1798480828832,
-   "customers": 4,
-   "start": 1798480828832,
-   "cause": null,
-   "last_seen": 1798484443211,
-   "cleared": 1798485021725
-  },
-  {
    "key": "jackson:610089",
    "utility": "Jackson EMC",
    "lat": 34.16007876371756,
@@ -735,21 +721,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798571419382,
+   "last_ok": 1798572024292,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798571419382,
+   "last_ok": 1798572024292,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798571419382,
+   "last_ok": 1798572024292,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -757,12 +743,10 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798571419382
+   "last_ok": 1798572024292
   }
  },
  "skipped": {
-  "gapower:34.2987,-83.8190": 1798485620851,
-  "gapower:34.0069,-83.7399": 1798485620851,
   "walton:C1212322": 1798487420940,
   "gapower:34.1596,-83.9446": 1798491630248,
   "gapower:34.1592,-83.9458": 1798492219863,
