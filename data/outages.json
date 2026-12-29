@@ -1,6 +1,20 @@
 {
- "checked": 1798575020099,
+ "checked": 1798575620524,
  "outages": [
+  {
+   "key": "walton:C1212662",
+   "utility": "Walton EMC",
+   "lat": 33.74517033811952,
+   "lon": -83.83977751685067,
+   "county": "Walton",
+   "location": "near Walnut Grove (30053)",
+   "first_seen": 1798575620524,
+   "customers": 1,
+   "start": 1798575620524,
+   "cause": null,
+   "last_seen": 1798575620524,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9668,-83.4947",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 22,
    "start": 1798574426934,
    "cause": null,
-   "last_seen": 1798575020099,
+   "last_seen": 1798575620524,
    "cleared": null
   },
   {
@@ -26,21 +40,7 @@
    "customers": 4,
    "start": 1798573219254,
    "cause": null,
-   "last_seen": 1798575020099,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.2554,-83.5640",
-   "utility": "Georgia Power",
-   "lat": 34.25542,
-   "lon": -83.56404,
-   "county": "Jackson",
-   "location": "Bacon Street near Maysville (30558)",
-   "first_seen": 1798567828038,
-   "customers": 4,
-   "start": 1798567828038,
-   "cause": null,
-   "last_seen": 1798575020099,
+   "last_seen": 1798575620524,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 2,
    "start": 1798556148000,
    "cause": "Planned",
-   "last_seen": 1798575020099,
+   "last_seen": 1798575620524,
    "cleared": null
   },
   {
@@ -112,6 +112,20 @@
    "cause": null,
    "last_seen": 1798570222393,
    "cleared": 1798570830660
+  },
+  {
+   "key": "gapower:34.2554,-83.5640",
+   "utility": "Georgia Power",
+   "lat": 34.25542,
+   "lon": -83.56404,
+   "county": "Jackson",
+   "location": "Bacon Street near Maysville (30558)",
+   "first_seen": 1798567828038,
+   "customers": 4,
+   "start": 1798567828038,
+   "cause": null,
+   "last_seen": 1798575020099,
+   "cleared": 1798575620524
   },
   {
    "key": "jackson:610158",
@@ -660,20 +674,6 @@
    "cleared": 1798490426375
   },
   {
-   "key": "rayle:2026-12-28-0192",
-   "utility": "Rayle EMC",
-   "lat": 33.44764027227837,
-   "lon": -83.17161887807131,
-   "county": "Greene",
-   "location": "Granite Drive",
-   "first_seen": 1798486224808,
-   "customers": 1,
-   "start": 1798485882000,
-   "cause": null,
-   "last_seen": 1798488027354,
-   "cleared": 1798488621631
-  },
-  {
    "key": "gapower:33.9406,-83.5170",
    "utility": "Georgia Power",
    "lat": 33.94061,
@@ -730,20 +730,6 @@
    "cleared": 1798489825927
   },
   {
-   "key": "gapower:34.2714,-83.5912",
-   "utility": "Georgia Power",
-   "lat": 34.27137,
-   "lon": -83.59124,
-   "county": "Jackson",
-   "location": "Morrison Lane (30558)",
-   "first_seen": 1798483239361,
-   "customers": 4,
-   "start": 1798483239361,
-   "cause": null,
-   "last_seen": 1798488027354,
-   "cleared": 1798488621631
-  },
-  {
    "key": "gapower:33.9413,-83.4638",
    "utility": "Georgia Power",
    "lat": 33.94132,
@@ -777,29 +763,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798575020099,
+   "last_ok": 1798575620524,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798575020099,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798575620524,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798575020099,
+   "last_ok": 1798575620524,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798575020099
+   "last_ok": 1798575620524
   }
  },
  "skipped": {
