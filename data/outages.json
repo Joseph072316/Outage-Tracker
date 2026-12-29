@@ -1,6 +1,34 @@
 {
- "checked": 1798566021562,
+ "checked": 1798566619069,
  "outages": [
+  {
+   "key": "jackson:610157",
+   "utility": "Jackson EMC",
+   "lat": 34.10196748726559,
+   "lon": -83.67820347467413,
+   "county": "Jackson",
+   "location": "Shamus Way",
+   "first_seen": 1798566619069,
+   "customers": 1,
+   "start": 1798566425000,
+   "cause": "Planned",
+   "last_seen": 1798566619069,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610156",
+   "utility": "Jackson EMC",
+   "lat": 34.01039569936434,
+   "lon": -83.28245965935304,
+   "county": "Madison",
+   "location": "Charlie Bolton Road near Hull (30646)",
+   "first_seen": 1798566619069,
+   "customers": 1,
+   "start": 1798566332815,
+   "cause": null,
+   "last_seen": 1798566619069,
+   "cleared": null
+  },
   {
    "key": "jackson:610153",
    "utility": "Jackson EMC",
@@ -12,7 +40,7 @@
    "customers": 61,
    "start": 1798565744000,
    "cause": null,
-   "last_seen": 1798566021562,
+   "last_seen": 1798566619069,
    "cleared": null
   },
   {
@@ -26,7 +54,7 @@
    "customers": 1,
    "start": 1798562419102,
    "cause": null,
-   "last_seen": 1798566021562,
+   "last_seen": 1798566619069,
    "cleared": null
   },
   {
@@ -40,21 +68,7 @@
    "customers": 1,
    "start": 1798562419102,
    "cause": null,
-   "last_seen": 1798566021562,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1212395",
-   "utility": "Walton EMC",
-   "lat": 33.8135238787032,
-   "lon": -83.67916660842684,
-   "county": "Walton",
-   "location": "Unisia Drive near Monroe (30655)",
-   "first_seen": 1798562419102,
-   "customers": 1,
-   "start": 1798562419102,
-   "cause": null,
-   "last_seen": 1798566021562,
+   "last_seen": 1798566619069,
    "cleared": null
   },
   {
@@ -68,7 +82,7 @@
    "customers": 4,
    "start": 1798558839416,
    "cause": null,
-   "last_seen": 1798566021562,
+   "last_seen": 1798566619069,
    "cleared": null
   },
   {
@@ -82,7 +96,7 @@
    "customers": 2,
    "start": 1798556148000,
    "cause": "Planned",
-   "last_seen": 1798566021562,
+   "last_seen": 1798566619069,
    "cleared": null
   },
   {
@@ -96,7 +110,7 @@
    "customers": 36,
    "start": 1798553419699,
    "cause": null,
-   "last_seen": 1798566021562,
+   "last_seen": 1798566619069,
    "cleared": null
   },
   {
@@ -196,6 +210,20 @@
    "cause": null,
    "last_seen": 1798564221027,
    "cleared": 1798564831837
+  },
+  {
+   "key": "walton:C1212395",
+   "utility": "Walton EMC",
+   "lat": 33.8135238787032,
+   "lon": -83.67916660842684,
+   "county": "Walton",
+   "location": "Unisia Drive near Monroe (30655)",
+   "first_seen": 1798562419102,
+   "customers": 1,
+   "start": 1798562419102,
+   "cause": null,
+   "last_seen": 1798566021562,
+   "cleared": 1798566619069
   },
   {
    "key": "walton:C1212398",
@@ -688,20 +716,6 @@
    "cleared": 1798481420203
   },
   {
-   "key": "jackson:610100",
-   "utility": "Jackson EMC",
-   "lat": 34.04421078219844,
-   "lon": -83.36965912399465,
-   "county": "Madison",
-   "location": "Nowhere Trail (30646)",
-   "first_seen": 1798474830085,
-   "customers": 1,
-   "start": 1798474272325,
-   "cause": null,
-   "last_seen": 1798479025985,
-   "cleared": 1798479622731
-  },
-  {
    "key": "gapower:34.1248,-83.5819",
    "utility": "Georgia Power",
    "lat": 34.12481,
@@ -714,20 +728,6 @@
    "cause": null,
    "last_seen": 1798482634300,
    "cleared": 1798483239361
-  },
-  {
-   "key": "gapower:34.0888,-83.5896",
-   "utility": "Georgia Power",
-   "lat": 34.08882,
-   "lon": -83.58959,
-   "county": "Jackson",
-   "location": "Galilee Church Road near Jefferson (30549)",
-   "first_seen": 1798473020962,
-   "customers": 4,
-   "start": 1798473020962,
-   "cause": null,
-   "last_seen": 1798479025985,
-   "cleared": 1798479622731
   },
   {
    "key": "gapower:34.0627,-83.1175",
@@ -776,22 +776,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1798566021562,
+   "message": "4 outage(s) in your counties",
+   "last_ok": 1798566619069,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1798566021562,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1798566619069,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798566021562,
+   "last_ok": 1798566619069,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -799,11 +799,10 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798566021562
+   "last_ok": 1798566619069
   }
  },
  "skipped": {
-  "gapower:34.3301,-83.8313": 1798479622731,
   "gapower:34.0068,-83.7396": 1798481420203,
   "gapower:34.0056,-83.7131": 1798481420203,
   "gapower:34.2987,-83.8190": 1798485620851,
