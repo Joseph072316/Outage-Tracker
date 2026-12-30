@@ -1,5 +1,5 @@
 {
- "checked": 1798654220468,
+ "checked": 1798654835071,
  "outages": [
   {
    "key": "walton:C1212698",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1798650620541,
    "cause": null,
-   "last_seen": 1798654220468,
+   "last_seen": 1798654835071,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 2,
    "start": 1798650461000,
    "cause": "Planned",
-   "last_seen": 1798654220468,
+   "last_seen": 1798654835071,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 2,
    "start": 1798647512000,
    "cause": null,
-   "last_seen": 1798654220468,
+   "last_seen": 1798654835071,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1798647019767,
    "cause": null,
-   "last_seen": 1798654220468,
+   "last_seen": 1798654835071,
    "cleared": null
   },
   {
@@ -602,20 +602,6 @@
    "cause": "Planned",
    "last_seen": 1798580417597,
    "cleared": 1798581017871
-  },
-  {
-   "key": "gapower:33.9500,-83.3875",
-   "utility": "Georgia Power",
-   "lat": 33.95,
-   "lon": -83.38746,
-   "county": "Clarke",
-   "location": "South Milledge Avenue near Athens (30609)",
-   "first_seen": 1798553419699,
-   "customers": 36,
-   "start": 1798553419699,
-   "cause": null,
-   "last_seen": 1798567828038,
-   "cleared": 1798568422525
   }
  ],
  "sources": {
@@ -623,21 +609,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798654220468,
+   "last_ok": 1798654835071,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798654220468,
+   "last_ok": 1798654835071,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798654220468,
+   "last_ok": 1798654835071,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -645,11 +631,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798654220468
+   "last_ok": 1798654835071
   }
  },
  "skipped": {
-  "gapower:34.2977,-83.8201": 1798568422525,
   "gapower:33.9353,-83.7291": 1798576223921,
   "rayle:2026-12-29-0197": 1798578037133,
   "gapower:34.3307,-83.8163": 1798579220076,
