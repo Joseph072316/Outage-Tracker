@@ -1,20 +1,6 @@
 {
- "checked": 1798653021582,
+ "checked": 1798653630812,
  "outages": [
-  {
-   "key": "gapower:33.8169,-83.4407",
-   "utility": "Georgia Power",
-   "lat": 33.81693,
-   "lon": -83.44073,
-   "county": "Oconee",
-   "location": "Price Mill Road near Bishop (30621)",
-   "first_seen": 1798651824158,
-   "customers": 4,
-   "start": 1798651824158,
-   "cause": null,
-   "last_seen": 1798653021582,
-   "cleared": null
-  },
   {
    "key": "walton:C1212698",
    "utility": "Walton EMC",
@@ -26,7 +12,7 @@
    "customers": 1,
    "start": 1798650620541,
    "cause": null,
-   "last_seen": 1798653021582,
+   "last_seen": 1798653630812,
    "cleared": null
   },
   {
@@ -40,7 +26,7 @@
    "customers": 2,
    "start": 1798650461000,
    "cause": "Planned",
-   "last_seen": 1798653021582,
+   "last_seen": 1798653630812,
    "cleared": null
   },
   {
@@ -54,7 +40,7 @@
    "customers": 2,
    "start": 1798647512000,
    "cause": null,
-   "last_seen": 1798653021582,
+   "last_seen": 1798653630812,
    "cleared": null
   },
   {
@@ -68,8 +54,22 @@
    "customers": 1,
    "start": 1798647019767,
    "cause": null,
-   "last_seen": 1798653021582,
+   "last_seen": 1798653630812,
    "cleared": null
+  },
+  {
+   "key": "gapower:33.8169,-83.4407",
+   "utility": "Georgia Power",
+   "lat": 33.81693,
+   "lon": -83.44073,
+   "county": "Oconee",
+   "location": "Price Mill Road near Bishop (30621)",
+   "first_seen": 1798651824158,
+   "customers": 4,
+   "start": 1798651824158,
+   "cause": null,
+   "last_seen": 1798653021582,
+   "cleared": 1798653630812
   },
   {
    "key": "jackson:610239",
@@ -590,48 +590,6 @@
    "cleared": 1798571419382
   },
   {
-   "key": "walton:C1212401",
-   "utility": "Walton EMC",
-   "lat": 33.79762518740397,
-   "lon": -83.38280128664928,
-   "county": "Oconee",
-   "location": "Woodruff Place (30638)",
-   "first_seen": 1798562419102,
-   "customers": 1,
-   "start": 1798562419102,
-   "cause": null,
-   "last_seen": 1798566619069,
-   "cleared": 1798567227731
-  },
-  {
-   "key": "walton:C1212403",
-   "utility": "Walton EMC",
-   "lat": 33.83077939963025,
-   "lon": -83.6666487997711,
-   "county": "Walton",
-   "location": "Jim Daws Road (30656)",
-   "first_seen": 1798562419102,
-   "customers": 1,
-   "start": 1798562419102,
-   "cause": null,
-   "last_seen": 1798566619069,
-   "cleared": 1798567227731
-  },
-  {
-   "key": "gapower:33.6625,-83.7128",
-   "utility": "Georgia Power",
-   "lat": 33.66252,
-   "lon": -83.71281,
-   "county": "Walton",
-   "location": "Annie P. Henderson Drive near Social Circle (30025)",
-   "first_seen": 1798558839416,
-   "customers": 4,
-   "start": 1798558839416,
-   "cause": null,
-   "last_seen": 1798566619069,
-   "cleared": 1798567227731
-  },
-  {
    "key": "jackson:610133",
    "utility": "Jackson EMC",
    "lat": 34.14749323628895,
@@ -665,29 +623,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798653021582,
+   "last_ok": 1798653630812,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798653021582,
+   "last_ok": 1798653630812,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798653021582,
+   "last_ok": 1798653630812,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798653021582
+   "last_ok": 1798653630812
   }
  },
  "skipped": {
