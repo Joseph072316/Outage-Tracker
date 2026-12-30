@@ -1,5 +1,5 @@
 {
- "checked": 1798594817261,
+ "checked": 1798595431854,
  "outages": [
   {
    "key": "walton:C1212684",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1798588585311,
    "cause": null,
-   "last_seen": 1798594817261,
+   "last_seen": 1798595431854,
    "cleared": null
   },
   {
@@ -672,20 +672,6 @@
    "cause": null,
    "last_seen": 1798522824189,
    "cleared": 1798523417398
-  },
-  {
-   "key": "gapower:34.0737,-83.1379",
-   "utility": "Georgia Power",
-   "lat": 34.07365,
-   "lon": -83.13788,
-   "county": "Madison",
-   "location": "Live Oak Lane near Comer (30629)",
-   "first_seen": 1798503618332,
-   "customers": 4,
-   "start": 1798503618332,
-   "cause": null,
-   "last_seen": 1798507822594,
-   "cleared": 1798508419903
   }
  ],
  "sources": {
@@ -693,21 +679,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798594817261,
+   "last_ok": 1798595431854,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798594817261,
+   "last_ok": 1798595431854,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798594817261,
+   "last_ok": 1798595431854,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -715,7 +701,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798594817261
+   "last_ok": 1798595431854
   }
  },
  "skipped": {
