@@ -1,6 +1,20 @@
 {
- "checked": 1798644020870,
+ "checked": 1798644625439,
  "outages": [
+  {
+   "key": "jackson:610229",
+   "utility": "Jackson EMC",
+   "lat": 34.070869181812,
+   "lon": -83.70509005113158,
+   "county": "Jackson",
+   "location": "Jackson Trail Road near Hoschton (30548)",
+   "first_seen": 1798644625439,
+   "customers": 1,
+   "start": 1798644193025,
+   "cause": null,
+   "last_seen": 1798644625439,
+   "cleared": null
+  },
   {
    "key": "jackson:610228",
    "utility": "Jackson EMC",
@@ -12,7 +26,49 @@
    "customers": 1,
    "start": 1798643384000,
    "cause": "Planned",
-   "last_seen": 1798644020870,
+   "last_seen": 1798644625439,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1212690",
+   "utility": "Walton EMC",
+   "lat": 33.852406263601246,
+   "lon": -83.50572986345496,
+   "county": "Oconee",
+   "location": "Gracewood Parkway (30621)",
+   "first_seen": 1798641049773,
+   "customers": 1,
+   "start": 1798641049773,
+   "cause": null,
+   "last_seen": 1798644625439,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610204",
+   "utility": "Jackson EMC",
+   "lat": 34.13864581879635,
+   "lon": -83.16263338358766,
+   "county": "Madison",
+   "location": "Cedar Branch Drive near Cedar Grove (30629)",
+   "first_seen": 1798639227870,
+   "customers": 1,
+   "start": 1798638662000,
+   "cause": "Planned",
+   "last_seen": 1798644625439,
+   "cleared": null
+  },
+  {
+   "key": "gapower:33.9120,-83.3221",
+   "utility": "Georgia Power",
+   "lat": 33.91203,
+   "lon": -83.32205,
+   "county": "Clarke",
+   "location": "McDuffie Drive near Athens (30605)",
+   "first_seen": 1798638617690,
+   "customers": 4,
+   "start": 1798638617690,
+   "cause": null,
+   "last_seen": 1798644625439,
    "cleared": null
   },
   {
@@ -27,49 +83,7 @@
    "start": 1798642840056,
    "cause": null,
    "last_seen": 1798644020870,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1212690",
-   "utility": "Walton EMC",
-   "lat": 33.852406263601246,
-   "lon": -83.50572986345496,
-   "county": "Oconee",
-   "location": "Gracewood Parkway (30621)",
-   "first_seen": 1798641049773,
-   "customers": 1,
-   "start": 1798641049773,
-   "cause": null,
-   "last_seen": 1798644020870,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610204",
-   "utility": "Jackson EMC",
-   "lat": 34.13864581879635,
-   "lon": -83.16263338358766,
-   "county": "Madison",
-   "location": "Cedar Branch Drive near Cedar Grove (30629)",
-   "first_seen": 1798639227870,
-   "customers": 1,
-   "start": 1798638662000,
-   "cause": "Planned",
-   "last_seen": 1798644020870,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9120,-83.3221",
-   "utility": "Georgia Power",
-   "lat": 33.91203,
-   "lon": -83.32205,
-   "county": "Clarke",
-   "location": "McDuffie Drive near Athens (30605)",
-   "first_seen": 1798638617690,
-   "customers": 4,
-   "start": 1798638617690,
-   "cause": null,
-   "last_seen": 1798644020870,
-   "cleared": null
+   "cleared": 1798644625439
   },
   {
    "key": "gapower:33.7577,-83.1702",
@@ -678,30 +692,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1798644020870,
+   "message": "3 outage(s) in your counties",
+   "last_ok": 1798644625439,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798644020870,
+   "last_ok": 1798644625439,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798644020870,
+   "last_ok": 1798644625439,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798644020870
+   "last_ok": 1798644625439
   }
  },
  "skipped": {
