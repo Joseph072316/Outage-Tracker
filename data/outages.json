@@ -1,32 +1,32 @@
 {
- "checked": 1798646427575,
+ "checked": 1798647019767,
  "outages": [
   {
-   "key": "gapower:34.0306,-83.2207",
-   "utility": "Georgia Power",
-   "lat": 34.03056,
-   "lon": -83.22067,
-   "county": "Madison",
-   "location": "Shoal Creek Road near Colbert (30628)",
-   "first_seen": 1798646427575,
-   "customers": 4,
-   "start": 1798646427575,
+   "key": "walton:C1212696",
+   "utility": "Walton EMC",
+   "lat": 33.93605815844673,
+   "lon": -83.56277452942648,
+   "county": "Oconee",
+   "location": "Lee Circle near Oak Grove (30666)",
+   "first_seen": 1798647019767,
+   "customers": 1,
+   "start": 1798647019767,
    "cause": null,
-   "last_seen": 1798646427575,
+   "last_seen": 1798647019767,
    "cleared": null
   },
   {
-   "key": "jackson:610233",
+   "key": "jackson:610234",
    "utility": "Jackson EMC",
-   "lat": 34.119579831464016,
-   "lon": -83.54253990044752,
+   "lat": 34.070869181812,
+   "lon": -83.70509005113158,
    "county": "Jackson",
-   "location": null,
-   "first_seen": 1798646427575,
+   "location": "Jackson Trail Road near Hoschton (30548)",
+   "first_seen": 1798647019767,
    "customers": 1,
-   "start": 1798646132000,
+   "start": 1798646631305,
    "cause": null,
-   "last_seen": 1798646427575,
+   "last_seen": 1798647019767,
    "cleared": null
   },
   {
@@ -40,21 +40,7 @@
    "customers": 4,
    "start": 1798645820950,
    "cause": null,
-   "last_seen": 1798646427575,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610230",
-   "utility": "Jackson EMC",
-   "lat": 34.070869181812,
-   "lon": -83.70509005113158,
-   "county": "Jackson",
-   "location": "Jackson Trail Road near Hoschton (30548)",
-   "first_seen": 1798645820950,
-   "customers": 1,
-   "start": 1798645089281,
-   "cause": null,
-   "last_seen": 1798646427575,
+   "last_seen": 1798647019767,
    "cleared": null
   },
   {
@@ -68,7 +54,7 @@
    "customers": 1,
    "start": 1798643384000,
    "cause": "Planned",
-   "last_seen": 1798646427575,
+   "last_seen": 1798647019767,
    "cleared": null
   },
   {
@@ -82,8 +68,50 @@
    "customers": 1,
    "start": 1798641049773,
    "cause": null,
-   "last_seen": 1798646427575,
+   "last_seen": 1798647019767,
    "cleared": null
+  },
+  {
+   "key": "gapower:34.0306,-83.2207",
+   "utility": "Georgia Power",
+   "lat": 34.03056,
+   "lon": -83.22067,
+   "county": "Madison",
+   "location": "Shoal Creek Road near Colbert (30628)",
+   "first_seen": 1798646427575,
+   "customers": 4,
+   "start": 1798646427575,
+   "cause": null,
+   "last_seen": 1798646427575,
+   "cleared": 1798647019767
+  },
+  {
+   "key": "jackson:610233",
+   "utility": "Jackson EMC",
+   "lat": 34.119579831464016,
+   "lon": -83.54253990044752,
+   "county": "Jackson",
+   "location": null,
+   "first_seen": 1798646427575,
+   "customers": 1,
+   "start": 1798646132000,
+   "cause": null,
+   "last_seen": 1798646427575,
+   "cleared": 1798647019767
+  },
+  {
+   "key": "jackson:610230",
+   "utility": "Jackson EMC",
+   "lat": 34.070869181812,
+   "lon": -83.70509005113158,
+   "county": "Jackson",
+   "location": "Jackson Trail Road near Hoschton (30548)",
+   "first_seen": 1798645820950,
+   "customers": 1,
+   "start": 1798645089281,
+   "cause": null,
+   "last_seen": 1798646427575,
+   "cleared": 1798647019767
   },
   {
    "key": "jackson:610229",
@@ -674,34 +702,6 @@
    "cleared": 1798562419102
   },
   {
-   "key": "gapower:34.0623,-83.1246",
-   "utility": "Georgia Power",
-   "lat": 34.06234,
-   "lon": -83.12459,
-   "county": "Madison",
-   "location": "East North Avenue near Comer (30629)",
-   "first_seen": 1798558839416,
-   "customers": 4,
-   "start": 1798558839416,
-   "cause": null,
-   "last_seen": 1798559421222,
-   "cleared": 1798560041896
-  },
-  {
-   "key": "jackson:610137",
-   "utility": "Jackson EMC",
-   "lat": 34.070869181812,
-   "lon": -83.70509005113158,
-   "county": "Jackson",
-   "location": "Jackson Trail Road near Hoschton (30548)",
-   "first_seen": 1798558839416,
-   "customers": 1,
-   "start": 1798558379184,
-   "cause": null,
-   "last_seen": 1798559421222,
-   "cleared": 1798560041896
-  },
-  {
    "key": "jackson:610133",
    "utility": "Jackson EMC",
    "lat": 34.14749323628895,
@@ -714,20 +714,6 @@
    "cause": "Planned",
    "last_seen": 1798580417597,
    "cleared": 1798581017871
-  },
-  {
-   "key": "jackson:610127",
-   "utility": "Jackson EMC",
-   "lat": 34.03397536187838,
-   "lon": -83.26901187954789,
-   "county": "Madison",
-   "location": "S M Smith Road (30646)",
-   "first_seen": 1798554626500,
-   "customers": 1,
-   "start": 1798553792000,
-   "cause": null,
-   "last_seen": 1798559421222,
-   "cleared": 1798560041896
   },
   {
    "key": "gapower:33.9500,-83.3875",
@@ -748,34 +734,33 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1798646427575,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1798647019767,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798646427575,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1798647019767,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798646427575,
+   "last_ok": 1798647019767,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798646427575
+   "last_ok": 1798647019767
   }
  },
  "skipped": {
-  "gapower:33.9008,-83.9474": 1798560041896,
   "gapower:34.2612,-83.5614": 1798561221516,
   "walton:C1212402": 1798562419102,
   "gapower:34.1744,-83.9143": 1798562419102,
