@@ -1,5 +1,5 @@
 {
- "checked": 1798652421717,
+ "checked": 1798653021582,
  "outages": [
   {
    "key": "gapower:33.8169,-83.4407",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798651824158,
    "cause": null,
-   "last_seen": 1798652421717,
+   "last_seen": 1798653021582,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1798650620541,
    "cause": null,
-   "last_seen": 1798652421717,
+   "last_seen": 1798653021582,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 2,
    "start": 1798650461000,
    "cause": "Planned",
-   "last_seen": 1798652421717,
+   "last_seen": 1798653021582,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 2,
    "start": 1798647512000,
    "cause": null,
-   "last_seen": 1798652421717,
+   "last_seen": 1798653021582,
    "cleared": null
   },
   {
@@ -68,21 +68,7 @@
    "customers": 1,
    "start": 1798647019767,
    "cause": null,
-   "last_seen": 1798652421717,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610228",
-   "utility": "Jackson EMC",
-   "lat": 34.11975087932502,
-   "lon": -83.61424342643593,
-   "county": "Jackson",
-   "location": "Azalea Way near Jefferson (30549)",
-   "first_seen": 1798644020870,
-   "customers": 1,
-   "start": 1798643384000,
-   "cause": "Planned",
-   "last_seen": 1798652421717,
+   "last_seen": 1798653021582,
    "cleared": null
   },
   {
@@ -210,6 +196,20 @@
    "cause": null,
    "last_seen": 1798644625439,
    "cleared": 1798645219140
+  },
+  {
+   "key": "jackson:610228",
+   "utility": "Jackson EMC",
+   "lat": 34.11975087932502,
+   "lon": -83.61424342643593,
+   "county": "Jackson",
+   "location": "Azalea Way near Jefferson (30549)",
+   "first_seen": 1798644020870,
+   "customers": 1,
+   "start": 1798643384000,
+   "cause": "Planned",
+   "last_seen": 1798652421717,
+   "cleared": 1798653021582
   },
   {
    "key": "gapower:33.9301,-83.3978",
@@ -618,20 +618,6 @@
    "cleared": 1798567227731
   },
   {
-   "key": "walton:C1212395",
-   "utility": "Walton EMC",
-   "lat": 33.8135238787032,
-   "lon": -83.67916660842684,
-   "county": "Walton",
-   "location": "Unisia Drive near Monroe (30655)",
-   "first_seen": 1798562419102,
-   "customers": 1,
-   "start": 1798562419102,
-   "cause": null,
-   "last_seen": 1798566021562,
-   "cleared": 1798566619069
-  },
-  {
    "key": "gapower:33.6625,-83.7128",
    "utility": "Georgia Power",
    "lat": 33.66252,
@@ -678,22 +664,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1798652421717,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798653021582,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798652421717,
+   "last_ok": 1798653021582,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798652421717,
+   "last_ok": 1798653021582,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -701,7 +687,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798652421717
+   "last_ok": 1798653021582
   }
  },
  "skipped": {
