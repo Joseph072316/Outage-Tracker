@@ -1,5 +1,5 @@
 {
- "checked": 1798648224797,
+ "checked": 1798648833638,
  "outages": [
   {
    "key": "jackson:610237",
@@ -11,8 +11,8 @@
    "first_seen": 1798648224797,
    "customers": 1,
    "start": 1798647950000,
-   "cause": null,
-   "last_seen": 1798648224797,
+   "cause": "Planned",
+   "last_seen": 1798648833638,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 2,
    "start": 1798647512000,
    "cause": null,
-   "last_seen": 1798648224797,
+   "last_seen": 1798648833638,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1798647398470,
    "cause": null,
-   "last_seen": 1798648224797,
+   "last_seen": 1798648833638,
    "cleared": null
   },
   {
@@ -54,21 +54,7 @@
    "customers": 1,
    "start": 1798647019767,
    "cause": null,
-   "last_seen": 1798648224797,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9115,-83.3218",
-   "utility": "Georgia Power",
-   "lat": 33.91145,
-   "lon": -83.32181,
-   "county": "Clarke",
-   "location": "Danbury Court near Athens (30605)",
-   "first_seen": 1798645820950,
-   "customers": 4,
-   "start": 1798645820950,
-   "cause": null,
-   "last_seen": 1798648224797,
+   "last_seen": 1798648833638,
    "cleared": null
   },
   {
@@ -82,7 +68,7 @@
    "customers": 1,
    "start": 1798643384000,
    "cause": "Planned",
-   "last_seen": 1798648224797,
+   "last_seen": 1798648833638,
    "cleared": null
   },
   {
@@ -126,6 +112,20 @@
    "cause": null,
    "last_seen": 1798646427575,
    "cleared": 1798647019767
+  },
+  {
+   "key": "gapower:33.9115,-83.3218",
+   "utility": "Georgia Power",
+   "lat": 33.91145,
+   "lon": -83.32181,
+   "county": "Clarke",
+   "location": "Danbury Court near Athens (30605)",
+   "first_seen": 1798645820950,
+   "customers": 4,
+   "start": 1798645820950,
+   "cause": null,
+   "last_seen": 1798648224797,
+   "cleared": 1798648833638
   },
   {
    "key": "jackson:610230",
@@ -730,20 +730,6 @@
    "cleared": 1798567227731
   },
   {
-   "key": "gapower:33.9529,-83.3949",
-   "utility": "Georgia Power",
-   "lat": 33.95287,
-   "lon": -83.39487,
-   "county": "Clarke",
-   "location": "Miller Street near Athens (30606)",
-   "first_seen": 1798558839416,
-   "customers": 4,
-   "start": 1798558839416,
-   "cause": null,
-   "last_seen": 1798561826954,
-   "cleared": 1798562419102
-  },
-  {
    "key": "jackson:610133",
    "utility": "Jackson EMC",
    "lat": 34.14749323628895,
@@ -777,34 +763,32 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1798648224797,
+   "last_ok": 1798648833638,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798648224797,
+   "last_ok": 1798648833638,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798648224797,
+   "last_ok": 1798648833638,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798648224797
+   "last_ok": 1798648833638
   }
  },
  "skipped": {
-  "walton:C1212402": 1798562419102,
-  "gapower:34.1744,-83.9143": 1798562419102,
   "gapower:34.2977,-83.8201": 1798568422525,
   "gapower:33.9353,-83.7291": 1798576223921,
   "rayle:2026-12-29-0197": 1798578037133,
