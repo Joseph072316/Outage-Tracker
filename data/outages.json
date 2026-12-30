@@ -1,5 +1,5 @@
 {
- "checked": 1798639227870,
+ "checked": 1798639821365,
  "outages": [
   {
    "key": "jackson:610204",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1798638662000,
    "cause": "Planned",
-   "last_seen": 1798639227870,
+   "last_seen": 1798639821365,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798638617690,
    "cause": null,
-   "last_seen": 1798639227870,
+   "last_seen": 1798639821365,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1798613418980,
    "cause": null,
-   "last_seen": 1798639227870,
+   "last_seen": 1798639821365,
    "cleared": null
   },
   {
@@ -658,76 +658,6 @@
    "cause": null,
    "last_seen": 1798555820923,
    "cleared": 1798556428045
-  },
-  {
-   "key": "gapower:33.9499,-83.3882",
-   "utility": "Georgia Power",
-   "lat": 33.94988,
-   "lon": -83.38823,
-   "county": "Clarke",
-   "location": "Baxter Street near Athens (30606)",
-   "first_seen": 1798552831344,
-   "customers": 5,
-   "start": 1798552831344,
-   "cause": null,
-   "last_seen": 1798552831344,
-   "cleared": 1798553419699
-  },
-  {
-   "key": "gapower:33.9503,-83.3867",
-   "utility": "Georgia Power",
-   "lat": 33.95029,
-   "lon": -83.38674,
-   "county": "Clarke",
-   "location": "Henderson Avenue near Athens (30609)",
-   "first_seen": 1798552831344,
-   "customers": 15,
-   "start": 1798552831344,
-   "cause": null,
-   "last_seen": 1798552831344,
-   "cleared": 1798553419699
-  },
-  {
-   "key": "gapower:33.9499,-83.3878",
-   "utility": "Georgia Power",
-   "lat": 33.94986,
-   "lon": -83.38778,
-   "county": "Clarke",
-   "location": "South Milledge Avenue near Athens (30609)",
-   "first_seen": 1798552831344,
-   "customers": 6,
-   "start": 1798552831344,
-   "cause": null,
-   "last_seen": 1798552831344,
-   "cleared": 1798553419699
-  },
-  {
-   "key": "gapower:33.9498,-83.3874",
-   "utility": "Georgia Power",
-   "lat": 33.94982,
-   "lon": -83.38741,
-   "county": "Clarke",
-   "location": "South Milledge Avenue near Athens (30609)",
-   "first_seen": 1798552831344,
-   "customers": 10,
-   "start": 1798552831344,
-   "cause": null,
-   "last_seen": 1798552831344,
-   "cleared": 1798553419699
-  },
-  {
-   "key": "jackson:610124",
-   "utility": "Jackson EMC",
-   "lat": 34.11647859937508,
-   "lon": -83.69445399816613,
-   "county": "Jackson",
-   "location": "GA 332 (30567)",
-   "first_seen": 1798548621173,
-   "customers": 1,
-   "start": 1798547955473,
-   "cause": null,
-   "last_seen": 1798552831344,
-   "cleared": 1798553419699
   }
  ],
  "sources": {
@@ -735,21 +665,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798639227870,
+   "last_ok": 1798639821365,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798639227870,
+   "last_ok": 1798639821365,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798639227870,
+   "last_ok": 1798639821365,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -757,7 +687,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798639227870
+   "last_ok": 1798639821365
   }
  },
  "skipped": {
