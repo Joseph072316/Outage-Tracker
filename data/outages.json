@@ -1,20 +1,6 @@
 {
- "checked": 1798644625439,
+ "checked": 1798645219140,
  "outages": [
-  {
-   "key": "jackson:610229",
-   "utility": "Jackson EMC",
-   "lat": 34.070869181812,
-   "lon": -83.70509005113158,
-   "county": "Jackson",
-   "location": "Jackson Trail Road near Hoschton (30548)",
-   "first_seen": 1798644625439,
-   "customers": 1,
-   "start": 1798644193025,
-   "cause": null,
-   "last_seen": 1798644625439,
-   "cleared": null
-  },
   {
    "key": "jackson:610228",
    "utility": "Jackson EMC",
@@ -26,7 +12,7 @@
    "customers": 1,
    "start": 1798643384000,
    "cause": "Planned",
-   "last_seen": 1798644625439,
+   "last_seen": 1798645219140,
    "cleared": null
   },
   {
@@ -40,21 +26,7 @@
    "customers": 1,
    "start": 1798641049773,
    "cause": null,
-   "last_seen": 1798644625439,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610204",
-   "utility": "Jackson EMC",
-   "lat": 34.13864581879635,
-   "lon": -83.16263338358766,
-   "county": "Madison",
-   "location": "Cedar Branch Drive near Cedar Grove (30629)",
-   "first_seen": 1798639227870,
-   "customers": 1,
-   "start": 1798638662000,
-   "cause": "Planned",
-   "last_seen": 1798644625439,
+   "last_seen": 1798645219140,
    "cleared": null
   },
   {
@@ -68,8 +40,22 @@
    "customers": 4,
    "start": 1798638617690,
    "cause": null,
-   "last_seen": 1798644625439,
+   "last_seen": 1798645219140,
    "cleared": null
+  },
+  {
+   "key": "jackson:610229",
+   "utility": "Jackson EMC",
+   "lat": 34.070869181812,
+   "lon": -83.70509005113158,
+   "county": "Jackson",
+   "location": "Jackson Trail Road near Hoschton (30548)",
+   "first_seen": 1798644625439,
+   "customers": 1,
+   "start": 1798644193025,
+   "cause": null,
+   "last_seen": 1798644625439,
+   "cleared": 1798645219140
   },
   {
    "key": "gapower:33.9301,-83.3978",
@@ -84,6 +70,20 @@
    "cause": null,
    "last_seen": 1798644020870,
    "cleared": 1798644625439
+  },
+  {
+   "key": "jackson:610204",
+   "utility": "Jackson EMC",
+   "lat": 34.13864581879635,
+   "lon": -83.16263338358766,
+   "county": "Madison",
+   "location": "Cedar Branch Drive near Cedar Grove (30629)",
+   "first_seen": 1798639227870,
+   "customers": 1,
+   "start": 1798638662000,
+   "cause": "Planned",
+   "last_seen": 1798644625439,
+   "cleared": 1798645219140
   },
   {
    "key": "gapower:33.7577,-83.1702",
@@ -692,22 +692,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1798644625439,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798645219140,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798644625439,
+   "last_ok": 1798645219140,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798644625439,
+   "last_ok": 1798645219140,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -715,7 +715,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798644625439
+   "last_ok": 1798645219140
   }
  },
  "skipped": {
