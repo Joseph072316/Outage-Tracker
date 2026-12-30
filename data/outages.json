@@ -1,5 +1,5 @@
 {
- "checked": 1798650620541,
+ "checked": 1798651221765,
  "outages": [
   {
    "key": "walton:C1212698",
@@ -12,7 +12,63 @@
    "customers": 1,
    "start": 1798650620541,
    "cause": null,
-   "last_seen": 1798650620541,
+   "last_seen": 1798651221765,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610240",
+   "utility": "Jackson EMC",
+   "lat": 34.119698821316994,
+   "lon": -83.54253990044752,
+   "county": "Jackson",
+   "location": "Mauldin Road (30549)",
+   "first_seen": 1798651221765,
+   "customers": 2,
+   "start": 1798650461000,
+   "cause": null,
+   "last_seen": 1798651221765,
+   "cleared": null
+  },
+  {
+   "key": "rayle:2026-12-30-0199",
+   "utility": "Rayle EMC",
+   "lat": 33.64209191393647,
+   "lon": -83.0862862926109,
+   "county": "Greene",
+   "location": "Fire Tower Road (30669)",
+   "first_seen": 1798648224797,
+   "customers": 2,
+   "start": 1798647512000,
+   "cause": null,
+   "last_seen": 1798651221765,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1212696",
+   "utility": "Walton EMC",
+   "lat": 33.93605815844673,
+   "lon": -83.56277452942648,
+   "county": "Oconee",
+   "location": "Lee Circle near Oak Grove (30666)",
+   "first_seen": 1798647019767,
+   "customers": 1,
+   "start": 1798647019767,
+   "cause": null,
+   "last_seen": 1798651221765,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610228",
+   "utility": "Jackson EMC",
+   "lat": 34.11975087932502,
+   "lon": -83.61424342643593,
+   "county": "Jackson",
+   "location": "Azalea Way near Jefferson (30549)",
+   "first_seen": 1798644020870,
+   "customers": 1,
+   "start": 1798643384000,
+   "cause": "Planned",
+   "last_seen": 1798651221765,
    "cleared": null
   },
   {
@@ -27,49 +83,7 @@
    "start": 1798650461000,
    "cause": null,
    "last_seen": 1798650620541,
-   "cleared": null
-  },
-  {
-   "key": "rayle:2026-12-30-0199",
-   "utility": "Rayle EMC",
-   "lat": 33.64209191393647,
-   "lon": -83.0862862926109,
-   "county": "Greene",
-   "location": "Fire Tower Road (30669)",
-   "first_seen": 1798648224797,
-   "customers": 2,
-   "start": 1798647512000,
-   "cause": null,
-   "last_seen": 1798650620541,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1212696",
-   "utility": "Walton EMC",
-   "lat": 33.93605815844673,
-   "lon": -83.56277452942648,
-   "county": "Oconee",
-   "location": "Lee Circle near Oak Grove (30666)",
-   "first_seen": 1798647019767,
-   "customers": 1,
-   "start": 1798647019767,
-   "cause": null,
-   "last_seen": 1798650620541,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610228",
-   "utility": "Jackson EMC",
-   "lat": 34.11975087932502,
-   "lon": -83.61424342643593,
-   "county": "Jackson",
-   "location": "Azalea Way near Jefferson (30549)",
-   "first_seen": 1798644020870,
-   "customers": 1,
-   "start": 1798643384000,
-   "cause": "Planned",
-   "last_seen": 1798650620541,
-   "cleared": null
+   "cleared": 1798651221765
   },
   {
    "key": "jackson:610237",
@@ -702,20 +716,6 @@
    "cleared": 1798566619069
   },
   {
-   "key": "walton:C1212398",
-   "utility": "Walton EMC",
-   "lat": 33.7816779353706,
-   "lon": -83.76469687462762,
-   "county": "Walton",
-   "location": "Coggins Road (30656)",
-   "first_seen": 1798562419102,
-   "customers": 1,
-   "start": 1798562419102,
-   "cause": null,
-   "last_seen": 1798563631395,
-   "cleared": 1798564221027
-  },
-  {
    "key": "gapower:33.6625,-83.7128",
    "utility": "Georgia Power",
    "lat": 33.66252,
@@ -763,21 +763,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798650620541,
+   "last_ok": 1798651221765,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798650620541,
+   "last_ok": 1798651221765,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798650620541,
+   "last_ok": 1798651221765,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -785,7 +785,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798650620541
+   "last_ok": 1798651221765
   }
  },
  "skipped": {
