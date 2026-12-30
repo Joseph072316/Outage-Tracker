@@ -1,5 +1,5 @@
 {
- "checked": 1798657818646,
+ "checked": 1798658420590,
  "outages": [
   {
    "key": "gapower:33.9480,-83.5087",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798657227677,
    "cause": null,
-   "last_seen": 1798657818646,
+   "last_seen": 1798658420590,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1798656805491,
    "cause": null,
-   "last_seen": 1798657818646,
+   "last_seen": 1798658420590,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1798650620541,
    "cause": null,
-   "last_seen": 1798657818646,
+   "last_seen": 1798658420590,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 1,
    "start": 1798647019767,
    "cause": null,
-   "last_seen": 1798657818646,
+   "last_seen": 1798658420590,
    "cleared": null
   },
   {
@@ -534,20 +534,6 @@
    "cleared": 1798575620524
   },
   {
-   "key": "jackson:610157",
-   "utility": "Jackson EMC",
-   "lat": 34.10196748726559,
-   "lon": -83.67820347467413,
-   "county": "Jackson",
-   "location": "Shamus Way",
-   "first_seen": 1798566619069,
-   "customers": 1,
-   "start": 1798566425000,
-   "cause": "Planned",
-   "last_seen": 1798570830660,
-   "cleared": 1798571419382
-  },
-  {
    "key": "jackson:610156",
    "utility": "Jackson EMC",
    "lat": 34.01039569936434,
@@ -560,20 +546,6 @@
    "cause": null,
    "last_seen": 1798572623681,
    "cleared": 1798573219254
-  },
-  {
-   "key": "jackson:610153",
-   "utility": "Jackson EMC",
-   "lat": 34.20278717318508,
-   "lon": -83.48633231311234,
-   "county": "Jackson",
-   "location": "B Wilson Road near Commerce (30529)",
-   "first_seen": 1798566021562,
-   "customers": 61,
-   "start": 1798565744000,
-   "cause": null,
-   "last_seen": 1798570830660,
-   "cleared": 1798571419382
   },
   {
    "key": "jackson:610133",
@@ -595,21 +567,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798657818646,
+   "last_ok": 1798658420590,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798657818646,
+   "last_ok": 1798658420590,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798657818646,
+   "last_ok": 1798658420590,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -617,7 +589,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798657818646
+   "last_ok": 1798658420590
   }
  },
  "skipped": {
