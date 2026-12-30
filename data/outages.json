@@ -1,6 +1,20 @@
 {
- "checked": 1798599020266,
+ "checked": 1798599626542,
  "outages": [
+  {
+   "key": "walton:C1212686",
+   "utility": "Walton EMC",
+   "lat": 33.74982051630103,
+   "lon": -83.71391128127738,
+   "county": "Walton",
+   "location": "Criswell Road Southeast near Monroe (30655)",
+   "first_seen": 1798599626542,
+   "customers": 1,
+   "start": 1798599626542,
+   "cause": null,
+   "last_seen": 1798599626542,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9650,-83.4200",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1798596624808,
    "cause": null,
-   "last_seen": 1798599020266,
+   "last_seen": 1798599626542,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 1,
    "start": 1798588585311,
    "cause": null,
-   "last_seen": 1798599020266,
+   "last_seen": 1798599626542,
    "cleared": null
   },
   {
@@ -693,21 +707,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798599020266,
+   "last_ok": 1798599626542,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798599020266,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1798599626542,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798599020266,
+   "last_ok": 1798599626542,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -715,11 +729,10 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798599020266
+   "last_ok": 1798599626542
   }
  },
  "skipped": {
-  "gapower:33.9621,-83.9079": 1798512621079,
   "walton:C1212394": 1798542027087,
   "gapower:34.3021,-83.8631": 1798555220532,
   "gapower:34.2875,-83.8782": 1798555220532,
