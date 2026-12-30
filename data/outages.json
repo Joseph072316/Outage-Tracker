@@ -1,6 +1,20 @@
 {
- "checked": 1798669827003,
+ "checked": 1798670414413,
  "outages": [
+  {
+   "key": "gapower:33.6656,-83.1786",
+   "utility": "Georgia Power",
+   "lat": 33.66557,
+   "lon": -83.17863,
+   "county": "Greene",
+   "location": "Beasley Circle near Penfield",
+   "first_seen": 1798670414413,
+   "customers": 4,
+   "start": 1798670414413,
+   "cause": null,
+   "last_seen": 1798670414413,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9575,-83.3781",
    "utility": "Georgia Power",
@@ -408,48 +422,6 @@
    "cleared": 1798588585311
   },
   {
-   "key": "gapower:33.8678,-83.4287",
-   "utility": "Georgia Power",
-   "lat": 33.86778,
-   "lon": -83.42868,
-   "county": "Oconee",
-   "location": "Bishop Farms Parkway (30677)",
-   "first_seen": 1798579220076,
-   "customers": 4,
-   "start": 1798579220076,
-   "cause": null,
-   "last_seen": 1798582822335,
-   "cleared": 1798583436760
-  },
-  {
-   "key": "gapower:33.8710,-83.4212",
-   "utility": "Georgia Power",
-   "lat": 33.871,
-   "lon": -83.42119,
-   "county": "Oconee",
-   "location": "Watkinsville Bypass (30677)",
-   "first_seen": 1798579220076,
-   "customers": 81,
-   "start": 1798579220076,
-   "cause": null,
-   "last_seen": 1798582822335,
-   "cleared": 1798583436760
-  },
-  {
-   "key": "gapower:33.8663,-83.4194",
-   "utility": "Georgia Power",
-   "lat": 33.86627,
-   "lon": -83.41936,
-   "county": "Oconee",
-   "location": "VFW Drive near Watkinsville (30677)",
-   "first_seen": 1798579220076,
-   "customers": 4,
-   "start": 1798579220076,
-   "cause": null,
-   "last_seen": 1798582822335,
-   "cleared": 1798583436760
-  },
-  {
    "key": "gapower:33.8708,-83.4220",
    "utility": "Georgia Power",
    "lat": 33.87082,
@@ -483,29 +455,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798669827003,
+   "last_ok": 1798670414413,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798669827003,
+   "last_ok": 1798670414413,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798669827003,
+   "last_ok": 1798670414413,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798669827003
+   "last_ok": 1798670414413
   }
  },
  "skipped": {
@@ -528,6 +500,7 @@
   "gapower:34.3005,-83.6240": 1798655441765,
   "gapower:34.3280,-83.8308": 1798656633667,
   "gapower:34.3344,-83.4976": 1798657227677,
-  "walton:C1212703": 1798662019851
+  "walton:C1212703": 1798662019851,
+  "gapower:33.9514,-83.8843": 1798670414413
  }
 }
