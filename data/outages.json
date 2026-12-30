@@ -1,5 +1,5 @@
 {
- "checked": 1798651824158,
+ "checked": 1798652421717,
  "outages": [
   {
    "key": "gapower:33.8169,-83.4407",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798651824158,
    "cause": null,
-   "last_seen": 1798651824158,
+   "last_seen": 1798652421717,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1798650620541,
    "cause": null,
-   "last_seen": 1798651824158,
+   "last_seen": 1798652421717,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 2,
    "start": 1798650461000,
    "cause": "Planned",
-   "last_seen": 1798651824158,
+   "last_seen": 1798652421717,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 2,
    "start": 1798647512000,
    "cause": null,
-   "last_seen": 1798651824158,
+   "last_seen": 1798652421717,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 1,
    "start": 1798647019767,
    "cause": null,
-   "last_seen": 1798651824158,
+   "last_seen": 1798652421717,
    "cleared": null
   },
   {
@@ -82,7 +82,7 @@
    "customers": 1,
    "start": 1798643384000,
    "cause": "Planned",
-   "last_seen": 1798651824158,
+   "last_seen": 1798652421717,
    "cleared": null
   },
   {
@@ -590,90 +590,6 @@
    "cleared": 1798571419382
   },
   {
-   "key": "walton:C1212651",
-   "utility": "Walton EMC",
-   "lat": 33.77317473798812,
-   "lon": -83.78318266941811,
-   "county": "Walton",
-   "location": "Jewel Ridge",
-   "first_seen": 1798565427729,
-   "customers": 1,
-   "start": 1798565427729,
-   "cause": null,
-   "last_seen": 1798565427729,
-   "cleared": 1798566021562
-  },
-  {
-   "key": "walton:C1212643",
-   "utility": "Walton EMC",
-   "lat": 33.77375322701003,
-   "lon": -83.7835509460541,
-   "county": "Walton",
-   "location": "Jewel Ridge",
-   "first_seen": 1798564831837,
-   "customers": 1,
-   "start": 1798564831837,
-   "cause": null,
-   "last_seen": 1798565427729,
-   "cleared": 1798566021562
-  },
-  {
-   "key": "gapower:33.8202,-83.4662",
-   "utility": "Georgia Power",
-   "lat": 33.82024,
-   "lon": -83.46623,
-   "county": "Oconee",
-   "location": "GA 186 near North High Shoals (30621)",
-   "first_seen": 1798564831837,
-   "customers": 4,
-   "start": 1798564831837,
-   "cause": null,
-   "last_seen": 1798565427729,
-   "cleared": 1798566021562
-  },
-  {
-   "key": "gapower:33.8118,-83.4739",
-   "utility": "Georgia Power",
-   "lat": 33.81175,
-   "lon": -83.47389,
-   "county": "Oconee",
-   "location": null,
-   "first_seen": 1798564831837,
-   "customers": 4,
-   "start": 1798564831837,
-   "cause": null,
-   "last_seen": 1798565427729,
-   "cleared": 1798566021562
-  },
-  {
-   "key": "walton:C1212645",
-   "utility": "Walton EMC",
-   "lat": 33.789605474427354,
-   "lon": -83.78351200878356,
-   "county": "Walton",
-   "location": null,
-   "first_seen": 1798564831837,
-   "customers": 1,
-   "start": 1798564831837,
-   "cause": null,
-   "last_seen": 1798564831837,
-   "cleared": 1798565427729
-  },
-  {
-   "key": "walton:C1212553",
-   "utility": "Walton EMC",
-   "lat": 33.77971979252767,
-   "lon": -83.76708454326165,
-   "county": "Walton",
-   "location": "Camp Lake Road (30656)",
-   "first_seen": 1798563631395,
-   "customers": 1,
-   "start": 1798563631395,
-   "cause": null,
-   "last_seen": 1798564831837,
-   "cleared": 1798565427729
-  },
-  {
    "key": "walton:C1212401",
    "utility": "Walton EMC",
    "lat": 33.79762518740397,
@@ -763,21 +679,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798651824158,
+   "last_ok": 1798652421717,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798651824158,
+   "last_ok": 1798652421717,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798651824158,
+   "last_ok": 1798652421717,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -785,7 +701,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798651824158
+   "last_ok": 1798652421717
   }
  },
  "skipped": {
@@ -806,6 +722,7 @@
   "gapower:33.9820,-83.7368": 1798646427575,
   "gapower:33.6045,-83.4699": 1798647618807,
   "gapower:34.3462,-82.9486": 1798648224797,
-  "walton:C1212699": 1798650620541
+  "walton:C1212699": 1798650620541,
+  "gapower:34.3253,-83.8118": 1798652421717
  }
 }
