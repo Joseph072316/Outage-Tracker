@@ -1,5 +1,5 @@
 {
- "checked": 1798660219435,
+ "checked": 1798660826040,
  "outages": [
   {
    "key": "gapower:33.9480,-83.5087",
@@ -12,7 +12,21 @@
    "customers": 4,
    "start": 1798657227677,
    "cause": null,
-   "last_seen": 1798660219435,
+   "last_seen": 1798660826040,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1212698",
+   "utility": "Walton EMC",
+   "lat": 33.81186680430754,
+   "lon": -83.67905729977626,
+   "county": "Walton",
+   "location": "Unisia Drive near Monroe (30655)",
+   "first_seen": 1798650620541,
+   "customers": 1,
+   "start": 1798650620541,
+   "cause": null,
+   "last_seen": 1798660826040,
    "cleared": null
   },
   {
@@ -27,21 +41,7 @@
    "start": 1798656805491,
    "cause": null,
    "last_seen": 1798660219435,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1212698",
-   "utility": "Walton EMC",
-   "lat": 33.81186680430754,
-   "lon": -83.67905729977626,
-   "county": "Walton",
-   "location": "Unisia Drive near Monroe (30655)",
-   "first_seen": 1798650620541,
-   "customers": 1,
-   "start": 1798650620541,
-   "cause": null,
-   "last_seen": 1798660219435,
-   "cleared": null
+   "cleared": 1798660826040
   },
   {
    "key": "gapower:33.8169,-83.4407",
@@ -552,22 +552,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798660219435,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798660826040,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798660219435,
+   "last_ok": 1798660826040,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798660219435,
+   "last_ok": 1798660826040,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -575,7 +575,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798660219435
+   "last_ok": 1798660826040
   }
  },
  "skipped": {
