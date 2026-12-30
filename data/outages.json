@@ -1,5 +1,5 @@
 {
- "checked": 1798648833638,
+ "checked": 1798649422056,
  "outages": [
   {
    "key": "jackson:610237",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1798647950000,
    "cause": "Planned",
-   "last_seen": 1798648833638,
+   "last_seen": 1798649422056,
    "cleared": null
   },
   {
@@ -26,7 +26,35 @@
    "customers": 2,
    "start": 1798647512000,
    "cause": null,
-   "last_seen": 1798648833638,
+   "last_seen": 1798649422056,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1212696",
+   "utility": "Walton EMC",
+   "lat": 33.93605815844673,
+   "lon": -83.56277452942648,
+   "county": "Oconee",
+   "location": "Lee Circle near Oak Grove (30666)",
+   "first_seen": 1798647019767,
+   "customers": 1,
+   "start": 1798647019767,
+   "cause": null,
+   "last_seen": 1798649422056,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610228",
+   "utility": "Jackson EMC",
+   "lat": 34.11975087932502,
+   "lon": -83.61424342643593,
+   "county": "Jackson",
+   "location": "Azalea Way near Jefferson (30549)",
+   "first_seen": 1798644020870,
+   "customers": 1,
+   "start": 1798643384000,
+   "cause": "Planned",
+   "last_seen": 1798649422056,
    "cleared": null
   },
   {
@@ -41,35 +69,7 @@
    "start": 1798647398470,
    "cause": null,
    "last_seen": 1798648833638,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1212696",
-   "utility": "Walton EMC",
-   "lat": 33.93605815844673,
-   "lon": -83.56277452942648,
-   "county": "Oconee",
-   "location": "Lee Circle near Oak Grove (30666)",
-   "first_seen": 1798647019767,
-   "customers": 1,
-   "start": 1798647019767,
-   "cause": null,
-   "last_seen": 1798648833638,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610228",
-   "utility": "Jackson EMC",
-   "lat": 34.11975087932502,
-   "lon": -83.61424342643593,
-   "county": "Jackson",
-   "location": "Azalea Way near Jefferson (30549)",
-   "first_seen": 1798644020870,
-   "customers": 1,
-   "start": 1798643384000,
-   "cause": "Planned",
-   "last_seen": 1798648833638,
-   "cleared": null
+   "cleared": 1798649422056
   },
   {
    "key": "jackson:610234",
@@ -688,20 +688,6 @@
    "cleared": 1798564221027
   },
   {
-   "key": "walton:D1212400",
-   "utility": "Walton EMC",
-   "lat": 33.76089607715552,
-   "lon": -83.72497637600276,
-   "county": "Walton",
-   "location": "Monroe Jersey Road Southeast near Monroe (30655)",
-   "first_seen": 1798562419102,
-   "customers": 14,
-   "start": 1798562419102,
-   "cause": null,
-   "last_seen": 1798562419102,
-   "cleared": 1798563021566
-  },
-  {
    "key": "gapower:34.0868,-83.5948",
    "utility": "Georgia Power",
    "lat": 34.08677,
@@ -762,22 +748,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
-   "last_ok": 1798648833638,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1798649422056,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798648833638,
+   "last_ok": 1798649422056,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798648833638,
+   "last_ok": 1798649422056,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -785,7 +771,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798648833638
+   "last_ok": 1798649422056
   }
  },
  "skipped": {
