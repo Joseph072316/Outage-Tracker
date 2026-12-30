@@ -1,5 +1,5 @@
 {
- "checked": 1798659023566,
+ "checked": 1798659619845,
  "outages": [
   {
    "key": "gapower:33.9480,-83.5087",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798657227677,
    "cause": null,
-   "last_seen": 1798659023566,
+   "last_seen": 1798659619845,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1798656805491,
    "cause": null,
-   "last_seen": 1798659023566,
+   "last_seen": 1798659619845,
    "cleared": null
   },
   {
@@ -40,21 +40,7 @@
    "customers": 1,
    "start": 1798650620541,
    "cause": null,
-   "last_seen": 1798659023566,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1212696",
-   "utility": "Walton EMC",
-   "lat": 33.93605815844673,
-   "lon": -83.56277452942648,
-   "county": "Oconee",
-   "location": "Lee Circle near Oak Grove (30666)",
-   "first_seen": 1798647019767,
-   "customers": 1,
-   "start": 1798647019767,
-   "cause": null,
-   "last_seen": 1798659023566,
+   "last_seen": 1798659619845,
    "cleared": null
   },
   {
@@ -140,6 +126,20 @@
    "cause": null,
    "last_seen": 1798648833638,
    "cleared": 1798649422056
+  },
+  {
+   "key": "walton:C1212696",
+   "utility": "Walton EMC",
+   "lat": 33.93605815844673,
+   "lon": -83.56277452942648,
+   "county": "Oconee",
+   "location": "Lee Circle near Oak Grove (30666)",
+   "first_seen": 1798647019767,
+   "customers": 1,
+   "start": 1798647019767,
+   "cause": null,
+   "last_seen": 1798659023566,
+   "cleared": 1798659619845
   },
   {
    "key": "jackson:610234",
@@ -534,20 +534,6 @@
    "cleared": 1798575620524
   },
   {
-   "key": "jackson:610156",
-   "utility": "Jackson EMC",
-   "lat": 34.01039569936434,
-   "lon": -83.28245965935304,
-   "county": "Madison",
-   "location": "Charlie Bolton Road near Hull (30646)",
-   "first_seen": 1798566619069,
-   "customers": 1,
-   "start": 1798566332815,
-   "cause": null,
-   "last_seen": 1798572623681,
-   "cleared": 1798573219254
-  },
-  {
    "key": "jackson:610133",
    "utility": "Jackson EMC",
    "lat": 34.14749323628895,
@@ -567,21 +553,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798659023566,
+   "last_ok": 1798659619845,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "2 outage(s) in your counties",
-   "last_ok": 1798659023566,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798659619845,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798659023566,
+   "last_ok": 1798659619845,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -589,7 +575,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798659023566
+   "last_ok": 1798659619845
   }
  },
  "skipped": {
