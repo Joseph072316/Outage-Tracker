@@ -1,6 +1,20 @@
 {
- "checked": 1798664429617,
+ "checked": 1798665021691,
  "outages": [
+  {
+   "key": "gapower:33.9575,-83.3782",
+   "utility": "Georgia Power",
+   "lat": 33.95747,
+   "lon": -83.37821,
+   "county": "Clarke",
+   "location": "North Hull Street near Athens (30601)",
+   "first_seen": 1798665021691,
+   "customers": 4,
+   "start": 1798665021691,
+   "cause": null,
+   "last_seen": 1798665021691,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9480,-83.5087",
    "utility": "Georgia Power",
@@ -483,33 +497,32 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798664429617,
+   "last_ok": 1798665021691,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798664429617,
+   "last_ok": 1798665021691,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798664429617,
+   "last_ok": 1798665021691,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798664429617
+   "last_ok": 1798665021691
   }
  },
  "skipped": {
-  "rayle:2026-12-29-0197": 1798578037133,
   "gapower:34.3307,-83.8163": 1798579220076,
   "rayle:2026-12-29-0198": 1798593618504,
   "gapower:33.9596,-83.9240": 1798621821672,
