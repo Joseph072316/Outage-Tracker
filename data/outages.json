@@ -1,5 +1,5 @@
 {
- "checked": 1798662622636,
+ "checked": 1798663221548,
  "outages": [
   {
    "key": "gapower:33.9480,-83.5087",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798657227677,
    "cause": null,
-   "last_seen": 1798662622636,
+   "last_seen": 1798663221548,
    "cleared": null
   },
   {
@@ -450,34 +450,6 @@
    "cleared": 1798585227954
   },
   {
-   "key": "walton:C1212662",
-   "utility": "Walton EMC",
-   "lat": 33.74517033811952,
-   "lon": -83.83977751685067,
-   "county": "Walton",
-   "location": "near Walnut Grove (30053)",
-   "first_seen": 1798575620524,
-   "customers": 1,
-   "start": 1798575620524,
-   "cause": null,
-   "last_seen": 1798575620524,
-   "cleared": 1798576223921
-  },
-  {
-   "key": "gapower:33.9668,-83.4947",
-   "utility": "Georgia Power",
-   "lat": 33.96682,
-   "lon": -83.49468,
-   "county": "Clarke",
-   "location": "Cleveland Road near Athens (30622)",
-   "first_seen": 1798574426934,
-   "customers": 22,
-   "start": 1798574426934,
-   "cause": null,
-   "last_seen": 1798576223921,
-   "cleared": 1798576819666
-  },
-  {
    "key": "gapower:33.6102,-83.0960",
    "utility": "Georgia Power",
    "lat": 33.61021,
@@ -511,21 +483,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798662622636,
+   "last_ok": 1798663221548,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798662622636,
+   "last_ok": 1798663221548,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798662622636,
+   "last_ok": 1798663221548,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -533,11 +505,10 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798662622636
+   "last_ok": 1798663221548
   }
  },
  "skipped": {
-  "gapower:33.9353,-83.7291": 1798576223921,
   "rayle:2026-12-29-0197": 1798578037133,
   "gapower:34.3307,-83.8163": 1798579220076,
   "rayle:2026-12-29-0198": 1798593618504,
