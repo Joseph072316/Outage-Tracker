@@ -1,5 +1,5 @@
 {
- "checked": 1798611618556,
+ "checked": 1798612223263,
  "outages": [
   {
    "key": "walton:D1212687",
@@ -12,7 +12,7 @@
    "customers": 32,
    "start": 1798611618556,
    "cause": "OPENED UP 3PH LOADBREAK TO SAFELY REMOVE TREE BURNING FROM THE LINES NEAR 1189 CRISWELL RD",
-   "last_seen": 1798611618556,
+   "last_seen": 1798612223263,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798596624808,
    "cause": null,
-   "last_seen": 1798611618556,
+   "last_seen": 1798612223263,
    "cleared": null
   },
   {
@@ -707,21 +707,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798611618556,
+   "last_ok": 1798612223263,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798611618556,
+   "last_ok": 1798612223263,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798611618556,
+   "last_ok": 1798612223263,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -729,7 +729,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798611618556
+   "last_ok": 1798612223263
   }
  },
  "skipped": {
