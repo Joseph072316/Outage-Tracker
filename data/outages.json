@@ -1,5 +1,5 @@
 {
- "checked": 1798666223336,
+ "checked": 1798666819174,
  "outages": [
   {
    "key": "gapower:33.9575,-83.3781",
@@ -12,7 +12,7 @@
    "customers": 159,
    "start": 1798665631522,
    "cause": null,
-   "last_seen": 1798666223336,
+   "last_seen": 1798666819174,
    "cleared": null
   },
   {
@@ -450,20 +450,6 @@
    "cleared": 1798583436760
   },
   {
-   "key": "walton:C1212664",
-   "utility": "Walton EMC",
-   "lat": 33.72613732528175,
-   "lon": -83.33347045694693,
-   "county": "Oconee",
-   "location": "Black Ike Road (30650)",
-   "first_seen": 1798577419673,
-   "customers": 1,
-   "start": 1798577419673,
-   "cause": null,
-   "last_seen": 1798579220076,
-   "cleared": 1798579824397
-  },
-  {
    "key": "gapower:33.8708,-83.4220",
    "utility": "Georgia Power",
    "lat": 33.87082,
@@ -511,21 +497,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798666223336,
+   "last_ok": 1798666819174,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798666223336,
+   "last_ok": 1798666819174,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798666223336,
+   "last_ok": 1798666819174,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -533,7 +519,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798666223336
+   "last_ok": 1798666819174
   }
  },
  "skipped": {
