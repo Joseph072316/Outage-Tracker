@@ -1,5 +1,5 @@
 {
- "checked": 1798756219695,
+ "checked": 1798756818324,
  "outages": [
   {
    "key": "walton:D1212740",
@@ -12,7 +12,35 @@
    "customers": 3,
    "start": 1798755027779,
    "cause": null,
-   "last_seen": 1798756219695,
+   "last_seen": 1798756818324,
+   "cleared": null
+  },
+  {
+   "key": "walton:C1212737",
+   "utility": "Walton EMC",
+   "lat": 33.812677481439856,
+   "lon": -83.86206212971254,
+   "county": "Walton",
+   "location": "Tom Brewer Road near Loganville (30052)",
+   "first_seen": 1798750824473,
+   "customers": 1,
+   "start": 1798750824473,
+   "cause": null,
+   "last_seen": 1798756818324,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610292",
+   "utility": "Jackson EMC",
+   "lat": 34.07348842689081,
+   "lon": -83.55866465979972,
+   "county": "Jackson",
+   "location": "Major Damon J. Gause Bypass near Arcade (30549)",
+   "first_seen": 1798750216845,
+   "customers": 53,
+   "start": 1798749716686,
+   "cause": "Planned",
+   "last_seen": 1798756818324,
    "cleared": null
   },
   {
@@ -27,35 +55,7 @@
    "start": 1798753215582,
    "cause": null,
    "last_seen": 1798756219695,
-   "cleared": null
-  },
-  {
-   "key": "walton:C1212737",
-   "utility": "Walton EMC",
-   "lat": 33.812677481439856,
-   "lon": -83.86206212971254,
-   "county": "Walton",
-   "location": "Tom Brewer Road near Loganville (30052)",
-   "first_seen": 1798750824473,
-   "customers": 1,
-   "start": 1798750824473,
-   "cause": null,
-   "last_seen": 1798756219695,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610292",
-   "utility": "Jackson EMC",
-   "lat": 34.07348842689081,
-   "lon": -83.55866465979972,
-   "county": "Jackson",
-   "location": "Major Damon J. Gause Bypass near Arcade (30549)",
-   "first_seen": 1798750216845,
-   "customers": 53,
-   "start": 1798749716686,
-   "cause": "Planned",
-   "last_seen": 1798756219695,
-   "cleared": null
+   "cleared": 1798756818324
   },
   {
    "key": "jackson:610295",
@@ -273,33 +273,32 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798756219695,
+   "last_ok": 1798756818324,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798756219695,
+   "last_ok": 1798756818324,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798756219695,
+   "last_ok": 1798756818324,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798756219695
+   "last_ok": 1798756818324
   }
  },
  "skipped": {
-  "gapower:33.9514,-83.8843": 1798670414413,
   "gapower:34.2848,-83.1556": 1798673423831,
   "gapower:34.3463,-83.8134": 1798689627255,
   "gapower:33.9827,-83.8252": 1798723820508,
@@ -311,6 +310,8 @@
   "gapower:33.4616,-83.6343": 1798733420097,
   "gapower:33.4122,-83.5940": 1798735219221,
   "gapower:34.0038,-83.7196": 1798742416724,
-  "gapower:33.5324,-83.4759": 1798742416724
+  "gapower:33.5324,-83.4759": 1798742416724,
+  "gapower:34.2941,-83.1101": 1798756818324,
+  "gapower:34.3353,-83.6523": 1798756818324
  }
 }
