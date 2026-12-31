@@ -1,6 +1,20 @@
 {
- "checked": 1798735819388,
+ "checked": 1798736426181,
  "outages": [
+  {
+   "key": "jackson:610283",
+   "utility": "Jackson EMC",
+   "lat": 34.21815750139259,
+   "lon": -83.61935484040328,
+   "county": "Jackson",
+   "location": "Plainview Road near Dry Pond (30558)",
+   "first_seen": 1798736426181,
+   "customers": 1,
+   "start": 1798736045000,
+   "cause": null,
+   "last_seen": 1798736426181,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9318,-83.3950",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1798735219221,
    "cause": null,
-   "last_seen": 1798735819388,
+   "last_seen": 1798736426181,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1798729241123,
    "cause": null,
-   "last_seen": 1798735819388,
+   "last_seen": 1798736426181,
    "cleared": null
   },
   {
@@ -254,20 +268,6 @@
    "cleared": 1798651221765
   },
   {
-   "key": "jackson:610237",
-   "utility": "Jackson EMC",
-   "lat": 34.11906668580508,
-   "lon": -83.5432765189806,
-   "county": "Jackson",
-   "location": "Mauldin Road (30549)",
-   "first_seen": 1798648224797,
-   "customers": 1,
-   "start": 1798647950000,
-   "cause": "Planned",
-   "last_seen": 1798649422056,
-   "cleared": 1798650026038
-  },
-  {
    "key": "rayle:2026-12-30-0199",
    "utility": "Rayle EMC",
    "lat": 33.64209191393647,
@@ -280,20 +280,6 @@
    "cause": null,
    "last_seen": 1798654835071,
    "cleared": 1798655441765
-  },
-  {
-   "key": "jackson:610236",
-   "utility": "Jackson EMC",
-   "lat": 34.070869181812,
-   "lon": -83.70509005113158,
-   "county": "Jackson",
-   "location": "Jackson Trail Road near Hoschton (30548)",
-   "first_seen": 1798647618807,
-   "customers": 1,
-   "start": 1798647398470,
-   "cause": null,
-   "last_seen": 1798648833638,
-   "cleared": 1798649422056
   },
   {
    "key": "walton:C1212696",
@@ -328,22 +314,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798735819388,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798736426181,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798735819388,
+   "last_ok": 1798736426181,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798735819388,
+   "last_ok": 1798736426181,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -351,7 +337,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798735819388
+   "last_ok": 1798736426181
   }
  },
  "skipped": {
