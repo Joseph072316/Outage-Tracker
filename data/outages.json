@@ -1,6 +1,20 @@
 {
- "checked": 1798758614490,
+ "checked": 1798759231862,
  "outages": [
+  {
+   "key": "jackson:610295",
+   "utility": "Jackson EMC",
+   "lat": 34.017141923806726,
+   "lon": -83.3488002430945,
+   "county": "Clarke",
+   "location": "near Athens (30601)",
+   "first_seen": 1798752619820,
+   "customers": 1,
+   "start": 1798752159349,
+   "cause": null,
+   "last_seen": 1798759231862,
+   "cleared": null
+  },
   {
    "key": "jackson:610292",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 53,
    "start": 1798749716686,
    "cause": "Planned",
-   "last_seen": 1798758614490,
+   "last_seen": 1798759231862,
    "cleared": null
   },
   {
@@ -42,20 +56,6 @@
    "cause": null,
    "last_seen": 1798756219695,
    "cleared": 1798756818324
-  },
-  {
-   "key": "jackson:610295",
-   "utility": "Jackson EMC",
-   "lat": 34.017141923806726,
-   "lon": -83.3488002430945,
-   "county": "Clarke",
-   "location": "near Athens (30601)",
-   "first_seen": 1798752619820,
-   "customers": 1,
-   "start": 1798752159349,
-   "cause": null,
-   "last_seen": 1798754421119,
-   "cleared": 1798755027779
   },
   {
    "key": "walton:C1212737",
@@ -272,22 +272,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798758614490,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1798759231862,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798758614490,
+   "last_ok": 1798759231862,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798758614490,
+   "last_ok": 1798759231862,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -295,7 +295,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798758614490
+   "last_ok": 1798759231862
   }
  },
  "skipped": {
@@ -313,6 +313,7 @@
   "gapower:33.5324,-83.4759": 1798742416724,
   "gapower:34.2941,-83.1101": 1798756818324,
   "gapower:34.3353,-83.6523": 1798756818324,
-  "walton:C1212742": 1798757414969
+  "walton:C1212742": 1798757414969,
+  "walton:C1212743": 1798759231862
  }
 }
