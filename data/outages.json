@@ -1,6 +1,20 @@
 {
- "checked": 1798750216845,
+ "checked": 1798750824473,
  "outages": [
+  {
+   "key": "walton:C1212737",
+   "utility": "Walton EMC",
+   "lat": 33.812677481439856,
+   "lon": -83.86206212971254,
+   "county": "Walton",
+   "location": "Tom Brewer Road near Loganville (30052)",
+   "first_seen": 1798750824473,
+   "customers": 1,
+   "start": 1798750824473,
+   "cause": null,
+   "last_seen": 1798750824473,
+   "cleared": null
+  },
   {
    "key": "jackson:610292",
    "utility": "Jackson EMC",
@@ -12,7 +26,7 @@
    "customers": 53,
    "start": 1798749716686,
    "cause": "Planned",
-   "last_seen": 1798750216845,
+   "last_seen": 1798750824473,
    "cleared": null
   },
   {
@@ -238,20 +252,6 @@
    "cause": null,
    "last_seen": 1798665021691,
    "cleared": 1798665631522
-  },
-  {
-   "key": "gapower:33.9480,-83.5087",
-   "utility": "Georgia Power",
-   "lat": 33.94804,
-   "lon": -83.50873,
-   "county": "Clarke",
-   "location": "Cleveland Road near Athens (30622)",
-   "first_seen": 1798657227677,
-   "customers": 4,
-   "start": 1798657227677,
-   "cause": null,
-   "last_seen": 1798663221548,
-   "cleared": 1798663819105
   }
  ],
  "sources": {
@@ -259,21 +259,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798750216845,
+   "last_ok": 1798750824473,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798750216845,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798750824473,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798750216845,
+   "last_ok": 1798750824473,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -281,7 +281,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798750216845
+   "last_ok": 1798750824473
   }
  },
  "skipped": {
