@@ -1,18 +1,18 @@
 {
- "checked": 1798737016185,
+ "checked": 1798737615149,
  "outages": [
   {
-   "key": "jackson:610283",
-   "utility": "Jackson EMC",
-   "lat": 34.21815750139259,
-   "lon": -83.61935484040328,
-   "county": "Jackson",
-   "location": "Plainview Road near Dry Pond (30558)",
-   "first_seen": 1798736426181,
-   "customers": 1,
-   "start": 1798736045000,
+   "key": "gapower:33.9631,-83.3875",
+   "utility": "Georgia Power",
+   "lat": 33.96309,
+   "lon": -83.38754,
+   "county": "Clarke",
+   "location": "Grady Avenue near Athens (30601)",
+   "first_seen": 1798737615149,
+   "customers": 4,
+   "start": 1798737615149,
    "cause": null,
-   "last_seen": 1798737016185,
+   "last_seen": 1798737615149,
    "cleared": null
   },
   {
@@ -26,8 +26,22 @@
    "customers": 4,
    "start": 1798735219221,
    "cause": null,
-   "last_seen": 1798737016185,
+   "last_seen": 1798737615149,
    "cleared": null
+  },
+  {
+   "key": "jackson:610283",
+   "utility": "Jackson EMC",
+   "lat": 34.21815750139259,
+   "lon": -83.61935484040328,
+   "county": "Jackson",
+   "location": "Plainview Road near Dry Pond (30558)",
+   "first_seen": 1798736426181,
+   "customers": 1,
+   "start": 1798736045000,
+   "cause": null,
+   "last_seen": 1798737016185,
+   "cleared": 1798737615149
   },
   {
    "key": "walton:D1212724",
@@ -314,34 +328,33 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798737016185,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798737615149,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798737016185,
+   "last_ok": 1798737615149,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798737016185,
+   "last_ok": 1798737615149,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798737016185
+   "last_ok": 1798737615149
   }
  },
  "skipped": {
-  "walton:C1212699": 1798650620541,
   "gapower:34.3253,-83.8118": 1798652421717,
   "gapower:34.3464,-82.9483": 1798655441765,
   "gapower:34.3005,-83.6240": 1798655441765,
