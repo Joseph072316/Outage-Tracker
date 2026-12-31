@@ -1,6 +1,20 @@
 {
- "checked": 1798734619302,
+ "checked": 1798735219221,
  "outages": [
+  {
+   "key": "gapower:33.9318,-83.3950",
+   "utility": "Georgia Power",
+   "lat": 33.9318,
+   "lon": -83.39496,
+   "county": "Clarke",
+   "location": "Westview Drive near Athens (30606)",
+   "first_seen": 1798735219221,
+   "customers": 4,
+   "start": 1798735219221,
+   "cause": null,
+   "last_seen": 1798735219221,
+   "cleared": null
+  },
   {
    "key": "gapower:34.1360,-83.5947",
    "utility": "Georgia Power",
@@ -12,21 +26,7 @@
    "customers": 4,
    "start": 1798729241123,
    "cause": null,
-   "last_seen": 1798734619302,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.0047,-83.4955",
-   "utility": "Georgia Power",
-   "lat": 34.0047,
-   "lon": -83.49549,
-   "county": "Jackson",
-   "location": "Tallassee Road near Attica (30607)",
-   "first_seen": 1798728017730,
-   "customers": 4,
-   "start": 1798728017730,
-   "cause": null,
-   "last_seen": 1798734619302,
+   "last_seen": 1798735219221,
    "cleared": null
   },
   {
@@ -56,6 +56,20 @@
    "cause": null,
    "last_seen": 1798731025431,
    "cleared": 1798731618478
+  },
+  {
+   "key": "gapower:34.0047,-83.4955",
+   "utility": "Georgia Power",
+   "lat": 34.0047,
+   "lon": -83.49549,
+   "county": "Jackson",
+   "location": "Tallassee Road near Attica (30607)",
+   "first_seen": 1798728017730,
+   "customers": 4,
+   "start": 1798728017730,
+   "cause": null,
+   "last_seen": 1798734619302,
+   "cleared": 1798735219221
   },
   {
    "key": "gapower:33.9645,-83.4102",
@@ -329,21 +343,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798734619302,
+   "last_ok": 1798735219221,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798734619302,
+   "last_ok": 1798735219221,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798734619302,
+   "last_ok": 1798735219221,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -351,11 +365,10 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798734619302
+   "last_ok": 1798735219221
   }
  },
  "skipped": {
-  "gapower:34.3462,-82.9486": 1798648224797,
   "walton:C1212699": 1798650620541,
   "gapower:34.3253,-83.8118": 1798652421717,
   "gapower:34.3464,-82.9483": 1798655441765,
@@ -372,6 +385,7 @@
   "gapower:34.2702,-83.5320": 1798727424160,
   "gapower:34.3327,-83.8327": 1798729241123,
   "gapower:33.4161,-83.5941": 1798732847865,
-  "gapower:33.4616,-83.6343": 1798733420097
+  "gapower:33.4616,-83.6343": 1798733420097,
+  "gapower:33.4122,-83.5940": 1798735219221
  }
 }
