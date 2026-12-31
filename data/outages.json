@@ -1,6 +1,20 @@
 {
- "checked": 1798749619217,
+ "checked": 1798750216845,
  "outages": [
+  {
+   "key": "jackson:610292",
+   "utility": "Jackson EMC",
+   "lat": 34.07348842689081,
+   "lon": -83.55866465979972,
+   "county": "Jackson",
+   "location": "Major Damon J. Gause Bypass near Arcade (30549)",
+   "first_seen": 1798750216845,
+   "customers": 53,
+   "start": 1798749716686,
+   "cause": "Planned",
+   "last_seen": 1798750216845,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-31-0203",
    "utility": "Rayle EMC",
@@ -244,22 +258,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798749619217,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798750216845,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798749619217,
+   "last_ok": 1798750216845,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798749619217,
+   "last_ok": 1798750216845,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -267,7 +281,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798749619217
+   "last_ok": 1798750216845
   }
  },
  "skipped": {
