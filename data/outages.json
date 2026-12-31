@@ -1,5 +1,5 @@
 {
- "checked": 1798674618143,
+ "checked": 1798675228133,
  "outages": [
   {
    "key": "walton:C1212709",
@@ -12,7 +12,7 @@
    "customers": 1,
    "start": 1798672229340,
    "cause": null,
-   "last_seen": 1798674618143,
+   "last_seen": 1798675228133,
    "cleared": null
   },
   {
@@ -422,20 +422,6 @@
    "cleared": 1798609821722
   },
   {
-   "key": "walton:D1212676",
-   "utility": "Walton EMC",
-   "lat": 33.705005528382195,
-   "lon": -83.66798399611785,
-   "county": "Walton",
-   "location": "Mount Paran Church Road (30655)",
-   "first_seen": 1798581017871,
-   "customers": 19,
-   "start": 1798581017871,
-   "cause": null,
-   "last_seen": 1798588217601,
-   "cleared": 1798588585311
-  },
-  {
    "key": "gapower:33.6102,-83.0960",
    "utility": "Georgia Power",
    "lat": 33.61021,
@@ -455,21 +441,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798674618143,
+   "last_ok": 1798675228133,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798674618143,
+   "last_ok": 1798675228133,
    "last_error": 1798279821302
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798674618143,
+   "last_ok": 1798675228133,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -477,7 +463,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798674618143
+   "last_ok": 1798675228133
   }
  },
  "skipped": {
