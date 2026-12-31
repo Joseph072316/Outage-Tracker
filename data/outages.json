@@ -1,5 +1,5 @@
 {
- "checked": 1798732847865,
+ "checked": 1798733420097,
  "outages": [
   {
    "key": "walton:D1212724",
@@ -12,7 +12,7 @@
    "customers": 24,
    "start": 1798731618478,
    "cause": null,
-   "last_seen": 1798732215226,
+   "last_seen": 1798733420097,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798729241123,
    "cause": null,
-   "last_seen": 1798732847865,
+   "last_seen": 1798733420097,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 4,
    "start": 1798728017730,
    "cause": null,
-   "last_seen": 1798732847865,
+   "last_seen": 1798733420097,
    "cleared": null
   },
   {
@@ -310,34 +310,6 @@
    "cleared": 1798647618807
   },
   {
-   "key": "gapower:34.0306,-83.2207",
-   "utility": "Georgia Power",
-   "lat": 34.03056,
-   "lon": -83.22067,
-   "county": "Madison",
-   "location": "Shoal Creek Road near Colbert (30628)",
-   "first_seen": 1798646427575,
-   "customers": 4,
-   "start": 1798646427575,
-   "cause": null,
-   "last_seen": 1798646427575,
-   "cleared": 1798647019767
-  },
-  {
-   "key": "jackson:610233",
-   "utility": "Jackson EMC",
-   "lat": 34.119579831464016,
-   "lon": -83.54253990044752,
-   "county": "Jackson",
-   "location": null,
-   "first_seen": 1798646427575,
-   "customers": 1,
-   "start": 1798646132000,
-   "cause": null,
-   "last_seen": 1798646427575,
-   "cleared": 1798647019767
-  },
-  {
    "key": "gapower:33.9115,-83.3218",
    "utility": "Georgia Power",
    "lat": 33.91145,
@@ -350,20 +322,6 @@
    "cause": null,
    "last_seen": 1798648224797,
    "cleared": 1798648833638
-  },
-  {
-   "key": "jackson:610230",
-   "utility": "Jackson EMC",
-   "lat": 34.070869181812,
-   "lon": -83.70509005113158,
-   "county": "Jackson",
-   "location": "Jackson Trail Road near Hoschton (30548)",
-   "first_seen": 1798645820950,
-   "customers": 1,
-   "start": 1798645089281,
-   "cause": null,
-   "last_seen": 1798646427575,
-   "cleared": 1798647019767
   },
   {
    "key": "jackson:610228",
@@ -399,21 +357,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798732847865,
+   "last_ok": 1798733420097,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
-   "state": "error",
-   "message": "HTTP Error 502: Bad Gateway",
-   "last_ok": 1798732215226,
+   "state": "ok",
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798733420097,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798732847865,
+   "last_ok": 1798733420097,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -421,7 +379,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798732847865
+   "last_ok": 1798733420097
   }
  },
  "skipped": {
@@ -442,6 +400,7 @@
   "walton:C1212714": 1798726214703,
   "gapower:34.2702,-83.5320": 1798727424160,
   "gapower:34.3327,-83.8327": 1798729241123,
-  "gapower:33.4161,-83.5941": 1798732847865
+  "gapower:33.4161,-83.5941": 1798732847865,
+  "gapower:33.4616,-83.6343": 1798733420097
  }
 }
