@@ -1,5 +1,5 @@
 {
- "checked": 1798748420264,
+ "checked": 1798749032298,
  "outages": [
   {
    "key": "rayle:2026-12-31-0203",
@@ -238,20 +238,6 @@
    "cause": null,
    "last_seen": 1798663221548,
    "cleared": 1798663819105
-  },
-  {
-   "key": "walton:C1212698",
-   "utility": "Walton EMC",
-   "lat": 33.81186680430754,
-   "lon": -83.67905729977626,
-   "county": "Walton",
-   "location": "Unisia Drive near Monroe (30655)",
-   "first_seen": 1798650620541,
-   "customers": 1,
-   "start": 1798650620541,
-   "cause": null,
-   "last_seen": 1798662019851,
-   "cleared": 1798662622636
   }
  ],
  "sources": {
@@ -259,21 +245,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798748420264,
+   "last_ok": 1798749032298,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798748420264,
+   "last_ok": 1798749032298,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798748420264,
+   "last_ok": 1798749032298,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -281,7 +267,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798748420264
+   "last_ok": 1798749032298
   }
  },
  "skipped": {
