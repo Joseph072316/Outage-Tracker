@@ -1,20 +1,6 @@
 {
- "checked": 1798741824359,
+ "checked": 1798742416724,
  "outages": [
-  {
-   "key": "jackson:610289",
-   "utility": "Jackson EMC",
-   "lat": 34.017141923806726,
-   "lon": -83.3488002430945,
-   "county": "Clarke",
-   "location": "near Athens (30601)",
-   "first_seen": 1798741824359,
-   "customers": 1,
-   "start": 1798741272839,
-   "cause": null,
-   "last_seen": 1798741824359,
-   "cleared": null
-  },
   {
    "key": "gapower:33.9631,-83.3875",
    "utility": "Georgia Power",
@@ -26,7 +12,7 @@
    "customers": 4,
    "start": 1798737615149,
    "cause": null,
-   "last_seen": 1798741824359,
+   "last_seen": 1798742416724,
    "cleared": null
   },
   {
@@ -40,8 +26,22 @@
    "customers": 4,
    "start": 1798735219221,
    "cause": null,
-   "last_seen": 1798741824359,
+   "last_seen": 1798742416724,
    "cleared": null
+  },
+  {
+   "key": "jackson:610289",
+   "utility": "Jackson EMC",
+   "lat": 34.017141923806726,
+   "lon": -83.3488002430945,
+   "county": "Clarke",
+   "location": "near Athens (30601)",
+   "first_seen": 1798741824359,
+   "customers": 1,
+   "start": 1798741272839,
+   "cause": null,
+   "last_seen": 1798741824359,
+   "cleared": 1798742416724
   },
   {
    "key": "jackson:610283",
@@ -268,20 +268,6 @@
    "cleared": 1798656020366
   },
   {
-   "key": "rayle:2026-12-30-0199",
-   "utility": "Rayle EMC",
-   "lat": 33.64209191393647,
-   "lon": -83.0862862926109,
-   "county": "Greene",
-   "location": "Fire Tower Road (30669)",
-   "first_seen": 1798648224797,
-   "customers": 2,
-   "start": 1798647512000,
-   "cause": null,
-   "last_seen": 1798654835071,
-   "cleared": 1798655441765
-  },
-  {
    "key": "walton:C1212696",
    "utility": "Walton EMC",
    "lat": 33.93605815844673,
@@ -300,22 +286,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798741824359,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798742416724,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798741824359,
+   "last_ok": 1798742416724,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798741824359,
+   "last_ok": 1798742416724,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -323,12 +309,10 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798741824359
+   "last_ok": 1798742416724
   }
  },
  "skipped": {
-  "gapower:34.3464,-82.9483": 1798655441765,
-  "gapower:34.3005,-83.6240": 1798655441765,
   "gapower:34.3280,-83.8308": 1798656633667,
   "gapower:34.3344,-83.4976": 1798657227677,
   "walton:C1212703": 1798662019851,
@@ -342,6 +326,8 @@
   "gapower:34.3327,-83.8327": 1798729241123,
   "gapower:33.4161,-83.5941": 1798732847865,
   "gapower:33.4616,-83.6343": 1798733420097,
-  "gapower:33.4122,-83.5940": 1798735219221
+  "gapower:33.4122,-83.5940": 1798735219221,
+  "gapower:34.0038,-83.7196": 1798742416724,
+  "gapower:33.5324,-83.4759": 1798742416724
  }
 }
