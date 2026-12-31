@@ -1,6 +1,20 @@
 {
- "checked": 1798746018947,
+ "checked": 1798746614450,
  "outages": [
+  {
+   "key": "gapower:33.9318,-83.3950",
+   "utility": "Georgia Power",
+   "lat": 33.9318,
+   "lon": -83.39496,
+   "county": "Clarke",
+   "location": "Westview Drive near Athens (30606)",
+   "first_seen": 1798735219221,
+   "customers": 4,
+   "start": 1798735219221,
+   "cause": null,
+   "last_seen": 1798746614450,
+   "cleared": null
+  },
   {
    "key": "rayle:2026-12-31-0203",
    "utility": "Rayle EMC",
@@ -13,21 +27,7 @@
    "start": 1798742969000,
    "cause": null,
    "last_seen": 1798746018947,
-   "cleared": null
-  },
-  {
-   "key": "gapower:33.9318,-83.3950",
-   "utility": "Georgia Power",
-   "lat": 33.9318,
-   "lon": -83.39496,
-   "county": "Clarke",
-   "location": "Westview Drive near Athens (30606)",
-   "first_seen": 1798735219221,
-   "customers": 4,
-   "start": 1798735219221,
-   "cause": null,
-   "last_seen": 1798746018947,
-   "cleared": null
+   "cleared": 1798746614450
   },
   {
    "key": "jackson:610289",
@@ -266,20 +266,6 @@
    "cause": null,
    "last_seen": 1798662019851,
    "cleared": 1798662622636
-  },
-  {
-   "key": "walton:C1212696",
-   "utility": "Walton EMC",
-   "lat": 33.93605815844673,
-   "lon": -83.56277452942648,
-   "county": "Oconee",
-   "location": "Lee Circle near Oak Grove (30666)",
-   "first_seen": 1798647019767,
-   "customers": 1,
-   "start": 1798647019767,
-   "cause": null,
-   "last_seen": 1798659023566,
-   "cleared": 1798659619845
   }
  ],
  "sources": {
@@ -287,21 +273,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798746018947,
+   "last_ok": 1798746614450,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798746018947,
+   "last_ok": 1798746614450,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798746018947,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798746614450,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -309,7 +295,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798746018947
+   "last_ok": 1798746614450
   }
  },
  "skipped": {
