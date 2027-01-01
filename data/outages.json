@@ -1,6 +1,20 @@
 {
- "checked": 1798816215264,
+ "checked": 1798816815280,
  "outages": [
+  {
+   "key": "jackson:610323",
+   "utility": "Jackson EMC",
+   "lat": 34.160442995000864,
+   "lon": -83.5966274637119,
+   "county": "Jackson",
+   "location": "Bailey Drive near Jefferson",
+   "first_seen": 1798816815280,
+   "customers": 1,
+   "start": 1798815960000,
+   "cause": null,
+   "last_seen": 1798816815280,
+   "cleared": null
+  },
   {
    "key": "gapower:33.9271,-83.3968",
    "utility": "Georgia Power",
@@ -12,7 +26,7 @@
    "customers": 4,
    "start": 1798813821004,
    "cause": null,
-   "last_seen": 1798816215264,
+   "last_seen": 1798816815280,
    "cleared": null
   },
   {
@@ -26,7 +40,7 @@
    "customers": 4,
    "start": 1798812023004,
    "cause": null,
-   "last_seen": 1798816215264,
+   "last_seen": 1798816815280,
    "cleared": null
   },
   {
@@ -40,7 +54,7 @@
    "customers": 3,
    "start": 1798810282000,
    "cause": null,
-   "last_seen": 1798816215264,
+   "last_seen": 1798816815280,
    "cleared": null
   },
   {
@@ -384,22 +398,22 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798816215264,
+   "message": "2 outage(s) in your counties",
+   "last_ok": 1798816815280,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798816215264,
+   "last_ok": 1798816815280,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798816215264,
+   "last_ok": 1798816815280,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -407,7 +421,7 @@
    "state": "ok",
    "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798816215264
+   "last_ok": 1798816815280
   }
  },
  "skipped": {
