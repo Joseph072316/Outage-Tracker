@@ -1,6 +1,20 @@
 {
- "checked": 1798824014447,
+ "checked": 1798824622327,
  "outages": [
+  {
+   "key": "gapower:33.9540,-83.5294",
+   "utility": "Georgia Power",
+   "lat": 33.95399,
+   "lon": -83.52936,
+   "county": "Oconee",
+   "location": "North Burson Avenue near Bogart (30622)",
+   "first_seen": 1798824622327,
+   "customers": 4,
+   "start": 1798824622327,
+   "cause": null,
+   "last_seen": 1798824622327,
+   "cleared": null
+  },
   {
    "key": "rayle:2027-01-01-0001",
    "utility": "Rayle EMC",
@@ -12,7 +26,7 @@
    "customers": 2,
    "start": 1798820445000,
    "cause": null,
-   "last_seen": 1798824014447,
+   "last_seen": 1798824622327,
    "cleared": null
   },
   {
@@ -324,20 +338,6 @@
    "cleared": 1798744815202
   },
   {
-   "key": "jackson:610283",
-   "utility": "Jackson EMC",
-   "lat": 34.21815750139259,
-   "lon": -83.61935484040328,
-   "county": "Jackson",
-   "location": "Plainview Road near Dry Pond (30558)",
-   "first_seen": 1798736426181,
-   "customers": 1,
-   "start": 1798736045000,
-   "cause": null,
-   "last_seen": 1798737016185,
-   "cleared": 1798737615149
-  },
-  {
    "key": "gapower:33.9318,-83.3950",
    "utility": "Georgia Power",
    "lat": 33.9318,
@@ -357,29 +357,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798824014447,
+   "last_ok": 1798824622327,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798824014447,
+   "last_ok": 1798824622327,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798824014447,
+   "last_ok": 1798824622327,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798824014447
+   "last_ok": 1798824622327
   }
  },
  "skipped": {
