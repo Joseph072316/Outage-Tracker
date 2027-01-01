@@ -1,6 +1,20 @@
 {
- "checked": 1798820415922,
+ "checked": 1798821021168,
  "outages": [
+  {
+   "key": "rayle:2027-01-01-0001",
+   "utility": "Rayle EMC",
+   "lat": 33.92012066852801,
+   "lon": -83.26139478464475,
+   "county": "Clarke",
+   "location": "near Athens (30683)",
+   "first_seen": 1798821021168,
+   "customers": 2,
+   "start": 1798820445000,
+   "cause": null,
+   "last_seen": 1798821021168,
+   "cleared": null
+  },
   {
    "key": "gapower:33.8609,-83.4035",
    "utility": "Georgia Power",
@@ -324,20 +338,6 @@
    "cleared": 1798747229174
   },
   {
-   "key": "walton:D1212724",
-   "utility": "Walton EMC",
-   "lat": 33.900014914066986,
-   "lon": -83.60266156871441,
-   "county": "Oconee",
-   "location": "Hebron Church Road near Frogtown (30666)",
-   "first_seen": 1798731618478,
-   "customers": 24,
-   "start": 1798731618478,
-   "cause": null,
-   "last_seen": 1798734016737,
-   "cleared": 1798734619302
-  },
-  {
    "key": "gapower:34.1360,-83.5947",
    "utility": "Georgia Power",
    "lat": 34.13595,
@@ -371,21 +371,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798820415922,
+   "last_ok": 1798821021168,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798820415922,
+   "last_ok": 1798821021168,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798820415922,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798821021168,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -393,7 +393,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798820415922
+   "last_ok": 1798821021168
   }
  },
  "skipped": {
