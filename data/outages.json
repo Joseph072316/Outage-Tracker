@@ -1,5 +1,5 @@
 {
- "checked": 1798767019183,
+ "checked": 1798767625734,
  "outages": [
   {
    "key": "gapower:33.9290,-83.3248",
@@ -238,34 +238,6 @@
    "cause": null,
    "last_seen": 1798731025431,
    "cleared": 1798731618478
-  },
-  {
-   "key": "rayle:2026-12-30-0201",
-   "utility": "Rayle EMC",
-   "lat": 33.88080391176993,
-   "lon": -83.09445066572711,
-   "county": "Oglethorpe",
-   "location": "Elberton Road (30648)",
-   "first_seen": 1798677194895,
-   "customers": 1,
-   "start": 1798676760000,
-   "cause": null,
-   "last_seen": 1798680019241,
-   "cleared": 1798680622325
-  },
-  {
-   "key": "walton:C1212709",
-   "utility": "Walton EMC",
-   "lat": 33.86428174127067,
-   "lon": -83.4425509350716,
-   "county": "Oconee",
-   "location": "Hillcrest Drive near Quail Run (30677)",
-   "first_seen": 1798672229340,
-   "customers": 1,
-   "start": 1798672229340,
-   "cause": null,
-   "last_seen": 1798680019241,
-   "cleared": 1798680622325
   }
  ],
  "sources": {
@@ -273,21 +245,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798767019183,
+   "last_ok": 1798767625734,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798767019183,
+   "last_ok": 1798767625734,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798767019183,
+   "last_ok": 1798767625734,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -295,7 +267,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798767019183
+   "last_ok": 1798767625734
   }
  },
  "skipped": {
