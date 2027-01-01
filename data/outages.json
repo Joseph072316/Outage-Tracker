@@ -1,5 +1,5 @@
 {
- "checked": 1798813821004,
+ "checked": 1798814414806,
  "outages": [
   {
    "key": "gapower:33.9271,-83.3968",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798813821004,
    "cause": null,
-   "last_seen": 1798813821004,
+   "last_seen": 1798814414806,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 4,
    "start": 1798812023004,
    "cause": null,
-   "last_seen": 1798813821004,
+   "last_seen": 1798814414806,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 1,
    "start": 1798811344214,
    "cause": null,
-   "last_seen": 1798813821004,
+   "last_seen": 1798814414806,
    "cleared": null
   },
   {
@@ -54,7 +54,7 @@
    "customers": 3,
    "start": 1798810282000,
    "cause": null,
-   "last_seen": 1798813821004,
+   "last_seen": 1798814414806,
    "cleared": null
   },
   {
@@ -68,7 +68,7 @@
    "customers": 4,
    "start": 1798809614662,
    "cause": null,
-   "last_seen": 1798813821004,
+   "last_seen": 1798814414806,
    "cleared": null
   },
   {
@@ -385,21 +385,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "2 outage(s) in your counties",
-   "last_ok": 1798813821004,
+   "last_ok": 1798814414806,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798813821004,
+   "last_ok": 1798814414806,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798813821004,
+   "last_ok": 1798814414806,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -407,11 +407,10 @@
    "state": "ok",
    "message": "3 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798813821004
+   "last_ok": 1798814414806
   }
  },
  "skipped": {
-  "gapower:34.2702,-83.5320": 1798727424160,
   "gapower:34.3327,-83.8327": 1798729241123,
   "gapower:33.4161,-83.5941": 1798732847865,
   "gapower:33.4616,-83.6343": 1798733420097,
