@@ -1,5 +1,5 @@
 {
- "checked": 1798761015179,
+ "checked": 1798761638969,
  "outages": [
   {
    "key": "gapower:33.9290,-83.3248",
@@ -13,21 +13,7 @@
    "start": 1798761015179,
    "cause": null,
    "last_seen": 1798761015179,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610295",
-   "utility": "Jackson EMC",
-   "lat": 34.017141923806726,
-   "lon": -83.3488002430945,
-   "county": "Clarke",
-   "location": "near Athens (30601)",
-   "first_seen": 1798752619820,
-   "customers": 1,
-   "start": 1798752159349,
-   "cause": null,
-   "last_seen": 1798761015179,
-   "cleared": null
+   "cleared": 1798761638969
   },
   {
    "key": "walton:D1212740",
@@ -56,6 +42,20 @@
    "cause": null,
    "last_seen": 1798756219695,
    "cleared": 1798756818324
+  },
+  {
+   "key": "jackson:610295",
+   "utility": "Jackson EMC",
+   "lat": 34.017141923806726,
+   "lon": -83.3488002430945,
+   "county": "Clarke",
+   "location": "near Athens (30601)",
+   "first_seen": 1798752619820,
+   "customers": 1,
+   "start": 1798752159349,
+   "cause": null,
+   "last_seen": 1798761015179,
+   "cleared": 1798761638969
   },
   {
    "key": "walton:C1212737",
@@ -272,30 +272,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798761015179,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798761638969,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798761015179,
+   "last_ok": 1798761638969,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798761015179,
+   "last_ok": 1798761638969,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
+   "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798761015179
+   "last_ok": 1798761638969
   }
  },
  "skipped": {
