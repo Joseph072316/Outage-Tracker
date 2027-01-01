@@ -1,5 +1,5 @@
 {
- "checked": 1798832414636,
+ "checked": 1798833014736,
  "outages": [
   {
    "key": "gapower:33.5815,-83.1110",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798828814882,
    "cause": null,
-   "last_seen": 1798832414636,
+   "last_seen": 1798833014736,
    "cleared": null
   },
   {
@@ -27,7 +27,7 @@
    "start": 1798828200000,
    "cause": null,
    "last_seen": 1798832414636,
-   "cleared": null
+   "cleared": 1798833014736
   },
   {
    "key": "gapower:33.9540,-83.5294",
@@ -324,20 +324,6 @@
    "cleared": 1798761015179
   },
   {
-   "key": "rayle:2026-12-31-0203",
-   "utility": "Rayle EMC",
-   "lat": 33.66271873198375,
-   "lon": -83.34311393011389,
-   "county": "Greene",
-   "location": "Farmington Road near Greshamville (30677)",
-   "first_seen": 1798743623946,
-   "customers": 1,
-   "start": 1798742969000,
-   "cause": null,
-   "last_seen": 1798746018947,
-   "cleared": 1798746614450
-  },
-  {
    "key": "gapower:33.9318,-83.3950",
    "utility": "Georgia Power",
    "lat": 33.9318,
@@ -357,21 +343,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798832414636,
+   "last_ok": 1798833014736,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798832414636,
+   "last_ok": 1798833014736,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
-   "message": "1 outage(s) in your counties",
-   "last_ok": 1798832414636,
+   "message": "0 outage(s) in your counties",
+   "last_ok": 1798833014736,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -379,7 +365,7 @@
    "state": "ok",
    "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798832414636
+   "last_ok": 1798833014736
   }
  },
  "skipped": {
