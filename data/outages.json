@@ -1,5 +1,5 @@
 {
- "checked": 1798812614871,
+ "checked": 1798813219558,
  "outages": [
   {
    "key": "gapower:33.9294,-83.3221",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798812023004,
    "cause": null,
-   "last_seen": 1798812614871,
+   "last_seen": 1798813219558,
    "cleared": null
   },
   {
@@ -26,7 +26,7 @@
    "customers": 1,
    "start": 1798811344214,
    "cause": null,
-   "last_seen": 1798812614871,
+   "last_seen": 1798813219558,
    "cleared": null
   },
   {
@@ -40,7 +40,7 @@
    "customers": 3,
    "start": 1798810282000,
    "cause": null,
-   "last_seen": 1798812614871,
+   "last_seen": 1798813219558,
    "cleared": null
   },
   {
@@ -54,7 +54,21 @@
    "customers": 4,
    "start": 1798809614662,
    "cause": null,
-   "last_seen": 1798812614871,
+   "last_seen": 1798813219558,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610317",
+   "utility": "Jackson EMC",
+   "lat": 34.027036905593185,
+   "lon": -83.23819966529831,
+   "county": "Madison",
+   "location": "Hardman Morris Road near Patterson (30628)",
+   "first_seen": 1798808421059,
+   "customers": 1,
+   "start": 1798807831719,
+   "cause": null,
+   "last_seen": 1798813219558,
    "cleared": null
   },
   {
@@ -69,21 +83,7 @@
    "start": 1798809614662,
    "cause": null,
    "last_seen": 1798812614871,
-   "cleared": null
-  },
-  {
-   "key": "jackson:610317",
-   "utility": "Jackson EMC",
-   "lat": 34.027036905593185,
-   "lon": -83.23819966529831,
-   "county": "Madison",
-   "location": "Hardman Morris Road near Patterson (30628)",
-   "first_seen": 1798808421059,
-   "customers": 1,
-   "start": 1798807831719,
-   "cause": null,
-   "last_seen": 1798812614871,
-   "cleared": null
+   "cleared": 1798813219558
   },
   {
    "key": "gapower:33.9343,-83.3341",
@@ -371,29 +371,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "3 outage(s) in your counties",
-   "last_ok": 1798812614871,
+   "last_ok": 1798813219558,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798812614871,
+   "last_ok": 1798813219558,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798812614871,
+   "last_ok": 1798813219558,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798812614871
+   "last_ok": 1798813219558
   }
  },
  "skipped": {
