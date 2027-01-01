@@ -1,5 +1,5 @@
 {
- "checked": 1798821617280,
+ "checked": 1798822215340,
  "outages": [
   {
    "key": "rayle:2027-01-01-0001",
@@ -12,7 +12,7 @@
    "customers": 2,
    "start": 1798820445000,
    "cause": null,
-   "last_seen": 1798821617280,
+   "last_seen": 1798822215340,
    "cleared": null
   },
   {
@@ -350,20 +350,6 @@
    "cause": null,
    "last_seen": 1798736426181,
    "cleared": 1798737016185
-  },
-  {
-   "key": "gapower:34.0047,-83.4955",
-   "utility": "Georgia Power",
-   "lat": 34.0047,
-   "lon": -83.49549,
-   "county": "Jackson",
-   "location": "Tallassee Road near Attica (30607)",
-   "first_seen": 1798728017730,
-   "customers": 4,
-   "start": 1798728017730,
-   "cause": null,
-   "last_seen": 1798734619302,
-   "cleared": 1798735219221
   }
  ],
  "sources": {
@@ -371,21 +357,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798821617280,
+   "last_ok": 1798822215340,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798821617280,
+   "last_ok": 1798822215340,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798821617280,
+   "last_ok": 1798822215340,
    "last_error": 1798314033322
   },
   "gapower": {
@@ -393,11 +379,10 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798821617280
+   "last_ok": 1798822215340
   }
  },
  "skipped": {
-  "gapower:33.4122,-83.5940": 1798735219221,
   "gapower:34.0038,-83.7196": 1798742416724,
   "gapower:33.5324,-83.4759": 1798742416724,
   "gapower:34.2941,-83.1101": 1798756818324,
