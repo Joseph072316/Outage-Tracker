@@ -1,6 +1,20 @@
 {
- "checked": 1798822822370,
+ "checked": 1798823414750,
  "outages": [
+  {
+   "key": "gapower:34.0306,-83.2207",
+   "utility": "Georgia Power",
+   "lat": 34.03056,
+   "lon": -83.22067,
+   "county": "Madison",
+   "location": "Shoal Creek Road near Colbert (30628)",
+   "first_seen": 1798823414750,
+   "customers": 4,
+   "start": 1798823414750,
+   "cause": null,
+   "last_seen": 1798823414750,
+   "cleared": null
+  },
   {
    "key": "rayle:2027-01-01-0001",
    "utility": "Rayle EMC",
@@ -12,7 +26,7 @@
    "customers": 2,
    "start": 1798820445000,
    "cause": null,
-   "last_seen": 1798822822370,
+   "last_seen": 1798823414750,
    "cleared": null
   },
   {
@@ -357,29 +371,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798822822370,
+   "last_ok": 1798823414750,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798822822370,
+   "last_ok": 1798823414750,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798822822370,
+   "last_ok": 1798823414750,
    "last_error": 1798314033322
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
+   "message": "1 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798822822370
+   "last_ok": 1798823414750
   }
  },
  "skipped": {
