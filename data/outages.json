@@ -1,5 +1,5 @@
 {
- "checked": 1798896621553,
+ "checked": 1798897215783,
  "outages": [
   {
    "key": "gapower:33.9231,-83.3855",
@@ -12,7 +12,7 @@
    "customers": 4,
    "start": 1798896017922,
    "cause": null,
-   "last_seen": 1798896621553,
+   "last_seen": 1798897215783,
    "cleared": null
   },
   {
@@ -26,7 +26,21 @@
    "customers": 10,
    "start": 1798895769000,
    "cause": null,
-   "last_seen": 1798896621553,
+   "last_seen": 1798897215783,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1074,-83.5664",
+   "utility": "Georgia Power",
+   "lat": 34.10739,
+   "lon": -83.56637,
+   "county": "Jackson",
+   "location": "Fairfield Drive near Jefferson (30549)",
+   "first_seen": 1798892435409,
+   "customers": 4,
+   "start": 1798892435409,
+   "cause": null,
+   "last_seen": 1798897215783,
    "cleared": null
   },
   {
@@ -41,21 +55,7 @@
    "start": 1798895414493,
    "cause": null,
    "last_seen": 1798896621553,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1074,-83.5664",
-   "utility": "Georgia Power",
-   "lat": 34.10739,
-   "lon": -83.56637,
-   "county": "Jackson",
-   "location": "Fairfield Drive near Jefferson (30549)",
-   "first_seen": 1798892435409,
-   "customers": 4,
-   "start": 1798892435409,
-   "cause": null,
-   "last_seen": 1798896621553,
-   "cleared": null
+   "cleared": 1798897215783
   },
   {
    "key": "gapower:33.9407,-83.4061",
@@ -287,29 +287,29 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "1 outage(s) in your counties",
-   "last_ok": 1798896621553,
+   "last_ok": 1798897215783,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798896621553,
+   "last_ok": 1798897215783,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798896621553,
+   "last_ok": 1798897215783,
    "last_error": 1798837833087
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "3 outage(s) in your counties",
+   "message": "2 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798896621553
+   "last_ok": 1798897215783
   }
  },
  "skipped": {
