@@ -1,5 +1,5 @@
 {
- "checked": 1798876822270,
+ "checked": 1798877414158,
  "outages": [
   {
    "key": "gapower:33.9330,-83.4813",
@@ -210,20 +210,6 @@
    "cause": null,
    "last_seen": 1798813219558,
    "cleared": 1798813821004
-  },
-  {
-   "key": "walton:C1212746",
-   "utility": "Walton EMC",
-   "lat": 33.87846509802977,
-   "lon": -83.44789347195943,
-   "county": "Oconee",
-   "location": "Mars Hill Road near Lake Forest (30677)",
-   "first_seen": 1798785614213,
-   "customers": 1,
-   "start": 1798785614213,
-   "cause": null,
-   "last_seen": 1798790437792,
-   "cleared": 1798791014134
   }
  ],
  "sources": {
@@ -231,21 +217,21 @@
    "name": "Jackson EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798876822270,
+   "last_ok": 1798877414158,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798876822270,
+   "last_ok": 1798877414158,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798876822270,
+   "last_ok": 1798877414158,
    "last_error": 1798837833087
   },
   "gapower": {
@@ -253,7 +239,7 @@
    "state": "ok",
    "message": "0 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798876822270
+   "last_ok": 1798877414158
   }
  },
  "skipped": {
