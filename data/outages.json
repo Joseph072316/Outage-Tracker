@@ -1,5 +1,5 @@
 {
- "checked": 1798896017922,
+ "checked": 1798896621553,
  "outages": [
   {
    "key": "gapower:33.9231,-83.3855",
@@ -12,7 +12,21 @@
    "customers": 4,
    "start": 1798896017922,
    "cause": null,
-   "last_seen": 1798896017922,
+   "last_seen": 1798896621553,
+   "cleared": null
+  },
+  {
+   "key": "jackson:610343",
+   "utility": "Jackson EMC",
+   "lat": 34.19962212735569,
+   "lon": -83.29147874480685,
+   "county": "Madison",
+   "location": "Wesley Chapel Road near Pocataligo (30647)",
+   "first_seen": 1798896621553,
+   "customers": 10,
+   "start": 1798895769000,
+   "cause": null,
+   "last_seen": 1798896621553,
    "cleared": null
   },
   {
@@ -26,7 +40,21 @@
    "customers": 4,
    "start": 1798895414493,
    "cause": null,
-   "last_seen": 1798896017922,
+   "last_seen": 1798896621553,
+   "cleared": null
+  },
+  {
+   "key": "gapower:34.1074,-83.5664",
+   "utility": "Georgia Power",
+   "lat": 34.10739,
+   "lon": -83.56637,
+   "county": "Jackson",
+   "location": "Fairfield Drive near Jefferson (30549)",
+   "first_seen": 1798892435409,
+   "customers": 4,
+   "start": 1798892435409,
+   "cause": null,
+   "last_seen": 1798896621553,
    "cleared": null
   },
   {
@@ -41,21 +69,7 @@
    "start": 1798894215242,
    "cause": null,
    "last_seen": 1798896017922,
-   "cleared": null
-  },
-  {
-   "key": "gapower:34.1074,-83.5664",
-   "utility": "Georgia Power",
-   "lat": 34.10739,
-   "lon": -83.56637,
-   "county": "Jackson",
-   "location": "Fairfield Drive near Jefferson (30549)",
-   "first_seen": 1798892435409,
-   "customers": 4,
-   "start": 1798892435409,
-   "cause": null,
-   "last_seen": 1798896017922,
-   "cleared": null
+   "cleared": 1798896621553
   },
   {
    "key": "gapower:33.9330,-83.4813",
@@ -272,30 +286,30 @@
   "jackson": {
    "name": "Jackson EMC",
    "state": "ok",
-   "message": "0 outage(s) in your counties",
-   "last_ok": 1798896017922,
+   "message": "1 outage(s) in your counties",
+   "last_ok": 1798896621553,
    "last_error": 1794900016445
   },
   "walton": {
    "name": "Walton EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798896017922,
+   "last_ok": 1798896621553,
    "last_error": 1798732847865
   },
   "rayle": {
    "name": "Rayle EMC",
    "state": "ok",
    "message": "0 outage(s) in your counties",
-   "last_ok": 1798896017922,
+   "last_ok": 1798896621553,
    "last_error": 1798837833087
   },
   "gapower": {
    "name": "Georgia Power",
    "state": "ok",
-   "message": "4 outage(s) in your counties",
+   "message": "3 outage(s) in your counties",
    "last_error": 1798279821302,
-   "last_ok": 1798896017922
+   "last_ok": 1798896621553
   }
  },
  "skipped": {
